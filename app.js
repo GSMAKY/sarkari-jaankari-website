@@ -33,11 +33,22 @@ const I18N = {
     botOpen: "Post kholein", botOfficial: "Official site",
     botThanks: "Dhanyavaad! Aur kuch poochhna ho to likh dijiye.",
     botHelloReply: "Namaste! Kaise madad karun? Yojana, naukri ya document — jo chahiye likh dijiye.",
-    adminTitle: "Admin — Nayi Post Jodein",
-    adminNote: "Ye admin sirf is browser me kaam karta hai (local). Yahan jodi post turant website par dikhegi. Hamesha ke liye sabko dikhane ke liye 'posts.js ke liye copy karein' dabakar code posts.js file me jodein — poora tarika README me hai.",
-    adminSave: "Post jodein", adminExport: "posts.js ke liye copy karein", adminClear: "Local post hatayein",
-    adminAdded: "Post jud gayi ✓", adminCopied: "Code copy ho gaya — posts.js me jod dein ✓",
-    adminFields: { titleHi:"Title (Hindi)", titleEn:"Title (English)", category:"Shreni", excerptHi:"Chhota saar (Hindi)", excerptEn:"Chhota saar (English)", bodyHi:"Poori jaankari (Hindi, HTML chalega)", bodyEn:"Poori jaankari (English, HTML chalega)", tags:"Tags (comma se alag)", officialName:"Official site ka naam", officialUrl:"Official site ka link" }
+    adminTitle: "एडमिन लॉगिन", adminDashTitle: "एडमिन डैशबोर्ड",
+    adminSetup: "एडमिन setup अभी बाकी है। नया Supabase project बनाकर config.js में URL और anon key डालें और supabase-schema.sql चलाएँ — पूरा तरीका README में है। तब तक वेबसाइट posts.js वाली पोस्ट दिखा रही है और एडमिन लॉगिन बंद है।",
+    adminOnly: "यह हिस्सा सिर्फ़ एडमिन के लिए है। पोस्ट जोड़ना, edit और delete सिर्फ़ एडमिन लॉगिन से होगा।",
+    adminEmail: "Email", adminPassword: "Password", adminLogin: "लॉगिन करें", adminLogout: "लॉगआउट",
+    adminNotAdmin: "यह email एडमिन सूची में नहीं है, इसलिए डैशबोर्ड नहीं खुला।",
+    adminLoginFail: "लॉगिन नहीं हुआ। Email/password जाँचकर दोबारा कोशिश करें।",
+    adminLoading: "लोड हो रहा है…",
+    statTotalPosts: "कुल पोस्ट", statViewsToday: "आज के views", statViewsTotal: "कुल views", statDrafts: "Draft पोस्ट",
+    adminNewPost: "➕ नई पोस्ट", adminEditPost: "पोस्ट edit करें", adminSavePost: "पोस्ट save करें", adminCancel: "Cancel",
+    adminEdit: "Edit", adminDelete: "Delete", adminPublished: "Published (सबको दिखे)", adminDraft: "Draft (सिर्फ़ एडमिन को दिखे)",
+    adminDeleteConfirm: "यह पोस्ट हमेशा के लिए delete हो जाएगी। पक्का delete करें?",
+    adminSaved: "पोस्ट save हो गई ✓", adminDeleted: "पोस्ट delete हो गई ✓",
+    adminCatCounts: "Category-wise पोस्ट", adminPostList: "सारी पोस्ट",
+    adminViewsNote: "Views हर page खुलने पर गिने जाते हैं।",
+    adminSlug: "Post ID / link नाम (English, छोटे अक्षर, - से)", adminDate: "तारीख़",
+    adminFields: { titleHi:"शीर्षक (Hindi)", titleEn:"शीर्षक (English)", category:"श्रेणी", excerptHi:"छोटा सार (Hindi)", excerptEn:"छोटा सार (English)", bodyHi:"पूरी जानकारी (Hindi, HTML चलेगा)", bodyEn:"पूरी जानकारी (English, HTML चलेगा)", tags:"Tags (comma से अलग)", officialName:"आधिकारिक site का नाम", officialUrl:"आधिकारिक site का link" }
   },
   en: {
     brand: "Sarkari Jankari", tag: "Schemes • Jobs • Documents • Loans",
@@ -66,10 +77,21 @@ const I18N = {
     botOpen: "Open post", botOfficial: "Official site",
     botThanks: "Thank you! Ask me anything else.",
     botHelloReply: "Hello! How can I help? Type a scheme, job or document you need.",
-    adminTitle: "Admin — Add a New Post",
-    adminNote: "This admin works only in this browser (local). A post added here appears on the website immediately. To publish it for everyone permanently, use 'Copy for posts.js' and add the code to the posts.js file — full steps are in the README.",
-    adminSave: "Add post", adminExport: "Copy for posts.js", adminClear: "Remove local posts",
-    adminAdded: "Post added ✓", adminCopied: "Code copied — add it to posts.js ✓",
+    adminTitle: "Admin Login", adminDashTitle: "Admin Dashboard",
+    adminSetup: "Admin setup is not finished yet. Create a new Supabase project, put its URL and anon key in config.js and run supabase-schema.sql — full steps are in the README. Until then the website shows the posts.js posts and admin login stays off.",
+    adminOnly: "This area is for the admin only. Adding, editing and deleting posts requires admin login.",
+    adminEmail: "Email", adminPassword: "Password", adminLogin: "Log in", adminLogout: "Log out",
+    adminNotAdmin: "This email is not on the admin list, so the dashboard did not open.",
+    adminLoginFail: "Login failed. Check the email and password and try again.",
+    adminLoading: "Loading…",
+    statTotalPosts: "Total posts", statViewsToday: "Views today", statViewsTotal: "Total views", statDrafts: "Draft posts",
+    adminNewPost: "➕ New post", adminEditPost: "Edit post", adminSavePost: "Save post", adminCancel: "Cancel",
+    adminEdit: "Edit", adminDelete: "Delete", adminPublished: "Published (visible to everyone)", adminDraft: "Draft (admin only)",
+    adminDeleteConfirm: "This post will be deleted permanently. Delete it for sure?",
+    adminSaved: "Post saved ✓", adminDeleted: "Post deleted ✓",
+    adminCatCounts: "Posts by category", adminPostList: "All posts",
+    adminViewsNote: "Views are counted each time a page opens.",
+    adminSlug: "Post ID / link name (English, lowercase, with -)", adminDate: "Date",
     adminFields: { titleHi:"Title (Hindi)", titleEn:"Title (English)", category:"Category", excerptHi:"Short summary (Hindi)", excerptEn:"Short summary (English)", bodyHi:"Full details (Hindi, HTML allowed)", bodyEn:"Full details (English, HTML allowed)", tags:"Tags (comma separated)", officialName:"Official site name", officialUrl:"Official site link" }
   }
 };
@@ -84,7 +106,15 @@ if (lang !== "hi" && lang !== "en") lang = "hi";
 const t = () => I18N[lang];
 const cats = () => window.SITE_CATEGORIES || [];
 const catById = id => cats().find(c => c.id === id);
+let dbPosts = null;      // null = database nahi mila, array = database se aayi post
+let adminUser = null;    // login admin (null = visitor)
 function allPosts() {
+  if (dbPosts) {
+    return dbPosts
+      .filter(p => p.is_published !== false || adminUser)
+      .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  }
+  // Database na mile to posts.js wali post (+ is browser ki purani local post)
   const local = store.get("localPosts", []);
   const base = window.SITE_POSTS || [];
   const ids = new Set(local.map(p => p.id));
@@ -126,8 +156,8 @@ function searchPosts(q) {
 function postCard(p) {
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
-  return `<article class="post-card">
-    <div class="post-meta"><span class="badge">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span>${esc(fmtDate(p.date))}</span></div>
+  return `<article class="post-card" data-cat="${esc(p.category)}">
+    <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
     <h3><a href="#/post/${esc(p.id)}">${esc(p.title[lang])}</a></h3>
     <p>${esc(p.excerpt[lang])}</p>
     <div class="card-foot">
@@ -143,7 +173,7 @@ const grid = list => list.length
 function chips(active) {
   const items = [{ id: "all", label: t().all }].concat(cats().map(c => ({ id: c.id, label: c.icon + " " + c[lang] })));
   return `<div class="chips">${items.map(i =>
-    `<button type="button" class="chip ${active === i.id ? "active" : ""}" data-chip="${esc(i.id)}">${esc(i.label)}</button>`).join("")}</div>`;
+    `<button type="button" class="chip ${active === i.id ? "active" : ""}" data-chip="${esc(i.id)}" data-cat="${esc(i.id)}">${esc(i.label)}</button>`).join("")}</div>`;
 }
 
 const OFFICIAL = [
@@ -175,7 +205,7 @@ function renderHome(activeCat) {
 
     <h2 class="section-title">${esc(t().categories)}</h2>
     <div class="cat-grid">
-      ${cats().map(c => `<a class="cat-card" href="#/category/${esc(c.id)}">
+      ${cats().map(c => `<a class="cat-card" data-cat="${esc(c.id)}" href="#/category/${esc(c.id)}">
         <span class="icon">${esc(c.icon)}</span><b>${esc(c[lang])}</b>
         <small>${esc(lang === "hi" ? c.hiDesc : c.enDesc)}</small>
         <span class="count">${posts.filter(p => p.category === c.id).length} ${esc(t().postsWord)}</span>
@@ -257,7 +287,7 @@ function renderPost(id) {
   $("#app").innerHTML = `
     <a class="back-link" href="#/category/${esc(p.category)}">${esc(t().back)}</a>
     <article class="post-page">
-      <div class="post-meta"><span class="badge">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span>${esc(fmtDate(p.date))}</span></div>
+      <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
       <h1>${esc(p.title[lang])}</h1>
       <p class="muted">${esc(p.excerpt[lang])}</p>
       <div class="post-body">${p.body[lang]}</div>
@@ -281,6 +311,7 @@ function renderPost(id) {
   window.scrollTo(0, 0);
 }
 
+let lastTrackedHash = null;
 /* ---------- Router ---------- */
 function route() {
   const hash = location.hash || "#/";
@@ -290,8 +321,10 @@ function route() {
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
   else if (parts[0] === "search" && parts[1]) renderSearch(decodeURIComponent(parts.slice(1).join("/")));
   else if (parts[0] === "saved") renderSaved();
+  else if (parts[0] === "admin") { renderHome("all"); openAdmin(); }
   else renderHome("all");
   renderNav(hash);
+  if (hash !== lastTrackedHash) { lastTrackedHash = hash; trackView(hash); }
 }
 function renderNav(hash) {
   const items = [{ href: "#/", label: "🏠 " + t().home }]
@@ -411,59 +444,272 @@ $("#chatForm").addEventListener("submit", e => {
   askBot(v);
 });
 
-/* ---------- Local admin ---------- */
-const adminBox = $("#adminBox");
-function applyAdminLabels() {
-  $("#adminTitle").textContent = t().adminTitle;
-  $("#adminNote").textContent = t().adminNote;
-  $("#adminSave").textContent = t().adminSave;
-  $("#adminExport").textContent = t().adminExport;
-  $("#adminClear").textContent = t().adminClear;
-  document.querySelectorAll("[data-admin]").forEach(el => {
-    el.textContent = t().adminFields[el.getAttribute("data-admin")] || "";
+/* ---------- Supabase: posts, admin login, traffic ---------- */
+const CFG = window.SITE_CONFIG || {};
+const supaConfigured = !!(CFG.SUPABASE_URL && CFG.SUPABASE_ANON_KEY &&
+  !String(CFG.SUPABASE_URL).includes("YOUR-") &&
+  !String(CFG.SUPABASE_ANON_KEY).includes("YOUR-"));
+let sb = null, sbReady = null;
+function loadSupabase() {
+  if (sbReady) return sbReady;
+  sbReady = new Promise(resolve => {
+    if (!supaConfigured) return resolve(null);
+    // Library peeche se load hoti hai taaki slow network par page na atke
+    const el = document.createElement("script");
+    el.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js";
+    el.async = true;
+    const timer = setTimeout(() => resolve(null), 6000);
+    el.onload = () => {
+      clearTimeout(timer);
+      try { sb = window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY); resolve(sb); }
+      catch (e) { resolve(null); }
+    };
+    el.onerror = () => { clearTimeout(timer); resolve(null); };
+    document.head.appendChild(el);
   });
-  $("#adminCategory").innerHTML = cats().map(c => `<option value="${esc(c.id)}">${esc(c.icon + " " + c[lang])}</option>`).join("");
-  renderAdminList();
+  return sbReady;
 }
-function renderAdminList() {
-  const local = store.get("localPosts", []);
-  $("#adminList").innerHTML = local.map(p =>
-    `<div class="admin-item"><span>${esc(p.title[lang])}</span><button type="button" data-del="${esc(p.id)}">✕</button></div>`).join("");
-  document.querySelectorAll("[data-del]").forEach(b => b.addEventListener("click", () => {
-    store.set("localPosts", store.get("localPosts", []).filter(p => p.id !== b.getAttribute("data-del")));
-    renderAdminList(); route();
+const mapDbPost = r => ({
+  id: r.id, category: r.category, date: String(r.date || "").slice(0, 10),
+  title: { hi: r.title_hi || "", en: r.title_en || "" },
+  excerpt: { hi: r.excerpt_hi || "", en: r.excerpt_en || "" },
+  body: { hi: r.body_hi || "", en: r.body_en || "" },
+  tags: r.tags || [],
+  official: { name: r.official_name || "", url: r.official_url || "" },
+  is_published: r.is_published !== false
+});
+async function fetchDbPosts() {
+  const client = await loadSupabase();
+  if (!client) return false;
+  try {
+    const { data, error } = await client.from("posts").select("*").order("date", { ascending: false });
+    if (error || !data) return false;
+    dbPosts = data.map(mapDbPost);
+    return true;
+  } catch (e) { return false; }
+}
+async function trackView(hash) {
+  if (!hash || hash.startsWith("#/admin")) return;
+  const client = await loadSupabase();
+  if (!client) return;
+  const postId = hash.startsWith("#/post/") ? decodeURIComponent(hash.slice(7)) : null;
+  try { await client.from("page_views").insert({ path: hash, post_id: postId }); } catch (e) {}
+}
+async function verifyAdmin(client, user) {
+  if (!user || !user.email) return false;
+  try {
+    const { data, error } = await client.from("admin_users").select("email").ilike("email", user.email);
+    return !error && data && data.length > 0;
+  } catch (e) { return false; }
+}
+async function checkSession() {
+  const client = await loadSupabase();
+  if (!client) return;
+  try {
+    const { data } = await client.auth.getSession();
+    const user = data && data.session && data.session.user;
+    if (user && await verifyAdmin(client, user)) {
+      adminUser = user;
+      await fetchDbPosts();   // ab draft post bhi aayengi
+      applyAdminLabels();
+      route();
+    }
+  } catch (e) {}
+}
+
+/* ---------- Admin login + dashboard (sirf admin) ---------- */
+const adminBox = $("#adminBox");
+let editingId = null;      // null = nayi post, warna edit ho rahi post ki id
+let adminFormOpen = false;
+
+function applyAdminLabels() {
+  $("#adminTitle").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
+  $("#adminOpen").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
+  if (!adminBox.hidden && !adminFormOpen) renderAdmin();
+}
+function openAdmin() {
+  adminBox.hidden = false;
+  applyAdminLabels();
+  renderAdmin();
+}
+$("#adminOpen").addEventListener("click", openAdmin);
+$("#adminClose").addEventListener("click", () => { adminBox.hidden = true; adminFormOpen = false; });
+
+function renderAdmin() {
+  const body = $("#adminBody");
+  $("#adminTitle").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
+  if (!supaConfigured) {
+    body.innerHTML = `<p class="notice">⚠️ ${esc(t().adminSetup)}</p>`;
+    return;
+  }
+  if (!adminUser) {
+    body.innerHTML = `
+      <p class="muted">${esc(t().adminOnly)}</p>
+      <form id="adminLoginForm">
+        <label>${esc(t().adminEmail)}<input name="email" type="email" required autocomplete="username"></label>
+        <label>${esc(t().adminPassword)}<input name="password" type="password" required autocomplete="current-password"></label>
+        <p class="admin-error" id="adminLoginError" hidden></p>
+        <div class="admin-actions"><button type="submit" class="btn primary">🔐 ${esc(t().adminLogin)}</button></div>
+      </form>`;
+    $("#adminLoginForm").addEventListener("submit", async e => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const errBox = $("#adminLoginError");
+      errBox.hidden = true;
+      const client = await loadSupabase();
+      if (!client) { errBox.textContent = t().adminLoginFail; errBox.hidden = false; return; }
+      const { data, error } = await client.auth.signInWithPassword({
+        email: String(f.get("email")).trim(), password: String(f.get("password"))
+      });
+      if (error || !data.user) { errBox.textContent = t().adminLoginFail; errBox.hidden = false; return; }
+      if (!await verifyAdmin(client, data.user)) {
+        await client.auth.signOut();
+        errBox.textContent = t().adminNotAdmin; errBox.hidden = false; return;
+      }
+      adminUser = data.user;
+      await fetchDbPosts();
+      applyAdminLabels(); renderAdmin(); route();
+    });
+    return;
+  }
+  renderDashboard();
+}
+
+async function renderDashboard() {
+  const body = $("#adminBody");
+  body.innerHTML = `<p class="muted">${esc(t().adminLoading)}</p>`;
+  await fetchDbPosts();
+  const posts = dbPosts || [];
+  let viewsToday = "—", viewsTotal = "—";
+  const client = await loadSupabase();
+  if (client) {
+    try {
+      const total = await client.from("page_views").select("*", { count: "exact", head: true });
+      if (!total.error && total.count != null) viewsTotal = total.count;
+      const start = new Date(); start.setHours(0, 0, 0, 0);
+      const today = await client.from("page_views").select("*", { count: "exact", head: true })
+        .gte("viewed_at", start.toISOString());
+      if (!today.error && today.count != null) viewsToday = today.count;
+    } catch (e) {}
+  }
+  const drafts = posts.filter(p => p.is_published === false).length;
+  body.innerHTML = `
+    <div class="admin-top">
+      <span class="muted">👤 ${esc(adminUser.email)}</span>
+      <button type="button" class="btn" id="adminLogoutBtn">${esc(t().adminLogout)}</button>
+    </div>
+    <div class="admin-stats">
+      <div><b>${posts.length}</b><small>${esc(t().statTotalPosts)}</small></div>
+      <div><b>${drafts}</b><small>${esc(t().statDrafts)}</small></div>
+      <div><b>${esc(viewsToday)}</b><small>${esc(t().statViewsToday)}</small></div>
+      <div><b>${esc(viewsTotal)}</b><small>${esc(t().statViewsTotal)}</small></div>
+    </div>
+    <p class="muted admin-note">${esc(t().adminViewsNote)}</p>
+    <h3>${esc(t().adminCatCounts)}</h3>
+    <div class="admin-cat-counts">
+      ${cats().map(c => `<span>${esc(c.icon + " " + c[lang])}: <b>${posts.filter(p => p.category === c.id).length}</b></span>`).join("")}
+    </div>
+    <div class="admin-actions">
+      <button type="button" class="btn primary" id="adminNewBtn">${esc(t().adminNewPost)}</button>
+    </div>
+    <div id="adminFormWrap"></div>
+    <h3>${esc(t().adminPostList)} (${posts.length})</h3>
+    <div id="adminPostList">
+      ${posts.map(p => {
+        const c = catById(p.category);
+        return `<div class="admin-item">
+          <span><b>${esc(p.title[lang] || p.title.en || p.id)}</b><br>
+          <small class="muted">${c ? esc(c.icon + " " + c[lang]) : esc(p.category)} · ${esc(fmtDate(p.date))} · ${p.is_published === false ? "📝 " + esc(t().adminDraft) : "✅ " + esc(t().adminPublished)}</small></span>
+          <button type="button" class="btn" data-edit="${esc(p.id)}">✏️ ${esc(t().adminEdit)}</button>
+          <button type="button" class="btn danger" data-del="${esc(p.id)}">🗑️ ${esc(t().adminDelete)}</button>
+        </div>`;
+      }).join("")}
+    </div>`;
+  $("#adminLogoutBtn").addEventListener("click", async () => {
+    const c = await loadSupabase();
+    if (c) { try { await c.auth.signOut(); } catch (e) {} }
+    adminUser = null; editingId = null; adminFormOpen = false;
+    await fetchDbPosts();
+    applyAdminLabels(); renderAdmin(); route();
+  });
+  $("#adminNewBtn").addEventListener("click", () => showPostForm(null));
+  body.querySelectorAll("[data-edit]").forEach(b => b.addEventListener("click", () =>
+    showPostForm(posts.find(p => p.id === b.getAttribute("data-edit")))));
+  body.querySelectorAll("[data-del]").forEach(b => b.addEventListener("click", async () => {
+    if (!confirm(t().adminDeleteConfirm)) return;
+    const c = await loadSupabase();
+    if (!c) return;
+    const { error } = await c.from("posts").delete().eq("id", b.getAttribute("data-del"));
+    if (error) { alert(error.message); return; }
+    alert(t().adminDeleted);
+    await fetchDbPosts(); renderDashboard(); route();
   }));
 }
-$("#adminOpen").addEventListener("click", () => { adminBox.hidden = false; applyAdminLabels(); });
-$("#adminClose").addEventListener("click", () => { adminBox.hidden = true; });
-$("#adminForm").addEventListener("submit", e => {
-  e.preventDefault();
-  const f = new FormData(e.target);
-  const slug = norm(f.get("titleEn")).replace(/\s+/g, "-").slice(0, 60) || ("post-" + Date.now());
-  const post = {
-    id: slug, category: f.get("category"), date: new Date().toISOString().slice(0, 10),
-    title: { hi: f.get("titleHi"), en: f.get("titleEn") },
-    excerpt: { hi: f.get("excerptHi"), en: f.get("excerptEn") },
-    body: { hi: f.get("bodyHi"), en: f.get("bodyEn") },
-    tags: String(f.get("tags") || "").split(",").map(s => s.trim()).filter(Boolean),
-    official: { name: f.get("officialName") || "", url: f.get("officialUrl") || "" }
-  };
-  const local = store.get("localPosts", []).filter(p => p.id !== post.id);
-  local.unshift(post);
-  store.set("localPosts", local);
-  e.target.reset(); renderAdminList(); route();
-  alert(t().adminAdded);
-});
-$("#adminExport").addEventListener("click", async () => {
-  const local = store.get("localPosts", []);
-  const code = local.map(p => JSON.stringify(p, null, 2)).join(",\n");
-  try { await navigator.clipboard.writeText(code); alert(t().adminCopied); }
-  catch (e) { prompt("posts.js code:", code); }
-});
-$("#adminClear").addEventListener("click", () => {
-  store.set("localPosts", []); renderAdminList(); route();
-});
+
+function showPostForm(post) {
+  editingId = post ? post.id : null;
+  adminFormOpen = true;
+  const f = t().adminFields;
+  const v = (a, b) => esc(post ? (post[a] && post[a][b]) || "" : "");
+  $("#adminFormWrap").innerHTML = `
+    <h3>${esc(post ? t().adminEditPost : t().adminNewPost)}</h3>
+    <form id="adminPostForm">
+      <label>${esc(t().adminSlug)}<input name="slug" value="${esc(post ? post.id : "")}" ${post ? "readonly" : ""} placeholder="pm-kisan-nayi-jaankari"></label>
+      <label>${esc(f.titleHi)}<input name="titleHi" required value="${v("title", "hi")}"></label>
+      <label>${esc(f.titleEn)}<input name="titleEn" required value="${v("title", "en")}"></label>
+      <label>${esc(f.category)}<select name="category">
+        ${cats().map(c => `<option value="${esc(c.id)}" ${post && post.category === c.id ? "selected" : ""}>${esc(c.icon + " " + c[lang])}</option>`).join("")}
+      </select></label>
+      <label>${esc(t().adminDate)}<input name="date" type="date" value="${esc(post ? post.date : new Date().toISOString().slice(0, 10))}"></label>
+      <label>${esc(f.excerptHi)}<textarea name="excerptHi" rows="2" required>${v("excerpt", "hi")}</textarea></label>
+      <label>${esc(f.excerptEn)}<textarea name="excerptEn" rows="2" required>${v("excerpt", "en")}</textarea></label>
+      <label>${esc(f.bodyHi)}<textarea name="bodyHi" rows="7" required>${v("body", "hi")}</textarea></label>
+      <label>${esc(f.bodyEn)}<textarea name="bodyEn" rows="7" required>${v("body", "en")}</textarea></label>
+      <label>${esc(f.tags)}<input name="tags" value="${esc(post ? (post.tags || []).join(", ") : "")}" placeholder="pm kisan, ekyc"></label>
+      <label>${esc(f.officialName)}<input name="officialName" value="${esc(post && post.official ? post.official.name : "")}" placeholder="pmkisan.gov.in"></label>
+      <label>${esc(f.officialUrl)}<input name="officialUrl" value="${esc(post && post.official ? post.official.url : "")}" placeholder="https://"></label>
+      <label class="admin-check"><input type="checkbox" name="isPublished" ${!post || post.is_published !== false ? "checked" : ""}> ${esc(t().adminPublished)}</label>
+      <div class="admin-actions">
+        <button type="submit" class="btn primary">💾 ${esc(t().adminSavePost)}</button>
+        <button type="button" class="btn" id="adminFormCancel">${esc(t().adminCancel)}</button>
+      </div>
+    </form>`;
+  $("#adminFormWrap").scrollIntoView({ behavior: "smooth", block: "start" });
+  $("#adminFormCancel").addEventListener("click", () => {
+    adminFormOpen = false; editingId = null; $("#adminFormWrap").innerHTML = "";
+  });
+  $("#adminPostForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const slug = editingId || norm(fd.get("slug") || fd.get("titleEn")).replace(/\s+/g, "-").slice(0, 80);
+    const row = {
+      id: slug,
+      category: fd.get("category"),
+      date: fd.get("date") || new Date().toISOString().slice(0, 10),
+      title_hi: fd.get("titleHi"), title_en: fd.get("titleEn"),
+      excerpt_hi: fd.get("excerptHi"), excerpt_en: fd.get("excerptEn"),
+      body_hi: fd.get("bodyHi"), body_en: fd.get("bodyEn"),
+      tags: String(fd.get("tags") || "").split(",").map(x => x.trim()).filter(Boolean),
+      official_name: fd.get("officialName") || "",
+      official_url: fd.get("officialUrl") || "",
+      is_published: fd.get("isPublished") === "on"
+    };
+    const client = await loadSupabase();
+    if (!client || !adminUser) return;
+    const res = editingId
+      ? await client.from("posts").update(row).eq("id", editingId)
+      : await client.from("posts").insert(row);
+    if (res.error) { alert(res.error.message); return; }
+    adminFormOpen = false; editingId = null;
+    alert(t().adminSaved);
+    await fetchDbPosts(); renderDashboard(); route();
+  });
+}
 
 window.addEventListener("hashchange", route);
 applyChrome();
 route();
+// Database ki post aate hi page taaza ho jayega; na mile to
+// posts.js wali post hi dikhti rahengi. Login session bhi check hoga.
+fetchDbPosts().then(ok => { if (ok) route(); });
+checkSession();

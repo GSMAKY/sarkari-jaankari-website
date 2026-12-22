@@ -6,7 +6,7 @@
 <title>Sarkari Jankari — सरकारी योजना, नौकरी, दस्तावेज़ और लोन जानकारी</title>
 <meta name="description" content="Sarkari yojana, sarkari naukri bharti, Aadhaar, PAN, ration card, voter ID aur loan savdhani ki aasan Hindi jaankari, official portal link ke saath.">
 <meta name="keywords" content="sarkari yojana, sarkari naukri, pm kisan, ayushman card, aadhaar update, pan card, ration card, voter id, scholarship, personal loan">
-<meta name="theme-color" content="#0b5fa5">
+<meta name="theme-color" content="#073d6b">
 <meta property="og:title" content="Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़">
 <meta property="og:description" content="Aasan Hindi me sarkari yojana, bharti, documents aur loan jaankari, official link ke saath.">
 <meta property="og:type" content="website">
@@ -21,7 +21,7 @@
 
 <header class="site-header">
   <a class="brand" href="#/">
-    <img src="logo.svg" alt="Sarkari Jankari logo" width="44" height="44">
+    <img src="logo.svg" alt="Sarkari Jankari logo" width="54" height="54">
     <span class="brand-text">
       <strong id="brandName">सरकारी जानकारी</strong>
       <small id="brandTag">योजना • नौकरी • दस्तावेज़ • लोन</small>
@@ -45,7 +45,7 @@
     <p id="footerDisclaimer"></p>
     <p class="footer-links">
       <a href="#/" id="footHome">Home</a> ·
-      <button type="button" class="linklike" id="adminOpen">Admin</button>
+      <button type="button" class="linklike admin-link" id="adminOpen">Admin Login</button>
     </p>
     <p class="copyright">© <span id="year"></span> Sarkari Jankari</p>
   </div>
@@ -70,35 +70,16 @@
   </form>
 </section>
 
-<!-- Admin panel (local only) -->
+<!-- Admin: login + dashboard (sirf admin ke liye, JS se banta hai) -->
 <section id="adminBox" class="admin-box" hidden aria-label="Admin">
   <header class="chat-head">
-    <strong id="adminTitle"></strong>
+    <strong id="adminTitle">Admin</strong>
     <button type="button" id="adminClose" aria-label="Close admin">✕</button>
   </header>
-  <div class="admin-body">
-    <p id="adminNote" class="muted"></p>
-    <form id="adminForm">
-      <label><span data-admin="titleHi"></span><input name="titleHi" required></label>
-      <label><span data-admin="titleEn"></span><input name="titleEn" required></label>
-      <label><span data-admin="category"></span><select name="category" id="adminCategory"></select></label>
-      <label><span data-admin="excerptHi"></span><textarea name="excerptHi" rows="2" required></textarea></label>
-      <label><span data-admin="excerptEn"></span><textarea name="excerptEn" rows="2" required></textarea></label>
-      <label><span data-admin="bodyHi"></span><textarea name="bodyHi" rows="6" required></textarea></label>
-      <label><span data-admin="bodyEn"></span><textarea name="bodyEn" rows="6" required></textarea></label>
-      <label><span data-admin="tags"></span><input name="tags" placeholder="pm kisan, ekyc"></label>
-      <label><span data-admin="officialName"></span><input name="officialName" placeholder="pmkisan.gov.in"></label>
-      <label><span data-admin="officialUrl"></span><input name="officialUrl" placeholder="https://"></label>
-      <div class="admin-actions">
-        <button type="submit" class="btn primary" id="adminSave"></button>
-        <button type="button" class="btn" id="adminExport"></button>
-        <button type="button" class="btn danger" id="adminClear"></button>
-      </div>
-    </form>
-    <div id="adminList"></div>
-  </div>
+  <div class="admin-body" id="adminBody"></div>
 </section>
 
+<script src="config.js"></script>
 <script src="posts.js"></script>
 <script src="app.js"></script>
 </body>

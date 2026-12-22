@@ -1,0 +1,4 @@
+window.SITE_CONFIG = {
+  SUPABASE_URL: "https://bpbijpvmerjojzxqswxp.supabase.co",
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJwYmlqcHZtZXJqb2p6eHFzd3hwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc5NTQ1OTcsImV4cCI6MjExMzUzMDU5N30.MBHYfbc7k2Ssb_c1PxyBGs7Q_MroKwMJ97iBX9CQns0"
+};
