@@ -572,6 +572,9 @@ function renderPost(id) {
   setMeta('meta[property="og:url"]', url);
   setMeta('meta[name="twitter:title"]', p.title[lang] + " — Sarkari Jankari");
   setMeta('meta[name="twitter:description"]', p.excerpt[lang]);
+  setMeta('meta[property="og:type"]', "article");
+  const canon = document.querySelector('link[rel="canonical"]');
+  if (canon) canon.setAttribute("href", url);
   window.scrollTo(0, 0);
 }
 
@@ -582,6 +585,15 @@ function route() {
   document.title = "Sarkari Jankari — सरकारी योजना, नौकरी, दस्तावेज़ और लोन जानकारी";
   const md0 = document.querySelector('meta[name="description"]');
   if (md0) md0.setAttribute("content", t().heroSub);
+  const setMeta0 = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
+  setMeta0('meta[property="og:title"]', "Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़");
+  setMeta0('meta[property="og:description"]', t().heroSub);
+  setMeta0('meta[property="og:type"]', "website");
+  setMeta0('meta[property="og:url"]', "https://sarkari-jaankari-website.vercel.app/");
+  setMeta0('meta[name="twitter:title"]', "Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़");
+  setMeta0('meta[name="twitter:description"]', t().heroSub);
+  const canon0 = document.querySelector('link[rel="canonical"]');
+  if (canon0) canon0.setAttribute("href", "https://sarkari-jaankari-website.vercel.app/");
   const parts = hash.replace(/^#\//, "").split("/");
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));

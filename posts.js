@@ -1274,3 +1274,171 @@ window.SITE_POSTS = [
     if (!byId[p.id]) window.SITE_POSTS.push(p);
   });
 })();
+
+/* Raat kaam run 3 — 23 Dec 2026, 04:07 IST */
+(function () {
+  var byId = {};
+  (window.SITE_POSTS || []).forEach(function (p) { byId[p.id] = true; });
+  var NEW = [
+  {
+    id: "pm-shram-yogi-maandhan", category: "yojana", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "PM Shram Yogi Maandhan: mazdooron ko 60 saal ke baad ₹3,000 mahina pension", en: "PM Shram Yogi Maandhan: ₹3,000 monthly pension after 60 for workers" },
+    excerpt: { hi: "Asangathit kshetra ke mazdoor 18–40 saal ki umar me jud sakte hain. Mahina yogdan ₹55 se ₹200 tak hai, utna hi kendra sarkar deti hai, aur 60 saal ke baad ₹3,000 mahina pension milti hai.", en: "Unorganised-sector workers aged 18–40 can join. Monthly contribution is ₹55 to ₹200, matched equally by the central government, for a pension of ₹3,000 a month after age 60." },
+    tags: ["pm sym", "shram yogi", "maandhan", "pension", "mazdoor", "worker", "3000 pension"],
+    official: { name: "maandhan.in", url: "https://maandhan.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) asangathit kshetra ke mazdooron ke liye budhape ki pension yojana hai. Ye <b>swechha se judne wali aur yogdan wali</b> yojana hai — har mahine chhota yogdan dena hota hai, kendra sarkar utna hi yogdan apni taraf se jodti hai, aur <b>60 saal ki umar ke baad ₹3,000 mahina</b> ki nishchit pension milti hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Pension</td><td>60 saal ke baad ₹3,000 prati mahina</td></tr>
+<tr><td>Judne ki umar</td><td>18 se 40 saal</td></tr>
+<tr><td>Mahina aay seema</td><td>₹15,000 ya usse kam</td></tr>
+<tr><td>Mahina yogdan</td><td>₹55 (18 saal par) se ₹200 (40 saal par) tak; umar jitni kam, yogdan utna kam</td></tr>
+<tr><td>Sarkar ka yogdan</td><td>Utna hi, jitna mazdoor deta hai (1:1)</td></tr>
+<tr><td>Kahan judein</td><td>Nazdeeki CSC (Jan Seva Kendra) ya maandhan.in par khud</td></tr>
+</tbody></table>
+<h3>Kaun jud sakta hai?</h3><ul><li>Asangathit kshetra ka mazdoor ho — jaise khet mazdoor, nirman mazdoor, ghar kaamgar, rehdi-patri wala, chhota dukaan sahayak aadi.</li><li>Mahina aay ₹15,000 ya kam ho.</li><li>EPFO, ESIC ya sarkari NPS ka sadasya na ho aur aaykar (income tax) dene wala na ho.</li></ul>
+<h3>Dastavej aur tarika</h3><ol><li>Aadhaar card aur bank khata (IFSC ke saath) lekar CSC jayein, ya <b>maandhan.in</b> par khud panjikaran karein.</li><li>Pehla yogdan wahi se kata jata hai; aage ke yogdan bank khate se auto-debit hote hain, isliye khate me paisa rakhein.</li><li>Panjikaran ke baad pension khata number milta hai, use surakshit rakhein.</li></ol>
+<p><b>Dhyaan dein:</b> Pension 60 saal ke baad hi shuru hoti hai, beech me yogdan band karne par niyam ke hisaab se paisa wapas milne ki shartein lagti hain — judne se pehle portal par shartein padh lein. Kisi ko nakad paisa na dein; yogdan sirf bank khate se katna chahiye.</p>`,
+      en: `<h3>What is the scheme?</h3><p>Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) is an old-age pension scheme for unorganised-sector workers. It is <b>voluntary and contributory</b>: you pay a small monthly contribution, the central government adds an equal amount, and after age 60 you receive an assured pension of <b>₹3,000 per month</b>.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Pension</td><td>₹3,000 per month after age 60</td></tr>
+<tr><td>Entry age</td><td>18 to 40 years</td></tr>
+<tr><td>Monthly income limit</td><td>₹15,000 or less</td></tr>
+<tr><td>Monthly contribution</td><td>₹55 (at age 18) to ₹200 (at age 40); younger entry means a lower contribution</td></tr>
+<tr><td>Government contribution</td><td>Equal to the worker's contribution (1:1)</td></tr>
+<tr><td>Where to join</td><td>Nearest CSC, or self-enrol on maandhan.in</td></tr>
+</tbody></table>
+<h3>Who can join?</h3><ul><li>An unorganised-sector worker — farm labourer, construction worker, domestic worker, street vendor, small shop helper and similar.</li><li>Monthly income of ₹15,000 or less.</li><li>Not a member of EPFO, ESIC or government-funded NPS, and not an income-tax payer.</li></ul>
+<h3>Documents and process</h3><ol><li>Visit a CSC with your Aadhaar and bank account details (with IFSC), or register yourself on <b>maandhan.in</b>.</li><li>The first contribution is taken at enrolment; later contributions are auto-debited from the bank account, so keep balance in it.</li><li>You receive a pension account number after enrolment; keep it safe.</li></ol>
+<p><b>Note:</b> The pension starts only after age 60, and stopping contributions midway has refund conditions — read them on the portal before joining. Never pay cash to anyone; contributions should only be debited from your bank account.</p>`
+    }
+  },
+  {
+    id: "stand-up-india-loan", category: "finance", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "Stand-Up India Loan: mahila aur SC/ST ke pehle karobar ke liye ₹10 lakh–₹1 crore", en: "Stand-Up India Loan: ₹10 lakh–₹1 crore for a first business by women and SC/ST entrepreneurs" },
+    excerpt: { hi: "Mahila ya SC/ST udyami apna pehla (greenfield) karobar shuru karne ke liye bank se ₹10 lakh se ₹1 crore tak ka loan le sakte hain. Ye loan hai, subsidy nahi — byaj ke saath wapas karna hota hai.", en: "Women and SC/ST entrepreneurs can get a bank loan of ₹10 lakh to ₹1 crore to start their first (greenfield) enterprise. It is a loan, not a subsidy, and must be repaid with interest." },
+    tags: ["stand up india", "standupmitra", "mahila loan", "sc st loan", "business loan", "women entrepreneur"],
+    official: { name: "standupmitra.in", url: "https://www.standupmitra.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Stand-Up India ka maksad hai ki har bank shakha kam se kam ek <b>SC ya ST</b> udyami aur ek <b>mahila</b> udyami ko naya karobar shuru karne ke liye loan de. Loan <b>₹10 lakh se ₹1 crore</b> tak ka hota hai aur naya (greenfield) udyam — yani pehla karobar — manufacturing, service, trading ya kheti se judi gatividhi me ho sakta hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Loan rashi</td><td>₹10 lakh se ₹1 crore tak (project cost ke 85% tak)</td></tr>
+<tr><td>Kaun le sakta hai</td><td>Mahila udyami, ya SC/ST udyami; umar 18 saal se upar</td></tr>
+<tr><td>Karobar</td><td>Pehla naya (greenfield) udyam</td></tr>
+<tr><td>Wapsi ka samay</td><td>7 saal tak, shuruaat me 18 mahine tak ki moratorium suvidha (bank niyam anusar)</td></tr>
+<tr><td>Aavedan kahan</td><td>standupmitra.in portal, bank shakha, ya jansamarth.in</td></tr>
+</tbody></table>
+<h3>Kaise aavedan karein?</h3><ol><li>Pehle project report banayein — karobar kya hoga, kul kharch kitna, apna paisa kitna lagega.</li><li><b>standupmitra.in</b> par panjikaran karke aavedan bharein, ya seedha nazdeeki bank shakha jayein.</li><li>Bank jaanch ke baad loan manzoor karta hai; byaj dar bank ke niyam anusar lagti hai.</li></ol>
+<h3>Dastavej</h3><ul><li>Aadhaar, PAN aur photo</li><li>Jaati praman patra (SC/ST ke liye)</li><li>Project report aur karobar ki jagah ka saboot</li><li>Bank khata aur pata saboot</li></ul>
+<p><b>Dhyaan dein:</b> Ye <b>loan hai, muft paisa ya subsidy nahi</b>. Kisht samay par na dene se credit score kharab hota hai. Loan dilane ke naam par kisi dalal ko paisa na dein; aavedan seedha portal ya bank se karein aur taaza niyam bank se pakke karein.</p>`,
+      en: `<h3>What is the scheme?</h3><p>Stand-Up India aims for every bank branch to lend to at least one <b>SC or ST</b> entrepreneur and one <b>woman</b> entrepreneur to set up a new enterprise. The loan ranges from <b>₹10 lakh to ₹1 crore</b> for a greenfield (first) venture in manufacturing, services, trading or agriculture-allied activities.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Loan amount</td><td>₹10 lakh to ₹1 crore (up to 85% of project cost)</td></tr>
+<tr><td>Who can apply</td><td>Women entrepreneurs, or SC/ST entrepreneurs, aged 18 or above</td></tr>
+<tr><td>Enterprise</td><td>First, new (greenfield) venture</td></tr>
+<tr><td>Repayment</td><td>Up to 7 years, with a moratorium of up to 18 months (as per bank rules)</td></tr>
+<tr><td>Where to apply</td><td>standupmitra.in, a bank branch, or jansamarth.in</td></tr>
+</tbody></table>
+<h3>How to apply</h3><ol><li>First prepare a project report — what the business is, total cost, and your own contribution.</li><li>Register and apply on <b>standupmitra.in</b>, or go directly to a nearby bank branch.</li><li>The bank sanctions after appraisal; interest is charged as per bank rules.</li></ol>
+<h3>Documents</h3><ul><li>Aadhaar, PAN and photograph</li><li>Caste certificate (for SC/ST applicants)</li><li>Project report and proof of business premises</li><li>Bank account and address proof</li></ul>
+<p><b>Note:</b> This is a <b>loan, not free money or a subsidy</b>. Missing instalments damages your credit score. Never pay a middleman to get the loan; apply directly through the portal or bank and confirm the latest terms with the bank.</p>`
+    }
+  },
+  {
+    id: "niwas-praman-patra-up", category: "documents", column: "govt", state: "up", date: "2026-12-23",
+    title: { hi: "Niwas Praman Patra UP (Domicile): e-District se online aavedan, shulk ₹15", en: "Domicile Certificate UP: Online application on e-District, fee ₹15" },
+    excerpt: { hi: "UP ka niwas (adhivas) praman patra e-District ke e-Sathi portal se banta hai. Khud online aavedan par ₹15 aur Jan Seva Kendra se ₹30 user charge hai, nirdharit samay seema 20 din hai.", en: "The UP domicile (residence) certificate is made through the e-Sathi portal of e-District. Applying yourself online costs ₹15 and through a Jan Seva Kendra ₹30, with a prescribed time limit of 20 days." },
+    tags: ["niwas praman patra", "domicile certificate", "adhivas", "up", "edistrict", "esathi", "residence certificate"],
+    official: { name: "edistrict.up.gov.in", url: "https://edistrict.up.gov.in" },
+    body: {
+      hi: `<h3>Kaam kya hai?</h3><p>Niwas praman patra (domicile / adhivas praman patra) se ye sabit hota hai ki aap Uttar Pradesh ke niwasi hain. Ye UP ki naukri, scholarship, pravesh aur yojanaon me maanga jata hai. Aavedan Aadhaar e-KYC se judta hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Kahan aavedan karein</td><td>e-District UP portal, Citizen Login (e-Sathi)</td></tr>
+<tr><td>Shulk (khud online)</td><td>₹15 user charge</td></tr>
+<tr><td>Jan Seva Kendra (CSC) se</td><td>₹30 user charge</td></tr>
+<tr><td>Nirdharit samay seema</td><td>20 din</td></tr>
+<tr><td>Jaari karne wale</td><td>Tehsil star ke adhikari, Lekhpal ki jaanch ke baad</td></tr>
+</tbody></table>
+<h3>Dastavej</h3><ul><li>Swa-ghoshna patra (self-declaration), bhara aur hastaksharit</li><li>Ration card ya bijli bill ki copy (niwas ka saboot)</li><li>Voter ID card ki copy</li><li>Aadhaar (e-KYC ke liye) aur photo</li><li>Padhai kar rahe hain to shaikshanik praman patra bhi lag sakta hai</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li><b>edistrict.up.gov.in</b> kholkar Citizen Login (e-Sathi) chunein.</li><li>Rajaswa vibhag ki sevaon me <b>Niwas / Adhivas Praman Patra</b> chunein.</li><li>Jaankari bharkar dastavej upload karein aur ₹15 online bhugtan karein.</li><li>Aavedan sankhya surakshit rakhein; usi se sthiti dekhi jati hai aur praman patra download hota hai.</li></ol>
+<p><b>Dhyaan dein:</b> Kuchh bharti aur scholarship me haal me bana praman patra maanga jata hai, isliye vigyapan ki shart padh lein. Naam aur pata sab dastavejon me ek jaisa rakhein. Shulk se zyada paisa maangne wale ko paisa na dein; taaza shulk aur dastavej suchi portal par hi pakki karein.</p>`,
+      en: `<h3>What is it?</h3><p>The domicile (niwas / adhivas) certificate proves that you are a resident of Uttar Pradesh. It is asked for in UP jobs, scholarships, admissions and schemes. The application is linked to Aadhaar e-KYC.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Where to apply</td><td>e-District UP portal, Citizen Login (e-Sathi)</td></tr>
+<tr><td>Fee (applying yourself online)</td><td>₹15 user charge</td></tr>
+<tr><td>Through Jan Seva Kendra (CSC)</td><td>₹30 user charge</td></tr>
+<tr><td>Prescribed time limit</td><td>20 days</td></tr>
+<tr><td>Issued by</td><td>Tehsil-level officer, after Lekhpal verification</td></tr>
+</tbody></table>
+<h3>Documents</h3><ul><li>Self-declaration form, filled and signed</li><li>Copy of ration card or electricity bill (residence proof)</li><li>Copy of Voter ID card</li><li>Aadhaar (for e-KYC) and photograph</li><li>Educational certificate may also be needed if you are studying</li></ul>
+<h3>How to apply</h3><ol><li>Open <b>edistrict.up.gov.in</b> and choose Citizen Login (e-Sathi).</li><li>Select <b>Domicile / Residence Certificate</b> under Revenue Department services.</li><li>Fill the details, upload documents and pay ₹15 online.</li><li>Keep the application number safe; it is used to track status and download the certificate.</li></ol>
+<p><b>Note:</b> Some recruitments and scholarships ask for a recently issued certificate, so read the notification condition. Keep the name and address identical across documents. Do not pay anyone more than the official charge; confirm the latest fee and document list on the portal.</p>`
+    }
+  },
+  {
+    id: "pmkvy-kaushal-vikas", category: "shiksha", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "PMKVY: muft skill training aur sarkari certificate, 15–45 saal ke liye", en: "PMKVY: Free skill training and government certificate for ages 15–45" },
+    excerpt: { hi: "Pradhan Mantri Kaushal Vikas Yojana me chhoti avadhi ka muft prashikshan milta hai — electrician, data entry, beautician jaise kaam. Panjikaran Skill India Digital Hub (skillindiadigital.gov.in) se hota hai.", en: "Under PMKVY you get free short-term training in trades like electrician, data entry and beautician. Registration is through the Skill India Digital Hub (skillindiadigital.gov.in)." },
+    tags: ["pmkvy", "kaushal vikas", "skill training", "muft course", "skill india", "certificate", "rozgar"],
+    official: { name: "skillindiadigital.gov.in", url: "https://www.skillindiadigital.gov.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Pradhan Mantri Kaushal Vikas Yojana (PMKVY) Skill India ki mukhya yojana hai. Isme <b>muft chhoti avadhi ka prashikshan</b> milta hai aur paas hone par sarkar dwara manyata prapt <b>certificate</b> milta hai, jo naukri me kaam aata hai. Prashikshan ka kharch sarkar uthati hai, chhatra se fees nahi li jati.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Fees</td><td>Muft (prashikshan, pariksha aur certificate)</td></tr>
+<tr><td>Naya prashikshan (Short-Term)</td><td>Umar 15–45 saal; aam taur par 300–600 ghante ka course</td></tr>
+<tr><td>Pehle se seekha kaam (RPL)</td><td>Umar 18–59 saal; tajurbe ke aadhar par certificate</td></tr>
+<tr><td>Yogyata</td><td>Bharatiya nagrik, Aadhaar; course ke hisaab se padhai ki shart</td></tr>
+<tr><td>Panjikaran</td><td>skillindiadigital.gov.in (Skill India Digital Hub)</td></tr>
+</tbody></table>
+<h3>Kaise judein?</h3><ol><li><b>skillindiadigital.gov.in</b> par apna panjikaran karein.</li><li>Apne jile me chal rahe course aur prashikshan kendra khojein.</li><li>Course ki umar/padhai shart dekhkar kendra par Aadhaar aur dastavej ke saath dakhila lein.</li><li>Prashikshan ke baad mulyankan (assessment) hota hai; paas hone par certificate milta hai.</li></ol>
+<p><b>Dhyaan dein:</b> Batch seemit hote hain, isliye pehle portal par dekhein ki aapke paas kaun sa course chal raha hai. Koi kendra ya agent dakhile ke naam par paisa maange to savdhaan rahein — PMKVY prashikshan muft hai. Naukri ki guarantee koi nahi de sakta, certificate aur kaam seekhna hi asal labh hai.</p>`,
+      en: `<h3>What is the scheme?</h3><p>Pradhan Mantri Kaushal Vikas Yojana (PMKVY) is the flagship Skill India scheme. It provides <b>free short-term training</b> and, on passing, a government-recognised <b>certificate</b> that helps in getting work. The government bears the training cost; no fee is charged to the candidate.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Fee</td><td>Free (training, assessment and certificate)</td></tr>
+<tr><td>Fresh training (Short-Term)</td><td>Age 15–45; typically a 300–600 hour course</td></tr>
+<tr><td>Existing skills (RPL)</td><td>Age 18–59; certification based on experience</td></tr>
+<tr><td>Eligibility</td><td>Indian citizen with Aadhaar; education condition depends on the course</td></tr>
+<tr><td>Registration</td><td>skillindiadigital.gov.in (Skill India Digital Hub)</td></tr>
+</tbody></table>
+<h3>How to join</h3><ol><li>Register on <b>skillindiadigital.gov.in</b>.</li><li>Search for courses and training centres running in your district.</li><li>Check the course's age/education condition and enrol at the centre with Aadhaar and documents.</li><li>After training there is an assessment; on passing you receive the certificate.</li></ol>
+<p><b>Note:</b> Batches are limited, so first check on the portal which course is running near you. If any centre or agent asks for money for admission, be careful — PMKVY training is free. Nobody can guarantee a job; the certificate and the skill itself are the real benefit.</p>`
+    }
+  },
+  {
+    id: "rrb-group-d", category: "naukri", column: "jobs", state: "all", date: "2026-12-23",
+    title: { hi: "RRB Group D (Level 1) Bharti: 10th pass ke liye railway ki naukri", en: "RRB Group D (Level 1) Recruitment: Railway jobs for 10th pass" },
+    excerpt: { hi: "Railway me Track Maintainer, Pointsman aur Assistant jaise Level 1 pad RRB bharta hai. Yogyata 10th pass ya ITI hai aur shuruaati basic vetan ₹18,000 hai. Chayan computer pariksha aur sharirik pariksha se hota hai.", en: "RRB fills Level 1 railway posts such as Track Maintainer, Pointsman and Assistant. Qualification is 10th pass or ITI and starting basic pay is ₹18,000. Selection is through a computer test and physical test." },
+    tags: ["rrb group d", "railway group d", "level 1", "10th pass", "track maintainer", "pointsman", "upcoming"],
+    official: { name: "indianrailways.gov.in", url: "https://indianrailways.gov.in" },
+    jobInfo: { posts: "Vigyapan me dekhein (pichhle CEN 09/2025 me lagbhag 22,195)", salary: "Level 1, shuruaati basic ₹18,000", qualification: "10th pass ya ITI / NAC", lastDate: "Agla vigyapan official site par dekhein",
+      dates: ["Vigyapan aane par", "Vigyapan me di gayi tareekh", "Computer pariksha, phir sharirik pariksha (PET)"],
+      fees: ["₹500 (CBT me baithne par ₹400 wapas, pichhle vigyapan anusar)", "SC / ST / mahila / PwBD / poorv sainik / EBC: ₹250 (CBT me baithne par wapas)"],
+      jobType: "Railway (Level 1 / Group D)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Bharti kya hai?</h3><p>Railway Recruitment Board (RRB) <b>Level 1 (Group D)</b> ke pad bharta hai — Track Maintainer, Pointsman, Assistant (Electrical, Mechanical, Signal aadi) jaise pad. Ye railway ki sabse badi bhartiyon me se ek hoti hai aur 10th pass ummeedwar iske liye aavedan kar sakte hain.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari (pichhle vigyapan ke anusar)</th></tr></thead><tbody>
+<tr><td>Yogyata</td><td>10th pass, ya ITI, ya NCVT ka National Apprenticeship Certificate (NAC)</td></tr>
+<tr><td>Aayu</td><td>18 se 33 saal (aarakshit varg ko niyam anusar chhoot)</td></tr>
+<tr><td>Vetan</td><td>Level 1, shuruaati basic ₹18,000; bhatte alag se</td></tr>
+<tr><td>Chayan</td><td>Computer pariksha (CBT), phir sharirik pariksha (PET), dastavej jaanch aur medical</td></tr>
+<tr><td>Shulk</td><td>₹500 (CBT me baithne par ₹400 wapas); SC/ST/mahila/PwBD/poorv sainik/EBC ke liye ₹250 (wapas)</td></tr>
+</tbody></table>
+<h3>Form kaise bharein?</h3><ul><li>Vigyapan aane par form sirf RRB ki official website se bharein; apne kshetra ka RRB soch-samajh kar chunein.</li><li>Photo, hastakshar aur dastavej pehle se taiyar rakhein.</li><li>Sharirik pariksha ke liye daud aur wazan uthane ka abhyaas pehle se shuru karein.</li></ul>
+<p><b>Dhyaan dein:</b> Pad, aayu aur tareekh har vigyapan me badal sakte hain — form bharne se pehle official vigyapan zaroor padhein. Naukri ke naam par kisi ko paisa na dein.</p>`,
+      en: `<h3>What is the recruitment?</h3><p>Railway Recruitment Boards (RRB) fill <b>Level 1 (Group D)</b> posts — Track Maintainer, Pointsman, Assistant (Electrical, Mechanical, Signal and others). It is one of the largest railway recruitments and 10th-pass candidates can apply.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details (as per the previous notification)</th></tr></thead><tbody>
+<tr><td>Qualification</td><td>10th pass, or ITI, or National Apprenticeship Certificate (NAC) from NCVT</td></tr>
+<tr><td>Age</td><td>18 to 33 years (relaxation for reserved categories as per rules)</td></tr>
+<tr><td>Pay</td><td>Level 1, starting basic ₹18,000; allowances extra</td></tr>
+<tr><td>Selection</td><td>Computer test (CBT), then physical test (PET), document verification and medical</td></tr>
+<tr><td>Fee</td><td>₹500 (₹400 refunded on appearing in CBT); ₹250 for SC/ST/women/PwBD/ex-servicemen/EBC (refunded)</td></tr>
+</tbody></table>
+<h3>How to apply</h3><ul><li>When the notification comes, apply only on the official RRB website; choose your RRB zone carefully.</li><li>Keep photograph, signature and documents ready in advance.</li><li>Start practising running and weight lifting early for the physical test.</li></ul>
+<p><b>Note:</b> Vacancies, age and dates can change in every notification — read the official notification before applying. Never pay anyone for a job.</p>`
+    }
+  }
+  ];
+  NEW.forEach(function (p) {
+    if (!byId[p.id]) window.SITE_POSTS.push(p);
+  });
+})();
