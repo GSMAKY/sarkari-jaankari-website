@@ -964,6 +964,139 @@ window.SITE_POSTS = [
 <p><b>Note:</b> Every scheme has a different last date. Check your scheme's date on the portal, apply in time, and do not create more than one OTR.</p>`
     }
   }
+  ,
+  {
+    id: "ayushman-vay-vandana", category: "yojana", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "Ayushman Vay Vandana Card: 70 saal se upar sabko ₹5 lakh ka muft ilaaj cover", en: "Ayushman Vay Vandana Card: Free treatment cover of ₹5 lakh for everyone aged 70 and above" },
+    excerpt: { hi: "70 saal ya usse adhik aayu ke har nagrik ko, aay chahe kitni bhi ho, Ayushman Bharat ke tahat saal me ₹5 lakh tak ka cashless ilaaj cover milta hai.", en: "Every citizen aged 70 or above, whatever their income, gets cashless treatment cover of up to ₹5 lakh a year under Ayushman Bharat." },
+    tags: ["ayushman vay vandana", "senior citizen", "70 saal", "muft ilaaj", "pmjay", "buzurg"],
+    official: { name: "beneficiary.nha.gov.in", url: "https://beneficiary.nha.gov.in" },
+    body: {
+      hi: `<h3>Ye card kya hai?</h3><p>Ayushman Bharat (PM-JAY) ko October 2024 me badha kar <b>70 saal ya usse adhik aayu ke sabhi varishth nagrikon</b> ko shamil kiya gaya, chahe unki aay ya samajik sthiti kuch bhi ho. Inke liye alag <b>Ayushman Vay Vandana Card</b> banta hai.</p>
+<h3>Labh</h3><ul><li>Suchibaddh (empanelled) aspatal me <b>saal me ₹5 lakh tak</b> ka cashless ilaaj.</li><li>Jo parivar pehle se PM-JAY me hai, uske 70+ sadasyon ko parivar ke cover ke upar <b>alag se ₹5 lakh tak ka top-up</b> milta hai, jo 70 se kam umr walon ke saath saajha nahi hota.</li><li>Jo parivar pehle PM-JAY me nahi tha, uske 70+ sadasya milkar ₹5 lakh ka cover saajha karte hain.</li></ul>
+<h3>Yogyata</h3><ul><li>Aayu 70 saal ya adhik — aayu Aadhaar ke anusar maani jati hai.</li><li>Aay ki koi seema nahi hai.</li><li>CGHS/ECHS jaisi yojana ke sadasyon ko dono me se ek chunna padta hai.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card</li><li>Aadhaar se juda mobile number (OTP ke liye)</li></ul>
+<h3>Card kaise banayein?</h3><ol><li>Official portal <b>beneficiary.nha.gov.in</b> ya Ayushman App par mobile number se login karein.</li><li>70+ wala vikalp chun kar Aadhaar eKYC poora karein.</li><li>Card wahi se download ho jata hai; chahein to najdeeki suchibaddh aspatal ya CSC se bhi banwa sakte hain.</li></ol>
+<p><b>Dhyaan dein:</b> Card aur panjikaran muft hai. Koi paisa maange to savdhaan rahein. Jaankari ke liye rashtriya helpline <b>14555</b> hai.</p>`,
+      en: `<h3>What is this card?</h3><p>In October 2024, Ayushman Bharat (PM-JAY) was expanded to cover <b>all senior citizens aged 70 years and above</b>, whatever their income or socio-economic status. They get a separate <b>Ayushman Vay Vandana Card</b>.</p>
+<h3>Benefits</h3><ul><li>Cashless treatment of up to <b>₹5 lakh a year</b> at empanelled hospitals.</li><li>If the family is already covered under PM-JAY, its members aged 70+ get an <b>additional top-up of up to ₹5 lakh</b>, not shared with members below 70.</li><li>If the family was not covered before, its members aged 70+ share the ₹5 lakh cover between them.</li></ul>
+<h3>Eligibility</h3><ul><li>Age 70 years or above, as recorded in Aadhaar.</li><li>There is no income limit.</li><li>Members of schemes like CGHS/ECHS must choose one of the two.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card</li><li>Mobile number linked to Aadhaar (for OTP)</li></ul>
+<h3>How to get the card</h3><ol><li>Log in with your mobile number on the official portal <b>beneficiary.nha.gov.in</b> or the Ayushman App.</li><li>Choose the 70+ option and complete Aadhaar eKYC.</li><li>Download the card from there; you can also get it made at a nearby empanelled hospital or CSC.</li></ol>
+<p><b>Note:</b> The card and registration are free. Beware of anyone demanding money. The national helpline is <b>14555</b>.</p>`
+    }
+  },
+  {
+    id: "pm-jeevan-jyoti-bima", category: "finance", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "PM Jeevan Jyoti Bima Yojana (PMJJBY): saal ke ₹436 me ₹2 lakh ka jeevan bima", en: "PM Jeevan Jyoti Bima Yojana (PMJJBY): Life cover of ₹2 lakh for ₹436 a year" },
+    excerpt: { hi: "18 se 50 saal ke bank khata dharkon ke liye sarkari jeevan bima — kisi bhi karan se mrityu par parivar ko ₹2 lakh milte hain.", en: "Government life insurance for bank account holders aged 18 to 50 — the family gets ₹2 lakh on death due to any reason." },
+    tags: ["pmjjby", "jeevan jyoti bima", "life insurance", "bima", "436"],
+    official: { name: "jansuraksha.gov.in", url: "https://jansuraksha.gov.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) ek saal ka jeevan bima hai jo har saal renew hota hai. Bima avadhi <b>1 June se 31 May</b> tak hoti hai aur premium bank khate se apne aap kat jata hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Bima rakam</td><td>₹2 lakh (kisi bhi karan se mrityu par namankit vyakti ko)</td></tr>
+<tr><td>Saalana premium</td><td>₹436 prati vyakti</td></tr>
+<tr><td>Aayu</td><td>Judne ke samay 18 se 50 saal</td></tr>
+<tr><td>Zaroori</td><td>Bank ya dakghar khata aur auto-debit ki sahmati</td></tr>
+</tbody></table>
+<h3>Yogyata aur dastavej</h3><ul><li>18–50 saal ka koi bhi bank/dakghar khata dharak jud sakta hai.</li><li>Aadhaar aur khate se juda mobile number rakhein; namankit (nominee) ka naam zaroor dein.</li><li>Saal ke beech me judne par premium kam (pro-rata) lagta hai.</li></ul>
+<h3>Kaise judein?</h3><ol><li>Apne bank, dakghar ya bank mitra (BC) ke paas jayein, ya net-banking/mobile app me ye vikalp dekhein.</li><li>Sahmati form bhar kar auto-debit ki anumati dein.</li><li>Har saal khate me premium jitna paisa rakhein, warna bima band ho sakta hai.</li></ol>
+<p><b>Dhyaan dein:</b> Ye sirf mrityu par milne wala bima hai — jeevit rehne par koi rakam wapas nahi milti. Ek se zyada jagah judne par bhi cover ₹2 lakh hi rehta hai, isliye ek hi khate se judein.</p>`,
+      en: `<h3>What is the scheme?</h3><p>Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is a one-year life cover that renews every year. The cover period runs from <b>1 June to 31 May</b> and the premium is auto-debited from your bank account.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Cover amount</td><td>₹2 lakh to the nominee on death due to any reason</td></tr>
+<tr><td>Yearly premium</td><td>₹436 per person</td></tr>
+<tr><td>Age</td><td>18 to 50 years at the time of joining</td></tr>
+<tr><td>Required</td><td>A bank or post office account and consent for auto-debit</td></tr>
+</tbody></table>
+<h3>Eligibility and documents</h3><ul><li>Any bank/post office account holder aged 18–50 can join.</li><li>Keep your Aadhaar and the mobile number linked to the account ready; do name a nominee.</li><li>Joining in the middle of the year costs a lower, pro-rata premium.</li></ul>
+<h3>How to join</h3><ol><li>Visit your bank, post office or banking correspondent (BC), or look for the option in net-banking/mobile app.</li><li>Fill the consent form and allow auto-debit.</li><li>Keep enough balance for the premium every year, or the cover may stop.</li></ol>
+<p><b>Note:</b> This pays only on death — there is no money back for surviving the term. Joining from more than one account still gives only ₹2 lakh cover, so join from just one account.</p>`
+    }
+  },
+  {
+    id: "pm-suraksha-bima", category: "finance", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "PM Suraksha Bima Yojana (PMSBY): saal ke ₹20 me ₹2 lakh ka durghatna bima", en: "PM Suraksha Bima Yojana (PMSBY): Accident cover of ₹2 lakh for ₹20 a year" },
+    excerpt: { hi: "18 se 70 saal ke khata dharkon ke liye durghatna bima — durghatna me mrityu ya poori viklangta par ₹2 lakh, aanshik viklangta par ₹1 lakh.", en: "Accident insurance for account holders aged 18 to 70 — ₹2 lakh on accidental death or total disability, ₹1 lakh on partial disability." },
+    tags: ["pmsby", "suraksha bima", "accident insurance", "durghatna bima", "20 rupaye"],
+    official: { name: "jansuraksha.gov.in", url: "https://jansuraksha.gov.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Pradhan Mantri Suraksha Bima Yojana (PMSBY) ek saal ka durghatna bima hai jo har saal renew hota hai. Bima avadhi <b>1 June se 31 May</b> tak hoti hai aur premium khate se apne aap kat jata hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Durghatna me mrityu / poori viklangta</td><td>₹2 lakh</td></tr>
+<tr><td>Aanshik viklangta (ek aankh/haath/pair)</td><td>₹1 lakh</td></tr>
+<tr><td>Saalana premium</td><td>₹20 prati vyakti</td></tr>
+<tr><td>Aayu</td><td>18 se 70 saal</td></tr>
+</tbody></table>
+<h3>Yogyata aur dastavej</h3><ul><li>18–70 saal ka bank/dakghar khata dharak jud sakta hai.</li><li>Aadhaar, khate se juda mobile aur namankit (nominee) ka naam zaroori rakhein.</li></ul>
+<h3>Kaise judein?</h3><ol><li>Bank, dakghar, bank mitra (BC) ya net-banking/mobile app se judein.</li><li>Sahmati dekar auto-debit chalu karein aur har saal khate me paisa rakhein.</li><li>Durghatna hone par bank ke dwara daava (claim) karein — kagaz bank se hi milte hain.</li></ol>
+<p><b>Dhyaan dein:</b> Ye bima sirf <b>durghatna</b> par milta hai, bimari se mrityu par nahi. Jeevan bima ke liye PMJJBY alag hai — dono ek saath liye ja sakte hain, kul premium saal ka ₹456 banta hai.</p>`,
+      en: `<h3>What is the scheme?</h3><p>Pradhan Mantri Suraksha Bima Yojana (PMSBY) is a one-year accident cover that renews every year. The cover period runs from <b>1 June to 31 May</b> and the premium is auto-debited from your account.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Accidental death / total disability</td><td>₹2 lakh</td></tr>
+<tr><td>Partial disability (one eye/hand/foot)</td><td>₹1 lakh</td></tr>
+<tr><td>Yearly premium</td><td>₹20 per person</td></tr>
+<tr><td>Age</td><td>18 to 70 years</td></tr>
+</tbody></table>
+<h3>Eligibility and documents</h3><ul><li>Any bank/post office account holder aged 18–70 can join.</li><li>Keep Aadhaar, the mobile number linked to the account and a nominee's name ready.</li></ul>
+<h3>How to join</h3><ol><li>Join through your bank, post office, banking correspondent (BC) or net-banking/mobile app.</li><li>Give consent for auto-debit and keep balance in the account every year.</li><li>If an accident happens, claim through the bank — the papers come from the bank itself.</li></ol>
+<p><b>Note:</b> This cover pays only for <b>accidents</b>, not death due to illness. PMJJBY is the separate life cover — both can be taken together for a total premium of ₹456 a year.</p>`
+    }
+  },
+  {
+    id: "janm-praman-patra", category: "documents", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "Janm Praman Patra (Birth Certificate): 21 din ke andar muft panjikaran kaise karein", en: "Birth Certificate: How to register free within 21 days" },
+    excerpt: { hi: "Bachche ke janm ki soochna 21 din ke andar dene par panjikaran aur pehla praman patra muft milta hai. Der hone par prakriya lambi ho jati hai.", en: "Reporting a birth within 21 days makes registration and the first certificate free. Delay makes the process longer." },
+    tags: ["birth certificate", "janm praman patra", "crs portal", "bachcha", "panjikaran"],
+    official: { name: "dc.crsorgi.gov.in", url: "https://dc.crsorgi.gov.in" },
+    body: {
+      hi: `<h3>Niyam kya hai?</h3><p>Har janm ka panjikaran kanoonan zaroori hai. Janm ke <b>21 din ke andar</b> soochna dene par panjikaran <b>muft</b> hota hai aur pehla praman patra bhi muft milta hai. Panjikaran usi jagah ke Registrar ke paas hota hai jahan bachche ka janm hua ho.</p>
+<h3>Kahan aur kaise karein?</h3><ul><li><b>Aspatal me janm:</b> Aam taur par aspatal hi soochna bhej deta hai — discharge ke samay poochh lein ki panjikaran hua ya nahi.</li><li><b>Ghar par janm:</b> Nagar palika / gram panchayat ke Registrar ke paas jayein, ya official CRS portal <b>dc.crsorgi.gov.in</b> par General Public Signup karke soochna dein (sabhi rajyon me online suvidha ek jaisi nahi hai).</li><li>Naam tay na ho to bina naam ke bhi panjikaran ho jata hai; naam baad me joda ja sakta hai.</li></ul>
+<h3>Dastavej / jaankari</h3><ul><li>Mata-pita ka naam, pata aur Aadhaar</li><li>Janm ki tareekh aur jagah; aspatal ki discharge slip (agar ho)</li><li>Soochna dene wale ka mobile number</li></ul>
+<h3>Der ho jaye to?</h3><ul><li>21 din ke baad der shulk aur adhik kagazi prakriya lagti hai; zyada der par adhikari/magistrate ke aadesh tak ki naubat aa sakti hai.</li><li>Isliye janm ke turant baad panjikaran karwana sabse aasan aur sasta padta hai.</li></ul>
+<p><b>Savdhani:</b> Praman patra sirf sarkari Registrar ya official portal se milta hai. Kisi agent ko badi rakam na dein, aur praman patra ki digital copy DigiLocker me bhi surakshit rakhein.</p>`,
+      en: `<h3>What is the rule?</h3><p>Every birth must be registered by law. If the birth is reported <b>within 21 days</b>, registration is <b>free</b> and the first certificate is also free. Registration is done with the Registrar of the place where the child was born.</p>
+<h3>Where and how</h3><ul><li><b>Birth in a hospital:</b> The hospital usually sends the report itself — ask at discharge whether registration is done.</li><li><b>Birth at home:</b> Go to the Registrar of your municipality / gram panchayat, or report through General Public Signup on the official CRS portal <b>dc.crsorgi.gov.in</b> (online facility is not the same in every state).</li><li>If the name is not decided, registration can be done without a name; the name can be added later.</li></ul>
+<h3>Documents / details</h3><ul><li>Parents' names, address and Aadhaar</li><li>Date and place of birth; hospital discharge slip, if any</li><li>Mobile number of the person reporting</li></ul>
+<h3>If you are late</h3><ul><li>After 21 days a late fee and more paperwork apply; a long delay can even need an officer's/magistrate's order.</li><li>Registering soon after birth is therefore the easiest and cheapest route.</li></ul>
+<p><b>Caution:</b> A birth certificate is issued only by a government Registrar or the official portal. Do not pay an agent a large sum, and keep a digital copy safe in DigiLocker too.</p>`
+    }
+  },
+  {
+    id: "ssc-chsl", category: "naukri", column: "jobs", state: "all", date: "2026-12-23",
+    title: { hi: "SSC CHSL Bharti: 12th pass ke liye LDC, JSA aur Data Entry Operator ke pad", en: "SSC CHSL Recruitment: LDC, JSA and Data Entry Operator posts for 12th pass" },
+    excerpt: { hi: "Kendra sarkar ke vibhagon me clerk aur data entry ke padon ke liye SSC har saal CHSL pariksha leti hai. Yogyata 12th pass, aayu 18–27 saal (aam shreni).", en: "SSC holds the CHSL exam every year for clerk and data entry posts in central government departments. Qualification is 12th pass, age 18–27 years (general category)." },
+    tags: ["ssc chsl", "ldc", "jsa", "data entry operator", "12th pass", "clerk", "upcoming"],
+    official: { name: "ssc.gov.in", url: "https://ssc.gov.in" },
+    jobInfo: { posts: "Vigyapan me dekhein", salary: "Pad ke anusar (Pay Level vigyapan me)", qualification: "12th pass (kuch DEO padon ke liye Science + Maths)", lastDate: "Agla vigyapan official site par dekhein",
+      dates: ["Vigyapan aane par", "Vigyapan me di gayi tareekh", "Pariksha vigyapan anusar"],
+      fees: ["₹100 (pichhle vigyapan anusar)", "Mahila / SC / ST / PwBD / poorv sainik: muft (pichhle vigyapan anusar)"],
+      jobType: "Kendra sarkar (LDC, JSA, DEO)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Pariksha kya hai?</h3><p>Staff Selection Commission (SSC) har saal Combined Higher Secondary Level (CHSL) pariksha se kendra sarkar ke vibhagon me <b>Lower Division Clerk (LDC), Junior Secretariat Assistant (JSA) aur Data Entry Operator (DEO)</b> ke pad bharta hai. Chayan computer aadharit pariksha (Tier-I, Tier-II) se hota hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari (pichhle vigyapan ke anusar)</th></tr></thead><tbody>
+<tr><td>Yogyata</td><td>12th pass; kuch DEO padon ke liye Science stream me Maths zaroori</td></tr>
+<tr><td>Aayu (aam shreni)</td><td>18 se 27 saal (vigyapan me di gayi tareekh par)</td></tr>
+<tr><td>Aayu chhoot</td><td>OBC 3 saal, SC/ST 5 saal (niyam anusar)</td></tr>
+<tr><td>Shulk</td><td>₹100; mahila, SC, ST, PwBD aur poorv sainikon ke liye muft</td></tr>
+<tr><td>Vetan</td><td>Pad ke Pay Level ke anusar — vigyapan me diya jata hai</td></tr>
+</tbody></table>
+<h3>Form kaise bharein?</h3><ul><li>Vigyapan aane par form sirf <b>ssc.gov.in</b> se bharein; ek baar ka panjikaran (OTR) pehle karna padta hai.</li><li>Photo aur hastakshar vigyapan ke niyam anusar hi lagayein, warna form radd ho sakta hai.</li><li>12th ki pariksha de chuke chhatra bhi sharton ke saath aavedan kar sakte hain.</li></ul>
+<p><b>Dhyaan dein:</b> Padon ki sankhya, tareekh aur niyam har saal badal sakte hain. Is samay naya form khula hona pakka nahi hai — taaza vigyapan official site par hi check karein, aur naukri ke naam par kisi ko paisa na dein.</p>`,
+      en: `<h3>What is the exam?</h3><p>Every year the Staff Selection Commission (SSC) fills <b>Lower Division Clerk (LDC), Junior Secretariat Assistant (JSA) and Data Entry Operator (DEO)</b> posts in central government departments through the Combined Higher Secondary Level (CHSL) exam. Selection is through computer-based tests (Tier-I and Tier-II).</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details (as per the previous notification)</th></tr></thead><tbody>
+<tr><td>Qualification</td><td>12th pass; Science stream with Mathematics for some DEO posts</td></tr>
+<tr><td>Age (general category)</td><td>18 to 27 years on the date given in the notification</td></tr>
+<tr><td>Age relaxation</td><td>OBC 3 years, SC/ST 5 years, as per rules</td></tr>
+<tr><td>Fee</td><td>₹100; free for women, SC, ST, PwBD and ex-servicemen</td></tr>
+<tr><td>Salary</td><td>As per the post's Pay Level, given in the notification</td></tr>
+</tbody></table>
+<h3>How to apply</h3><ul><li>When the notification comes, apply only on <b>ssc.gov.in</b>; one-time registration (OTR) is needed first.</li><li>Upload photo and signature exactly as the notification says, or the form can be rejected.</li><li>Students who have appeared in Class 12 can also apply, subject to conditions.</li></ul>
+<p><b>Note:</b> Vacancies, dates and rules can change every year. A new form may not be open right now — check the latest notification only on the official site, and never pay anyone for a job.</p>`
+    }
+  }
+
   ];
 
   NEW.forEach(function (p) {
