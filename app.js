@@ -361,8 +361,7 @@ function renderHome(activeCat) {
 
 function renderJobAlert(kind) {
   const titles = { "last-date": t().lastDateAlert, "form-open": t().formApplying, "upcoming": t().upcomingJobs };
-  let posts = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(kind));
-  if (!posts.length) posts = allPosts().filter(p => p.category === "naukri");
+  const posts = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(kind));
   $("#app").innerHTML = `
     <a class="back-link" href="#/">${esc(t().back)}</a>
     <h2 class="band-title">🔔 ${esc(titles[kind] || t().jobAlert)}</h2>
@@ -377,6 +376,7 @@ function renderJobAlert(kind) {
 }
 
 function renderState(code) {
+  if (code && !STATES.some(st => st[0] === code)) code = null;
   if (!code) {
     $("#app").innerHTML = `
       <a class="back-link" href="#/">${esc(t().back)}</a>
@@ -428,7 +428,7 @@ function renderTools() {
   $("#emiBtn").addEventListener("click", () => {
     const P = parseFloat($("#emiAmt").value) || 0, annual = parseFloat($("#emiRate").value) || 0;
     const months = Math.round((parseFloat($("#emiYears").value) || 0) * 12);
-    if (!P || !months) { $("#emiResult").textContent = "—"; return; }
+    if (!(P > 0) || !(months > 0) || annual < 0) { $("#emiResult").textContent = "—"; return; }
     const r = annual / 1200;
     const emi = r ? P * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1) : P / months;
     $("#emiResult").innerHTML = esc(t().monthlyEmi) + ": <b>" + inr(emi) + "</b><br>" +
@@ -439,6 +439,7 @@ function renderTools() {
     const v = $("#ageDob").value;
     if (!v) { $("#ageResult").textContent = "—"; return; }
     const dob = new Date(v + "T00:00:00"), now = new Date();
+    if (isNaN(dob) || dob > now) { $("#ageResult").textContent = "—"; return; }
     let y = now.getFullYear() - dob.getFullYear(), m = now.getMonth() - dob.getMonth(), d = now.getDate() - dob.getDate();
     if (d < 0) { m--; d += new Date(now.getFullYear(), now.getMonth(), 0).getDate(); }
     if (m < 0) { y--; m += 12; }
@@ -446,7 +447,7 @@ function renderTools() {
   });
   $("#pctBtn").addEventListener("click", () => {
     const got = parseFloat($("#pctGot").value) || 0, total = parseFloat($("#pctTotal").value) || 0;
-    $("#pctResult").innerHTML = total ? esc(t().result) + ": <b>" + (got / total * 100).toFixed(2) + "%</b>" : "—";
+    $("#pctResult").innerHTML = (total > 0 && got >= 0) ? esc(t().result) + ": <b>" + (got / total * 100).toFixed(2) + "%</b>" : "—";
   });
   document.title = t().toolsTitle + " — Sarkari Jankari";
 }
@@ -563,6 +564,8 @@ function renderPost(id) {
     catch (err) { e.target.textContent = url; }
   });
   document.title = p.title[lang] + " — Sarkari Jankari";
+  const md = document.querySelector('meta[name="description"]');
+  if (md) md.setAttribute("content", p.excerpt[lang]);
   window.scrollTo(0, 0);
 }
 
@@ -571,6 +574,8 @@ let lastTrackedHash = null;
 function route() {
   const hash = location.hash || "#/";
   document.title = "Sarkari Jankari — सरकारी योजना, नौकरी, दस्तावेज़ और लोन जानकारी";
+  const md0 = document.querySelector('meta[name="description"]');
+  if (md0) md0.setAttribute("content", t().heroSub);
   const parts = hash.replace(/^#\//, "").split("/");
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
@@ -638,6 +643,12 @@ $("#fontBtn").addEventListener("click", () => {
   store.set("fontScale", fontScale); applyFont();
 });
 $("#year").textContent = new Date().getFullYear();
+const skipLink = document.querySelector(".skip-link");
+if (skipLink) skipLink.addEventListener("click", e => {
+  e.preventDefault();
+  const main = $("#app");
+  if (main) { main.focus({ preventScroll: true }); main.scrollIntoView(); }
+});
 
 /* ---------- Chat assistant ---------- */
 const chatBox = $("#chatBox"), chatMsgs = $("#chatMsgs");

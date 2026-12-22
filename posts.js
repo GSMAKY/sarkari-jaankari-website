@@ -803,3 +803,170 @@ window.SITE_POSTS = [
     sc.date = "2026-12-22";
   }
 })();
+
+/* ---- Raat update (23 Dec 2026): 5 nayi asal post, official portal se
+   check ki hui jaankari apne shabdon me. Saath me band ho chuke formon
+   ke galat Job Alert tag theek kiye gaye hain. */
+(function () {
+  var byId = {};
+  window.SITE_POSTS.forEach(function (p) { byId[p.id] = p; });
+  function fixTags(id, remove, add) {
+    var p = byId[id]; if (!p) return;
+    p.tags = (p.tags || []).filter(function (x) { return remove.indexOf(x) === -1; });
+    (add || []).forEach(function (x) { if (p.tags.indexOf(x) === -1) p.tags.push(x); });
+  }
+  // Form band ho chuke hain — "form khula hai" wala tag hataya
+  fixTags("ssc-gd-constable", ["form-open"], ["upcoming"]);
+  fixTags("rrb-ntpc", ["form-open"], ["upcoming"]);
+  fixTags("ctet", ["form-open"], ["upcoming"]);
+  fixTags("upsssc-pet", ["last-date"], ["upcoming"]);
+  fixTags("ibps-clerk", ["upcoming"], []);
+  // UP Police SI ka form asal me khula hai (antim tareekh 4 Jan 2027)
+  fixTags("up-police-si-bharti", [], ["form-open", "last-date"]);
+
+  var NEW = [
+  {
+    id: "pm-surya-ghar", category: "yojana", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "PM Surya Ghar Muft Bijli Yojana: chhat par solar, ₹78,000 tak subsidy", en: "PM Surya Ghar Muft Bijli Yojana: Rooftop solar with subsidy up to ₹78,000" },
+    excerpt: { hi: "Ghar ki chhat par solar lagane par kendra sarkar subsidy deti hai — 2 kW tak ₹30,000 prati kW, kul adhiktam ₹78,000. Naya panjikaran abhi ruka ho sakta hai, portal par sthiti dekhein.", en: "The Centre subsidises rooftop solar for homes — ₹30,000 per kW up to 2 kW, maximum ₹78,000 in all. New registration may be paused, so check the portal status." },
+    tags: ["pm surya ghar", "solar", "muft bijli", "rooftop solar", "subsidy", "bijli bill"],
+    official: { name: "pmsuryaghar.gov.in", url: "https://pmsuryaghar.gov.in" },
+    body: {
+      hi: `<h3>Labh kya hai?</h3><p>Is yojana me ghar ki chhat par solar plant lagane par kendra sarkar ki subsidy seedha bank khate me aati hai, aur sahi aakar ka plant lagne par mahine me <b>300 unit tak</b> bijli ka kharch bach sakta hai.</p>
+<table class="info-table"><thead><tr><th>Plant aakar</th><th>Subsidy (aam rajya)</th></tr></thead><tbody>
+<tr><td>1 kW</td><td>₹30,000</td></tr>
+<tr><td>2 kW</td><td>₹60,000</td></tr>
+<tr><td>3 kW ya zyada</td><td>₹78,000 (adhiktam)</td></tr>
+</tbody></table>
+<p>Vishesh shreni ke rajyon me prati kW 10% adhik subsidy ka pravdhan hai. Mahine me 0–150 unit kharch par 1–2 kW, 150–300 unit par 2–3 kW aur 300 se zyada par 3 kW se bada plant upyukt mana jata hai.</p>
+<h3>Yogyata</h3><ul><li>Ghar ke naam par bijli connection ho aur chhat par plant lagane ki jagah ho.</li><li>Aavedan bijli upbhokta ke naam se hi hota hai.</li></ul>
+<h3>Dastavej</h3><ul><li>Bijli bill / upbhokta sankhya</li><li>Aadhaar aur bank khata jaankari</li><li>Ghar ke swamitva se sambandhit kagaz (portal par maanga jaye to)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official portal <b>pmsuryaghar.gov.in</b> par panjikaran karein.</li><li>Apni bijli company (DISCOM) aur upbhokta sankhya daalkar aavedan bharein.</li><li>Manzoori ke baad portal par suchibaddh vendor se hi plant lagwayein.</li><li>Net meter aur jaanch ke baad subsidy bank khate me aati hai.</li></ol>
+<p><b>Dhyaan dein:</b> December 2026 me khabron ke anusar naye panjikaran kuch samay ke liye roke gaye the kyunki aavedan seema poori ho gayi thi. Aavedan se pehle portal par taaza sthiti zaroor dekhein. Kisi vendor ko subsidy ke naam par advance paisa na dein; helpline 15555 hai.</p>`,
+      en: `<h3>What is the benefit?</h3><p>Under this scheme, the central subsidy for a rooftop solar plant is paid directly into your bank account, and a correctly sized plant can save up to <b>300 units</b> of electricity a month.</p>
+<table class="info-table"><thead><tr><th>Plant size</th><th>Subsidy (general states)</th></tr></thead><tbody>
+<tr><td>1 kW</td><td>₹30,000</td></tr>
+<tr><td>2 kW</td><td>₹60,000</td></tr>
+<tr><td>3 kW or more</td><td>₹78,000 (maximum)</td></tr>
+</tbody></table>
+<p>Special-category states get 10% extra subsidy per kW. A 1–2 kW plant suits 0–150 units a month, 2–3 kW suits 150–300 units, and above 300 units a plant larger than 3 kW is suitable.</p>
+<h3>Eligibility</h3><ul><li>An electricity connection in the household's name and roof space for the plant.</li><li>The application is made in the electricity consumer's name.</li></ul>
+<h3>Documents</h3><ul><li>Electricity bill / consumer number</li><li>Aadhaar and bank account details</li><li>House ownership papers, if asked on the portal</li></ul>
+<h3>How to apply</h3><ol><li>Register on the official portal <b>pmsuryaghar.gov.in</b>.</li><li>Apply with your electricity company (DISCOM) and consumer number.</li><li>After approval, get the plant installed only by a vendor listed on the portal.</li><li>After net metering and inspection, the subsidy reaches your bank account.</li></ol>
+<p><b>Note:</b> In December 2026, news reports said new registrations were paused for some time because the application limit was reached. Always check the current status on the portal before applying. Never pay any vendor advance money in the name of subsidy; the helpline is 15555.</p>`
+    }
+  },
+  {
+    id: "eshram-card", category: "documents", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "e-Shram Card: mazdooron ke liye muft panjikaran, UAN card kaise banayein", en: "e-Shram Card: Free registration for workers, how to make your UAN card" },
+    excerpt: { hi: "Asangathit kshetra ke kaamgar muft me panjikaran karke 12 ank ka UAN card pa sakte hain, jisse kai yojanaon se judna aasan hota hai.", en: "Unorganised-sector workers can register free and get a 12-digit UAN card, making it easier to join many welfare schemes." },
+    tags: ["eshram", "e-shram card", "mazdoor", "uan card", "shramik", "worker"],
+    official: { name: "eshram.gov.in", url: "https://eshram.gov.in" },
+    body: {
+      hi: `<h3>e-Shram kya hai?</h3><p>e-Shram kendra sarkar ka asangathit kaamgaron ka rashtriya database hai. Panjikaran <b>bilkul muft</b> hai aur aapko <b>12 ank ka UAN (Universal Account Number)</b> card milta hai, jo naukri ya rajya badalne par bhi wahi rehta hai.</p>
+<h3>Labh</h3><ul><li>Ek hi jagah se kai kalyan yojanaon ki jaankari aur aavedan ka rasta milta hai.</li><li>Portal se PMSBY durghatna bima (₹2 lakh tak ka cover, saalana premium ke saath) aur PMJJBY jeevan bima jaisi yojanaon me jud sakte hain — ye bima card se apne aap nahi milta, alag se judna padta hai.</li><li>Aapat sthiti me sarkar tak aapki jaankari pahunchti hai.</li></ul>
+<h3>Yogyata</h3><ul><li>16 saal ya usse adhik aayu ke asangathit kshetra ke kaamgar — jaise mazdoor, mistri, thela-rehdi wale, ghar kaamgar, driver, kisan mazdoor.</li><li>EPFO/ESIC ke sadasya aur aaykar dene wale iske liye patra nahi maane jate.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card</li><li>Aadhaar se juda mobile number (OTP ke liye)</li><li>Bank khata jaankari</li></ul>
+<h3>Panjikaran kaise karein?</h3><ol><li>Official portal <b>eshram.gov.in</b> par "Register" chunein, ya najdeeki CSC se karwayein.</li><li>Mobile number par OTP aur Aadhaar eKYC poora karein.</li><li>Apna kaam/ pesha aur bank jaankari bharein.</li><li>UAN card wahi se download ho jata hai.</li></ol>
+<p><b>Savdhani:</b> Panjikaran muft hai. Koi paisa maange ya "₹2 lakh muft bima" ka lalach de to savdhaan rahein — bima ke liye alag se judna aur premium bharna padta hai.</p>`,
+      en: `<h3>What is e-Shram?</h3><p>e-Shram is the central government's national database of unorganised workers. Registration is <b>completely free</b> and you get a <b>12-digit UAN (Universal Account Number)</b> card that stays the same even if you change jobs or states.</p>
+<h3>Benefits</h3><ul><li>One place to find and apply for many welfare schemes.</li><li>Through the portal you can join schemes such as PMSBY accident insurance (cover up to ₹2 lakh, with a yearly premium) and PMJJBY life insurance — this cover does not come automatically with the card; you must enrol separately.</li><li>In an emergency, the government can reach you with help.</li></ul>
+<h3>Eligibility</h3><ul><li>Unorganised-sector workers aged 16 or above — such as labourers, masons, street vendors, domestic workers, drivers and farm workers.</li><li>EPFO/ESIC members and income-tax payers are not treated as eligible.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card</li><li>Mobile number linked to Aadhaar (for OTP)</li><li>Bank account details</li></ul>
+<h3>How to register</h3><ol><li>Choose "Register" on the official portal <b>eshram.gov.in</b>, or get it done at a CSC.</li><li>Complete mobile OTP and Aadhaar eKYC.</li><li>Fill in your occupation and bank details.</li><li>Download the UAN card from there.</li></ol>
+<p><b>Caution:</b> Registration is free. Beware of anyone demanding money or promising "₹2 lakh free insurance" — insurance needs separate enrolment and premium payment.</p>`
+    }
+  },
+  {
+    id: "upsc-civil-services", category: "naukri", column: "jobs", state: "all", date: "2026-12-23",
+    title: { hi: "UPSC Civil Services (IAS/IPS) Pariksha: yogyata, aayu aur prayas", en: "UPSC Civil Services (IAS/IPS) Examination: Eligibility, age and attempts" },
+    excerpt: { hi: "IAS, IPS jaise padon ke liye UPSC har saal pariksha leti hai. Graduation zaroori hai; aayu 21 se 32 saal ke beech (aam shreni) hoti hai.", en: "UPSC holds this exam every year for posts like IAS and IPS. Graduation is required; age is 21 to below 32 years for the general category." },
+    tags: ["upsc", "ias", "ips", "civil services", "graduate", "upcoming"],
+    official: { name: "upsc.gov.in", url: "https://upsc.gov.in" },
+    jobInfo: { posts: "Vigyapan me dekhein (2026 me lagbhag 933 the)", salary: "Pad ke anusar (IAS/IPS aadi)", qualification: "Graduation (kisi bhi vishay me)", lastDate: "Agla vigyapan official site par dekhein",
+      dates: ["Vigyapan aane par (aam taur par saal ki shuruaat me)", "Vigyapan me di gayi tareekh", "Prarambhik pariksha vigyapan anusar"],
+      fees: ["₹100 (pichhle vigyapan anusar)", "Mahila / SC / ST / PwBD: muft (pichhle vigyapan anusar)"],
+      jobType: "Kendra sarkar (IAS, IPS, IFS aadi)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Pariksha kya hai?</h3><p>Sangh Lok Seva Aayog (UPSC) har saal Civil Services Pariksha se IAS, IPS, IFS samet kai kendriya sevaon ke pad bharta hai. Chayan teen charanon me hota hai — prarambhik pariksha, mukhya pariksha aur sakshatkar.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari (pichhle vigyapan ke anusar)</th></tr></thead><tbody>
+<tr><td>Yogyata</td><td>Manyata prapt vishvavidyalaya se graduation, kisi bhi vishay me; nyuntam pratishat ki shart nahi</td></tr>
+<tr><td>Aayu (aam/EWS)</td><td>Pariksha varsh ke 1 August ko 21 saal poore, 32 saal se kam</td></tr>
+<tr><td>Aayu chhoot</td><td>OBC 3 saal, SC/ST 5 saal, PwBD 10 saal (niyam anusar)</td></tr>
+<tr><td>Prayas (attempts)</td><td>Aam/EWS 6, OBC 9, SC/ST aayu seema ke andar aseemit</td></tr>
+<tr><td>Shulk</td><td>₹100; mahila, SC, ST aur PwBD ke liye muft</td></tr>
+</tbody></table>
+<h3>Form kaise bharein?</h3><ul><li>Vigyapan aane par form sirf <b>upsc.gov.in</b> se bharein.</li><li>Janm tithi wahi maani jati hai jo 10th ke praman patra me hai.</li><li>Antim varsh ke chhatra bhi sharton ke saath aavedan kar sakte hain.</li></ul>
+<p><b>Dhyaan dein:</b> Padon ki sankhya, tareekh aur niyam har saal ke vigyapan me badal sakte hain. Taiyaari se pehle official vigyapan poora padhein.</p>`,
+      en: `<h3>What is this exam?</h3><p>The Union Public Service Commission (UPSC) fills IAS, IPS, IFS and other central services through the Civil Services Examination every year. Selection has three stages — preliminary exam, main exam and interview.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details (as per the last notification)</th></tr></thead><tbody>
+<tr><td>Qualification</td><td>Graduation in any subject from a recognised university; no minimum percentage</td></tr>
+<tr><td>Age (General/EWS)</td><td>21 years completed and below 32 on 1 August of the exam year</td></tr>
+<tr><td>Age relaxation</td><td>OBC 3 years, SC/ST 5 years, PwBD 10 years (as per rules)</td></tr>
+<tr><td>Attempts</td><td>General/EWS 6, OBC 9, SC/ST unlimited within the age limit</td></tr>
+<tr><td>Fee</td><td>₹100; free for women, SC, ST and PwBD candidates</td></tr>
+</tbody></table>
+<h3>How to apply</h3><ul><li>When the notification comes, apply only on <b>upsc.gov.in</b>.</li><li>The date of birth on your Class 10 certificate is the one that counts.</li><li>Final-year students may also apply, subject to conditions.</li></ul>
+<p><b>Note:</b> Vacancies, dates and rules can change in each year's notification. Read the full official notification before preparing.</p>`
+    }
+  },
+  {
+    id: "ssc-mts-havaldar", category: "naukri", column: "jobs", state: "all", date: "2026-12-23",
+    title: { hi: "SSC MTS / Havaldar Bharti: 10th pass ke liye kendra sarkar ki naukri", en: "SSC MTS / Havaldar Recruitment: Central government jobs for 10th pass" },
+    excerpt: { hi: "10th pass yuvaon ke liye SSC MTS aur Havaldar ke pad aate hain. Vetan Pay Level-1 (₹18,000 mool vetan se shuru) hota hai.", en: "SSC MTS and Havaldar posts open for 10th-pass youth. Pay is Level-1, starting at ₹18,000 basic pay." },
+    tags: ["ssc mts", "havaldar", "10th pass", "bharti", "naukri", "upcoming"],
+    official: { name: "ssc.gov.in", url: "https://ssc.gov.in" },
+    jobInfo: { posts: "Vigyapan me dekhein", salary: "Pay Level-1 (₹18,000–56,900)", qualification: "10th pass", lastDate: "Agla vigyapan official site par dekhein",
+      dates: ["Vigyapan aane par", "Vigyapan me di gayi tareekh", "Computer pariksha vigyapan anusar"],
+      fees: ["₹100 (pichhle vigyapan anusar)", "Mahila / SC / ST / PwBD / ESM: muft (pichhle vigyapan anusar)"],
+      jobType: "Kendra sarkar (Group C)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Bharti kya hai?</h3><p>Karmchari Chayan Aayog (SSC) Multi-Tasking Staff (MTS) aur CBIC/CBN me Havaldar ke padon ke liye ek hi pariksha leta hai. Ye kendra sarkar ke Group C pad hain.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari (pichhle vigyapan ke anusar)</th></tr></thead><tbody>
+<tr><td>Yogyata</td><td>Manyata prapt board se 10th pass</td></tr>
+<tr><td>Aayu</td><td>MTS ke adhikansh pad 18–25 saal; Havaldar aur kuch MTS pad 18–27 saal</td></tr>
+<tr><td>Vetan</td><td>Pay Level-1, mool vetan ₹18,000–56,900, upar se bhatte</td></tr>
+<tr><td>Chayan</td><td>Computer pariksha; Havaldar ke liye paidal chalne ki sharirik pariksha bhi</td></tr>
+<tr><td>Shulk</td><td>₹100; mahila, SC, ST, PwBD aur ESM ke liye muft</td></tr>
+</tbody></table>
+<h3>Form kaise bharein?</h3><ul><li>Pehle <b>ssc.gov.in</b> par One Time Registration (OTR) karein.</li><li>Vigyapan aane par wahi se form bharein, photo/signature ke niyam dhyaan se padhein.</li></ul>
+<p><b>Dhyaan dein:</b> Is samay naya form khula hona pakka nahi hai — pichhli bharti ke parinaam/vacancy ki soochnaein SSC site par aa rahi hain. Naye vigyapan ki tareekh official site par hi check karein, kisi ke kehne par paisa na dein.</p>`,
+      en: `<h3>What is this recruitment?</h3><p>The Staff Selection Commission (SSC) holds one examination for Multi-Tasking Staff (MTS) and Havaldar posts in CBIC/CBN. These are central government Group C posts.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details (as per the last notification)</th></tr></thead><tbody>
+<tr><td>Qualification</td><td>Class 10 pass from a recognised board</td></tr>
+<tr><td>Age</td><td>Most MTS posts 18–25 years; Havaldar and some MTS posts 18–27 years</td></tr>
+<tr><td>Salary</td><td>Pay Level-1, basic pay ₹18,000–56,900, plus allowances</td></tr>
+<tr><td>Selection</td><td>Computer-based exam; Havaldar also has a walking physical test</td></tr>
+<tr><td>Fee</td><td>₹100; free for women, SC, ST, PwBD and ESM candidates</td></tr>
+</tbody></table>
+<h3>How to apply</h3><ul><li>First complete One Time Registration (OTR) on <b>ssc.gov.in</b>.</li><li>When the notification comes, apply from there and follow photo/signature rules carefully.</li></ul>
+<p><b>Note:</b> A new form may not be open right now — result and vacancy notices of the previous cycle are appearing on the SSC website. Check the new notification date only on the official site, and never pay anyone for a job.</p>`
+    }
+  },
+  {
+    id: "national-scholarship-portal", category: "shiksha", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "National Scholarship Portal (NSP): kendriya chhatravritti ke liye OTR aur aavedan", en: "National Scholarship Portal (NSP): OTR and application for central scholarships" },
+    excerpt: { hi: "Kendra sarkar ki chhatravrittiyon ke liye ek hi portal hai. Pehle OTR number banta hai, fir yojana chun kar aavedan hota hai.", en: "There is one portal for central government scholarships. First you create an OTR number, then apply for a scheme." },
+    tags: ["nsp", "national scholarship portal", "scholarship", "otr", "chhatravritti", "student"],
+    official: { name: "scholarships.gov.in", url: "https://scholarships.gov.in" },
+    body: {
+      hi: `<h3>NSP kya hai?</h3><p>National Scholarship Portal (NSP) kendra sarkar ki chhatravritti yojanaon ke liye ek hi official website hai — <b>scholarships.gov.in</b>. Isi naam ki nakli websiteon se bachein.</p>
+<h3>Labh</h3><ul><li>Kai kendriya chhatravrittiyon ke liye ek jagah aavedan hota hai.</li><li>Paisa seedha Aadhaar se jude bank khate me DBT se aata hai.</li></ul>
+<h3>Yogyata</h3><ul><li>Har yojana ki shartein alag hoti hain — kaksha, aay seema aur varg ke hisaab se portal par dekhein.</li><li>2024-25 se aavedan ke liye <b>OTR (One Time Registration)</b> number zaroori hai, jo poori padhai ke dauraan wahi rehta hai.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card (ya Aadhaar panjikaran raseed)</li><li>Aadhaar se juda mobile number</li><li>Aadhaar-seeded bank khata</li><li>Aay / jati praman patra aur marksheet (yojana anusar)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Portal par pehle OTR banayein — ye muft hai; CSC se karwane par nirdharit shulk lag sakta hai.</li><li>OTR se login karke apni patra yojana chunein aur form bharein.</li><li>Form jama karne ke baad sansthan (school/college) se jaanch karwana zaroori hai.</li></ol>
+<p><b>Dhyaan dein:</b> Har yojana ki antim tareekh alag hoti hai. Apni yojana ki tareekh portal par check karke samay par aavedan karein, aur ek se zyada OTR na banayein.</p>`,
+      en: `<h3>What is NSP?</h3><p>The National Scholarship Portal (NSP) is the single official website for central government scholarship schemes — <b>scholarships.gov.in</b>. Beware of look-alike websites using the same name.</p>
+<h3>Benefits</h3><ul><li>Apply for many central scholarships in one place.</li><li>Money is paid by DBT directly into your Aadhaar-seeded bank account.</li></ul>
+<h3>Eligibility</h3><ul><li>Each scheme has its own conditions — class, income limit and category; check them on the portal.</li><li>Since 2024-25, an <b>OTR (One Time Registration)</b> number is required to apply, and it stays the same throughout your studies.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card (or Aadhaar enrolment slip)</li><li>Mobile number linked to Aadhaar</li><li>Aadhaar-seeded bank account</li><li>Income / caste certificate and marksheet, as per the scheme</li></ul>
+<h3>How to apply</h3><ol><li>First create your OTR on the portal — it is free; a CSC may charge a fixed fee.</li><li>Log in with the OTR, choose a scheme you are eligible for and fill the form.</li><li>After submitting, verification by your school/college is essential.</li></ol>
+<p><b>Note:</b> Every scheme has a different last date. Check your scheme's date on the portal, apply in time, and do not create more than one OTR.</p>`
+    }
+  }
+  ];
+
+  NEW.forEach(function (p) {
+    if (!byId[p.id]) window.SITE_POSTS.push(p);
+  });
+})();
