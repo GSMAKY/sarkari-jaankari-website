@@ -3,9 +3,9 @@
    Sarkari neela + kesariya + hara, category-wise rang
    ============================================================ */
 :root{
-  --bg:#eef3fb; --surface:#ffffff; --text:#14213d; --muted:#5a6b87;
+  --bg:#eef3fb; --surface:rgba(255,255,255,.74); --text:#14213d; --muted:#5a6b87;
   --primary:#0b5fa5; --primary-dark:#073d6b; --accent:#0a8a5f; --saffron:#f97316;
-  --border:#dbe5f2; --radius:18px; --font-scale:1;
+  --border:rgba(255,255,255,.62); --radius:18px; --font-scale:1;
   --shadow:0 8px 28px rgba(11,45,90,.12);
   --shadow-lg:0 18px 44px rgba(11,45,90,.22);
   /* Category rang */
@@ -17,23 +17,78 @@
   --c-all:#334155;
 }
 body.dark{
-  --bg:#0b1322; --surface:#152238; --text:#eaf1fb; --muted:#a7b8d0;
+  --bg:#0b1322; --surface:rgba(18,32,54,.76); --text:#eaf1fb; --muted:#a7b8d0;
   --primary:#4aa3e0; --primary-dark:#9cccf2; --accent:#2fbf8f;
-  --border:#26395a; --shadow:0 8px 28px rgba(0,0,0,.45);
+  --border:rgba(148,190,235,.28); --shadow:0 8px 28px rgba(0,0,0,.45);
   --shadow-lg:0 18px 44px rgba(0,0,0,.6);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0; color:var(--text); line-height:1.65;
+  margin:0; color:var(--text); line-height:1.65; position:relative; min-height:100vh;
   font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans Devanagari",sans-serif;
   font-size:calc(16px * var(--font-scale));
+  background:linear-gradient(180deg,#fff7ed 0%,#f8fbff 48%,#ecfdf3 100%);
+}
+body.dark{background:linear-gradient(180deg,#241407 0%,#0b1322 48%,#06231a 100%)}
+/* Laharata tiranga — poori screen ke peeche, halka taaki text saaf padhe */
+body::before{
+  content:""; position:fixed; inset:-18% -12%; z-index:0; pointer-events:none;
   background:
-    radial-gradient(900px 420px at 110% -80px, rgba(249,115,22,.16), transparent 60%),
-    radial-gradient(900px 460px at -10% 120px, rgba(11,95,165,.16), transparent 60%),
-    radial-gradient(700px 380px at 50% 115%, rgba(10,138,95,.12), transparent 60%),
-    var(--bg);
-  background-attachment:fixed;
+    radial-gradient(ellipse 70% 34% at 18% 24%, rgba(255,255,255,.72), transparent 68%),
+    radial-gradient(ellipse 62% 30% at 82% 52%, rgba(255,255,255,.58), transparent 70%),
+    radial-gradient(ellipse 72% 34% at 24% 82%, rgba(255,255,255,.42), transparent 70%),
+    linear-gradient(180deg,
+      rgba(255,153,51,.88) 0%, rgba(249,115,22,.82) 32%,
+      rgba(255,255,255,.94) 38%, rgba(248,250,252,.92) 62%,
+      rgba(19,136,8,.78) 68%, rgba(10,138,95,.86) 100%);
+  background-size:130% 130%,125% 125%,135% 135%,100% 118%;
+  filter:saturate(1.08);
+  opacity:.58;
+  transform-origin:center;
+  animation:flagWave 11s ease-in-out infinite alternate;
+  will-change:transform,background-position;
+}
+body.dark::before{opacity:.34}
+/* Ashoka Chakra ki halki jhalak beech me */
+body::after{
+  content:""; position:fixed; z-index:0; pointer-events:none;
+  width:min(58vmin,520px); aspect-ratio:1; left:50%; top:52%;
+  transform:translate(-50%,-50%);
+  border-radius:50%; opacity:.16;
+  background:
+    radial-gradient(circle, transparent 0 7%, rgba(6,45,120,.9) 7.5% 9%, transparent 9.5%),
+    repeating-conic-gradient(from 0deg, rgba(6,45,120,.85) 0deg 2deg, transparent 2deg 15deg);
+  -webkit-mask:radial-gradient(circle, transparent 0 8%, #000 9% 47%, transparent 48%);
+          mask:radial-gradient(circle, transparent 0 8%, #000 9% 47%, transparent 48%);
+  animation:chakraTurn 70s linear infinite;
+}
+body.dark::after{opacity:.22}
+@keyframes flagWave{
+  0%{transform:translate3d(-1.6%,-1%,0) rotate(-1.1deg) skewY(-1.4deg) scale(1.03);
+     background-position:0% 20%,100% 45%,10% 80%,50% 0%}
+  50%{transform:translate3d(1.2%,.8%,0) rotate(.7deg) skewY(1.1deg) scale(1.06);
+      background-position:55% 45%,45% 55%,60% 55%,50% 45%}
+  100%{transform:translate3d(2%,-1.4%,0) rotate(-.5deg) skewY(-.8deg) scale(1.04);
+       background-position:100% 25%,0% 70%,95% 35%,50% 90%}
+}
+@keyframes chakraTurn{
+  from{transform:translate(-50%,-50%) rotate(0deg)}
+  to{transform:translate(-50%,-50%) rotate(360deg)}
+}
+main,.site-footer{position:relative; z-index:1}
+/* Sheeshe jaisa glass — peeche laharata jhanda halka dikhe */
+.hero,.cat-card,.post-card,.official-strip a,.post-page,.empty-box,.chip,.bookmark-btn,.btn,.admin-item{
+  backdrop-filter:blur(15px) saturate(155%);
+  -webkit-backdrop-filter:blur(15px) saturate(155%);
+}
+.cat-card,.post-card,.post-page,.empty-box{
+  border-color:rgba(255,255,255,.68);
+  box-shadow:0 14px 38px rgba(11,45,90,.16), inset 0 1px 0 rgba(255,255,255,.75);
+}
+body.dark .cat-card,body.dark .post-card,body.dark .post-page,body.dark .empty-box{
+  border-color:rgba(160,200,240,.28);
+  box-shadow:0 14px 38px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.10);
 }
 a{color:var(--primary); text-decoration:none}
 a:hover{text-decoration:underline}
@@ -51,8 +106,8 @@ a:hover{text-decoration:underline}
 .site-header{
   position:sticky; top:6px; z-index:55; display:flex; align-items:center; gap:14px;
   padding:10px 18px; flex-wrap:wrap;
-  background:color-mix(in srgb, var(--surface) 88%, transparent);
-  backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  background:color-mix(in srgb, var(--surface) 78%, transparent);
+  backdrop-filter:blur(18px) saturate(160%); -webkit-backdrop-filter:blur(18px) saturate(160%);
   border-bottom:2px solid transparent;
   border-image:linear-gradient(90deg,#f97316,#0b5fa5,#0a8a5f) 1;
   box-shadow:0 6px 22px rgba(11,45,90,.14);
@@ -107,10 +162,13 @@ a:hover{text-decoration:underline}
 .hero{
   margin:24px 0 10px; padding:52px 24px 40px; border-radius:28px; color:#fff;
   text-align:center; position:relative; overflow:hidden; isolation:isolate;
-  background:linear-gradient(125deg,#073d6b 0%,#0b5fa5 32%,#0a7a8a 58%,#0a8a5f 82%,#f97316 130%);
+  background:linear-gradient(125deg,rgba(7,61,107,.82) 0%,rgba(11,95,165,.76) 32%,rgba(10,122,138,.72) 58%,rgba(10,138,95,.74) 82%,rgba(249,115,22,.78) 130%);
   background-size:220% 220%;
   animation:heroFlow 14s ease-in-out infinite alternate;
-  box-shadow:var(--shadow-lg);
+  box-shadow:var(--shadow-lg), inset 0 1px 0 rgba(255,255,255,.45);
+  border:1px solid rgba(255,255,255,.42);
+  backdrop-filter:blur(14px) saturate(150%);
+  -webkit-backdrop-filter:blur(14px) saturate(150%);
 }
 @keyframes heroFlow{
   0%{background-position:0% 40%}
@@ -413,7 +471,8 @@ body.dark .notice{background:#3a2f10; color:#f3d48a; border-color:#6b5518}
 .site-footer{
   margin-top:52px; padding:34px 0 100px; text-align:center;
   color:#dbeafe; font-size:.92rem; position:relative; overflow:hidden;
-  background:linear-gradient(125deg,#073d6b,#0b5fa5 45%,#0a6b4f);
+  background:linear-gradient(125deg,rgba(7,61,107,.88),rgba(11,95,165,.82) 45%,rgba(10,107,79,.86));
+  backdrop-filter:blur(16px) saturate(150%); -webkit-backdrop-filter:blur(16px) saturate(150%);
 }
 .site-footer::before{
   content:""; position:absolute; inset:0 0 auto; height:6px;
@@ -436,15 +495,19 @@ body.dark .notice{background:#3a2f10; color:#f3d48a; border-color:#6b5518}
   transition:transform .2s ease;
 }
 #chatFab:hover{transform:translateY(-3px) scale(1.04)}
-[hidden]{display:none !important}
+[hidden],#chatBox[hidden],#adminBox[hidden]{
+  display:none !important; visibility:hidden !important; pointer-events:none !important;
+}
 .chat-box,.admin-box{
   position:fixed; right:16px; bottom:88px; z-index:90;
   width:min(395px,calc(100vw - 24px));
-  background:var(--surface); border:1.5px solid var(--border); border-radius:22px;
+  background:rgba(255,255,255,.94); border:1.5px solid rgba(255,255,255,.72); border-radius:22px;
+  backdrop-filter:blur(18px) saturate(150%); -webkit-backdrop-filter:blur(18px) saturate(150%);
   box-shadow:0 22px 56px rgba(0,0,0,.32); overflow:hidden;
   display:flex; flex-direction:column;
   animation:riseIn .35s ease both;
 }
+body.dark .chat-box,body.dark .admin-box{background:rgba(18,32,54,.95); border-color:rgba(160,200,240,.30)}
 .chat-box{height:min(570px,calc(100vh - 115px))}
 .admin-box{width:min(640px,calc(100vw - 24px)); max-height:calc(100vh - 115px)}
 .chat-head{
@@ -555,6 +618,13 @@ body.dark .admin-error{background:#3d1717; color:#f3b3b3; border-color:#6e2b2b}
 
 /* ---------- Mobile ---------- */
 @media (max-width:640px){
+  body::before{opacity:.46; animation-duration:14s}
+  body.dark::before{opacity:.28}
+  body::after{width:82vmin; opacity:.11}
+  .hero,.cat-card,.post-card,.official-strip a,.post-page,.empty-box,.chip,.bookmark-btn,.btn,.admin-item{
+    backdrop-filter:blur(9px) saturate(145%);
+    -webkit-backdrop-filter:blur(9px) saturate(145%);
+  }
   .site-header{padding:9px 12px; gap:9px}
   .brand img{width:46px; height:46px}
   .brand-text strong{font-size:1.18rem}
@@ -584,7 +654,7 @@ body.dark .admin-error{background:#3d1717; color:#f3b3b3; border-color:#6e2b2b}
   html{scroll-behavior:auto}
 }
 @media print{
-  .site-header,.site-footer,#chatFab,.chat-box,.admin-box,.post-actions,.back-link,.tricolour{display:none !important}
+  .site-header,.site-footer,#chatFab,.chat-box,.admin-box,.post-actions,.back-link,.tricolour,body::before,body::after{display:none !important}
   body{background:#fff}
   .post-page{box-shadow:none; border:0; margin:0}
   .post-page::before{display:none}

@@ -3,6 +3,14 @@
    Hindi/English, dark mode, chat assistant, local admin. No server needed. */
 
 const $ = (s, r) => (r || document).querySelector(s);
+/* Panel pakka band/khula: hidden attribute aur inline display dono saath badlo,
+   taaki purani cached CSS bhi panel ko khula na dikha sake. */
+function setPanel(el, open) {
+  if (!el) return;
+  el.hidden = !open;
+  el.style.display = open ? "flex" : "none";
+}
+const panelOpen = el => !!el && !el.hidden && el.style.display !== "none";
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 const I18N = {
@@ -385,7 +393,7 @@ function addMsg(text, who, links) {
     const a = document.createElement("a");
     a.className = "msg-link"; a.href = l.href; a.textContent = l.label;
     if (l.external) { a.target = "_blank"; a.rel = "noopener"; }
-    if (l.postId) a.addEventListener("click", () => { chatBox.hidden = true; });
+    if (l.postId) a.addEventListener("click", () => setPanel(chatBox, false));
     div.appendChild(document.createElement("br"));
     div.appendChild(a);
   });
@@ -431,12 +439,13 @@ function askBot(text) {
   setTimeout(() => { const a = botAnswer(q); addMsg(a.text, "bot", a.links); }, 250);
 }
 $("#chatFab").addEventListener("click", () => {
-  chatBox.hidden = !chatBox.hidden;
-  if (!chatBox.hidden && !chatStarted) { chatStarted = true; addMsg(t().botHello, "bot"); }
-  if (!chatBox.hidden) $("#chatInput").focus();
+  const open = !panelOpen(chatBox);
+  setPanel(chatBox, open);
+  if (open && !chatStarted) { chatStarted = true; addMsg(t().botHello, "bot"); }
+  if (open) $("#chatInput").focus();
 });
-$("#chatClose").addEventListener("click", () => { chatBox.hidden = true; });
-document.addEventListener("keydown", e => { if (e.key === "Escape") { chatBox.hidden = true; $("#adminBox").hidden = true; } });
+$("#chatClose").addEventListener("click", () => setPanel(chatBox, false));
+document.addEventListener("keydown", e => { if (e.key === "Escape") { setPanel(chatBox, false); setPanel($("#adminBox"), false); } });
 $("#chatForm").addEventListener("submit", e => {
   e.preventDefault();
   const v = $("#chatInput").value;
@@ -525,15 +534,15 @@ let adminFormOpen = false;
 function applyAdminLabels() {
   $("#adminTitle").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
   $("#adminOpen").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
-  if (!adminBox.hidden && !adminFormOpen) renderAdmin();
+  if (panelOpen(adminBox) && !adminFormOpen) renderAdmin();
 }
 function openAdmin() {
-  adminBox.hidden = false;
+  setPanel(adminBox, true);
   applyAdminLabels();
   renderAdmin();
 }
 $("#adminOpen").addEventListener("click", openAdmin);
-$("#adminClose").addEventListener("click", () => { adminBox.hidden = true; adminFormOpen = false; });
+$("#adminClose").addEventListener("click", () => { setPanel(adminBox, false); adminFormOpen = false; });
 
 function renderAdmin() {
   const body = $("#adminBody");
@@ -707,6 +716,8 @@ function showPostForm(post) {
 }
 
 window.addEventListener("hashchange", route);
+setPanel(chatBox, false);
+setPanel(adminBox, false);
 applyChrome();
 route();
 // Database ki post aate hi page taaza ho jayega; na mile to
