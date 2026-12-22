@@ -41,6 +41,23 @@ const I18N = {
     botOpen: "Post kholein", botOfficial: "Official site",
     botThanks: "Dhanyavaad! Aur kuch poochhna ho to likh dijiye.",
     botHelloReply: "Namaste! Kaise madad karun? Yojana, naukri ya document — jo chahiye likh dijiye.",
+    menuHome:"होम", menuKaam:"सरकारी काम", menuNaukri:"नौकरी", menuYojana:"सरकारी योजना", menuFinance:"फाइनेंस", menuRajya:"राज्यवार", menuTools:"फ्री टूल्स",
+    bigKaam:"✓ सभी सरकारी काम", bigYojana:"✓ नई सरकारी योजना", bigNaukri:"✓ सभी सरकारी नौकरी", bigRajya:"✓ राज्यवार सरकारी काम",
+    liveNow:"LIVE NOW", chooseState:"अपना राज्य चुनें", allIndia:"पूरे भारत की जानकारी",
+    latestArticles:"Latest Articles & Schemes 👇", jobAlert:"नौकरी अलर्ट - Job Alert 👇",
+    lastDateAlert:"Last Date Alert", formApplying:"Form भर रहे हैं", upcomingJobs:"आने वाली नौकरी",
+    colJobs:"Latest Jobs", colGovt:"Govt Scheme", colWomen:"Women Scheme", colFarmer:"Farmer Scheme",
+    latestJobsSchemes:"Latest Jobs & Schemes 👇", viewAll:"सभी देखें →",
+    infoBoxes:{posts:"कुल पद",salary:"वेतन",qualification:"योग्यता",lastDate:"अंतिम तारीख़"},
+    impDates:"महत्वपूर्ण तारीख़", appFee:"आवेदन शुल्क", vacancyDetail:"पद का विवरण",
+    officialCheck:"Official site पर check करें", dateRows:["आवेदन शुरू","अंतिम तारीख़","परीक्षा / अगला चरण"],
+    feeRows:["General / OBC / EWS","SC / ST / PwBD","शुल्क भरने की विधि: Online (official site पर देखें)"],
+    vacancyRows:["पद का नाम","विवरण"], jobType:"नौकरी का प्रकार", jobPlace:"नौकरी का स्थान",
+    stateTitle:"राज्यवार सरकारी काम", stateSub:"अपना राज्य चुनें — उस राज्य की जानकारी के साथ पूरे भारत वाली जानकारी भी दिखेगी।",
+    toolsTitle:"फ्री टूल्स", toolsSub:"EMI, उम्र और प्रतिशत — बिना किसी शुल्क के, यहीं गिनें।",
+    emiTitle:"EMI Calculator", loanAmt:"Loan राशि (₹)", interest:"ब्याज दर (% सालाना)", years:"समय (साल)", calc:"गिनें",
+    ageTitle:"उम्र Calculator", dob:"जन्म तारीख़", pctTitle:"प्रतिशत Calculator", obtained:"प्राप्त अंक", totalMarks:"कुल अंक",
+    result:"परिणाम", monthlyEmi:"मासिक EMI", totalPay:"कुल भुगतान", totalInterest:"कुल ब्याज", yourAge:"आपकी उम्र", yearsWord:"साल", monthsWord:"महीने", daysWord:"दिन",
     adminTitle: "एडमिन लॉगिन", adminDashTitle: "एडमिन डैशबोर्ड",
     adminSetup: "एडमिन setup अभी बाकी है। नया Supabase project बनाकर config.js में URL और anon key डालें और supabase-schema.sql चलाएँ — पूरा तरीका README में है। तब तक वेबसाइट posts.js वाली पोस्ट दिखा रही है और एडमिन लॉगिन बंद है।",
     adminOnly: "यह हिस्सा सिर्फ़ एडमिन के लिए है। पोस्ट जोड़ना, edit और delete सिर्फ़ एडमिन लॉगिन से होगा।",
@@ -85,6 +102,23 @@ const I18N = {
     botOpen: "Open post", botOfficial: "Official site",
     botThanks: "Thank you! Ask me anything else.",
     botHelloReply: "Hello! How can I help? Type a scheme, job or document you need.",
+    menuHome:"Home", menuKaam:"Govt Work", menuNaukri:"Jobs", menuYojana:"Schemes", menuFinance:"Finance", menuRajya:"State-wise", menuTools:"Free Tools",
+    bigKaam:"✓ All Govt Work", bigYojana:"✓ New Govt Schemes", bigNaukri:"✓ All Govt Jobs", bigRajya:"✓ State-wise Govt Work",
+    liveNow:"LIVE NOW", chooseState:"Choose your state", allIndia:"All India information",
+    latestArticles:"Latest Articles & Schemes 👇", jobAlert:"Job Alert 👇",
+    lastDateAlert:"Last Date Alert", formApplying:"Forms Open", upcomingJobs:"Upcoming Jobs",
+    colJobs:"Latest Jobs", colGovt:"Govt Scheme", colWomen:"Women Scheme", colFarmer:"Farmer Scheme",
+    latestJobsSchemes:"Latest Jobs & Schemes 👇", viewAll:"View all →",
+    infoBoxes:{posts:"Total Posts",salary:"Salary",qualification:"Qualification",lastDate:"Last Date"},
+    impDates:"Important Dates", appFee:"Application Fee", vacancyDetail:"Vacancy Details",
+    officialCheck:"Check on the official site", dateRows:["Application starts","Last date","Exam / next stage"],
+    feeRows:["General / OBC / EWS","SC / ST / PwBD","Payment mode: Online (see official site)"],
+    vacancyRows:["Post name","Details"], jobType:"Job type", jobPlace:"Job location",
+    stateTitle:"State-wise Govt Work", stateSub:"Choose your state — state information is shown along with all-India information.",
+    toolsTitle:"Free Tools", toolsSub:"EMI, age and percentage — calculate here, free.",
+    emiTitle:"EMI Calculator", loanAmt:"Loan amount (₹)", interest:"Interest rate (% per year)", years:"Time (years)", calc:"Calculate",
+    ageTitle:"Age Calculator", dob:"Date of birth", pctTitle:"Percentage Calculator", obtained:"Marks obtained", totalMarks:"Total marks",
+    result:"Result", monthlyEmi:"Monthly EMI", totalPay:"Total payment", totalInterest:"Total interest", yourAge:"Your age", yearsWord:"years", monthsWord:"months", daysWord:"days",
     adminTitle: "Admin Login", adminDashTitle: "Admin Dashboard",
     adminSetup: "Admin setup is not finished yet. Create a new Supabase project, put its URL and anon key in config.js and run supabase-schema.sql — full steps are in the README. Until then the website shows the posts.js posts and admin login stays off.",
     adminOnly: "This area is for the admin only. Adding, editing and deleting posts requires admin login.",
@@ -118,8 +152,11 @@ let dbPosts = null;      // null = database nahi mila, array = database se aayi 
 let adminUser = null;    // login admin (null = visitor)
 function allPosts() {
   if (dbPosts && dbPosts.length) {
-    return dbPosts
-      .filter(p => p.is_published !== false || adminUser)
+    // Database wali post pehle (admin edit wahi dikhe), posts.js wali baaki post
+    // bhi dikhti rahein taaki ek admin post aane se saari post gayab na hon.
+    const db = dbPosts.filter(p => p.is_published !== false || adminUser);
+    const ids = new Set(db.map(p => p.id));
+    return db.concat((window.SITE_POSTS || []).filter(p => !ids.has(p.id)))
       .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
   }
   // Database na mile to posts.js wali post (+ is browser ki purani local post)
@@ -130,6 +167,23 @@ function allPosts() {
     .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
 }
 const postById = id => allPosts().find(p => p.id === id);
+function postColumn(p) {
+  if (p.column) return p.column;
+  if (p.category === "naukri") return "jobs";
+  if (p.category === "mahila") return "women";
+  if (p.category === "kisan") return "farmer";
+  const tags = (p.tags || []).join(" ").toLowerCase();
+  if (/mahila|women|beti|garbhavati/.test(tags)) return "women";
+  if (/kisan|farmer|fasal/.test(tags)) return "farmer";
+  return "govt";
+}
+const STATES = [
+  ["up", "उत्तर प्रदेश", "Uttar Pradesh"], ["bihar", "बिहार", "Bihar"],
+  ["mp", "मध्य प्रदेश", "Madhya Pradesh"], ["rajasthan", "राजस्थान", "Rajasthan"],
+  ["delhi", "दिल्ली", "Delhi"], ["maharashtra", "महाराष्ट्र", "Maharashtra"],
+  ["all", "पूरे भारत", "All India"]
+];
+const stateName = code => { const st = STATES.find(x => x[0] === code); return st ? st[lang === "hi" ? 1 : 2] : code; };
 const bookmarks = () => store.get("bookmarks", []);
 function toggleBookmark(id) {
   let b = bookmarks();
@@ -193,23 +247,85 @@ const OFFICIAL = [
   ["Voter ID (ECI)", "voters.eci.gov.in", "https://voters.eci.gov.in"]
 ];
 
+let liveClockTimer = null;
+function tickLiveClock() {
+  const el = $("#liveClock");
+  if (!el) return;
+  const now = new Date();
+  const datePart = now.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" }).toUpperCase();
+  const timePart = now.toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true }).toUpperCase();
+  const dayPart = now.toLocaleDateString("en-IN", { weekday: "short" });
+  el.textContent = datePart + "  " + timePart + "  " + dayPart;
+}
+function columnList(col, posts) {
+  const list = posts.filter(p => postColumn(p) === col).slice(0, 6);
+  return list.length ? list.map(p =>
+    `<a class="col-item" href="#/post/${esc(p.id)}"><span>${esc(p.title[lang])}</span><small>📅 ${esc(fmtDate(p.date))}</small></a>`).join("")
+    : `<div class="col-item muted">${esc(t().noResult)}</div>`;
+}
 function renderHome(activeCat) {
   const posts = allPosts();
-  const shown = !activeCat || activeCat === "all" ? posts : posts.filter(p => p.category === activeCat);
+  const tickerPosts = posts.slice(0, 8);
+  const articleColors = ["#1e3a8a", "#c026d3", "#b91c1c", "#ea580c", "#dc2626", "#15803d", "#db2777", "#0284c7"];
   $("#app").innerHTML = `
-    <section class="hero">
+    <section class="hero hero-compact">
       <h1>${esc(t().heroTitle)}</h1>
       <p>${esc(t().heroSub)}</p>
-      <form class="search-box" id="heroSearch">
-        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="Search">
-        <button type="submit">🔍 ${esc(t().searchBtn)}</button>
-      </form>
       <div class="hero-stats">
         <div><b>${posts.length}+</b><small>${esc(t().statPosts)}</small></div>
         <div><b>${cats().length}</b><small>${esc(t().statCats)}</small></div>
         <div><b>₹0</b><small>${esc(t().statFree)}</small></div>
       </div>
     </section>
+
+    <nav class="big-btns" aria-label="Quick links">
+      <a href="#/category/documents">${esc(t().bigKaam)}</a>
+      <a href="#/category/yojana">${esc(t().bigYojana)}</a>
+      <a href="#/category/naukri">${esc(t().bigNaukri)}</a>
+      <a href="#/state">${esc(t().bigRajya)}</a>
+    </nav>
+
+    <div class="live-bar">
+      <span class="live-brand">SARKARI JANKARI</span>
+      <span class="live-now">${esc(t().liveNow)} <i class="live-dot"></i></span>
+      <span class="live-clock" id="liveClock"></span>
+    </div>
+    <div class="home-search-row">
+      <label class="state-select">📍
+        <select id="homeState" aria-label="${esc(t().chooseState)}">
+          <option value="">${esc(t().chooseState)}</option>
+          ${STATES.map(st => `<option value="${esc(st[0])}">${esc(st[lang === "hi" ? 1 : 2])}</option>`).join("")}
+        </select>
+      </label>
+      <form class="search-box home-search" id="heroSearch">
+        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="Search">
+        <button type="submit">🔍 ${esc(t().searchBtn)}</button>
+      </form>
+    </div>
+
+    <div class="ticker" aria-label="Latest updates"><div class="ticker-track">
+      ${tickerPosts.concat(tickerPosts).map(p => `<a href="#/post/${esc(p.id)}">🔔 ${esc(p.title[lang])}</a>`).join("")}
+    </div></div>
+
+    <h2 class="band-title">${esc(t().latestArticles)}</h2>
+    <div class="article-boxes">
+      ${posts.slice(0, 8).map((p, i) => `<a href="#/post/${esc(p.id)}" style="background:linear-gradient(135deg,${articleColors[i % articleColors.length]},${articleColors[(i + 3) % articleColors.length]})">${esc(p.title[lang])}</a>`).join("")}
+    </div>
+
+    <h2 class="band-title">${esc(t().jobAlert)}</h2>
+    <div class="job-alert-btns">
+      <a class="ja-red" href="#/job-alert/last-date">${esc(t().lastDateAlert)}</a>
+      <a class="ja-green" href="#/job-alert/form-open">${esc(t().formApplying)}</a>
+      <a class="ja-blue" href="#/job-alert/upcoming">${esc(t().upcomingJobs)}</a>
+    </div>
+
+    <h2 class="band-title">${esc(t().latestJobsSchemes)}</h2>
+    <div class="four-cols">
+      <section class="info-col"><h3>${esc(t().colJobs)}</h3>${columnList("jobs", posts)}<a class="col-more" href="#/category/naukri">${esc(t().viewAll)}</a></section>
+      <section class="info-col"><h3>${esc(t().colGovt)}</h3>${columnList("govt", posts)}<a class="col-more" href="#/category/yojana">${esc(t().viewAll)}</a></section>
+      <section class="info-col"><h3>${esc(t().colWomen)}</h3>${columnList("women", posts)}<a class="col-more" href="#/category/mahila">${esc(t().viewAll)}</a></section>
+      <section class="info-col"><h3>${esc(t().colFarmer)}</h3>${columnList("farmer", posts)}<a class="col-more" href="#/category/kisan">${esc(t().viewAll)}</a></section>
+    </div>
 
     <h2 class="section-title">${esc(t().categories)}</h2>
     <div class="cat-grid">
@@ -222,12 +338,18 @@ function renderHome(activeCat) {
 
     <h2 class="section-title">${esc(t().latest)}</h2>
     ${chips(activeCat || "all")}
-    <div id="postList">${grid(shown)}</div>
+    <div id="postList">${grid(!activeCat || activeCat === "all" ? posts.slice(0, 9) : posts.filter(p => p.category === activeCat))}</div>
 
     <h2 class="section-title">${esc(t().officialLinks)}</h2>
     <div class="official-strip">
       ${OFFICIAL.map(o => `<a href="${esc(o[2])}" target="_blank" rel="noopener">${esc(o[0])}<small>${esc(o[1])} ↗</small></a>`).join("")}
     </div>`;
+  tickLiveClock();
+  if (liveClockTimer) clearInterval(liveClockTimer);
+  liveClockTimer = setInterval(tickLiveClock, 1000);
+  $("#homeState").addEventListener("change", e => {
+    if (e.target.value) location.hash = "#/state/" + e.target.value;
+  });
   $("#heroSearch").addEventListener("submit", e => {
     e.preventDefault();
     const q = $("#heroSearchInput").value.trim();
@@ -235,6 +357,98 @@ function renderHome(activeCat) {
   });
   bindChips();
   bindBookmarks();
+}
+
+function renderJobAlert(kind) {
+  const titles = { "last-date": t().lastDateAlert, "form-open": t().formApplying, "upcoming": t().upcomingJobs };
+  let posts = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(kind));
+  if (!posts.length) posts = allPosts().filter(p => p.category === "naukri");
+  $("#app").innerHTML = `
+    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <h2 class="band-title">🔔 ${esc(titles[kind] || t().jobAlert)}</h2>
+    <div class="job-alert-btns">
+      <a class="ja-red" href="#/job-alert/last-date">${esc(t().lastDateAlert)}</a>
+      <a class="ja-green" href="#/job-alert/form-open">${esc(t().formApplying)}</a>
+      <a class="ja-blue" href="#/job-alert/upcoming">${esc(t().upcomingJobs)}</a>
+    </div>
+    ${grid(posts)}`;
+  bindBookmarks();
+  document.title = (titles[kind] || "Job Alert") + " — Sarkari Jankari";
+}
+
+function renderState(code) {
+  if (!code) {
+    $("#app").innerHTML = `
+      <a class="back-link" href="#/">${esc(t().back)}</a>
+      <h2 class="band-title">📍 ${esc(t().stateTitle)}</h2>
+      <p class="muted state-sub">${esc(t().stateSub)}</p>
+      <div class="state-grid">
+        ${STATES.map(st => `<a href="#/state/${esc(st[0])}">📍 ${esc(st[lang === "hi" ? 1 : 2])}</a>`).join("")}
+      </div>`;
+    document.title = t().stateTitle + " — Sarkari Jankari";
+    return;
+  }
+  const posts = allPosts().filter(p => !p.state || p.state === "all" || p.state === code);
+  const own = allPosts().filter(p => p.state === code);
+  $("#app").innerHTML = `
+    <a class="back-link" href="#/state">${esc(t().back)}</a>
+    <h2 class="band-title">📍 ${esc(stateName(code))} — ${esc(t().stateTitle)}</h2>
+    <p class="muted state-sub">${own.length ? "" : esc(t().allIndia) + " · "}${posts.length} ${esc(t().postsWord)}</p>
+    ${grid(posts)}`;
+  bindBookmarks();
+  document.title = stateName(code) + " — Sarkari Jankari";
+}
+
+function renderTools() {
+  $("#app").innerHTML = `
+    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <h2 class="band-title">🧮 ${esc(t().toolsTitle)}</h2>
+    <p class="muted state-sub">${esc(t().toolsSub)}</p>
+    <div class="tools-grid">
+      <section class="tool-card"><h3>💰 ${esc(t().emiTitle)}</h3>
+        <label>${esc(t().loanAmt)}<input id="emiAmt" type="number" min="0" value="100000"></label>
+        <label>${esc(t().interest)}<input id="emiRate" type="number" min="0" step="0.1" value="12"></label>
+        <label>${esc(t().years)}<input id="emiYears" type="number" min="0" step="0.5" value="3"></label>
+        <button type="button" class="btn primary" id="emiBtn">${esc(t().calc)}</button>
+        <p class="tool-result" id="emiResult"></p>
+      </section>
+      <section class="tool-card"><h3>🎂 ${esc(t().ageTitle)}</h3>
+        <label>${esc(t().dob)}<input id="ageDob" type="date"></label>
+        <button type="button" class="btn primary" id="ageBtn">${esc(t().calc)}</button>
+        <p class="tool-result" id="ageResult"></p>
+      </section>
+      <section class="tool-card"><h3>📊 ${esc(t().pctTitle)}</h3>
+        <label>${esc(t().obtained)}<input id="pctGot" type="number" min="0" value="334"></label>
+        <label>${esc(t().totalMarks)}<input id="pctTotal" type="number" min="1" value="500"></label>
+        <button type="button" class="btn primary" id="pctBtn">${esc(t().calc)}</button>
+        <p class="tool-result" id="pctResult"></p>
+      </section>
+    </div>`;
+  const inr = n => "₹" + Math.round(n).toLocaleString("en-IN");
+  $("#emiBtn").addEventListener("click", () => {
+    const P = parseFloat($("#emiAmt").value) || 0, annual = parseFloat($("#emiRate").value) || 0;
+    const months = Math.round((parseFloat($("#emiYears").value) || 0) * 12);
+    if (!P || !months) { $("#emiResult").textContent = "—"; return; }
+    const r = annual / 1200;
+    const emi = r ? P * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1) : P / months;
+    $("#emiResult").innerHTML = esc(t().monthlyEmi) + ": <b>" + inr(emi) + "</b><br>" +
+      esc(t().totalPay) + ": <b>" + inr(emi * months) + "</b><br>" +
+      esc(t().totalInterest) + ": <b>" + inr(emi * months - P) + "</b>";
+  });
+  $("#ageBtn").addEventListener("click", () => {
+    const v = $("#ageDob").value;
+    if (!v) { $("#ageResult").textContent = "—"; return; }
+    const dob = new Date(v + "T00:00:00"), now = new Date();
+    let y = now.getFullYear() - dob.getFullYear(), m = now.getMonth() - dob.getMonth(), d = now.getDate() - dob.getDate();
+    if (d < 0) { m--; d += new Date(now.getFullYear(), now.getMonth(), 0).getDate(); }
+    if (m < 0) { y--; m += 12; }
+    $("#ageResult").innerHTML = esc(t().yourAge) + ": <b>" + y + " " + esc(t().yearsWord) + ", " + m + " " + esc(t().monthsWord) + ", " + d + " " + esc(t().daysWord) + "</b>";
+  });
+  $("#pctBtn").addEventListener("click", () => {
+    const got = parseFloat($("#pctGot").value) || 0, total = parseFloat($("#pctTotal").value) || 0;
+    $("#pctResult").innerHTML = total ? esc(t().result) + ": <b>" + (got / total * 100).toFixed(2) + "%</b>" : "—";
+  });
+  document.title = t().toolsTitle + " — Sarkari Jankari";
 }
 
 function bindChips() {
@@ -299,6 +513,39 @@ function renderPost(id) {
       <h1>${esc(p.title[lang])}</h1>
       <p class="muted">${esc(p.excerpt[lang])}</p>
       <div class="post-body">${p.body[lang]}</div>
+      ${p.category === "naukri" ? (() => {
+        const j = p.jobInfo || {};
+        const chk = t().officialCheck;
+        const box = (cls, val, label) => `<div class="info-box ${cls}"><b>${esc(val || chk)}</b><small>${esc(label)}</small></div>`;
+        return `<div class="info-boxes">
+          ${box("ib-blue", j.posts, t().infoBoxes.posts)}
+          ${box("ib-green", j.salary, t().infoBoxes.salary)}
+          ${box("ib-orange", j.qualification, t().infoBoxes.qualification)}
+          ${box("ib-purple", j.lastDate, t().infoBoxes.lastDate)}
+        </div>
+        <div class="job-tables">
+          <section class="job-table-card"><h3 class="jt-blue">${esc(t().impDates)}</h3>
+            <table class="info-table"><tbody>
+              ${t().dateRows.map((r, i) => `<tr><td>${i === 1 ? "<b>" + esc(r) + "</b>" : esc(r)}</td><td>${esc((j.dates && j.dates[i]) || (i === 1 ? (j.lastDate || chk) : chk))}</td></tr>`).join("")}
+            </tbody></table>
+          </section>
+          <section class="job-table-card"><h3 class="jt-green">${esc(t().appFee)}</h3>
+            <table class="info-table"><tbody>
+              ${t().feeRows.map((r, i) => `<tr><td>${esc(r)}</td><td>${esc((j.fees && j.fees[i]) || (i < 2 ? chk : ""))}</td></tr>`).join("")}
+            </tbody></table>
+          </section>
+        </div>
+        <h3 class="table-heading">${esc(t().vacancyDetail)}</h3>
+        <table class="info-table vacancy-table">
+          <thead><tr><th>${esc(t().vacancyRows[0])}</th><th>${esc(t().vacancyRows[1])}</th></tr></thead>
+          <tbody>
+            <tr><td>${esc(p.title[lang])}</td><td>${esc(j.posts || chk)}</td></tr>
+            <tr><td><b>${esc(t().infoBoxes.posts)}</b></td><td><b>${esc(j.posts || chk)}</b></td></tr>
+          </tbody>
+        </table>
+        <p class="job-meta-line"><b>${esc(t().jobType)}:</b> ${esc(j.jobType || chk)}<br>
+        <b>${esc(t().jobPlace)}:</b> ${esc(j.place || (p.state && p.state !== "all" ? stateName(p.state) : t().allIndia))}</p>`;
+      })() : ""}
       <div class="notice">⚠️ ${esc(t().notice)}</div>
       <div class="post-actions">
         ${p.official && p.official.url ? `<a class="btn accent" href="${esc(p.official.url)}" target="_blank" rel="noopener">🌐 ${esc(t().officialSite)}: ${esc(p.official.name)} ↗</a>` : ""}
@@ -329,15 +576,25 @@ function route() {
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
   else if (parts[0] === "search" && parts[1]) renderSearch(decodeURIComponent(parts.slice(1).join("/")));
   else if (parts[0] === "saved") renderSaved();
+  else if (parts[0] === "job-alert" && parts[1]) renderJobAlert(decodeURIComponent(parts[1]));
+  else if (parts[0] === "state") renderState(parts[1] ? decodeURIComponent(parts[1]) : null);
+  else if (parts[0] === "tools") renderTools();
   else if (parts[0] === "admin") { renderHome("all"); openAdmin(); }
   else renderHome("all");
   renderNav(hash);
   if (hash !== lastTrackedHash) { lastTrackedHash = hash; trackView(hash); }
 }
 function renderNav(hash) {
-  const items = [{ href: "#/", label: "🏠 " + t().home }]
-    .concat(cats().map(c => ({ href: "#/category/" + c.id, label: c.icon + " " + c[lang] })))
-    .concat([{ href: "#/saved", label: "★ " + t().saved }]);
+  const items = [
+    { href: "#/", label: t().menuHome },
+    { href: "#/category/documents", label: t().menuKaam + " ▾" },
+    { href: "#/category/naukri", label: t().menuNaukri + " ▾" },
+    { href: "#/category/yojana", label: t().menuYojana + " ▾" },
+    { href: "#/category/finance", label: t().menuFinance + " ▾" },
+    { href: "#/state", label: t().menuRajya + " ▾" },
+    { href: "#/tools", label: t().menuTools + " ▾" },
+    { href: "#/saved", label: "★ " + t().saved }
+  ];
   $("#topNav").innerHTML = items.map(i =>
     `<a href="${esc(i.href)}" class="${hash === i.href ? "active" : ""}">${esc(i.label)}</a>`).join("");
 }
