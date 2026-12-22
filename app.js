@@ -566,6 +566,12 @@ function renderPost(id) {
   document.title = p.title[lang] + " — Sarkari Jankari";
   const md = document.querySelector('meta[name="description"]');
   if (md) md.setAttribute("content", p.excerpt[lang]);
+  const setMeta = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
+  setMeta('meta[property="og:title"]', p.title[lang] + " — Sarkari Jankari");
+  setMeta('meta[property="og:description"]', p.excerpt[lang]);
+  setMeta('meta[property="og:url"]', url);
+  setMeta('meta[name="twitter:title"]', p.title[lang] + " — Sarkari Jankari");
+  setMeta('meta[name="twitter:description"]', p.excerpt[lang]);
   window.scrollTo(0, 0);
 }
 

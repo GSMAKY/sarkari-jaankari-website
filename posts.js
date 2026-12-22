@@ -1103,3 +1103,174 @@ window.SITE_POSTS = [
     if (!byId[p.id]) window.SITE_POSTS.push(p);
   });
 })();
+
+/* ---- Raat kaam run 2 (23 Dec 2026, 02:07 IST): 5 nayi post.
+   Jaankari PIB / Sansad jawab / official portal FAQ se check ki gayi,
+   apne shabdon me. Rakam/tareekh jahan badal sakti hai wahan
+   official site par check likha hai. */
+(function () {
+  var byId = {};
+  window.SITE_POSTS.forEach(function (p) { byId[p.id] = p; });
+  var NEW = [
+  {
+    id: "pm-internship-scheme", category: "naukri", column: "jobs", state: "all", date: "2026-12-23",
+    title: { hi: "PM Internship Scheme: badi company me 6–9 mahine internship, ₹9,000 mahina", en: "PM Internship Scheme: 6–9 month internship in a top company, ₹9,000 a month" },
+    excerpt: { hi: "18–25 saal ke yuvaon ko badi companiyon me internship milti hai. March 2026 ke naye niyamon me mahina ₹9,000 aur ek baar ₹6,000 grant hai. Form sirf official portal par, bilkul muft.", en: "Youth aged 18–25 get internships in top companies. Under the March 2026 revised rules, monthly assistance is ₹9,000 plus a one-time ₹6,000 grant. Apply only on the official portal, completely free." },
+    tags: ["pm internship", "internship", "pmis", "yuva", "stipend", "upcoming"],
+    official: { name: "pminternship.mca.gov.in", url: "https://pminternship.mca.gov.in" },
+    jobInfo: { posts: "Portal par company-wise avsar", salary: "₹9,000 mahina + ₹6,000 ek baar grant", qualification: "10th / 12th / ITI / diploma / degree", lastDate: "Portal par har avsar ki tareekh dekhein",
+      dates: ["Portal par lagatar avsar aate hain", "Har avsar ki apni antim tareekh", "Chayan company karti hai"],
+      fees: ["Muft (koi shulk nahi)", "Sabhi ke liye muft"],
+      jobType: "Internship (naukri nahi hai)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Pradhan Mantri Internship Yojana (PMIS) me yuvaon ko desh ki badi companiyon me asal kaam seekhne ka mauka milta hai. Ye <b>sarkari naukri nahi hai</b> aur isse naukri pakki nahi hoti, lekin kaam ka anubhav aur praman patra milta hai. March 2026 me niyam badle gaye hain, isliye purani khabron wale ₹5,000 aur 12 mahine wale aankde ab lagu nahi hain.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari (March 2026 ke naye niyam)</th></tr></thead><tbody>
+<tr><td>Aayu</td><td>18 se 25 saal (aavedan ki tareekh par)</td></tr>
+<tr><td>Avadhi</td><td>6 ya 9 mahine</td></tr>
+<tr><td>Mahina sahayata</td><td>₹9,000 (₹8,100 tak sarkar DBT se + ₹900 company se)</td></tr>
+<tr><td>Ek baar grant</td><td>₹6,000 (judne par, aakasmik kharch ke liye)</td></tr>
+<tr><td>Yogyata</td><td>10th, 12th, ITI, polytechnic diploma ya degree (BA, BSc, BCom, BCA, BTech aadi)</td></tr>
+<tr><td>Shulk</td><td>Bilkul muft</td></tr>
+</tbody></table>
+<h3>Kaun aavedan kar sakta hai?</h3><ul><li>Bharatiya nagrik ho.</li><li>Poore samay ki naukri me na ho aur poore samay ki padhai me na ho (online/distance padhai chalegi; antim varsh ke chhatra sharton ke saath patra hain).</li><li>Parivar ki aay aur anya apatratayein portal ke FAQ me di hain — form bharne se pehle padh lein.</li></ul>
+<h3>Form kaise bharein?</h3><ol><li>Sirf official portal <b>pminternship.mca.gov.in</b> par panjikaran karein.</li><li>Aadhaar e-KYC poora karke apni profile (yogyata, kshetra, pasandeeda jagah) bharein.</li><li>Portal par aaye avsaron me se chunein aur aavedan karein; antim chayan company karti hai.</li><li>Bank khata Aadhaar se juda (seeded) rakhein, warna DBT ruk sakta hai.</li></ol>
+<p><b>Dhyaan dein:</b> Pilot charan December 2026 tak badhaya gaya tha; aage ka charan aur niyam portal par hi pakke honge. Internship ke naam par paisa maangne wala farzi hai — aavedan bilkul muft hai.</p>`,
+      en: `<h3>What is the scheme?</h3><p>The Prime Minister's Internship Scheme (PMIS) gives young people a chance to learn real work inside India's top companies. It is <b>not a government job</b> and does not guarantee one, but it gives work experience and a certificate. The rules changed in March 2026, so the older ₹5,000 and 12-month figures in old reports no longer apply.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details (revised rules, March 2026)</th></tr></thead><tbody>
+<tr><td>Age</td><td>18 to 25 years on the date of application</td></tr>
+<tr><td>Duration</td><td>6 or 9 months</td></tr>
+<tr><td>Monthly assistance</td><td>₹9,000 (up to ₹8,100 from the government by DBT + ₹900 from the company)</td></tr>
+<tr><td>One-time grant</td><td>₹6,000 on joining, for incidental expenses</td></tr>
+<tr><td>Qualification</td><td>Class 10, Class 12, ITI, polytechnic diploma or a degree (BA, BSc, BCom, BCA, BTech etc.)</td></tr>
+<tr><td>Fee</td><td>Completely free</td></tr>
+</tbody></table>
+<h3>Who can apply?</h3><ul><li>Indian citizens.</li><li>Not in full-time employment and not in full-time education (online/distance study is allowed; final-year students are eligible with conditions).</li><li>Family income and other exclusions are listed in the portal FAQ — read them before applying.</li></ul>
+<h3>How to apply</h3><ol><li>Register only on the official portal <b>pminternship.mca.gov.in</b>.</li><li>Complete Aadhaar e-KYC and fill your profile (qualification, sector, preferred location).</li><li>Choose from the opportunities listed on the portal and apply; the company makes the final selection.</li><li>Keep your bank account Aadhaar-seeded, or the DBT can be held up.</li></ol>
+<p><b>Note:</b> The pilot phase was extended till December 2026; the next phase and its rules will be confirmed only on the portal. Anyone demanding money for an internship is a fraud — applying is completely free.</p>`
+    }
+  },
+  {
+    id: "pmegp-yojana", category: "finance", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "PMEGP Yojana: naya karobar shuru karne par 15%–35% subsidy wala loan", en: "PMEGP Scheme: 15%–35% subsidy-linked loan to start a new business" },
+    excerpt: { hi: "Nayi micro unit (factory ya service) ke liye bank loan par sarkar margin money subsidy deti hai — aam shreni ko 15%–25%, vishesh shreni ko 25%–35%. Aavedan KVIC portal se hota hai.", en: "For a new micro unit (manufacturing or service), the government gives margin money subsidy on a bank loan — 15%–25% for general category, 25%–35% for special category. Apply through the KVIC portal." },
+    tags: ["pmegp", "subsidy", "karobar", "business loan", "kvic", "udyog"],
+    official: { name: "kviconline.gov.in", url: "https://www.kviconline.gov.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Pradhan Mantri Rozgar Srijan Karyakram (PMEGP) me naya chhota karobar (micro enterprise) shuru karne ke liye bank se loan milta hai aur project lagat ka ek hissa sarkar <b>margin money subsidy</b> ke roop me deti hai. Subsidy haath me nakad nahi milti; wo loan khate me rakhi jaakar samay ke baad samayojit hoti hai. Ye sirf <b>naye</b> karobar ke liye hai, purani unit ke liye nahi (vistaar ke liye dusra loan alag niyamon se milta hai).</p>
+<table class="info-table"><thead><tr><th>Shreni</th><th>Apna hissa</th><th>Subsidy (shahari)</th><th>Subsidy (gramin)</th></tr></thead><tbody>
+<tr><td>Aam shreni</td><td>10%</td><td>15%</td><td>25%</td></tr>
+<tr><td>Vishesh shreni (SC/ST/OBC, mahila, alp-sankhyak, poorv sainik, divyang aadi)</td><td>5%</td><td>25%</td><td>35%</td></tr>
+</tbody></table>
+<table class="info-table"><thead><tr><th>Kshetra</th><th>Subsidy ke liye adhiktam project lagat</th></tr></thead><tbody>
+<tr><td>Utpadaan (manufacturing)</td><td>₹50 lakh</td></tr>
+<tr><td>Seva / vyapaar (service)</td><td>₹20 lakh</td></tr>
+</tbody></table>
+<h3>Yogyata</h3><ul><li>Aayu 18 saal se zyada ho.</li><li>Bade project ke liye kam se kam 8th pass ki shart lagti hai (seema portal par dekhein).</li><li>Zameen ki keemat project lagat me nahi judti.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar, PAN, photo</li><li>Shiksha / jaati praman patra (lagu ho to)</li><li>Project report (karobar ki yojana aur lagat ka hisaab)</li><li>Bank khata jaankari</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>KVIC ke PMEGP e-portal <b>kviconline.gov.in</b> par online aavedan karein.</li><li>Aavedan bank tak jata hai; bank project jaanch karke loan manzoor karta hai.</li><li>Loan ke baad prashikshan (EDP) aur phir subsidy ki prakriya hoti hai.</li></ol>
+<p><b>Dhyaan dein:</b> Loan bank ke niyamon se milta hai, subsidy ka matlab muft paisa nahi hai — kisht samay par bharni hogi. Project report banwane ya form bharne ke naam par badi rakam maangne walon se savdhaan rahein, aur taaza niyam portal par check karein.</p>`,
+      en: `<h3>What is the scheme?</h3><p>Under the Prime Minister's Employment Generation Programme (PMEGP), you get a bank loan to start a new micro enterprise and the government pays part of the project cost as <b>margin money subsidy</b>. The subsidy is not cash in hand; it is held against the loan account and adjusted after a lock-in period. It is only for a <b>new</b> enterprise, not an existing unit (a second loan for expansion follows separate rules).</p>
+<table class="info-table"><thead><tr><th>Category</th><th>Your contribution</th><th>Subsidy (urban)</th><th>Subsidy (rural)</th></tr></thead><tbody>
+<tr><td>General category</td><td>10%</td><td>15%</td><td>25%</td></tr>
+<tr><td>Special category (SC/ST/OBC, women, minorities, ex-servicemen, differently-abled etc.)</td><td>5%</td><td>25%</td><td>35%</td></tr>
+</tbody></table>
+<table class="info-table"><thead><tr><th>Sector</th><th>Maximum project cost for subsidy</th></tr></thead><tbody>
+<tr><td>Manufacturing</td><td>₹50 lakh</td></tr>
+<tr><td>Service / business</td><td>₹20 lakh</td></tr>
+</tbody></table>
+<h3>Eligibility</h3><ul><li>Age above 18 years.</li><li>At least Class 8 pass is required for larger projects (check the limit on the portal).</li><li>Land cost is not counted in the project cost.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar, PAN, photograph</li><li>Education / caste certificate, if applicable</li><li>Project report (business plan and cost estimate)</li><li>Bank account details</li></ul>
+<h3>How to apply</h3><ol><li>Apply online on KVIC's PMEGP e-portal, <b>kviconline.gov.in</b>.</li><li>The application goes to the bank, which appraises the project and sanctions the loan.</li><li>After the loan comes training (EDP) and then the subsidy process.</li></ol>
+<p><b>Note:</b> The loan follows bank rules; subsidy does not mean free money — instalments must be paid on time. Beware of anyone charging a large sum to make a project report or fill the form, and check the latest rules on the portal.</p>`
+    }
+  },
+  {
+    id: "pm-jan-aushadhi", category: "yojana", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "Jan Aushadhi Kendra: branded se 50%–90% sasti generic dawai kahan milegi", en: "Jan Aushadhi Kendra: Where to get generic medicines 50%–90% cheaper than branded" },
+    excerpt: { hi: "Pradhan Mantri Bhartiya Jan Aushadhi Kendron par quality generic dawaiyan branded ke muqable aam taur par 50%–90% kam daam par milti hain. Nazdeeki kendra official site ya Janaushadhi Sugam app par khojein.", en: "Pradhan Mantri Bhartiya Jan Aushadhi Kendras sell quality generic medicines generally 50%–90% cheaper than branded ones. Find your nearest kendra on the official site or the Janaushadhi Sugam app." },
+    tags: ["jan aushadhi", "generic dawai", "sasti dawai", "pmbjp", "dawai"],
+    official: { name: "janaushadhi.gov.in", url: "https://janaushadhi.gov.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Pradhan Mantri Bhartiya Jan Aushadhi Pariyojana (PMBJP) ke tahat desh bhar me Jan Aushadhi Kendra khule hain, jahan <b>generic dawaiyan</b> milti hain. Sarkar ke anusar in dawaiyon ke daam branded dawaiyon ke muqable aam taur par <b>50% se 90% tak kam</b> hote hain. Dawaiyan WHO-GMP pramanit nirmataon se li jati hain.</p>
+<h3>Labh kise hai?</h3><ul><li>Har nagrik kendra se dawai kharid sakta hai; koi card ya panjikaran zaroori nahi.</li><li>Lambi bimari (sugar, BP aadi) ki roz ki dawai par sabse zyada bachat hoti hai.</li></ul>
+<h3>Kendra kaise khojein?</h3><ol><li>Official site <b>janaushadhi.gov.in</b> par apne jile/shahar ke kendra dekhein.</li><li><b>Janaushadhi Sugam</b> mobile app se nazdeeki kendra, dawai ki uplabdhata aur daam ki tulna bhi ho sakti hai.</li><li>Doctor ki parchi (prescription) saath le jayein, khaaskar schedule dawaiyon ke liye.</li></ol>
+<h3>Dhyaan dein</h3><ul><li>Dawai wahi lein jo doctor ne likhi ho; salt (generic naam) aur taakat (mg) mila kar lein.</li><li>Kendra par har branded dawai ka vikalp mile, ye zaroori nahi — pehle app/site par check kar lein.</li><li>Daam aur uplabdhata badal sakte hain; bill zaroor lein.</li></ul>`,
+      en: `<h3>What is the scheme?</h3><p>Under the Pradhan Mantri Bhartiya Jan Aushadhi Pariyojana (PMBJP), Jan Aushadhi Kendras across the country sell <b>generic medicines</b>. According to the government, their prices are generally <b>50% to 90% lower</b> than branded medicines. Medicines are procured only from WHO-GMP certified manufacturers.</p>
+<h3>Who benefits?</h3><ul><li>Any citizen can buy from a kendra; no card or registration is needed.</li><li>Savings are biggest on daily medicines for long-term conditions such as diabetes and blood pressure.</li></ul>
+<h3>How to find a kendra</h3><ol><li>See kendras in your district/city on the official site <b>janaushadhi.gov.in</b>.</li><li>The <b>Janaushadhi Sugam</b> mobile app shows the nearest kendra, medicine availability and price comparison.</li><li>Carry the doctor's prescription, especially for schedule medicines.</li></ol>
+<h3>Keep in mind</h3><ul><li>Take only what the doctor prescribed; match the salt (generic name) and strength (mg).</li><li>An alternative for every branded medicine may not be available — check the app/site first.</li><li>Prices and availability can change; always take the bill.</li></ul>`
+    }
+  },
+  {
+    id: "jaati-praman-patra-up", category: "documents", column: "govt", state: "up", date: "2026-12-23",
+    title: { hi: "Jaati Praman Patra UP: e-District se online aavedan, dastavej aur shulk", en: "Caste Certificate UP: Online application on e-District, documents and fee" },
+    excerpt: { hi: "UP me SC/ST/OBC jaati praman patra e-District (e-Sathi) portal se banta hai. Khud online aavedan par user charge ₹15 hai aur nirdharit samay seema 20 din hai. Jaanch Lekhpal aur jaari Tehsildar karte hain.", en: "In UP, the SC/ST/OBC caste certificate is made through the e-District (e-Sathi) portal. Applying yourself online costs a ₹15 user charge and the prescribed time limit is 20 days. The Lekhpal verifies and the Tehsildar issues it." },
+    tags: ["jaati praman patra", "caste certificate", "up", "edistrict", "esathi", "obc", "sc", "st"],
+    official: { name: "edistrict.up.gov.in", url: "https://edistrict.up.gov.in" },
+    body: {
+      hi: `<h3>Kaam kya hai?</h3><p>Jaati praman patra (caste certificate) se ye pramanit hota hai ki aavedak UP ki suchi me shamil SC, ST ya OBC jaati se hai. Ye naukri, scholarship aur yojanaon me aarakshan/category labh ke liye maanga jata hai. Dhyaan dein: kendra sarkar ki naukri ke liye aksar <b>kendra format</b> ka praman patra alag se maanga jata hai, isliye vigyapan ki shart pehle padh lein.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Kahan aavedan karein</td><td>e-District UP portal, Citizen Login (e-Sathi)</td></tr>
+<tr><td>Shulk (khud online)</td><td>₹15 user charge</td></tr>
+<tr><td>Jan Seva Kendra (CSC) se</td><td>₹30 user charge</td></tr>
+<tr><td>Nirdharit samay seema</td><td>20 din</td></tr>
+<tr><td>Jaari karne wale adhikari</td><td>Tehsildar (Lekhpal ki jaanch ke baad)</td></tr>
+</tbody></table>
+<h3>Dastavej</h3><ul><li>Swa-ghoshna patra (self-declaration), bhara aur hastaksharit</li><li>Gram Pradhan / Ward Parshad ka praman patra</li><li>Niwas praman patra ya niwas ka saboot</li><li>Aadhaar aur photo (aavedan Aadhaar e-KYC se judta hai)</li><li>Pita ya pariwar ke sadasya ka purana jaati praman patra ho to jaanch aasan hoti hai</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li><b>edistrict.up.gov.in</b> kholkar Citizen Login (e-Sathi) chunein.</li><li>Rajaswa vibhag ki sevaon me <b>Caste Certificate</b> chunein.</li><li>Jaankari bharkar dastavej upload karein aur ₹15 online bhugtan karein.</li><li>Aavedan sankhya surakshit rakhein; usi se sthiti dekhi jati hai aur praman patra download hota hai.</li></ol>
+<p><b>Dhyaan dein:</b> Naam, jaati ki vartani (spelling) aur pata sab dastavejon me ek jaisa rakhein, warna aavedan ruk sakta hai. Shulk se zyada paisa maangne wale ko paisa na dein; taaza shulk aur dastavej suchi portal par hi pakki karein.</p>`,
+      en: `<h3>What is it?</h3><p>A caste certificate proves that the applicant belongs to an SC, ST or OBC caste listed in Uttar Pradesh. It is asked for reservation/category benefits in jobs, scholarships and schemes. Note that central government jobs often ask for the <b>central format</b> certificate separately, so read the notification condition first.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Where to apply</td><td>e-District UP portal, Citizen Login (e-Sathi)</td></tr>
+<tr><td>Fee (applying yourself online)</td><td>₹15 user charge</td></tr>
+<tr><td>Through Jan Seva Kendra (CSC)</td><td>₹30 user charge</td></tr>
+<tr><td>Prescribed time limit</td><td>20 days</td></tr>
+<tr><td>Issuing officer</td><td>Tehsildar (after Lekhpal verification)</td></tr>
+</tbody></table>
+<h3>Documents</h3><ul><li>Self-declaration form, filled and signed</li><li>Certificate from the Gram Pradhan / Ward Councillor</li><li>Domicile certificate or residence proof</li><li>Aadhaar and photograph (the application is linked to Aadhaar e-KYC)</li><li>An old caste certificate of your father or a family member, if available, makes verification easier</li></ul>
+<h3>How to apply</h3><ol><li>Open <b>edistrict.up.gov.in</b> and choose Citizen Login (e-Sathi).</li><li>Select <b>Caste Certificate</b> under Revenue Department services.</li><li>Fill the details, upload documents and pay ₹15 online.</li><li>Keep the application number safe; it is used to track status and download the certificate.</li></ol>
+<p><b>Note:</b> Keep the name, caste spelling and address identical across all documents, or the application can be held up. Do not pay anyone more than the official charge; confirm the latest fee and document list on the portal.</p>`
+    }
+  },
+  {
+    id: "ssc-stenographer", category: "naukri", column: "jobs", state: "all", date: "2026-12-23",
+    title: { hi: "SSC Stenographer Bharti: 12th pass, shorthand 80–100 shabd prati minute", en: "SSC Stenographer Recruitment: 12th pass, shorthand 80–100 words per minute" },
+    excerpt: { hi: "Kendra sarkar ke vibhagon me Stenographer Grade C aur D ke pad SSC bharta hai. Yogyata 12th pass hai, lekin asal chayan shorthand ki gati par tikta hai — Grade C ke liye 100 aur Grade D ke liye 80 shabd prati minute.", en: "SSC fills Stenographer Grade C and D posts in central government departments. Qualification is 12th pass, but selection really rests on shorthand speed — 100 words per minute for Grade C and 80 for Grade D." },
+    tags: ["ssc stenographer", "steno", "shorthand", "12th pass", "grade c", "grade d", "upcoming"],
+    official: { name: "ssc.gov.in", url: "https://ssc.gov.in" },
+    jobInfo: { posts: "Vigyapan me dekhein (2026 me lagbhag 731 asthayi)", salary: "Pad ke Pay Level anusar, vigyapan me dekhein", qualification: "12th pass + shorthand gati", lastDate: "Agla vigyapan official site par dekhein",
+      dates: ["Vigyapan aane par", "Vigyapan me di gayi tareekh", "Computer pariksha, phir skill test"],
+      fees: ["₹100 (pichhle vigyapan anusar)", "Mahila / SC / ST / PwBD / poorv sainik: muft (pichhle vigyapan anusar)"],
+      jobType: "Kendra sarkar (Stenographer Grade C/D)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Pariksha kya hai?</h3><p>Staff Selection Commission (SSC) kendra sarkar ke mantralayon aur vibhagon ke liye <b>Stenographer Grade C</b> (Group B, araajpatrit) aur <b>Grade D</b> (Group C) ke pad bharta hai. Chayan do charanon me hota hai: pehle computer aadharit pariksha, phir shorthand skill test. Skill test sirf <b>qualifying</b> hota hai, lekin use paas kiye bina chayan nahi hota — isliye shorthand ka abhyaas form se pehle shuru karna chahiye.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari (2026 vigyapan ke anusar)</th></tr></thead><tbody>
+<tr><td>Yogyata</td><td>12th pass (manyata prapt board se)</td></tr>
+<tr><td>Aayu — Grade C</td><td>18 se 30 saal</td></tr>
+<tr><td>Aayu — Grade D</td><td>18 se 27 saal</td></tr>
+<tr><td>Computer pariksha</td><td>200 prashn, 200 ank, 2 ghante; galat jawab par 0.25 ank kat-te hain</td></tr>
+<tr><td>Skill test — Grade C</td><td>10 minute dictation, 100 shabd prati minute (Hindi ya English)</td></tr>
+<tr><td>Skill test — Grade D</td><td>10 minute dictation, 80 shabd prati minute (Hindi ya English)</td></tr>
+<tr><td>Shulk</td><td>₹100; mahila, SC, ST, PwBD aur poorv sainikon ke liye muft</td></tr>
+</tbody></table>
+<h3>Form kaise bharein?</h3><ul><li>Vigyapan aane par form sirf <b>ssc.gov.in</b> se bharein; ek baar ka panjikaran (OTR) pehle karna padta hai.</li><li>Dictation ki bhasha (Hindi/English) form me soch-samajh kar chunein, baad me badalna mushkil hota hai.</li><li>Hindi shorthand wale computer par type karne ka abhyaas bhi saath-saath karein, kyunki dictation ko computer par hi likhna hota hai.</li></ul>
+<p><b>Dhyaan dein:</b> 2026 ka form band ho chuka hai; agle vigyapan ki tareekh, pad aur niyam official site par hi pakke karein. Naukri ke naam par kisi ko paisa na dein.</p>`,
+      en: `<h3>What is the exam?</h3><p>The Staff Selection Commission (SSC) fills <b>Stenographer Grade C</b> (Group B, non-gazetted) and <b>Grade D</b> (Group C) posts in central government ministries and departments. Selection has two stages: a computer-based test, then a shorthand skill test. The skill test is only <b>qualifying</b>, but there is no selection without passing it — so shorthand practice should start before the form.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details (as per the 2026 notification)</th></tr></thead><tbody>
+<tr><td>Qualification</td><td>12th pass from a recognised board</td></tr>
+<tr><td>Age — Grade C</td><td>18 to 30 years</td></tr>
+<tr><td>Age — Grade D</td><td>18 to 27 years</td></tr>
+<tr><td>Computer test</td><td>200 questions, 200 marks, 2 hours; 0.25 marks deducted per wrong answer</td></tr>
+<tr><td>Skill test — Grade C</td><td>10-minute dictation at 100 words per minute (Hindi or English)</td></tr>
+<tr><td>Skill test — Grade D</td><td>10-minute dictation at 80 words per minute (Hindi or English)</td></tr>
+<tr><td>Fee</td><td>₹100; free for women, SC, ST, PwBD and ex-servicemen</td></tr>
+</tbody></table>
+<h3>How to apply</h3><ul><li>When the notification comes, apply only on <b>ssc.gov.in</b>; one-time registration (OTR) is needed first.</li><li>Choose the dictation language (Hindi/English) carefully in the form; changing it later is difficult.</li><li>Hindi shorthand candidates should also practise typing on a computer, because the dictation has to be transcribed on one.</li></ul>
+<p><b>Note:</b> The 2026 form is closed; confirm the next notification's dates, vacancies and rules only on the official site. Never pay anyone for a job.</p>`
+    }
+  }
+  ];
+  NEW.forEach(function (p) {
+    if (!byId[p.id]) window.SITE_POSTS.push(p);
+  });
+})();
