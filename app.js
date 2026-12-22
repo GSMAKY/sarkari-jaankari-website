@@ -109,7 +109,7 @@ const catById = id => cats().find(c => c.id === id);
 let dbPosts = null;      // null = database nahi mila, array = database se aayi post
 let adminUser = null;    // login admin (null = visitor)
 function allPosts() {
-  if (dbPosts) {
+  if (dbPosts && dbPosts.length) {
     return dbPosts
       .filter(p => p.is_published !== false || adminUser)
       .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));

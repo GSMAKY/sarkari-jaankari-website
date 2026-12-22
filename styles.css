@@ -436,6 +436,7 @@ body.dark .notice{background:#3a2f10; color:#f3d48a; border-color:#6b5518}
   transition:transform .2s ease;
 }
 #chatFab:hover{transform:translateY(-3px) scale(1.04)}
+[hidden]{display:none !important}
 .chat-box,.admin-box{
   position:fixed; right:16px; bottom:88px; z-index:90;
   width:min(395px,calc(100vw - 24px));
