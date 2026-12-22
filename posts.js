@@ -390,3 +390,416 @@ window.SITE_POSTS = [
     window.SITE_POSTS.push(p);
   });
 })();
+
+/* ---- Asal jaankari update (22 Dec 2026): official vigyapan/portal se check karke
+   bhari gayi hai. Jahan pakki jaankari nahi mili, wahan official site par
+   check karne ko likha hai. Tareekh/fees badal sakti hain. */
+(function () {
+  var byId = {};
+  window.SITE_POSTS.forEach(function (p) { byId[p.id] = p; });
+  function set(id, data) {
+    var p = byId[id]; if (!p) return;
+    if (data.excerpt) p.excerpt = data.excerpt;
+    if (data.body) p.body = data.body;
+    if (data.jobInfo) p.jobInfo = data.jobInfo;
+    p.date = "2026-12-22";
+  }
+
+  /* ===== NAUKRI POST ===== */
+
+  set("up-police-si-bharti", {
+    excerpt: { hi: "1,668 pad, form 5 Dec 2026 se 4 Jan 2027 tak khula hai. Graduation zaroori, vetan Pay Level 6 (₹35,400–1,12,400).", en: "1,668 posts, applications open 5 Dec 2026 to 4 Jan 2027. Graduation required, Pay Level 6 (₹35,400–1,12,400)." },
+    jobInfo: { posts: "1,668 pad", salary: "₹35,400–1,12,400 (Level 6)", qualification: "Graduation", lastDate: "4 Jan 2027",
+      dates: ["5 Dec 2026", "4 Jan 2027", "Pariksha tareekh baad me (official site dekhein)"],
+      fees: ["₹500", "₹400"], jobType: "Sarkari naukri (UP Police)", place: "Uttar Pradesh" },
+    body: {
+      hi: `<h3>Mukhya jaankari</h3><ul><li><b>Kul pad: 1,668</b> — SI Civil Police 115, Platoon Commander PAC / SI Armed Police 1,513, SI Special Security Force 40.</li><li><b>Vetan:</b> Pay Level 6, ₹35,400 se ₹1,12,400 tak, saath me sarkari bhatte.</li><li><b>Form:</b> 5 December 2026 se <b>4 January 2027</b> tak, sirf uppbpb.gov.in par. Pehle OTR (One Time Registration) karna zaroori hai.</li></ul>
+<h3>Yogyata aur umar</h3><ul><li>Manyata prapt vishvavidyalaya se <b>graduation</b> poora ho (4 Jan 2027 tak).</li><li><b>Umar 21 se 28 saal</b> (1 July 2026 ko); UP ke aarakshit vargon ko niyamanusar chhoot.</li><li>Sharirik mapdand (lambai, chhati) aur daud bhi hogi.</li></ul>
+<h3>Fees</h3><ul><li>General / EWS / OBC: <b>₹500</b></li><li>SC / ST: <b>₹400</b> (online bhugtan, antim tareekh 4 Jan 2027)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>uppbpb.gov.in par OTR karein (email/mobile baad me badla nahi jata, sahi daalein).</li><li>Form me post preference soch-samajhkar bharein — submit ke baad sudhaar nahi hota.</li><li>Live photo li ja sakti hai, chehra saaf rakhein, topi/mask na ho.</li><li>Fees jama karke form ki copy save kar lein.</li></ol>
+<p><b>Dhyaan dein:</b> Vigyapan sankhya PRPB-B (SI Cadre)-25/2026 hai. Pariksha ki tareekh abhi ghoshit nahi hai, official site par dekhein. Naukri ke naam par paisa maangne walon se bachein.</p>`,
+      en: `<h3>Key details</h3><ul><li><b>Total posts: 1,668</b> — SI Civil Police 115, Platoon Commander PAC / SI Armed Police 1,513, SI Special Security Force 40.</li><li><b>Salary:</b> Pay Level 6, ₹35,400 to ₹1,12,400, plus government allowances.</li><li><b>Form:</b> 5 December 2026 to <b>4 January 2027</b>, only on uppbpb.gov.in. One Time Registration (OTR) is mandatory first.</li></ul>
+<h3>Eligibility and age</h3><ul><li><b>Graduation</b> from a recognised university, completed by 4 Jan 2027.</li><li><b>Age 21 to 28 years</b> as on 1 July 2026; relaxations for UP reserved categories as per rules.</li><li>Physical standards (height, chest) and running test also apply.</li></ul>
+<h3>Fees</h3><ul><li>General / EWS / OBC: <b>₹500</b></li><li>SC / ST: <b>₹400</b> (online payment, last date 4 Jan 2027)</li></ul>
+<h3>How to apply</h3><ol><li>Complete OTR on uppbpb.gov.in (email/mobile cannot be changed later, enter carefully).</li><li>Fill post preference thoughtfully — no correction after submission.</li><li>A live photo may be captured; keep your face clear, no cap/mask.</li><li>Pay the fee and save a copy of the form.</li></ol>
+<p><b>Note:</b> Advertisement No. PRPB-B (SI Cadre)-25/2026. Exam date is not announced yet; check the official site. Never pay anyone promising this job.</p>`
+    }
+  });
+
+  set("ssc-gd-constable", {
+    excerpt: { hi: "2026 cycle ke 25,487 padon ka form band ho chuka hai, sharirik pariksha ho rahi hai. Agli bharti ka vigyapan ssc.gov.in par aayega.", en: "The 2026 cycle for 25,487 posts is closed and physical tests are under way. The next notification will appear on ssc.gov.in." },
+    jobInfo: { posts: "25,487 (2026 cycle)", salary: "Pay Level 3 (₹21,700 se shuru)", qualification: "10th pass", lastDate: "Form band — agli bharti official site par dekhein",
+      dates: ["1 Dec 2025 (2026 cycle)", "31 Dec 2025 (band)", "Sharirik pariksha Nov–Dec 2026"],
+      fees: ["₹100", "Mahila / SC / ST / ESM: muft"], jobType: "Sarkari naukri (CAPF / Assam Rifles)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Abhi ki sthiti</h3><p>SSC GD Constable 2026 cycle me <b>25,487 pad</b> the (BSF, CISF, CRPF, SSB, ITBP, Assam Rifles, SSF). Form December 2025 me band ho gaya, computer pariksha April–May 2026 me hui aur sharirik pariksha (PET/PST) November–December 2026 me chal rahi hai. <b>Agli bharti ka vigyapan abhi nahi aaya hai</b> — ssc.gov.in par hi aayega, coaching/social media ki tareekhon par bharosa na karein.</p>
+<h3>Yogyata aur umar (2026 cycle ke anusar)</h3><ul><li><b>10th pass</b> (manyata prapt board se).</li><li><b>Umar 18 se 23 saal</b>; aarakshit vargon ko chhoot.</li><li><b>Vetan:</b> Pay Level 3, mool vetan ₹21,700 se shuru, saath me bhatte.</li></ul>
+<h3>Fees (2026 cycle)</h3><ul><li>General / OBC / EWS (purush): <b>₹100</b></li><li>Mahila, SC, ST aur yogya poorv sainik: <b>koi fees nahi</b></li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>ssc.gov.in par One Time Registration (OTR) pehle se karke rakhein.</li><li>Vigyapan aane par wahi se form bharein, photo/signature tay size me rakhein.</li><li>Chayan: computer pariksha, fir sharirik mapdand aur medical.</li></ol>
+<p><b>Dhyaan dein:</b> Agli cycle me pad, umar aur fees badal sakte hain. Sirf official vigyapan padhkar form bharein.</p>`,
+      en: `<h3>Current status</h3><p>The SSC GD Constable 2026 cycle had <b>25,487 posts</b> (BSF, CISF, CRPF, SSB, ITBP, Assam Rifles, SSF). Applications closed in December 2025, the computer exam was held in April–May 2026 and physical tests (PET/PST) are running in November–December 2026. <b>The next notification is not out yet</b> — it will appear on ssc.gov.in; do not trust dates circulating on coaching sites or social media.</p>
+<h3>Eligibility and age (as per 2026 cycle)</h3><ul><li><b>10th pass</b> from a recognised board.</li><li><b>Age 18 to 23 years</b>; relaxations for reserved categories.</li><li><b>Salary:</b> Pay Level 3, basic pay starting at ₹21,700, plus allowances.</li></ul>
+<h3>Fees (2026 cycle)</h3><ul><li>General / OBC / EWS (male): <b>₹100</b></li><li>Women, SC, ST and eligible ex-servicemen: <b>no fee</b></li></ul>
+<h3>How to apply</h3><ol><li>Complete One Time Registration (OTR) on ssc.gov.in in advance.</li><li>When the notification comes, fill the form there; keep photo/signature in the prescribed size.</li><li>Selection: computer exam, then physical standards and medical.</li></ol>
+<p><b>Note:</b> Posts, age and fees can change in the next cycle. Apply only after reading the official notification.</p>`
+    }
+  });
+
+  set("ssc-cgl", {
+    excerpt: { hi: "2026 cycle me lagbhag 12,256 pad the, form band hai, Tier-I pariksha ho chuki hai. Agla vigyapan ssc.gov.in par aayega.", en: "The 2026 cycle had about 12,256 posts; applications are closed and Tier-I is done. The next notification will appear on ssc.gov.in." },
+    jobInfo: { posts: "Lagbhag 12,256 (2026 cycle)", salary: "Pay Level 4–8 (pad anusar)", qualification: "Graduation", lastDate: "Form band — agli bharti official site par dekhein",
+      dates: ["21 May 2026 (2026 cycle)", "22 June 2026 (band)", "Tier-II: Dec 2026 (sambhavit)"],
+      fees: ["₹100", "Mahila / SC / ST / PwBD / ESM: muft"], jobType: "Sarkari naukri (Kendra sarkar)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Abhi ki sthiti</h3><p>SSC CGL 2026 ka vigyapan 21 May 2026 ko aaya tha, lagbhag <b>12,256 pad</b> (baad ki suchi me 10,731) kendra sarkar ke Group B aur C padon ke liye. Form 22 June 2026 ko band ho gaya, Tier-I pariksha September–October 2026 me hui, Tier-II December 2026 me sambhavit hai. <b>Agli bharti ka vigyapan ssc.gov.in par aayega.</b></p>
+<h3>Yogyata aur umar</h3><ul><li>Manyata prapt vishvavidyalaya se <b>graduation</b>; kuch padon ke liye vishesh yogyata hoti hai.</li><li>Umar pad ke hisaab se alag hoti hai (aam taur par 18–32 saal ke beech), aarakshit vargon ko chhoot.</li><li><b>Vetan:</b> Pay Level 4 se 8 tak, pad ke anusar.</li></ul>
+<h3>Fees (2026 cycle)</h3><ul><li>General / OBC / EWS: <b>₹100</b></li><li>Mahila, SC, ST, PwBD aur yogya poorv sainik: <b>koi fees nahi</b></li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>ssc.gov.in par OTR pehle se karke rakhein.</li><li>Vigyapan aane par pad ki yogyata aur umar dhyaan se padhkar form bharein.</li><li>Chayan mukhya roop se Tier-I aur Tier-II computer pariksha se hota hai.</li></ol>
+<p><b>Dhyaan dein:</b> Padon ki sankhya antim parinaam tak badal sakti hai. Sirf official vigyapan par bharosa karein.</p>`,
+      en: `<h3>Current status</h3><p>The SSC CGL 2026 notification came on 21 May 2026 with about <b>12,256 posts</b> (10,731 in the later list) for Group B and C posts in the central government. Applications closed on 22 June 2026, Tier-I was held in September–October 2026 and Tier-II is tentatively in December 2026. <b>The next notification will appear on ssc.gov.in.</b></p>
+<h3>Eligibility and age</h3><ul><li><b>Graduation</b> from a recognised university; some posts need specific qualifications.</li><li>Age limits differ by post (generally between 18 and 32 years), with relaxations for reserved categories.</li><li><b>Salary:</b> Pay Level 4 to 8, depending on the post.</li></ul>
+<h3>Fees (2026 cycle)</h3><ul><li>General / OBC / EWS: <b>₹100</b></li><li>Women, SC, ST, PwBD and eligible ex-servicemen: <b>no fee</b></li></ul>
+<h3>How to apply</h3><ol><li>Complete OTR on ssc.gov.in in advance.</li><li>When the notification comes, read post-wise eligibility and age carefully before applying.</li><li>Selection is mainly through Tier-I and Tier-II computer exams.</li></ol>
+<p><b>Note:</b> Vacancy numbers can change until the final result. Trust only the official notification.</p>`
+    }
+  });
+
+  set("rrb-ntpc", {
+    excerpt: { hi: "NTPC Undergraduate (CEN 07/2026) ke 1,688 padon ka form 15 Nov 2026 ko band ho gaya, CBT-1 Jan 2027 me hai.", en: "Applications for 1,688 NTPC Undergraduate posts (CEN 07/2026) closed on 15 Nov 2026; CBT-1 is in Jan 2027." },
+    jobInfo: { posts: "1,688 (NTPC UG, CEN 07/2026)", salary: "₹19,900–21,700 mool vetan", qualification: "12th pass", lastDate: "Form band (15 Nov 2026)",
+      dates: ["15 Oct 2026", "15 Nov 2026 (band)", "CBT-1: 2–11 Jan 2027"],
+      fees: ["₹500 (CBT-1 dene par ₹400 wapas)", "₹250 (CBT-1 dene par poori wapas)"], jobType: "Sarkari naukri (Railway)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Abhi ki sthiti</h3><p>Railway RRB NTPC Undergraduate bharti (CEN 07/2026) me <b>1,688 pad</b> hain — Commercial Cum Ticket Clerk 700, Junior Clerk Cum Typist 600, Accounts Clerk Cum Typist 200, Trains Clerk 188. Form 15 October se <b>15 November 2026</b> tak bhara gaya, ab band hai. CBT-1 pariksha <b>2 se 11 January 2027</b> ke beech hogi. Graduate padon ki bharti alag CEN se aati hai, official RRB site par dekhein.</p>
+<h3>Yogyata aur vetan</h3><ul><li><b>12th pass</b> (manyata prapt board se).</li><li><b>Mool vetan</b> pad ke hisaab se ₹19,900 (Level 2) se ₹21,700 (Level 3), saath me bhatte.</li><li>Umar seema aur chhoot vigyapan me di hoti hai.</li></ul>
+<h3>Fees</h3><ul><li>General / OBC / EWS: <b>₹500</b> (CBT-1 dene par ₹400 wapas)</li><li>SC / ST / PwBD / mahila / ESM aadi: <b>₹250</b> (CBT-1 dene par poori wapas)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Form sirf official RRB aavedan portal (rrbapply.gov.in) se bhara jata hai.</li><li>Ek RRB zone chunna hota hai, ek se zyada aavedan se bachein.</li><li>Chayan: CBT-1, CBT-2, fir pad ke hisaab se typing/aptitude test aur dastavej jaanch.</li></ol>
+<p><b>Dhyaan dein:</b> Padon ki sankhya badal sakti hai. Agli bharti ki jaankari sirf official RRB website par dekhein.</p>`,
+      en: `<h3>Current status</h3><p>Railway RRB NTPC Undergraduate recruitment (CEN 07/2026) has <b>1,688 posts</b> — Commercial Cum Ticket Clerk 700, Junior Clerk Cum Typist 600, Accounts Clerk Cum Typist 200, Trains Clerk 188. Applications ran from 15 October to <b>15 November 2026</b> and are now closed. CBT-1 will be held between <b>2 and 11 January 2027</b>. Graduate-level posts come through a separate CEN; check the official RRB website.</p>
+<h3>Eligibility and salary</h3><ul><li><b>12th pass</b> from a recognised board.</li><li><b>Basic pay</b> ₹19,900 (Level 2) to ₹21,700 (Level 3) depending on the post, plus allowances.</li><li>Age limits and relaxations are given in the notification.</li></ul>
+<h3>Fees</h3><ul><li>General / OBC / EWS: <b>₹500</b> (₹400 refunded after appearing in CBT-1)</li><li>SC / ST / PwBD / women / ESM etc.: <b>₹250</b> (fully refunded after appearing in CBT-1)</li></ul>
+<h3>How to apply</h3><ol><li>Forms are filled only on the official RRB application portal (rrbapply.gov.in).</li><li>You must choose one RRB zone; avoid multiple applications.</li><li>Selection: CBT-1, CBT-2, then typing/aptitude test as per post and document verification.</li></ol>
+<p><b>Note:</b> Vacancy numbers can change. Check the next recruitment only on the official RRB website.</p>`
+    }
+  });
+
+  set("ibps-clerk", {
+    excerpt: { hi: "IBPS Clerk 2026 (CRP CSA-XVI) ke 11,663 padon ka form band hai, mains pariksha 27 Dec 2026 ko hai.", en: "Applications for 11,663 IBPS Clerk 2026 posts (CRP CSA-XVI) are closed; the mains exam is on 27 Dec 2026." },
+    jobInfo: { posts: "11,663 (CRP CSA-XVI)", salary: "Bank ke niyamanusar (vigyapan dekhein)", qualification: "Graduation", lastDate: "Form band (28 Aug 2026)",
+      dates: ["1 Aug 2026", "28 Aug 2026 (band)", "Mains: 27 Dec 2026"],
+      fees: ["₹850", "₹175 (SC/ST/PwBD/ESM)"], jobType: "Sarkari bank naukri", place: "Poora Bharat (rajya-wise pad)" },
+    body: {
+      hi: `<h3>Abhi ki sthiti</h3><p>IBPS Clerk 2026 (CRP CSA-XVI) me 11 sarkari bankon me <b>11,663 pad</b> hain (vigyapan me 11,403 the, baad me badhe). Form 1 se <b>28 August 2026</b> tak bhara gaya, ab band hai. Prelims October 2026 me hui, <b>mains pariksha 27 December 2026</b> ko hai.</p>
+<h3>Yogyata aur umar</h3><ul><li>Manyata prapt vishvavidyalaya se <b>graduation</b>; computer chalana aana chahiye.</li><li><b>Umar 20 se 28 saal</b> (1 August 2026 ko); SC/ST ko 5 saal, OBC ko 3 saal ki chhoot.</li><li>Jis rajya ke liye form bharein, wahan ki bhasha padhna-likhna-bolna aana chahiye.</li></ul>
+<h3>Fees</h3><ul><li>General / OBC / EWS: <b>₹850</b></li><li>SC / ST / PwBD / poorv sainik: <b>₹175</b></li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Form sirf ibps.in par bhara jata hai, har saal aam taur par July–August me aata hai.</li><li>Chayan: prelims, fir mains; interview nahi hota, mains ke number par bank milta hai.</li></ol>
+<p><b>Dhyaan dein:</b> Agli bharti ki tareekh aur pad ibps.in par hi dekhein. Bank naukri ke naam par paisa maangna dhokha hai.</p>`,
+      en: `<h3>Current status</h3><p>IBPS Clerk 2026 (CRP CSA-XVI) has <b>11,663 posts</b> in 11 public sector banks (11,403 in the notification, revised later). Applications ran from 1 to <b>28 August 2026</b> and are closed. Prelims were held in October 2026 and the <b>mains exam is on 27 December 2026</b>.</p>
+<h3>Eligibility and age</h3><ul><li><b>Graduation</b> from a recognised university; computer operating knowledge is needed.</li><li><b>Age 20 to 28 years</b> as on 1 August 2026; 5 years relaxation for SC/ST, 3 years for OBC.</li><li>You should be able to read, write and speak the language of the state you apply for.</li></ul>
+<h3>Fees</h3><ul><li>General / OBC / EWS: <b>₹850</b></li><li>SC / ST / PwBD / ex-servicemen: <b>₹175</b></li></ul>
+<h3>How to apply</h3><ol><li>Forms are filled only on ibps.in, usually every year around July–August.</li><li>Selection: prelims, then mains; there is no interview, allotment is on mains marks.</li></ol>
+<p><b>Note:</b> Check the next recruitment dates and posts only on ibps.in. Anyone demanding money for a bank job is a fraud.</p>`
+    }
+  });
+
+  set("upsssc-pet", {
+    excerpt: { hi: "PET 2026 ka form band ho chuka hai, pariksha Oct–Nov 2026 me hui. PET score 3 saal tak maanya rahega.", en: "PET 2026 applications are closed and the exam was held in Oct–Nov 2026. The PET score stays valid for 3 years." },
+    jobInfo: { posts: "PET score se Group B/C bhartiyan", salary: "Pad ke anusar", qualification: "10th pass", lastDate: "Form band (7 Sep 2026)",
+      dates: ["3 Aug 2026", "7 Sep 2026 (band)", "Pariksha: 25 Oct, 30 Oct, 1 Nov 2026"],
+      fees: ["₹185", "₹95 (SC/ST), PwD ₹25"], jobType: "UP sarkari bharti pariksha", place: "Uttar Pradesh" },
+    body: {
+      hi: `<h3>Abhi ki sthiti</h3><p>UPSSSC PET 2026 (Vigyapan 16-Exam/2026) ka form 3 August se <b>7 September 2026</b> tak bhara gaya, ab band hai. Pariksha 25 October, 30 October aur 1 November 2026 ko hui. PET score parinaam ke baad <b>3 saal tak maanya</b> rahega aur isi score se UP ki kai Group B/C bhartiyon me shortlist hota hai.</p>
+<h3>Yogyata aur umar</h3><ul><li><b>10th pass</b> ya usse upar ki yogyata.</li><li><b>Umar 18 se 40 saal</b> (1 July 2026 ko); aarakshit vargon ko chhoot.</li></ul>
+<h3>Fees</h3><ul><li>General / OBC / EWS: <b>₹185</b></li><li>SC / ST: <b>₹95</b>, PwD: <b>₹25</b></li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>upsssc.gov.in par OTR (One Time Registration) pehle karna zaroori hai.</li><li>PET ke baad jab kisi pad ki bharti aaye, to uske liye alag se aavedan karna hota hai.</li></ol>
+<p><b>Dhyaan dein:</b> Agla PET aur pad-wise bhartiyan upsssc.gov.in par hi dekhein.</p>`,
+      en: `<h3>Current status</h3><p>UPSSSC PET 2026 (Advertisement 16-Exam/2026) applications ran from 3 August to <b>7 September 2026</b> and are closed. The exam was held on 25 October, 30 October and 1 November 2026. The PET score remains <b>valid for 3 years</b> after the result and is used to shortlist for many UP Group B/C recruitments.</p>
+<h3>Eligibility and age</h3><ul><li><b>10th pass</b> or higher qualification.</li><li><b>Age 18 to 40 years</b> as on 1 July 2026; relaxations for reserved categories.</li></ul>
+<h3>Fees</h3><ul><li>General / OBC / EWS: <b>₹185</b></li><li>SC / ST: <b>₹95</b>, PwD: <b>₹25</b></li></ul>
+<h3>How to apply</h3><ol><li>One Time Registration (OTR) on upsssc.gov.in is mandatory first.</li><li>After PET, you apply separately when a post-wise recruitment is announced.</li></ol>
+<p><b>Note:</b> Check the next PET and post-wise recruitments only on upsssc.gov.in.</p>`
+    }
+  });
+
+  set("agniveer-army", {
+    excerpt: { hi: "2026 bharti me 25,000 se zyada pad the, form April 2026 me band ho gaya. Agli bharti joinindianarmy.nic.in par aayegi.", en: "The 2026 recruitment had over 25,000 posts and closed in April 2026. The next one will appear on joinindianarmy.nic.in." },
+    jobInfo: { posts: "25,000 se zyada (2026 bharti)", salary: "₹30,000/mahina se shuru package", qualification: "8th / 10th / 12th (pad anusar)", lastDate: "Form band (10 Apr 2026)",
+      dates: ["13 Feb 2026", "10 Apr 2026 (band)", "Online pariksha: June 2026"],
+      fees: ["₹250 (sabhi ke liye)", "₹250 (sabhi ke liye)"], jobType: "Bharatiya Sena (Agnipath, 4 saal)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Abhi ki sthiti</h3><p>Bharatiya Sena Agniveer 2026 bharti me <b>25,000 se zyada pad</b> the. Online form 13 February se <b>10 April 2026</b> tak bhara gaya, ab band hai. Online pariksha June 2026 me hui. Agli bharti ka vigyapan joinindianarmy.nic.in par aayega.</p>
+<h3>Yogyata aur umar</h3><ul><li>General Duty: <b>10th pass</b> kam se kam 45% ankon ke saath.</li><li>Technical: 12th Science (Physics, Maths, English) 50% ke saath. Clerk/Store Keeper: 12th kisi bhi stream me 60% ke saath. Tradesman: 8th/10th pass.</li><li><b>Umar 17.5 se 22 saal</b> (pad ke hisaab se alag ho sakti hai).</li><li>Lambai kam se kam 170 cm, chhati 77 cm (5 cm phulav ke saath) — kshetra ke hisaab se mapdand badal sakta hai.</li><li><b>Vetan package:</b> pehle saal ₹30,000 mahina se shuru, har saal badhta hai; 4 saal baad Seva Nidhi milti hai.</li></ul>
+<h3>Fees</h3><ul><li>Sabhi shreniyon ke liye <b>₹250</b> online (wapas nahi hoti).</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>joinindianarmy.nic.in par profile banakar form bharein, Aadhaar number zaroori hai.</li><li>Chayan: online pariksha (CEE), fir rally me sharirik aur medical, dastavej jaanch.</li></ol>
+<p><b>Savdhani:</b> Sena me bharti sirf yogyata (merit) se hoti hai. Koi paisa maange to turant shikayat karein, paisa kabhi na dein.</p>`,
+      en: `<h3>Current status</h3><p>Indian Army Agniveer 2026 recruitment had <b>over 25,000 posts</b>. Online forms ran from 13 February to <b>10 April 2026</b> and are closed. The online exam was held in June 2026. The next notification will appear on joinindianarmy.nic.in.</p>
+<h3>Eligibility and age</h3><ul><li>General Duty: <b>10th pass</b> with at least 45% marks.</li><li>Technical: 12th Science (Physics, Maths, English) with 50%. Clerk/Store Keeper: 12th in any stream with 60%. Tradesman: 8th/10th pass.</li><li><b>Age 17.5 to 22 years</b> (may differ by post).</li><li>Height at least 170 cm, chest 77 cm with 5 cm expansion — standards may vary by region.</li><li><b>Pay package:</b> starts at ₹30,000 per month in the first year and rises yearly; Seva Nidhi is paid after 4 years.</li></ul>
+<h3>Fees</h3><ul><li><b>₹250</b> online for all categories (non-refundable).</li></ul>
+<h3>How to apply</h3><ol><li>Create a profile and apply on joinindianarmy.nic.in; Aadhaar number is required.</li><li>Selection: online exam (CEE), then physical and medical at the rally, document verification.</li></ol>
+<p><b>Caution:</b> Army recruitment is purely on merit. If anyone demands money, complain immediately and never pay.</p>`
+    }
+  });
+
+  set("ctet", {
+    excerpt: { hi: "CTET ka 22va sanskaran 12–13 Dec 2026 ko ho gaya, form band hai. Agla vigyapan ctet.nic.in par aayega.", en: "The 22nd CTET edition was held on 12–13 Dec 2026 and applications are closed. The next notification will appear on ctet.nic.in." },
+    jobInfo: { posts: "Certificate pariksha hai", salary: "Bharti ke pad anusar", qualification: "D.El.Ed / B.Ed (niyam anusar)", lastDate: "Form band (1 Sep 2026)",
+      dates: ["11 May 2026", "1 Sep 2026 (dobara khula, band)", "Pariksha: 12–13 Dec 2026 (ho gayi)"],
+      fees: ["₹1,000 (ek paper) / ₹1,200 (dono)", "₹500 (ek paper) / ₹600 (dono)"], jobType: "Teacher yogyata pariksha (CBSE)", place: "Poora Bharat" },
+    body: {
+      hi: `<h3>Abhi ki sthiti</h3><p>CTET ka 22va sanskaran <b>12–13 December 2026</b> ko ho gaya hai. Form pehle 11 May se 10 June 2026 tak, fir dobara 25 August se <b>1 September 2026</b> tak bhara gaya. Agle sanskaran ka vigyapan ctet.nic.in par aayega.</p>
+<h3>Yogyata</h3><ul><li><b>Paper I</b> kaksha 1–5 aur <b>Paper II</b> kaksha 6–8 ke teacher ke liye hota hai.</li><li>Yogyata me 12th/graduation ke saath D.El.Ed, B.El.Ed ya B.Ed jaisa prashikshan shamil hota hai — sahi shartein vigyapan me padhein.</li><li>CTET certificate kendriya vidyalayon aur kai rajyon ki teacher bharti me maanga jata hai.</li></ul>
+<h3>Fees (22va sanskaran)</h3><ul><li>General / OBC: ek paper <b>₹1,000</b>, dono paper <b>₹1,200</b></li><li>SC / ST / Divyang: ek paper <b>₹500</b>, dono paper <b>₹600</b></li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Form sirf ctet.nic.in par online bhara jata hai.</li><li>Photo aur signature tay size me rakhein, fees online jama karein.</li></ol>
+<p><b>Dhyaan dein:</b> Agli tareekh aur fees badal sakti hain, official vigyapan hi dekhein.</p>`,
+      en: `<h3>Current status</h3><p>The 22nd edition of CTET was held on <b>12–13 December 2026</b>. Applications ran first from 11 May to 10 June 2026, then reopened from 25 August to <b>1 September 2026</b>. The next edition's notification will appear on ctet.nic.in.</p>
+<h3>Eligibility</h3><ul><li><b>Paper I</b> is for classes 1–5 and <b>Paper II</b> for classes 6–8 teachers.</li><li>Eligibility includes 12th/graduation with training such as D.El.Ed, B.El.Ed or B.Ed — read the exact conditions in the notification.</li><li>The CTET certificate is required for teacher recruitment in Kendriya Vidyalayas and many states.</li></ul>
+<h3>Fees (22nd edition)</h3><ul><li>General / OBC: one paper <b>₹1,000</b>, both papers <b>₹1,200</b></li><li>SC / ST / Differently abled: one paper <b>₹500</b>, both papers <b>₹600</b></li></ul>
+<h3>How to apply</h3><ol><li>Forms are filled online only on ctet.nic.in.</li><li>Keep photo and signature in the prescribed size and pay the fee online.</li></ol>
+<p><b>Note:</b> Next dates and fees can change; check the official notification.</p>`
+    }
+  });
+})();
+
+/* ---- Yojana post: labh, yogyata, dastavej, aavedan (22 Dec 2026 update) ---- */
+(function () {
+  var byId = {};
+  window.SITE_POSTS.forEach(function (p) { byId[p.id] = p; });
+  function set(id, excerpt, body) {
+    var p = byId[id]; if (!p) return;
+    if (excerpt) p.excerpt = excerpt;
+    p.body = body; p.date = "2026-12-22";
+  }
+  var noteHi = function (site) { return `<p><b>Dhyaan dein:</b> Rakam aur niyam badal sakte hain. Aavedan se pehle official website <b>${site}</b> par taaza jaankari check karein. Kisi ko OTP, PIN ya advance paisa na dein.</p>`; };
+  var noteEn = function (site) { return `<p><b>Note:</b> Amounts and rules can change. Check the latest information on the official website <b>${site}</b> before applying. Never share OTP, PIN or advance money with anyone.</p>`; };
+
+  set("sukanya-samriddhi",
+    { hi: "Beti ke naam par saal me ₹250 se ₹1.5 lakh tak jama karein, byaj sarkar tay karti hai (Oct–Dec 2026 me 8.2%).", en: "Deposit ₹250 to ₹1.5 lakh a year in your daughter's name; interest is set by the government (8.2% for Oct–Dec 2026)." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Beti ke naam par post office ya adhikrit bank me khata khulta hai.</li><li>Saal me <b>₹250 se ₹1,50,000</b> tak jama kar sakte hain, jama 15 saal tak hota hai.</li><li>Byaj dar sarkar har timahi tay karti hai (Oct–Dec 2026 me <b>8.2% saalana</b>); jama, byaj aur paripakvata rakam par tax chhoot milti hai.</li><li>Khata khulne ke <b>21 saal</b> baad paripakv hota hai. Beti ke 18 saal ya 10th pass hone par padhai ke liye 50% tak rakam nikaal sakte hain.</li></ul>
+<h3>Yogyata</h3><ul><li>Beti ki umar khata kholte samay <b>10 saal se kam</b> ho.</li><li>Ek parivar me adhiktam 2 betiyon ke khate (judwa ki sthiti me chhoot).</li></ul>
+<h3>Dastavej</h3><ul><li>Beti ka janm praman patra</li><li>Mata-pita/abhibhavak ka Aadhaar aur PAN</li><li>Pata praman aur photo</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Najdeeki post office ya adhikrit bank shakha jayein.</li><li>Form bharkar kam se kam ₹250 jama karke khata kholein.</li><li>Har saal kam se kam ₹250 jama zaroor karein, warna khata band jaisa ho jata hai (jurmane ke saath dobara chalu hota hai).</li></ol>` + noteHi("nsiindia.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>An account in your daughter's name at a post office or authorised bank.</li><li>Deposit <b>₹250 to ₹1,50,000</b> per year, for 15 years.</li><li>Interest is set by the government every quarter (<b>8.2% per year</b> for Oct–Dec 2026); deposits, interest and maturity amount are tax-exempt.</li><li>The account matures <b>21 years</b> after opening. Up to 50% can be withdrawn for education after the girl turns 18 or passes Class 10.</li></ul>
+<h3>Eligibility</h3><ul><li>The girl must be <b>below 10 years</b> of age when the account is opened.</li><li>Maximum two accounts per family (exception for twins).</li></ul>
+<h3>Documents</h3><ul><li>Girl's birth certificate</li><li>Parent/guardian Aadhaar and PAN</li><li>Address proof and photo</li></ul>
+<h3>How to apply</h3><ol><li>Visit the nearest post office or authorised bank branch.</li><li>Fill the form and open the account with at least ₹250.</li><li>Deposit at least ₹250 every year, otherwise the account becomes discontinued (can be revived with a penalty).</li></ol>` + noteEn("nsiindia.gov.in") });
+
+  set("pm-matru-vandana",
+    { hi: "Pehle bachche par ₹5,000 (₹3,000 + ₹2,000) aur dusri beti par ₹6,000 seedha bank khate me milta hai.", en: "₹5,000 for the first child (₹3,000 + ₹2,000) and ₹6,000 for a second girl child, paid directly into the bank account." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li><b>Pehle bachche par kul ₹5,000</b> — pehli kist ₹3,000 garbhavastha ka panjikaran aur jaanch par, dusri kist ₹2,000 janm panjikaran aur 14 hafte tak ke teekakaran ke baad.</li><li><b>Dusra bachcha beti ho to ₹6,000</b> ek kist me (1 April 2022 ke baad janmi betiyon par).</li><li>Paisa maa ke Aadhaar se jude bank/post office khate me seedha aata hai.</li></ul>
+<h3>Yogyata</h3><ul><li>Garbhavati aur stanpan karane wali patra mahilayein; sarkari naukri wali mahilaon ko aam taur par ye labh nahi milta.</li><li>Bank khata Aadhaar se juda (DBT sakriya) hona chahiye.</li></ul>
+<h3>Dastavej</h3><ul><li>Maa ka Aadhaar card aur bank passbook</li><li>MCP (Mata-Bachcha Suraksha) card / garbhavastha panjikaran</li><li>Bachche ka janm praman patra (dusri kist ke liye)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Najdeeki Anganwadi kendra ya ASHA karyakarta se sampark karein, ya official portal pmmvy.wcd.gov.in par aavedan karein.</li><li>Garbhavastha ka panjikaran samay par karayein, jaanch aur teekakaran poora karayein.</li></ol>` + noteHi("pmmvy.wcd.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li><b>₹5,000 for the first child</b> — first instalment ₹3,000 on pregnancy registration and check-ups, second instalment ₹2,000 after birth registration and immunisation up to 14 weeks.</li><li><b>₹6,000 in one instalment if the second child is a girl</b> (for girls born on or after 1 April 2022).</li><li>Money goes directly into the mother's Aadhaar-seeded bank/post office account.</li></ul>
+<h3>Eligibility</h3><ul><li>Eligible pregnant and lactating women; women in government service generally do not get this benefit.</li><li>The bank account must be Aadhaar-seeded (DBT active).</li></ul>
+<h3>Documents</h3><ul><li>Mother's Aadhaar card and bank passbook</li><li>MCP (Mother and Child Protection) card / pregnancy registration</li><li>Child's birth certificate (for the second instalment)</li></ul>
+<h3>How to apply</h3><ol><li>Contact the nearest Anganwadi centre or ASHA worker, or apply on the official portal pmmvy.wcd.gov.in.</li><li>Register the pregnancy in time and complete check-ups and immunisation.</li></ol>` + noteEn("pmmvy.wcd.gov.in") });
+
+  set("kanya-sumangala-up",
+    { hi: "UP me beti ko janm se graduation tak 6 charanon me kul ₹25,000 milte hain. Parivar ki aay ₹3 lakh tak ho.", en: "In UP, a daughter gets ₹25,000 in six stages from birth to graduation. Family income must be up to ₹3 lakh." },
+    { hi: `<h3>Labh kya hai?</h3><p>Beti ko 6 charanon me kul <b>₹25,000</b> milte hain:</p><ul><li>Janm par: <b>₹5,000</b></li><li>Ek saal me poora teekakaran: <b>₹2,000</b></li><li>Kaksha 1 me pravesh: <b>₹3,000</b></li><li>Kaksha 6 me pravesh: <b>₹3,000</b></li><li>Kaksha 9 me pravesh: <b>₹5,000</b></li><li>10th/12th ke baad degree ya 2 saal ke diploma me pravesh: <b>₹7,000</b></li></ul>
+<h3>Yogyata</h3><ul><li>Parivar UP ka sthayi nivasi ho.</li><li>Parivar ki saalana aay <b>₹3 lakh tak</b> ho.</li><li>Ek parivar me adhiktam 2 betiyon ko labh; parivar me kul bachche 2 se zyada na hon.</li></ul>
+<h3>Dastavej</h3><ul><li>Aay praman patra (ab har charan me zaroori, number online jaancha jata hai)</li><li>Nivas praman (ration card / Aadhaar / voter ID / bijli bill)</li><li>Beti ka janm praman patra, teekakaran card, school pravesh praman (charan anusar)</li><li>Maa ka bank khata jaankari</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official portal mksy.up.gov.in par Citizen Service Portal me registration karein.</li><li>Har charan ke liye alag aavedan karna hota hai, samay par karein.</li></ol>` + noteHi("mksy.up.gov.in"),
+      en: `<h3>What is the benefit?</h3><p>A daughter receives a total of <b>₹25,000</b> in six stages:</p><ul><li>At birth: <b>₹5,000</b></li><li>Full immunisation within one year: <b>₹2,000</b></li><li>Admission to Class 1: <b>₹3,000</b></li><li>Admission to Class 6: <b>₹3,000</b></li><li>Admission to Class 9: <b>₹5,000</b></li><li>Admission to a degree or 2-year diploma after Class 10/12: <b>₹7,000</b></li></ul>
+<h3>Eligibility</h3><ul><li>The family must be a permanent resident of UP.</li><li>Annual family income up to <b>₹3 lakh</b>.</li><li>Benefit for at most two girls per family; total children in the family not more than two.</li></ul>
+<h3>Documents</h3><ul><li>Income certificate (now compulsory for every stage, number verified online)</li><li>Residence proof (ration card / Aadhaar / voter ID / electricity bill)</li><li>Girl's birth certificate, immunisation card, school admission proof (as per stage)</li><li>Mother's bank account details</li></ul>
+<h3>How to apply</h3><ol><li>Register on the Citizen Service Portal at mksy.up.gov.in.</li><li>A separate application is needed for each stage; apply in time.</li></ol>` + noteEn("mksy.up.gov.in") });
+
+  set("lakhpati-didi",
+    { hi: "Swayam sahayata samooh ki mahilaon ki parivarik aay saal me ₹1 lakh se upar le jaane ka lakshya hai.", en: "The goal is to raise self-help group women's household income above ₹1 lakh a year." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Ye koi seedhi rakam dene wali yojana nahi hai — swayam sahayata samooh (SHG) ki mahilaon ko prashikshan, aajeevika aur bank rin se jodkar parivar ki saalana aay <b>₹1 lakh se upar</b> le jaane ka lakshya hai.</li><li>Samooh ke madhyam se sasta bank rin, kaushal prashikshan aur utpad bechne me madad milti hai.</li></ul>
+<h3>Yogyata</h3><ul><li>Gramin kshetra ki mahila jo swayam sahayata samooh ki sadasya ho (DAY-NRLM ke tahat).</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, bank khata jaankari</li><li>Samooh sadasyata ki jaankari</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Apne gaon/kshetra ke swayam sahayata samooh se juden; samooh na ho to block karyalaya (NRLM) me sampark karein.</li><li>Samooh ki baithak aur bachat niyamit rakhein, prashikshan lein, fir rin ke liye bank me aavedan karein.</li></ol>` + noteHi("aajeevika.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>This is not a direct cash scheme — through self-help groups (SHGs), training, livelihood support and bank credit, the goal is to raise household income above <b>₹1 lakh a year</b>.</li><li>Through the group, women get cheaper bank loans, skill training and help in selling products.</li></ul>
+<h3>Eligibility</h3><ul><li>Rural women who are members of a self-help group (under DAY-NRLM).</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, bank account details</li><li>Group membership details</li></ul>
+<h3>How to apply</h3><ol><li>Join a self-help group in your village/area; if none exists, contact the block office (NRLM).</li><li>Attend group meetings and save regularly, take training, then apply to the bank for a loan.</li></ol>` + noteEn("aajeevika.gov.in") });
+
+  set("ujjwala-yojana",
+    { hi: "Patra mahila ko bina jama rashi ke LPG connection, pehla refill aur chulha muft; refill par ₹300 subsidy ke niyam hain.", en: "Eligible women get a deposit-free LPG connection, free first refill and stove; ₹300 refill subsidy rules apply." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Patra parivar ki vayask mahila ke naam par <b>bina security deposit ke LPG connection</b> — cylinder, regulator, pipe, card aur lagane ka kharch sarkar/company deti hai.</li><li><b>Pehla refill aur chulha (hotplate) bhi muft</b> milta hai.</li><li>Refill par <b>₹300 prati cylinder subsidy</b> ke niyam hain (saal me seemit refill tak), paisa bank khate me aata hai — taaza niyam official portal par dekhein.</li></ul>
+<h3>Yogyata</h3><ul><li>Garib parivar ki vayask mahila, jiske parivar me pehle se LPG connection na ho.</li></ul>
+<h3>Dastavej</h3><ul><li>Mahila ka Aadhaar card</li><li>Ration card / parivar ke sadasyon ke Aadhaar</li><li>Bank khata jaankari aur pata praman</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official portal pmuy.gov.in par online aavedan karein, ya najdeeki LPG distributor (gas agency) par form bharein.</li><li>Jaanch ke baad connection lagaya jata hai; connection ke naam par koi paisa na dein.</li></ol>` + noteHi("pmuy.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>A <b>deposit-free LPG connection</b> in the name of an adult woman of an eligible family — cylinder, regulator, hose, card and installation are borne by the government/company.</li><li>The <b>first refill and stove (hotplate) are also free</b>.</li><li>Refill subsidy of <b>₹300 per cylinder</b> applies under rules (up to a limited number of refills a year), paid into the bank account — check the latest rules on the official portal.</li></ul>
+<h3>Eligibility</h3><ul><li>Adult woman of a poor household with no existing LPG connection in the family.</li></ul>
+<h3>Documents</h3><ul><li>Woman's Aadhaar card</li><li>Ration card / Aadhaar of family members</li><li>Bank account details and address proof</li></ul>
+<h3>How to apply</h3><ol><li>Apply online at pmuy.gov.in, or fill the form at the nearest LPG distributor (gas agency).</li><li>After verification the connection is installed; do not pay anyone for the connection.</li></ol>` + noteEn("pmuy.gov.in") });
+
+  set("pm-fasal-bima",
+    { hi: "Kharif par 2%, Rabi par 1.5% aur vyavasayik fasal par 5% premium kisan deta hai, baaki sarkar deti hai.", en: "Farmers pay 2% premium for Kharif, 1.5% for Rabi and 5% for commercial crops; the government pays the rest." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Fasal ka bima hota hai — sookha, baadh, ola, keet-bimari aadi se nuksan par daava mil sakta hai.</li><li>Kisan ko sirf itna premium dena hota hai: <b>Kharif fasal 2%</b>, <b>Rabi fasal 1.5%</b>, <b>vyavasayik/bagwani fasal 5%</b> (beema rashi ka). Baaki premium kendra aur rajya sarkar deti hain.</li></ul>
+<h3>Yogyata</h3><ul><li>Rin lene wale aur bina rin wale, dono kisan jud sakte hain (yojana ab swaichhik hai).</li><li>Sirf adhisoochit fasal aur kshetra ke liye bima hota hai.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, bank passbook</li><li>Bhumi record (khatauni) aur fasal ki jaankari</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Har mausam ki antim tareekh se pehle bank, CSC ya official portal pmfby.gov.in se panjikaran karein.</li><li>Fasal nuksan ho to turant bima company/bank ko soochit karein (samay seema hoti hai, der na karein).</li><li>Daava fasal katai prayog aur niyamon ke hisaab se tay hota hai.</li></ol>` + noteHi("pmfby.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>Crop insurance against drought, flood, hail, pests and disease; claims can be paid on loss.</li><li>The farmer pays only: <b>Kharif crops 2%</b>, <b>Rabi crops 1.5%</b>, <b>commercial/horticultural crops 5%</b> of the sum insured. The rest of the premium is paid by the central and state governments.</li></ul>
+<h3>Eligibility</h3><ul><li>Both loanee and non-loanee farmers can join (the scheme is voluntary).</li><li>Insurance is only for notified crops and areas.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, bank passbook</li><li>Land records (khatauni) and crop details</li></ul>
+<h3>How to apply</h3><ol><li>Register before each season's last date through your bank, CSC or the official portal pmfby.gov.in.</li><li>If the crop is damaged, inform the insurer/bank immediately (there is a time limit).</li><li>Claims are decided through crop-cutting experiments and scheme rules.</li></ol>` + noteEn("pmfby.gov.in") });
+
+  set("kisan-credit-card",
+    { hi: "Kheti ke liye bank se rin; samay par bhugtan par byaj lagbhag 4% padta hai (seema bank se poochhein).", en: "Bank credit for farming; with timely repayment interest works out to about 4% (ask your bank for the current limit)." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Kheti, pashupalan aur machhli palan ke kharch ke liye bank se ghumta hua (revolving) rin milta hai.</li><li>Alpakaalin fasal rin par byaj 7% hota hai; <b>samay par bhugtan karne par 3% ki chhoot</b> milkar byaj lagbhag <b>4%</b> pad jata hai. Ye suvidha ek seema tak ke rin par milti hai — taaza seema apne bank se poochhein.</li></ul>
+<h3>Yogyata</h3><ul><li>Kisan, bataidar aur kheti se jude kaam karne wale; bhumi record ke hisaab se seema tay hoti hai.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, PAN (yadi ho), photo</li><li>Bhumi record (khatauni) ki copy</li><li>Bank khata jaankari</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Apni bank shakha, sahkari bank ya kshetriya gramin bank me KCC ke liye aavedan karein.</li><li>Rin lene se pehle kul wapas rakam aur bhugtan ki tareekh samajh lein; samay par bhugtan se byaj chhoot milti hai.</li></ol>` + noteHi("pmkisan.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>Revolving bank credit for farming, animal husbandry and fisheries expenses.</li><li>Interest on short-term crop loans is 7%; with a <b>3% incentive for timely repayment</b>, the effective interest is about <b>4%</b>. This applies up to a loan limit — ask your bank for the current limit.</li></ul>
+<h3>Eligibility</h3><ul><li>Farmers, sharecroppers and those in allied activities; the limit is decided from land records.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, PAN (if available), photo</li><li>Copy of land records (khatauni)</li><li>Bank account details</li></ul>
+<h3>How to apply</h3><ol><li>Apply for KCC at your bank branch, cooperative bank or regional rural bank.</li><li>Understand the total repayment and due date before borrowing; timely repayment earns the interest incentive.</li></ol>` + noteEn("pmkisan.gov.in") });
+
+  set("pm-kusum",
+    { hi: "Khet me solar pump lagane par kendra aur rajya sarkar se subsidy mil sakti hai, aavedan rajya portal se hota hai.", en: "Subsidy from central and state governments may be available for solar pumps; apply through the state portal." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Khet ki sinchai ke liye solar pump lagane par <b>kendra aur rajya sarkar dono se subsidy</b> mil sakti hai, baaki hissa kisan ko dena hota hai (kuchh hissa rin se bhi ho sakta hai).</li><li>Diesel/bijli ka kharch bachta hai aur din me sinchai aasan hoti hai.</li></ul>
+<h3>Yogyata</h3><ul><li>Kisan ke paas apni bhumi aur paani ka srot ho; rajya ke niyam alag-alag hote hain.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, bank passbook</li><li>Bhumi record (khatauni)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Apne rajya ke official portal/krishi vibhag se taaza suchi, subsidy pratishat aur antim tareekh check karein.</li><li>Vendor ko paisa dene se pehle aadhikarik chayan ki pushti zaroor karein.</li></ol>` + noteHi("mnre.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li><b>Subsidy from both central and state governments</b> may be available for installing a solar pump for irrigation; the farmer bears the remaining share (part may be through a loan).</li><li>Saves diesel/electricity cost and makes daytime irrigation easier.</li></ul>
+<h3>Eligibility</h3><ul><li>The farmer should have land and a water source; state rules differ.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, bank passbook</li><li>Land records (khatauni)</li></ul>
+<h3>How to apply</h3><ol><li>Check the latest list, subsidy percentage and last date on your state official portal/agriculture department.</li><li>Confirm official selection before paying any vendor.</li></ol>` + noteEn("mnre.gov.in") });
+
+  set("soil-health-card",
+    { hi: "Mitti jaanch ki report se pata chalta hai kaun si khaad kitni daalein — kharch bhi bachta hai, fasal bhi sudharti hai.", en: "A soil test report tells you which fertiliser to use and how much — saving cost and improving the crop." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Khet ki mitti ki jaanch karke card milta hai, jisme poshak tatvon ki sthiti aur khaad ki sifarish likhi hoti hai.</li><li>Sahi khaad sahi matra me daalne se kharch kam hota hai aur mitti kharab nahi hoti.</li></ul>
+<h3>Yogyata</h3><ul><li>Sabhi kisan apne khet ki mitti jaanch kara sakte hain.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card aur bhumi ki jaankari (khasra number)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Najdeeki krishi vibhag / mitti jaanch prayogshala se sampark karein.</li><li>Mitti ka namuna sahi tareeke se lein (khet ke kai sthanon se, adhikari se poochhkar).</li><li>Report/card ki jaankari official portal soilhealth.dac.gov.in par bhi dekhi ja sakti hai.</li></ol>` + noteHi("soilhealth.dac.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>Your field's soil is tested and a card is issued with nutrient status and fertiliser recommendations.</li><li>Using the right fertiliser in the right quantity cuts cost and protects the soil.</li></ul>
+<h3>Eligibility</h3><ul><li>All farmers can get their field soil tested.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card and land details (khasra number)</li></ul>
+<h3>How to apply</h3><ol><li>Contact the nearest agriculture department / soil testing laboratory.</li><li>Take the soil sample correctly (from several spots in the field, ask the officer).</li><li>Report/card details can also be seen on the official portal soilhealth.dac.gov.in.</li></ol>` + noteEn("soilhealth.dac.gov.in") });
+})();
+
+/* ---- Yojana/vitt/dastavej post update (22 Dec 2026) ---- */
+(function () {
+  var byId = {};
+  window.SITE_POSTS.forEach(function (p) { byId[p.id] = p; });
+  function set(id, excerpt, body) {
+    var p = byId[id]; if (!p) return;
+    if (excerpt) p.excerpt = excerpt;
+    p.body = body; p.date = "2026-12-22";
+  }
+  var noteHi = function (site) { return `<p><b>Dhyaan dein:</b> Rakam aur niyam badal sakte hain. Aavedan se pehle official website <b>${site}</b> par taaza jaankari check karein. Kisi ko OTP, PIN ya advance paisa na dein.</p>`; };
+  var noteEn = function (site) { return `<p><b>Note:</b> Amounts and rules can change. Check the latest information on the official website <b>${site}</b> before applying. Never share OTP, PIN or advance money with anyone.</p>`; };
+
+  set("pm-vishwakarma",
+    { hi: "18 paramparik vyavasayon ke karigaron ko ₹15,000 toolkit, prashikshan me ₹500/roz aur 5% byaj par ₹3 lakh tak rin.", en: "Artisans in 18 traditional trades get ₹15,000 toolkit support, ₹500/day training stipend and loans up to ₹3 lakh at 5% interest." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>PM Vishwakarma praman patra aur ID card.</li><li>5–7 din ka buniyadi prashikshan, <b>₹500 prati din</b> bhatta; chahein to aage ka prashikshan bhi.</li><li><b>₹15,000 tak toolkit</b> ke liye e-voucher (ye anudaan hai, wapas nahi karna).</li><li>Bina guarantee ke rin: pehle <b>₹1 lakh</b> (18 mahine), fir <b>₹2 lakh</b> (30 mahine), byaj sirf <b>5%</b>.</li><li>Digital len-den par ₹1 prati len-den protsahan (mahine me 100 tak).</li></ul>
+<h3>Yogyata</h3><ul><li>18 chune hue paramparik vyavasayon (jaise badhai, lohar, kumhar, darzi, nai, sunar aadi) me haath ke kaam se jude karigar.</li><li>Umar 18 saal se upar; parivar me ek hi sadasya ko labh.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, bank khata jaankari, mobile number</li><li>Vyavasay ki jaankari</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Najdeeki CSC (Jan Seva Kendra) se panjikaran karayein.</li><li>Jaanch ke baad prashikshan, toolkit aur rin ki prakriya aage badhti hai.</li></ol>` + noteHi("pmvishwakarma.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>PM Vishwakarma certificate and ID card.</li><li>5–7 days basic training with <b>₹500 per day</b> stipend; advanced training is also available.</li><li><b>Toolkit support up to ₹15,000</b> as e-voucher (a grant, not repayable).</li><li>Collateral-free loans: first <b>₹1 lakh</b> (18 months), then <b>₹2 lakh</b> (30 months), at only <b>5%</b> interest.</li><li>₹1 incentive per digital transaction (up to 100 per month).</li></ul>
+<h3>Eligibility</h3><ul><li>Artisans working with hands and tools in 18 recognised traditional trades (such as carpenter, blacksmith, potter, tailor, barber, goldsmith).</li><li>Age above 18; only one member per family gets the benefit.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, bank account details, mobile number</li><li>Details of your trade</li></ul>
+<h3>How to apply</h3><ol><li>Register at the nearest CSC (Jan Seva Kendra).</li><li>After verification, training, toolkit and loan processes move forward.</li></ol>` + noteEn("pmvishwakarma.gov.in") });
+
+  set("pm-svanidhi",
+    { hi: "Rehdi-patri walon ko bina guarantee pehle ₹15,000, fir ₹25,000 aur fir ₹50,000 tak rin; samay par bhugtan par 7% byaj subsidy.", en: "Street vendors get collateral-free loans of ₹15,000, then ₹25,000 and ₹50,000; 7% interest subsidy on timely repayment." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Bina guarantee ke kaam-kaaj ke liye rin: pehla <b>₹15,000 tak</b> (12 mahine), samay par chukane par dusra <b>₹25,000 tak</b> (18 mahine), fir teesra <b>₹50,000 tak</b> (36 mahine).</li><li>Samay par bhugtan par <b>7% saalana byaj subsidy</b> khate me wapas aati hai.</li><li>Yojana me rin dene ki avadhi 31 March 2030 tak badhai gayi hai.</li></ul>
+<h3>Yogyata</h3><ul><li>Shahar/kshetra me rehdi-patri lagane wale vikreta, jinka naam nagar nikay ki suchi me ho ya vendor certificate ho.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, bank khata jaankari</li><li>Vendor certificate / nagar nikay suchi me naam ka praman</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official portal pmsvanidhi.mohua.gov.in par aavedan karein ya apne bank jayein.</li><li>Rin manzoori bank ke niyamon par hoti hai; byaj dar lender tay karta hai, subsidy uske upar milti hai.</li></ol>` + noteHi("pmsvanidhi.mohua.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>Collateral-free working capital loans: first up to <b>₹15,000</b> (12 months), after timely repayment second up to <b>₹25,000</b> (18 months), then third up to <b>₹50,000</b> (36 months).</li><li><b>7% yearly interest subsidy</b> is credited back on timely repayment.</li><li>The lending period of the scheme has been extended to 31 March 2030.</li></ul>
+<h3>Eligibility</h3><ul><li>Street vendors in urban areas whose name is in the municipal list or who hold a vendor certificate.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, bank account details</li><li>Vendor certificate / proof of name in the municipal list</li></ul>
+<h3>How to apply</h3><ol><li>Apply on the official portal pmsvanidhi.mohua.gov.in or visit your bank.</li><li>Loan approval follows bank rules; the lender sets the interest rate and subsidy comes over and above it.</li></ol>` + noteEn("pmsvanidhi.mohua.gov.in") });
+
+  set("pm-mudra-loan",
+    { hi: "Chhote vyavasay ke liye bina guarantee ₹20 lakh tak rin — Shishu, Kishor, Tarun aur Tarun Plus shreniyan hain.", en: "Collateral-free loans up to ₹20 lakh for small businesses — Shishu, Kishor, Tarun and Tarun Plus categories." },
+    { hi: `<h3>Labh kya hai?</h3><p>Chhote vyavasay (dukaan, marammat, silai, dairy aadi) ke liye bank/NBFC se bina guarantee rin mil sakta hai. Shreniyan rakam ke hisaab se hain:</p><ul><li><b>Shishu:</b> ₹50,000 tak</li><li><b>Kishor:</b> ₹50,000 se ₹5 lakh tak</li><li><b>Tarun:</b> ₹5 lakh se ₹10 lakh tak</li><li><b>Tarun Plus:</b> ₹10 lakh se ₹20 lakh tak (sirf unke liye jinhone pehle Tarun rin lekar safaltapurvak chukaya ho)</li></ul>
+<h3>Yogyata</h3><ul><li>Aay dene wala chhota vyavasay chalane ya shuru karne wala vyakti.</li><li>Rin manzoori vyavasay yojana, aay aur bank ke niyamon par nirbhar hai; byaj dar lender tay karta hai.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar, PAN, photo, pata praman</li><li>Vyavasay ki jaankari aur kharch ka hisaab, bank statement (yadi maanga jaye)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Apni bank shakha me jaakar Mudra rin ke liye aavedan karein, ya Jan Samarth portal se online aavedan karein.</li><li>Loan ke naam par advance paisa maangne walon se bachein — bank aisa paisa nahi maangta.</li></ol>` + noteHi("mudra.org.in"),
+      en: `<h3>What is the benefit?</h3><p>Collateral-free loans from banks/NBFCs for small businesses (shop, repair work, tailoring, dairy etc.). Categories are by amount:</p><ul><li><b>Shishu:</b> up to ₹50,000</li><li><b>Kishor:</b> above ₹50,000 up to ₹5 lakh</li><li><b>Tarun:</b> above ₹5 lakh up to ₹10 lakh</li><li><b>Tarun Plus:</b> above ₹10 lakh up to ₹20 lakh (only for those who earlier took and successfully repaid a Tarun loan)</li></ul>
+<h3>Eligibility</h3><ul><li>A person running or starting a small income-generating business.</li><li>Approval depends on the business plan, income and bank rules; the lender sets the interest rate.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar, PAN, photo, address proof</li><li>Business details and cost estimate, bank statement (if asked)</li></ul>
+<h3>How to apply</h3><ol><li>Apply for a Mudra loan at your bank branch, or online through the Jan Samarth portal.</li><li>Beware of anyone demanding advance money for a loan — banks do not ask for it.</li></ol>` + noteEn("mudra.org.in") });
+
+  set("atal-pension",
+    { hi: "18–40 saal ki umar me juden, 60 saal ke baad har mahine ₹1,000 se ₹5,000 tak nishchit pension milegi.", en: "Join between age 18–40 and get a guaranteed monthly pension of ₹1,000 to ₹5,000 after age 60." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li>60 saal ki umar ke baad har mahine <b>₹1,000, ₹2,000, ₹3,000, ₹4,000 ya ₹5,000</b> pension, jo vikalp aap chunein.</li><li>Pension jeevan bhar milti hai, uske baad jeevan saathi ko, aur fir jama poonji namit (nominee) ko wapas milti hai.</li><li>Har mahine ki kist umar aur chuni pension par nirbhar hai — jitni kam umar me judenge, kist utni kam hogi.</li></ul>
+<h3>Yogyata</h3><ul><li>Umar <b>18 se 40 saal</b>, bank/post office me bachat khata ho.</li><li>Aaykar (income tax) dene wale naye khate ke patra nahi hain.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, bank khata jaankari, mobile number</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Apni bank shakha ya post office me Atal Pension ka form bharein.</li><li>Kist khate se apne aap kat ti hai, khate me paisa rakhein taaki kist na ruke (der par jurmana lagta hai).</li></ol>` + noteHi("npscra.nsdl.co.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>Monthly pension of <b>₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000</b> after age 60, as per the option you choose.</li><li>Pension is lifelong, then to the spouse, and finally the corpus is returned to the nominee.</li><li>The monthly contribution depends on entry age and chosen pension — the younger you join, the lower the instalment.</li></ul>
+<h3>Eligibility</h3><ul><li>Age <b>18 to 40 years</b>, with a savings account in a bank/post office.</li><li>Income-tax payers are not eligible for new accounts.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, bank account details, mobile number</li></ul>
+<h3>How to apply</h3><ol><li>Fill the Atal Pension form at your bank branch or post office.</li><li>Instalments are auto-debited; keep balance in the account so instalments do not bounce (late charges apply).</li></ol>` + noteEn("npscra.nsdl.co.in") });
+
+  set("jan-dhan-khata",
+    { hi: "Bina minimum balance ke bank khata, muft RuPay card, ₹2 lakh durghatna bima aur ₹10,000 tak overdraft ki suvidha.", en: "Bank account with no minimum balance, free RuPay card, ₹2 lakh accident insurance and overdraft up to ₹10,000." },
+    { hi: `<h3>Labh kya hai?</h3><ul><li><b>Bina minimum balance</b> ke bachat khata, sarkari yojanaon ka paisa seedha isi me aata hai.</li><li>Muft <b>RuPay debit card</b>; naye khate par card ke saath <b>₹2 lakh tak durghatna bima</b> ke niyam hain.</li><li>Khata achhe se chalane par <b>₹10,000 tak overdraft</b> (udhaar) ki suvidha mil sakti hai.</li></ul>
+<h3>Yogyata</h3><ul><li>10 saal se upar ka koi bhi vyakti khata khol sakta hai; jinke paas pehle se khata hai ve bhi Jan Dhan khata khol sakte hain, lekin ek hi Jan Dhan khata rakhein.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card aur photo (Aadhaar na ho to anya pehchan praman bank se poochhein)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Najdeeki bank shakha ya bank mitra (BC) ke paas form bharkar khata kholein.</li><li>Khata sakriya rakhein taaki DBT aur bima ka labh milta rahe.</li></ol>` + noteHi("pmjdy.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>Savings account with <b>no minimum balance</b>; government scheme money comes directly into it.</li><li>Free <b>RuPay debit card</b>; new accounts carry <b>accident insurance up to ₹2 lakh</b> under rules.</li><li><b>Overdraft up to ₹10,000</b> may be available if the account is operated well.</li></ul>
+<h3>Eligibility</h3><ul><li>Anyone above 10 years of age can open an account; keep only one Jan Dhan account.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card and photo (if no Aadhaar, ask the bank for other identity proof)</li></ul>
+<h3>How to apply</h3><ol><li>Fill the form at the nearest bank branch or banking correspondent (BC) and open the account.</li><li>Keep the account active so DBT and insurance benefits continue.</li></ol>` + noteEn("pmjdy.gov.in") });
+
+  set("driving-licence", null,
+    { hi: `<h3>Labh / prakriya</h3><ul><li>Pehle <b>learner licence</b> banta hai, fir test pass karne par <b>permanent licence</b> milta hai.</li><li>Bina gear wali 50cc tak ki gaadi ke liye 16 saal, anya gaadiyon ke liye aam taur par 18 saal ki umar chahiye.</li></ul>
+<h3>Dastavej</h3><ul><li>Aadhaar card, pata praman, umar praman, photo</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official portal parivahan.gov.in par online aavedan karein, fees online jama karein.</li><li>Learner test online/kendra par hota hai (rajya anusar); learner ke kuchh samay baad permanent ke liye driving test dein.</li><li>Fees ki taaza jaankari portal par hi check karein.</li></ol>` + noteHi("parivahan.gov.in"),
+      en: `<h3>Process</h3><ul><li>First a <b>learner licence</b> is issued, then a <b>permanent licence</b> after passing the test.</li><li>Age 16 for gearless vehicles up to 50cc, generally 18 for other vehicles.</li></ul>
+<h3>Documents</h3><ul><li>Aadhaar card, address proof, age proof, photo</li></ul>
+<h3>How to apply</h3><ol><li>Apply online on the official portal parivahan.gov.in and pay the fee online.</li><li>The learner test is online/at a centre (as per state); after the learner period, give the driving test for the permanent licence.</li><li>Check current fees only on the portal.</li></ol>` + noteEn("parivahan.gov.in") });
+
+  set("passport-banayein", null,
+    { hi: `<h3>Prakriya</h3><ul><li>Online form, fees aur Passport Seva Kendra par appointment — yahi teen kadam hain.</li><li>Police jaanch ke baad passport dak se ghar aata hai.</li></ul>
+<h3>Dastavej</h3><ul><li>Janm tithi ka praman (janm praman patra / 10th marksheet aadi)</li><li>Pata praman (Aadhaar, bijli bill, bank passbook aadi)</li><li>Naam, janm tithi aur pate ki jaankari sab dastavejon me mili ho</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official portal passportindia.gov.in par registration karke form bharein.</li><li>Fees online jama karke appointment lein, asal dastavej lekar kendra jayein.</li><li>Fees aur samay ki taaza jaankari portal par check karein; agent ko paisa na dein.</li></ol>` + noteHi("passportindia.gov.in"),
+      en: `<h3>Process</h3><ul><li>Online form, fee payment and an appointment at a Passport Seva Kendra — these are the three steps.</li><li>After police verification, the passport is delivered by post.</li></ul>
+<h3>Documents</h3><ul><li>Date of birth proof (birth certificate / Class 10 marksheet etc.)</li><li>Address proof (Aadhaar, electricity bill, bank passbook etc.)</li><li>Name, date of birth and address should match across documents</li></ul>
+<h3>How to apply</h3><ol><li>Register and fill the form on the official portal passportindia.gov.in.</li><li>Pay the fee online, book an appointment and visit the centre with original documents.</li><li>Check current fees and timelines on the portal; do not pay agents.</li></ol>` + noteEn("passportindia.gov.in") });
+
+  set("aay-praman-patra-up", null,
+    { hi: `<h3>Kaam kya hai?</h3><p>Scholarship, Kanya Sumangala aur kai yojanaon me parivar ki aay ka praman patra lagta hai. UP me ye e-District portal se banta hai.</p>
+<h3>Dastavej</h3><ul><li>Aadhaar card, photo</li><li>Parivar ki aay ki jaankari, ration card (yadi ho)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official portal edistrict.up.gov.in par registration karke aay praman patra ke liye aavedan karein, ya CSC se karayein.</li><li>Jaanch (lekhpal/tehsil star) ke baad praman patra online download hota hai.</li><li>Vaigta (validity) praman patra par likhi hoti hai, samay par naya banwa lein.</li></ol>` + noteHi("edistrict.up.gov.in"),
+      en: `<h3>What is it for?</h3><p>Income certificate is needed for scholarships, Kanya Sumangala and many schemes. In UP it is made through the e-District portal.</p>
+<h3>Documents</h3><ul><li>Aadhaar card, photo</li><li>Family income details, ration card (if available)</li></ul>
+<h3>How to apply</h3><ol><li>Register on the official portal edistrict.up.gov.in and apply for the income certificate, or get it done through a CSC.</li><li>After verification (lekhpal/tehsil level), download the certificate online.</li><li>Validity is printed on the certificate; renew it in time.</li></ol>` + noteEn("edistrict.up.gov.in") });
+
+  set("digilocker", null,
+    { hi: `<h3>Labh kya hai?</h3><ul><li>Aadhaar, driving licence, gaadi RC, marksheet jaise sarkari dastavej mobile me digital roop me milte hain.</li><li>DigiLocker se jaari dastavej asal dastavej ke barabar maane ja sakte hain (niyam dekhein).</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li>Official website digilocker.gov.in ya DigiLocker app par Aadhaar se jude mobile number se khata kholein.</li><li>"Issued Documents" me apne dastavej jodein.</li><li>Password aur OTP kisi ke saath sajha na karein.</li></ol>` + noteHi("digilocker.gov.in"),
+      en: `<h3>What is the benefit?</h3><ul><li>Government documents like Aadhaar, driving licence, vehicle RC and marksheets are available digitally on mobile.</li><li>Documents issued through DigiLocker may be treated like originals (check the rules).</li></ul>
+<h3>How to apply</h3><ol><li>Open an account on the official website digilocker.gov.in or the DigiLocker app using your Aadhaar-linked mobile number.</li><li>Add your documents under "Issued Documents".</li><li>Never share your password or OTP with anyone.</li></ol>` + noteEn("digilocker.gov.in") });
+
+  set("epfo-uan", null,
+    { hi: `<h3>Labh / jaankari</h3><ul><li>Naukri karne walon ka PF (Provident Fund) UAN number se judta hai; naukri badalne par UAN wahi rehta hai.</li><li>Balance, passbook aur KYC ki sthiti EPFO portal par dekhi ja sakti hai.</li></ul>
+<h3>Dastavej / KYC</h3><ul><li>Aadhaar, PAN aur bank khata — teeno ki jaankari mili honi chahiye.</li></ul>
+<h3>Kaise karein?</h3><ol><li>Official portal epfindia.gov.in par UAN activate karein.</li><li>Aadhaar, PAN aur bank KYC poora karein taaki PF nikaalne/transfer me dikkat na ho.</li><li>Naukri badalne par purana PF naye khate me transfer karein; PF nikaalne ke niyam portal par padhein.</li></ol>` + noteHi("epfindia.gov.in"),
+      en: `<h3>Information</h3><ul><li>Employees' PF (Provident Fund) is linked to a UAN number; the UAN stays the same when you change jobs.</li><li>Balance, passbook and KYC status can be seen on the EPFO portal.</li></ul>
+<h3>Documents / KYC</h3><ul><li>Aadhaar, PAN and bank account — details must match across all three.</li></ul>
+<h3>How to do it</h3><ol><li>Activate your UAN on the official portal epfindia.gov.in.</li><li>Complete Aadhaar, PAN and bank KYC so PF withdrawal/transfer is smooth.</li><li>Transfer old PF to the new account when changing jobs; read PF withdrawal rules on the portal.</li></ol>` + noteEn("epfindia.gov.in") });
+
+  /* Pehle se vistrit post me asal rakam/shartein jodi gayin */
+  var ay = byId["ayushman-bharat-card"];
+  if (ay) {
+    ay.body.hi = ay.body.hi.replace("seema nahi hai.</p>",
+      "seema nahi hai.</p><p><b>70 saal se upar ke buzurgon</b> ke liye bhi ₹5 lakh tak ke muft ilaaj ka alag card banta hai, chahe parivar pehle se yojana me ho ya na ho — patra portal par check karein.</p>");
+    ay.body.en = ay.body.en.replace("no limit on family size.</p>",
+      "no limit on family size.</p><p><b>Senior citizens above 70 years</b> also get a separate card for free treatment up to ₹5 lakh, whether or not the family is already covered — check eligibility on the portal.</p>");
+    ay.date = "2026-12-22";
+  }
+  var aw = byId["pm-awas-yojana"];
+  if (aw) {
+    aw.body.hi = aw.body.hi.replace("<li>Madad ki rakam kishton me, nirmaan ke charan ke hisaab se milti hai.</li>",
+      "<li>Gramin kshetra me madad aam taur par <b>₹1.20 lakh</b> (pahadi/durgam kshetra me ₹1.30 lakh) hoti hai, saath me shauchalay ke liye alag madad aur MGNREGA mazdoori ke niyam hain.</li><li>Madad ki rakam kishton me, nirmaan ke charan ke hisaab se milti hai.</li>");
+    aw.body.en = aw.body.en.replace("<li>Assistance is paid in instalments linked to construction stages.</li>",
+      "<li>In rural areas assistance is generally <b>₹1.20 lakh</b> (₹1.30 lakh in hilly/difficult areas), with separate support for toilets and MGNREGA wage rules.</li><li>Assistance is paid in instalments linked to construction stages.</li>");
+    aw.date = "2026-12-22";
+  }
+  var sc = byId["up-scholarship"];
+  if (sc) {
+    sc.body.hi = sc.body.hi.replace("<p><b>Dhyaan dein:</b> Har saal ki antim tareekh aur aay seema alag ho sakti hai.",
+      "<p><b>Aay seema (aam taur par):</b> Pre-matric ke liye parivar ki saalana aay ₹1 lakh tak aur post-matric ke liye ₹2 lakh tak hoti hai — taaza niyam portal par check karein.</p>\n<p><b>Dhyaan dein:</b> Har saal ki antim tareekh aur aay seema alag ho sakti hai.");
+    sc.body.en = sc.body.en.replace("<p><b>Note:</b> Deadlines and income limits can change every year.",
+      "<p><b>Income limit (generally):</b> up to ₹1 lakh a year for pre-matric and ₹2 lakh for post-matric — check the latest rules on the portal.</p>\n<p><b>Note:</b> Deadlines and income limits can change every year.");
+    sc.date = "2026-12-22";
+  }
+})();
