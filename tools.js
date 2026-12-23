@@ -427,7 +427,9 @@
     on("pwBtn", "click", function () {
       var len = Math.min(64, Math.max(8, Math.round(num("pwLen") || 16)));
       var chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!@#$%&*?";
-      var buf = new Uint32Array(len); (window.crypto || {}).getRandomValues ? crypto.getRandomValues(buf) : buf.forEach(function (_, i) { buf[i] = Math.random() * 4294967296; });
+      /* Password sirf crypto se — Math.random wala kamzor raasta hata diya */
+      if (!(window.crypto && crypto.getRandomValues)) return out("pwResult", L("Is browser me surakshit password nahi ban sakta.", "This browser cannot make a secure password."));
+      var buf = new Uint32Array(len); crypto.getRandomValues(buf);
       lastPw = Array.prototype.map.call(buf, function (n) { return chars[n % chars.length]; }).join("");
       out("pwResult", "<b style='word-break:break-all'>" + esc(lastPw) + "</b>");
     });

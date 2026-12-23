@@ -12,6 +12,12 @@ function setPanel(el, open) {
 }
 const panelOpen = el => !!el && !el.hidden && el.style.display !== "none";
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* Sirf http/https link hi chale — javascript:/data: wala link (galti se ya
+   import file se aaya ho) click par code nahi chala sakta. ECC security-review. */
+const safeUrl = u => {
+  const s = String(u || "").trim();
+  return /^https?:\/\/[^\s"'<>]+$/i.test(s) ? s : "";
+};
 
 const I18N = {
   hi: {
@@ -555,11 +561,11 @@ function renderPost(id) {
       ].filter(r => r[1]);
         return rows.length ? `<h3 class="table-heading">🏛️ ${esc(at("schemeInfo"))}</h3>
         <table class="info-table"><tbody>${rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table>` : ""; })()}
-      ${p.meta && p.meta.image ? `<p><img src="${esc(p.meta.image)}" alt="" style="max-width:100%;border-radius:14px"></p>` : ""}
+      ${p.meta && safeUrl(p.meta.image) ? `<p><img src="${esc(safeUrl(p.meta.image))}" alt="${esc(p.title[lang])}" loading="lazy" style="max-width:100%;border-radius:14px"></p>` : ""}
       ${p.meta && p.meta.lastVerified ? `<p class="muted">✔️ ${esc(at("lastVerified"))}: ${esc(fmtDate(p.meta.lastVerified))}</p>` : ""}
       <div class="notice">⚠️ ${esc(t().notice)}</div>
       <div class="post-actions">
-        ${p.official && p.official.url ? `<a class="btn accent" href="${esc(p.official.url)}" target="_blank" rel="noopener">🌐 ${esc(t().officialSite)}: ${esc(p.official.name)} ↗</a>` : ""}
+        ${p.official && safeUrl(p.official.url) ? `<a class="btn accent" href="${esc(safeUrl(p.official.url))}" target="_blank" rel="noopener noreferrer">🌐 ${esc(t().officialSite)}: ${esc(p.official.name)} ↗</a>` : ""}
         <button type="button" class="bookmark-btn ${saved ? "saved" : ""}" data-bookmark="${esc(p.id)}">${saved ? "★ " + esc(t().savedBtn) : "☆ " + esc(t().save)}</button>
         <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(p.title[lang] + "\n" + url)}">💬 ${esc(t().whatsapp)}</a>
         <button type="button" class="btn" id="copyBtn">🔗 ${esc(t().copyLink)}</button>
@@ -585,6 +591,21 @@ function renderPost(id) {
   setMeta('meta[property="og:type"]', "article");
   const canon = document.querySelector('link[rel="canonical"]');
   if (canon) canon.setAttribute("href", url);
+  /* Post ka Article schema (ECC seo skill) — Google ko post ki pehchan mile */
+  let ld = document.getElementById("postLd");
+  if (!ld) {
+    ld = document.createElement("script");
+    ld.type = "application/ld+json"; ld.id = "postLd";
+    document.head.appendChild(ld);
+  }
+  ld.textContent = JSON.stringify({
+    "@context": "https://schema.org", "@type": "Article",
+    headline: p.title[lang], description: p.excerpt[lang],
+    datePublished: p.date, inLanguage: lang === "hi" ? "hi" : "en",
+    mainEntityOfPage: url,
+    author: { "@type": "Organization", name: "Sarkari Jankari" },
+    publisher: { "@type": "Organization", name: "Sarkari Jankari" }
+  });
   window.scrollTo(0, 0);
 }
 
@@ -604,6 +625,8 @@ function route() {
   setMeta0('meta[name="twitter:description"]', t().heroSub);
   const canon0 = document.querySelector('link[rel="canonical"]');
   if (canon0) canon0.setAttribute("href", "https://sarkari-jaankari-website.vercel.app/");
+  const oldLd = document.getElementById("postLd");
+  if (oldLd && !hash.startsWith("#/post/")) oldLd.remove();
   const parts = hash.replace(/^#\//, "").split("/");
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
@@ -726,7 +749,7 @@ function botAnswer(question) {
   if (!results.length) return { text: L.botNotFound };
   const top = results[0];
   const links = results.map(p => ({ label: "📄 " + L.botOpen + ": " + p.title[lang], href: "#/post/" + p.id, postId: p.id }));
-  if (top.official && top.official.url) links.push({ label: "🌐 " + L.botOfficial + ": " + top.official.name, href: top.official.url, external: true });
+  if (top.official && safeUrl(top.official.url)) links.push({ label: "🌐 " + L.botOfficial + ": " + top.official.name, href: safeUrl(top.official.url), external: true });
   return { text: L.botFound + "\n\n" + top.title[lang] + "\n" + top.excerpt[lang], links };
 }
 function askBot(text) {
@@ -762,7 +785,7 @@ function loadSupabase() {
     if (!supaConfigured) return resolve(null);
     // Library peeche se load hoti hai taaki slow network par page na atke
     const el = document.createElement("script");
-    el.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js";
+    el.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.min.js";
     el.async = true;
     const timer = setTimeout(() => resolve(null), 6000);
     el.onload = () => {
@@ -984,6 +1007,7 @@ async function logAudit(action, postId, detail) {
 }
 function postToRow(p) {
   const meta = Object.assign({}, p.meta || {});
+  if (meta.image) meta.image = safeUrl(meta.image);
   if (p.jobInfo) meta.jobInfo = p.jobInfo;
   if (p.state) meta.state = p.state;
   if (p.column) meta.column = p.column;
@@ -994,7 +1018,7 @@ function postToRow(p) {
     body_hi: (p.body && p.body.hi) || "", body_en: (p.body && p.body.en) || "",
     tags: p.tags || [],
     official_name: (p.official && p.official.name) || "",
-    official_url: (p.official && p.official.url) || "",
+    official_url: safeUrl(p.official && p.official.url),
     is_published: postStatus(p) === "published"
   };
   if (dbHasNewCols) {
