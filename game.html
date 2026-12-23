@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>IC Pakdo Game — मुफ़्त ऑनलाइन गेम | Sarkari Jankari</title>
+    <meta name="description" content="IC Pakdo — 60 second ka muft mobile repairing game. Girte IC chip, battery aur display pakdo, paani aur short-circuit se bacho. Bina download, seedha browser me khelo.">
+    <link rel="canonical" href="https://sarkari-jaankari-website.vercel.app/game.html">
+    <meta property="og:title" content="IC Pakdo Game — Sarkari Jankari">
+    <meta property="og:description" content="60 second ka muft game — IC chip pakdo, short-circuit se bacho!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sarkari-jaankari-website.vercel.app/game.html">
+    <meta property="og:image" content="https://sarkari-jaankari-website.vercel.app/og-image.png">
+    <style>
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      :root {
+        --bg: #eef2fb;
+        --panel: #ffffff;
+        --ink: #17233f;
+        --muted: #5b6a8c;
+        --line: #d8e0f2;
+        --accent: #ff7a1a;
+        --accent-ink: #ffffff;
+        --chip: #eef2fb;
+        --good: #0e9f6e;
+        --bad: #e23b3b;
+        --shadow: 0 18px 40px rgba(23, 35, 63, .16);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1120;
+          --panel: #141d33;
+          --ink: #eef2fb;
+          --muted: #9fb0d0;
+          --line: #263356;
+          --chip: #1b2745;
+          --shadow: 0 18px 40px rgba(0, 0, 0, .45);
+        }
+      }
+      html, body { margin: 0; }
+      body {
+        font-family: "Nunito", system-ui, sans-serif;
+        background:
+          radial-gradient(560px 380px at 12% -6%, rgba(255,122,26,.20), transparent 60%),
+          radial-gradient(640px 420px at 96% 4%, rgba(59,130,246,.22), transparent 60%),
+          var(--bg);
+        color: var(--ink);
+        min-height: 100dvh;
+        padding: 14px 14px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), 18px);
+      }
+      .wrap { max-width: 540px; margin: 0 auto; }
+      header { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 2px 2px 12px; }
+      h1 {
+        font-family: "Baloo 2", system-ui, sans-serif;
+        font-size: clamp(30px, 8vw, 40px);
+        line-height: 1; margin: 0; letter-spacing: .2px;
+      }
+      h1 .pop { color: var(--accent); }
+      .tagline { margin: 5px 0 0; color: var(--muted); font-weight: 700; font-size: 14.5px; }
+      .icon-btn {
+        flex: 0 0 auto; width: 46px; height: 46px; border-radius: 14px;
+        border: 1.5px solid var(--line); background: var(--panel); color: var(--ink);
+        display: grid; place-items: center; cursor: pointer;
+      }
+      .icon-btn svg { width: 22px; height: 22px; }
+      .icon-btn svg[hidden] { display: none; }
+      .icon-btn:active { transform: scale(.96); }
+
+      .hud {
+        display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; margin-bottom: 10px;
+      }
+      .hud .cell {
+        background: var(--panel); border: 1.5px solid var(--line); border-radius: 16px;
+        padding: 7px 6px 8px; text-align: center;
+      }
+      .hud .label { font-size: 11px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+      .hud .value { font-family: "Baloo 2", sans-serif; font-size: 24px; font-weight: 800; line-height: 1.15; }
+      .hud .value.warn { color: var(--bad); }
+      .lives { display: flex; justify-content: center; gap: 3px; padding-top: 4px; min-height: 28px; }
+      .lives svg { width: 21px; height: 21px; }
+      .lives .lost { opacity: .22; filter: grayscale(1); }
+      .combo-hot { color: var(--accent) !important; }
+
+      .stage {
+        position: relative; border-radius: 22px; overflow: hidden;
+        box-shadow: var(--shadow); border: 1.5px solid var(--line);
+        background: #101a30;
+      }
+      canvas { display: block; width: 100%; aspect-ratio: 4 / 5; touch-action: none; cursor: grab; }
+      canvas:active { cursor: grabbing; }
+
+      .overlay {
+        position: absolute; inset: 0; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; text-align: center;
+        padding: 22px; gap: 12px;
+        background: linear-gradient(180deg, rgba(10,16,32,.55), rgba(10,16,32,.82));
+        color: #f4f7ff;
+      }
+      .overlay[hidden] { display: none; }
+      .overlay h2 {
+        font-family: "Baloo 2", sans-serif; margin: 0;
+        font-size: clamp(30px, 8.5vw, 42px); line-height: 1.05;
+      }
+      .overlay p { margin: 0; font-weight: 700; color: #c9d6f2; max-width: 38ch; font-size: 15.5px; line-height: 1.45; }
+      .big-score { font-family: "Baloo 2", sans-serif; font-size: 58px; font-weight: 800; line-height: 1; color: #ffb020; }
+      .best-line { font-weight: 800; color: #c9d6f2; }
+      .best-line b { color: #fff; }
+
+      .btn {
+        font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 20px;
+        border: 0; border-radius: 16px; padding: 13px 34px; min-height: 52px;
+        background: linear-gradient(180deg, #ffa03c, var(--accent)); color: var(--accent-ink);
+        box-shadow: 0 8px 0 #c2540a, 0 16px 26px rgba(255,122,26,.35);
+        cursor: pointer;
+      }
+      .btn:active { transform: translateY(5px); box-shadow: 0 3px 0 #c2540a; }
+      .btn.secondary {
+        background: var(--panel); color: var(--ink); border: 1.5px solid var(--line);
+        box-shadow: none; font-size: 17px; padding: 11px 24px; min-height: 48px;
+      }
+
+      .legend {
+        margin-top: 12px; background: var(--panel); border: 1.5px solid var(--line);
+        border-radius: 18px; padding: 12px 14px;
+      }
+      .legend h3 { margin: 0 0 9px; font-family: "Baloo 2", sans-serif; font-size: 17px; }
+      .legend ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+      .legend li { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 14px; }
+      .legend .pts { margin-left: auto; font-family: "Baloo 2", sans-serif; font-weight: 800; white-space: nowrap; }
+      .legend .pts.good { color: var(--good); }
+      .legend .pts.bad { color: var(--bad); }
+      .legend svg { width: 26px; height: 26px; flex: 0 0 auto; }
+      .how { margin: 11px 2px 0; color: var(--muted); font-weight: 700; font-size: 14px; line-height: 1.5; text-align: center; }
+      .controls-row { display: flex; gap: 10px; justify-content: center; margin-top: 12px; }
+      .controls-row .btn { flex: 1; max-width: 250px; }
+      @media (max-width: 380px) {
+        .legend ul { grid-template-columns: 1fr; }
+        .hud .value { font-size: 20px; }
+      }
+    
+      .tiranga{height:8px;border-radius:99px;margin:0 0 12px;background:linear-gradient(90deg,#f97316 0 33%,#f8fafc 33% 66%,#16a34a 66% 100%);box-shadow:0 2px 8px rgba(23,35,63,.18)}
+      .back-home{display:inline-block;margin:0 0 10px;padding:8px 14px;border-radius:99px;background:linear-gradient(90deg,#ea580c,#1d4ed8,#15803d);color:#fff;font-weight:800;font-size:14px;text-decoration:none}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="tiranga" aria-hidden="true"></div>
+      <a class="back-home" href="./#/">← Sarkari Jankari — Home</a>
+      <header>
+        <div>
+          <h1>IC <span class="pop">Pakdo!</span></h1>
+          <p class="tagline">Girte hue mobile parts toolbox me pakdo, paani se bacho.</p>
+        </div>
+        <button class="icon-btn" id="soundBtn" aria-label="Awaaz band karo" title="Awaaz on/off">
+          <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>
+          <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="m16 9 6 6M22 9l-6 6"/></svg>
+        </button>
+      </header>
+
+      <div class="hud" aria-live="off">
+        <div class="cell"><div class="label">Score</div><div class="value" id="scoreVal">0</div></div>
+        <div class="cell"><div class="label">Samay</div><div class="value" id="timeVal">60</div></div>
+        <div class="cell"><div class="label">Combo</div><div class="value" id="comboVal">x1</div></div>
+        <div class="cell"><div class="label">Jaan</div><div class="lives" id="livesVal"></div></div>
+      </div>
+
+      <div class="stage">
+        <canvas id="game" width="480" height="600" aria-label="IC Pakdo game board"></canvas>
+
+        <div class="overlay" id="startOverlay">
+          <h2>Workshop taiyaar hai!</h2>
+          <p>60 second me zyada se zyada parts pakdo. Lagatar pakdne se combo badhega aur score dugna-tiguna hoga. Paani aur short-circuit pakda to ek jaan jayegi.</p>
+          <button class="btn" id="startBtn">Khel Shuru Karo</button>
+          <p style="font-size:13.5px">Ungli ghumao ya mouse chalao — computer par ← → keys bhi chalengi.</p>
+        </div>
+
+        <div class="overlay" id="pauseOverlay" hidden>
+          <h2>Ruka hua hai</h2>
+          <p>Chai break ho gaya? Jab taiyaar ho, wapas shuru karo.</p>
+          <button class="btn" id="resumeBtn">Wapas Khelo</button>
+        </div>
+
+        <div class="overlay" id="overOverlay" hidden>
+          <h2 id="overTitle">Samay khatm!</h2>
+          <div class="big-score" id="finalScore">0</div>
+          <p class="best-line" id="bestLine"></p>
+          <p id="overMsg"></p>
+          <button class="btn" id="againBtn">Ek Baar Aur</button>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <button class="btn secondary" id="pauseBtn" hidden>Roko</button>
+        <button class="btn secondary" id="restartBtn" hidden>Naya Khel</button>
+      </div>
+
+      <section class="legend" aria-label="Points ki jaankari">
+        <h3>Kya pakdein, kya chhodein</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16" rx="3" fill="#2b3a5e"/><rect x="12.5" y="12.5" width="7" height="7" rx="1.5" fill="#8fb4ff"/><path d="M12 8V4M16 8V4M20 8V4M12 28v-4M16 28v-4M20 28v-4M8 12H4M8 16H4M8 20H4M28 12h-4M28 16h-4M28 20h-4" stroke="#c9d6f2" stroke-width="2" stroke-linecap="round"/></svg>
+            IC Chip <span class="pts good">+10</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32"><rect x="6" y="9" width="18" height="14" rx="3" fill="#0e9f6e"/><rect x="24.5" y="13" width="3.5" height="6" rx="1.5" fill="#0b7a54"/><path d="M16.5 11.5 12.5 17h3l-1.6 4.5L18.5 16h-3z" fill="#fff"/></svg>
+            Battery <span class="pts good">+15</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="26" rx="3.5" fill="#17233f"/><rect x="11.5" y="6.5" width="9" height="16" rx="1.5" fill="#57c8ff"/><circle cx="16" cy="26" r="1.7" fill="#c9d6f2"/></svg>
+            Display <span class="pts good">+20</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16" rx="3" fill="#ffb020"/><rect x="12.5" y="12.5" width="7" height="7" rx="1.5" fill="#fff3d6"/><path d="M12 8V4M16 8V4M20 8V4M12 28v-4M16 28v-4M20 28v-4M8 12H4M8 16H4M8 20H4M28 12h-4M28 16h-4M28 20h-4" stroke="#e08a00" stroke-width="2" stroke-linecap="round"/></svg>
+            Sunehri IC <span class="pts good">+50</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32"><path d="M16 3c4.5 6.2 8 10.6 8 15a8 8 0 1 1-16 0c0-4.4 3.5-8.8 8-15z" fill="#3b82f6"/><ellipse cx="12.8" cy="19" rx="2.2" ry="3.2" fill="#bcd8ff" transform="rotate(-18 12.8 19)"/></svg>
+            Paani <span class="pts bad">−1 jaan</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32"><path d="M18 2 6 18h7l-2.5 12L24 13h-7.5z" fill="#ffd21f" stroke="#e08a00" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            Short-circuit <span class="pts bad">−1 jaan</span>
+          </li>
+        </ul>
+      </section>
+
+      <p class="how">Har 15 second me speed badhegi. Achha part chhoot gaya to sirf combo tootega, jaan nahi jayegi.</p>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+        var W = 480, H = 600;
+        var canvas = document.getElementById("game");
+        var ctx = canvas.getContext("2d");
+        var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        var scoreVal = document.getElementById("scoreVal");
+        var timeVal = document.getElementById("timeVal");
+        var comboVal = document.getElementById("comboVal");
+        var livesVal = document.getElementById("livesVal");
+        var startOverlay = document.getElementById("startOverlay");
+        var pauseOverlay = document.getElementById("pauseOverlay");
+        var overOverlay = document.getElementById("overOverlay");
+        var pauseBtn = document.getElementById("pauseBtn");
+        var restartBtn = document.getElementById("restartBtn");
+
+        var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9C.6 8.6 2.4 5 5.9 5c2 0 3.4 1.1 4.1 2.4h4C14.7 6.1 16.1 5 18.1 5c3.5 0 5.3 3.6 3.7 7-2.3 4.4-9.8 9-9.8 9z" fill="#e23b3b" transform="scale(.92) translate(1,0)"/></svg>';
+
+        // ---- Sound (WebAudio, starts on first tap) ----
+        var audioCtx = null, soundOn = true;
+        function ensureAudio() {
+          if (!audioCtx) {
+            var AC = window.AudioContext || window.webkitAudioContext;
+            if (AC) audioCtx = new AC();
+          }
+          if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+        }
+        function tone(freq, dur, type, vol, slideTo) {
+          if (!soundOn || !audioCtx) return;
+          var t = audioCtx.currentTime;
+          var osc = audioCtx.createOscillator();
+          var gain = audioCtx.createGain();
+          osc.type = type || "sine";
+          osc.frequency.setValueAtTime(freq, t);
+          if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, t + dur);
+          gain.gain.setValueAtTime(vol || 0.12, t);
+          gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+          osc.connect(gain).connect(audioCtx.destination);
+          osc.start(t); osc.stop(t + dur + 0.02);
+        }
+        function sfx(name) {
+          if (name === "catch") { tone(660, 0.1, "triangle", 0.14, 990); }
+          else if (name === "gold") { tone(880, 0.12, "triangle", 0.15); setTimeout(function(){ tone(1320, 0.18, "triangle", 0.15); }, 70); }
+          else if (name === "bad") { tone(220, 0.28, "sawtooth", 0.1, 90); }
+          else if (name === "miss") { tone(300, 0.12, "sine", 0.06, 200); }
+          else if (name === "level") { tone(523, 0.1, "triangle", 0.13); setTimeout(function(){ tone(784, 0.16, "triangle", 0.13); }, 90); }
+          else if (name === "over") { tone(523, 0.16, "triangle", 0.14); setTimeout(function(){ tone(392, 0.16, "triangle", 0.14); }, 150); setTimeout(function(){ tone(659, 0.3, "triangle", 0.15); }, 300); }
+        }
+
+        var soundBtn = document.getElementById("soundBtn");
+        soundBtn.addEventListener("click", function () {
+          soundOn = !soundOn;
+          document.getElementById("soundOnIcon").hidden = !soundOn;
+          document.getElementById("soundOffIcon").hidden = soundOn;
+          soundBtn.setAttribute("aria-label", soundOn ? "Awaaz band karo" : "Awaaz chalu karo");
+          if (soundOn) { ensureAudio(); tone(660, 0.09, "triangle", 0.12); }
+        });
+
+        // ---- Game state ----
+        var state = "menu"; // menu | playing | paused | over
+        var score = 0, best = 0, lives = 3, combo = 0, timeLeft = 60, level = 1;
+        var items = [], particles = [], floaters = [];
+        var spawnTimer = 0, shake = 0, elapsed = 0, lastTs = 0;
+        var box = { x: W / 2, targetX: W / 2, w: 104, h: 58, y: H - 78 };
+        var keys = {};
+
+        var TYPES = {
+          chip:    { pts: 10, r: 21 },
+          battery: { pts: 15, r: 21 },
+          display: { pts: 20, r: 22 },
+          gold:    { pts: 50, r: 21 },
+          water:   { pts: 0,  r: 20, bad: true },
+          spark:   { pts: 0,  r: 20, bad: true }
+        };
+
+        function multiplier() { return Math.min(4, 1 + Math.floor(combo / 8)); }
+
+        function updateHud() {
+          scoreVal.textContent = score;
+          var t = Math.max(0, Math.ceil(timeLeft));
+          timeVal.textContent = t;
+          timeVal.className = "value" + (t <= 10 && state === "playing" ? " warn" : "");
+          comboVal.textContent = "x" + multiplier();
+          comboVal.className = "value" + (multiplier() > 1 ? " combo-hot" : "");
+          var html = "";
+          for (var i = 0; i < 3; i++) {
+            html += '<span class="' + (i < lives ? "" : "lost") + '">' + HEART + "</span>";
+          }
+          livesVal.innerHTML = html;
+        }
+
+        function pickType() {
+          var badChance = 0.16 + (level - 1) * 0.045; // 16% -> ~30%
+          var roll = Math.random();
+          if (roll < badChance) return Math.random() < 0.55 ? "water" : "spark";
+          roll = Math.random();
+          if (roll < 0.05) return "gold";
+          if (roll < 0.22) return "display";
+          if (roll < 0.48) return "battery";
+          return "chip";
+        }
+
+        function spawn() {
+          var type = pickType();
+          var r = TYPES[type].r;
+          items.push({
+            type: type,
+            x: r + 8 + Math.random() * (W - 2 * r - 16),
+            y: -30,
+            r: r,
+            vy: 175 + level * 42 + Math.random() * 70,
+            vx: (Math.random() - 0.5) * 36,
+            rot: (Math.random() - 0.5) * 0.7,
+            vr: (Math.random() - 0.5) * 1.6,
+            wob: Math.random() * Math.PI * 2
+          });
+        }
+
+        function burst(x, y, color, n) {
+          if (reducedMotion) n = Math.min(n, 4);
+          for (var i = 0; i < n; i++) {
+            var a = Math.random() * Math.PI * 2;
+            var sp = 60 + Math.random() * 190;
+            particles.push({
+              x: x, y: y,
+              vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 70,
+              life: 0.55 + Math.random() * 0.35, age: 0,
+              r: 2.5 + Math.random() * 3.5, color: color
+            });
+          }
+        }
+
+        function floater(x, y, text, color) {
+          floaters.push({ x: x, y: y, text: text, color: color, age: 0, life: 0.9 });
+        }
+
+        function startGame() {
+          ensureAudio();
+          score = 0; lives = 3; combo = 0; timeLeft = 60; level = 1;
+          items = []; particles = []; floaters = [];
+          spawnTimer = 0.25; shake = 0; elapsed = 0;
+          box.x = W / 2; box.targetX = W / 2;
+          state = "playing";
+          startOverlay.hidden = true;
+          overOverlay.hidden = true;
+          pauseOverlay.hidden = true;
+          pauseBtn.hidden = false;
+          restartBtn.hidden = false;
+          pauseBtn.textContent = "Roko";
+          updateHud();
+        }
+
+        function endGame(reason) {
+          state = "over";
+          if (score > best) best = score;
+          document.getElementById("overTitle").textContent =
+            reason === "lives" ? "Jaan khatm!" : "Samay khatm!";
+          document.getElementById("finalScore").textContent = score;
+          document.getElementById("bestLine").innerHTML =
+            "Is baithak ka sabse bada score: <b>" + best + "</b>";
+          var msg;
+          if (score >= 700) msg = "Wah ustaad! Itni tez haath to dukaan par bhi kaam aayega.";
+          else if (score >= 450) msg = "Bahut badhiya! Ek aur khel me 700 paar pakka.";
+          else if (score >= 250) msg = "Achha khela! Combo lamba rakho, score tezi se badhega.";
+          else msg = "Koi baat nahi, pehla khel aisa hi hota hai. Ek baar aur try karo!";
+          document.getElementById("overMsg").textContent = msg;
+          overOverlay.hidden = false;
+          pauseBtn.hidden = true;
+          sfx("over");
+          updateHud();
+        }
+
+        function setPaused(p) {
+          if (p && state === "playing") {
+            state = "paused";
+            pauseOverlay.hidden = false;
+            pauseBtn.textContent = "Chalu Karo";
+          } else if (!p && state === "paused") {
+            ensureAudio();
+            state = "playing";
+            pauseOverlay.hidden = true;
+            pauseBtn.textContent = "Roko";
+          }
+        }
+
+        // ---- Drawing ----
+        function roundRect(x, y, w, h, r) {
+          ctx.beginPath();
+          ctx.moveTo(x + r, y);
+          ctx.arcTo(x + w, y, x + w, y + h, r);
+          ctx.arcTo(x + w, y + h, x, y + h, r);
+          ctx.arcTo(x, y + h, x, y, r);
+          ctx.arcTo(x, y, x + w, y, r);
+          ctx.closePath();
+        }
+
+        function drawBackground() {
+          var g = ctx.createLinearGradient(0, 0, 0, H);
+          g.addColorStop(0, "#16233f");
+          g.addColorStop(0.65, "#101a30");
+          g.addColorStop(1, "#0c1426");
+          ctx.fillStyle = g;
+          ctx.fillRect(0, 0, W, H);
+
+          // circuit traces
+          ctx.strokeStyle = "rgba(110,160,255,0.13)";
+          ctx.lineWidth = 2;
+          var traces = [
+            [30, 0, 30, 150, 110, 150], [450, 0, 450, 200, 370, 200],
+            [70, 600, 70, 430, 160, 430], [410, 600, 410, 470, 320, 470],
+            [0, 300, 80, 300, 80, 380], [480, 340, 400, 340, 400, 260]
+          ];
+          for (var i = 0; i < traces.length; i++) {
+            var t = traces[i];
+            ctx.beginPath();
+            ctx.moveTo(t[0], t[1]); ctx.lineTo(t[2], t[3]); ctx.lineTo(t[4], t[5]);
+            ctx.stroke();
+            ctx.fillStyle = "rgba(110,160,255,0.35)";
+            ctx.beginPath(); ctx.arc(t[4], t[5], 4, 0, Math.PI * 2); ctx.fill();
+          }
+
+          // workbench
+          ctx.fillStyle = "#1d2c4d";
+          ctx.fillRect(0, H - 26, W, 26);
+          ctx.fillStyle = "rgba(255,176,32,0.85)";
+          ctx.fillRect(0, H - 26, W, 3);
+        }
+
+        function drawChip(gold) {
+          ctx.strokeStyle = gold ? "#e08a00" : "#aebfdf";
+          ctx.lineWidth = 3; ctx.lineCap = "round";
+          var i, p;
+          for (i = -1; i <= 1; i++) {
+            p = i * 11;
+            ctx.beginPath(); ctx.moveTo(p, -14); ctx.lineTo(p, -21); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(p, 14); ctx.lineTo(p, 21); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(-14, p); ctx.lineTo(-21, p); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(14, p); ctx.lineTo(21, p); ctx.stroke();
+          }
+          ctx.fillStyle = gold ? "#ffb020" : "#2b3a5e";
+          roundRect(-15, -15, 30, 30, 5); ctx.fill();
+          ctx.fillStyle = gold ? "#fff3d6" : "#8fb4ff";
+          roundRect(-6.5, -6.5, 13, 13, 2.5); ctx.fill();
+          if (gold) {
+            ctx.fillStyle = "#c2540a";
+            ctx.font = "800 11px 'Baloo 2', sans-serif";
+            ctx.textAlign = "center"; ctx.textBaseline = "middle";
+            ctx.fillText("50", 0, 1);
+          }
+        }
+
+        function drawBattery() {
+          ctx.fillStyle = "#0b7a54";
+          roundRect(15, -6, 6, 12, 2.5); ctx.fill();
+          ctx.fillStyle = "#0e9f6e";
+          roundRect(-19, -13, 35, 26, 5); ctx.fill();
+          ctx.fillStyle = "rgba(255,255,255,0.25)";
+          roundRect(-19, -13, 35, 9, 5); ctx.fill();
+          ctx.fillStyle = "#ffffff";
+          ctx.beginPath();
+          ctx.moveTo(1, -9); ctx.lineTo(-6, 2); ctx.lineTo(-0.5, 2);
+          ctx.lineTo(-3, 9); ctx.lineTo(5, -2.5); ctx.lineTo(-0.5, -2.5);
+          ctx.closePath(); ctx.fill();
+        }
+
+        function drawDisplay() {
+          ctx.fillStyle = "#0d1526";
+          roundRect(-14, -23, 28, 46, 6); ctx.fill();
+          ctx.strokeStyle = "#41598c"; ctx.lineWidth = 2;
+          roundRect(-14, -23, 28, 46, 6); ctx.stroke();
+          var g = ctx.createLinearGradient(0, -19, 0, 14);
+          g.addColorStop(0, "#7fdcff"); g.addColorStop(1, "#2f7fe0");
+          ctx.fillStyle = g;
+          roundRect(-10.5, -19, 21, 33, 3); ctx.fill();
+          ctx.fillStyle = "rgba(255,255,255,0.5)";
+          ctx.beginPath();
+          ctx.moveTo(-10.5, 6); ctx.lineTo(2, -19); ctx.lineTo(8, -19); ctx.lineTo(-4.5, 6);
+          ctx.closePath(); ctx.fill();
+          ctx.fillStyle = "#c9d6f2";
+          ctx.beginPath(); ctx.arc(0, 18.5, 2.6, 0, Math.PI * 2); ctx.fill();
+        }
+
+        function drawWater() {
+          ctx.fillStyle = "#3b82f6";
+          ctx.beginPath();
+          ctx.moveTo(0, -21);
+          ctx.bezierCurveTo(10, -8, 15, -1, 15, 6);
+          ctx.bezierCurveTo(15, 15, 8, 20, 0, 20);
+          ctx.bezierCurveTo(-8, 20, -15, 15, -15, 6);
+          ctx.bezierCurveTo(-15, -1, -10, -8, 0, -21);
+          ctx.fill();
+          ctx.fillStyle = "rgba(220,238,255,0.85)";
+          ctx.beginPath();
+          ctx.ellipse(-5.5, 7, 3.4, 5.4, -0.35, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        function drawSpark() {
+          ctx.fillStyle = "#ffd21f";
+          ctx.strokeStyle = "#e08a00"; ctx.lineWidth = 2; ctx.lineJoin = "round";
+          ctx.beginPath();
+          ctx.moveTo(5, -22); ctx.lineTo(-11, 3); ctx.lineTo(-1, 3);
+          ctx.lineTo(-6, 22); ctx.lineTo(12, -4); ctx.lineTo(1.5, -4);
+          ctx.closePath(); ctx.fill(); ctx.stroke();
+        }
+
+        function drawItem(it) {
+          ctx.save();
+          ctx.translate(it.x, it.y);
+          ctx.rotate(it.rot);
+          // soft glow so items pop off the bench
+          ctx.save();
+          ctx.globalAlpha = 0.18;
+          ctx.fillStyle = it.type === "water" ? "#3b82f6"
+            : it.type === "spark" ? "#ffd21f"
+            : it.type === "gold" ? "#ffb020" : "#8fb4ff";
+          ctx.beginPath(); ctx.arc(0, 0, it.r + 7, 0, Math.PI * 2); ctx.fill();
+          ctx.restore();
+          if (it.type === "chip") drawChip(false);
+          else if (it.type === "gold") drawChip(true);
+          else if (it.type === "battery") drawBattery();
+          else if (it.type === "display") drawDisplay();
+          else if (it.type === "water") drawWater();
+          else if (it.type === "spark") drawSpark();
+          ctx.restore();
+        }
+
+        function drawToolbox() {
+          var x = box.x, y = box.y, w = box.w, h = box.h;
+          ctx.save();
+          ctx.translate(x, y);
+          // shadow
+          ctx.fillStyle = "rgba(0,0,0,0.35)";
+          ctx.beginPath();
+          ctx.ellipse(0, h / 2 + 16, w / 2, 8, 0, 0, Math.PI * 2);
+          ctx.fill();
+          // handle
+          ctx.strokeStyle = "#8a2f14";
+          ctx.lineWidth = 7; ctx.lineCap = "round";
+          ctx.beginPath();
+          ctx.moveTo(-26, -h / 2 + 4);
+          ctx.quadraticCurveTo(0, -h / 2 - 26, 26, -h / 2 + 4);
+          ctx.stroke();
+          // body
+          var g = ctx.createLinearGradient(0, -h / 2, 0, h / 2);
+          g.addColorStop(0, "#ff8a3c"); g.addColorStop(1, "#e85d0c");
+          ctx.fillStyle = g;
+          roundRect(-w / 2, -h / 2, w, h, 10); ctx.fill();
+          // open top (dark inside)
+          ctx.fillStyle = "#5e2408";
+          roundRect(-w / 2 + 5, -h / 2 + 3, w - 10, 13, 6); ctx.fill();
+          ctx.fillStyle = "#8a3a10";
+          roundRect(-w / 2 + 5, -h / 2 + 12, w - 10, 4, 2); ctx.fill();
+          // latch + stripe
+          ctx.fillStyle = "#ffd21f";
+          roundRect(-11, -4, 22, 17, 4); ctx.fill();
+          ctx.fillStyle = "#b97a00";
+          ctx.beginPath(); ctx.arc(0, 4.5, 3.4, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = "rgba(255,255,255,0.28)";
+          ctx.fillRect(-w / 2 + 8, h / 2 - 12, w - 16, 4);
+          ctx.restore();
+        }
+
+        function draw() {
+          ctx.save();
+          if (shake > 0 && !reducedMotion) {
+            ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
+          }
+          drawBackground();
+
+          var i;
+          for (i = 0; i < items.length; i++) drawItem(items[i]);
+          drawToolbox();
+
+          for (i = 0; i < particles.length; i++) {
+            var p = particles[i];
+            ctx.globalAlpha = Math.max(0, 1 - p.age / p.life);
+            ctx.fillStyle = p.color;
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+
+          ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          for (i = 0; i < floaters.length; i++) {
+            var f = floaters[i];
+            ctx.globalAlpha = Math.max(0, 1 - f.age / f.life);
+            ctx.font = "800 24px 'Baloo 2', sans-serif";
+            ctx.lineWidth = 4; ctx.strokeStyle = "rgba(10,16,32,0.75)";
+            ctx.strokeText(f.text, f.x, f.y);
+            ctx.fillStyle = f.color;
+            ctx.fillText(f.text, f.x, f.y);
+          }
+          ctx.globalAlpha = 1;
+          ctx.restore();
+        }
+
+        // ---- Update ----
+        function update(dt) {
+          // toolbox movement
+          var keySpeed = 460;
+          if (keys.left) box.targetX -= keySpeed * dt;
+          if (keys.right) box.targetX += keySpeed * dt;
+          box.targetX = Math.max(box.w / 2 - 6, Math.min(W - box.w / 2 + 6, box.targetX));
+          box.x += (box.targetX - box.x) * Math.min(1, dt * 18);
+
+          if (shake > 0) shake = Math.max(0, shake - dt * 42);
+
+          // particles & floaters always animate
+          var i;
+          for (i = particles.length - 1; i >= 0; i--) {
+            var p = particles[i];
+            p.age += dt;
+            p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 520 * dt;
+            if (p.age >= p.life) particles.splice(i, 1);
+          }
+          for (i = floaters.length - 1; i >= 0; i--) {
+            var f = floaters[i];
+            f.age += dt; f.y -= 56 * dt;
+            if (f.age >= f.life) floaters.splice(i, 1);
+          }
+
+          if (state !== "playing") return;
+
+          elapsed += dt;
+          timeLeft -= dt;
+          var newLevel = Math.min(4, 1 + Math.floor(elapsed / 15));
+          if (newLevel !== level) {
+            level = newLevel;
+            floater(W / 2, 120, "Speed badh gayi!", "#ffb020");
+            sfx("level");
+          }
+          if (timeLeft <= 0) { timeLeft = 0; updateHud(); endGame("time"); return; }
+
+          spawnTimer -= dt;
+          if (spawnTimer <= 0) {
+            spawn();
+            var base = 0.92 - level * 0.13;
+            spawnTimer = Math.max(0.34, base) * (0.75 + Math.random() * 0.5);
+          }
+
+          var catchY = box.y - box.h / 2 + 10;
+          for (i = items.length - 1; i >= 0; i--) {
+            var it = items[i];
+            it.wob += dt * 3;
+            it.y += it.vy * dt;
+            it.x += (it.vx + Math.sin(it.wob) * 14) * dt;
+            it.rot += it.vr * dt;
+            if (it.x < it.r) { it.x = it.r; it.vx = Math.abs(it.vx); }
+            if (it.x > W - it.r) { it.x = W - it.r; it.vx = -Math.abs(it.vx); }
+
+            var caught = it.y + it.r * 0.55 >= catchY &&
+                         it.y - it.r < catchY + 26 &&
+                         Math.abs(it.x - box.x) <= box.w / 2 + it.r * 0.35;
+            if (caught) {
+              items.splice(i, 1);
+              if (TYPES[it.type].bad) {
+                lives -= 1;
+                combo = 0;
+                shake = 13;
+                burst(it.x, catchY, it.type === "water" ? "#3b82f6" : "#ffd21f", 18);
+                floater(it.x, catchY - 34, it.type === "water" ? "Paani!" : "Short-circuit!", "#ff6b6b");
+                sfx("bad");
+                updateHud();
+                if (lives <= 0) { endGame("lives"); return; }
+              } else {
+                combo += 1;
+                var gained = TYPES[it.type].pts * multiplier();
+                score += gained;
+                burst(it.x, catchY, it.type === "gold" ? "#ffb020" : "#7fdcff", it.type === "gold" ? 24 : 12);
+                floater(it.x, catchY - 34, "+" + gained, it.type === "gold" ? "#ffb020" : "#a7f3c9");
+                sfx(it.type === "gold" ? "gold" : "catch");
+                updateHud();
+              }
+              continue;
+            }
+
+            if (it.y - it.r > H - 24) {
+              items.splice(i, 1);
+              if (!TYPES[it.type].bad && combo > 0) {
+                combo = 0;
+                floater(it.x, H - 70, "Combo toota", "#c9d6f2");
+                sfx("miss");
+                updateHud();
+              }
+            }
+          }
+          updateHud();
+        }
+
+        function frame(ts) {
+          if (!lastTs) lastTs = ts;
+          var dt = Math.min(0.05, (ts - lastTs) / 1000);
+          lastTs = ts;
+          update(dt);
+          draw();
+          requestAnimationFrame(frame);
+        }
+
+        // ---- Sizing (crisp on retina) ----
+        function resize() {
+          var rect = canvas.getBoundingClientRect();
+          var dpr = Math.min(2, window.devicePixelRatio || 1);
+          canvas.width = Math.round(rect.width * dpr);
+          canvas.height = Math.round(rect.width * (H / W) * dpr);
+          ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
+        }
+        window.addEventListener("resize", resize);
+
+        // ---- Controls ----
+        function pointerToGameX(clientX) {
+          var rect = canvas.getBoundingClientRect();
+          return (clientX - rect.left) / rect.width * W;
+        }
+        var dragging = false;
+        canvas.addEventListener("pointerdown", function (e) {
+          dragging = true;
+          canvas.setPointerCapture(e.pointerId);
+          box.targetX = pointerToGameX(e.clientX);
+          ensureAudio();
+        });
+        canvas.addEventListener("pointermove", function (e) {
+          if (dragging || e.pointerType === "mouse") {
+            box.targetX = pointerToGameX(e.clientX);
+          }
+        });
+        canvas.addEventListener("pointerup", function () { dragging = false; });
+        canvas.addEventListener("pointercancel", function () { dragging = false; });
+
+        window.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") { keys.left = true; e.preventDefault(); }
+          if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") { keys.right = true; e.preventDefault(); }
+          if (e.key === " " || e.key === "Enter") {
+            if (state === "menu" || state === "over") { startGame(); e.preventDefault(); }
+            else if (state === "paused") { setPaused(false); e.preventDefault(); }
+          }
+          if (e.key === "p" || e.key === "P" || e.key === "Escape") {
+            if (state === "playing") setPaused(true);
+            else if (state === "paused") setPaused(false);
+          }
+        });
+        window.addEventListener("keyup", function (e) {
+          if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") keys.left = false;
+          if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") keys.right = false;
+        });
+
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden && state === "playing") setPaused(true);
+        });
+
+        document.getElementById("startBtn").addEventListener("click", startGame);
+        document.getElementById("againBtn").addEventListener("click", startGame);
+        document.getElementById("resumeBtn").addEventListener("click", function () { setPaused(false); });
+        pauseBtn.addEventListener("click", function () {
+          if (state === "playing") setPaused(true);
+          else if (state === "paused") setPaused(false);
+        });
+        restartBtn.addEventListener("click", startGame);
+
+        // Demo items drifting behind the start overlay
+        for (var i = 0; i < 6; i++) {
+          spawn();
+          items[i].y = 40 + i * 85;
+        }
+        var menuDrift = setInterval(function () {
+          if (state !== "menu") { clearInterval(menuDrift); return; }
+          for (var j = 0; j < items.length; j++) {
+            items[j].y += 0.7;
+            items[j].rot += 0.004;
+            if (items[j].y > H + 30) { items[j].y = -30; items[j].x = 40 + Math.random() * (W - 80); }
+          }
+        }, 16);
+
+        resize();
+        updateHud();
+        requestAnimationFrame(frame);
+      })();
+    </script>
+  </body>
+</html>
