@@ -143,30 +143,20 @@ const store = {
   set(k, v) { try { localStorage.setItem("sj_" + k, JSON.stringify(v)); } catch (e) {} }
 };
 
+let siteSettings = store.get("siteSettings", {});
 let lang = store.get("lang", "hi");
 if (lang !== "hi" && lang !== "en") lang = "hi";
 const t = () => I18N[lang];
-const cats = () => window.SITE_CATEGORIES || [];
+const cats = () => (window.SITE_CATEGORIES || []).concat((siteSettings.categories || []).filter(c => !(window.SITE_CATEGORIES || []).some(x => x.id === c.id)));
 const catById = id => cats().find(c => c.id === id);
 let dbPosts = null;      // null = database nahi mila, array = database se aayi post
 let adminUser = null;    // login admin (null = visitor)
 function allPosts() {
-  if (dbPosts && dbPosts.length) {
-    // Database wali post pehle (admin edit wahi dikhe), posts.js wali baaki post
-    // bhi dikhti rahein taaki ek admin post aane se saari post gayab na hon.
-    const db = dbPosts.filter(p => p.is_published !== false || adminUser);
-    const ids = new Set(db.map(p => p.id));
-    return db.concat((window.SITE_POSTS || []).filter(p => !ids.has(p.id)).slice().reverse())
-      .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
-  }
-  // Database na mile to posts.js wali post (+ is browser ki purani local post)
-  const local = store.get("localPosts", []);
-  const base = window.SITE_POSTS || [];
-  const ids = new Set(local.map(p => p.id));
-  return local.concat(base.filter(p => !ids.has(p.id)).slice().reverse())
-    .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  // Public ko sirf live post: published + schedule aa gaya + expiry nahi hui.
+  // Database wali copy posts.js wali par bhaari padti hai (edit/trash wahi se).
+  return mergedPosts().filter(isLivePost);
 }
-const postById = id => allPosts().find(p => p.id === id);
+const postById = id => { const p = mergedPosts().find(x => x.id === id); return (p && (isLivePost(p) || adminUser)) ? p : undefined; };
 function postColumn(p) {
   if (p.column) return p.column;
   if (p.category === "naukri") return "jobs";
@@ -221,7 +211,7 @@ function postCard(p) {
   const saved = bookmarks().includes(p.id);
   return `<article class="post-card" data-cat="${esc(p.category)}">
     <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
-    <h3><a href="#/post/${esc(p.id)}">${esc(p.title[lang])}</a></h3>
+    <h3><a href="#/post/${esc(p.id)}">${p.is_pinned ? "📌 " : ""}${esc(p.title[lang])}</a></h3>
     <p>${esc(p.excerpt[lang])}</p>
     <div class="card-foot">
       <button type="button" class="bookmark-btn ${saved ? "saved" : ""}" data-bookmark="${esc(p.id)}">${saved ? "★ " + esc(t().savedBtn) : "☆ " + esc(t().save)}</button>
@@ -266,7 +256,8 @@ function columnList(col, posts) {
 }
 function renderHome(activeCat) {
   const posts = allPosts();
-  const tickerPosts = posts.slice(0, 8);
+  const pinnedFirst = posts.slice().sort((a, b) => (b.is_pinned ? 1 : 0) - (a.is_pinned ? 1 : 0));
+  const tickerPosts = pinnedFirst.slice(0, 8);
   const articleColors = ["#1e3a8a", "#c026d3", "#b91c1c", "#ea580c", "#dc2626", "#15803d", "#db2777", "#0284c7"];
   $("#app").innerHTML = `
     <section class="hero hero-compact">
@@ -310,7 +301,7 @@ function renderHome(activeCat) {
 
     <h2 class="band-title">${esc(t().latestArticles)}</h2>
     <div class="article-boxes">
-      ${posts.slice(0, 8).map((p, i) => `<a href="#/post/${esc(p.id)}" style="background:linear-gradient(135deg,${articleColors[i % articleColors.length]},${articleColors[(i + 3) % articleColors.length]})">${esc(p.title[lang])}</a>`).join("")}
+      ${pinnedFirst.slice(0, 8).map((p, i) => `<a href="#/post/${esc(p.id)}" style="background:linear-gradient(135deg,${articleColors[i % articleColors.length]},${articleColors[(i + 3) % articleColors.length]})">${esc(p.title[lang])}</a>`).join("")}
     </div>
 
     <h2 class="band-title">${esc(t().jobAlert)}</h2>
@@ -339,7 +330,7 @@ function renderHome(activeCat) {
 
     <h2 class="section-title">${esc(t().latest)}</h2>
     ${chips(activeCat || "all")}
-    <div id="postList">${grid(!activeCat || activeCat === "all" ? posts.slice(0, 9) : posts.filter(p => p.category === activeCat))}</div>
+    <div id="postList">${grid(!activeCat || activeCat === "all" ? pinnedFirst.slice(0, 9) : posts.filter(p => p.category === activeCat))}</div>
 
     <h2 class="section-title">${esc(t().officialLinks)}</h2>
     <div class="official-strip">
@@ -548,6 +539,14 @@ function renderPost(id) {
         <p class="job-meta-line"><b>${esc(t().jobType)}:</b> ${esc(j.jobType || chk)}<br>
         <b>${esc(t().jobPlace)}:</b> ${esc(j.place || (p.state && p.state !== "all" ? stateName(p.state) : t().allIndia))}</p>`;
       })() : ""}
+      ${(() => { const sc = (p.meta && p.meta.scheme) || {}; const rows = [
+        [at("benefit"), sc.benefit], [at("eligibility"), sc.eligibility],
+        [at("documentsNeeded"), sc.documents], [at("applyProcess"), sc.apply]
+      ].filter(r => r[1]);
+        return rows.length ? `<h3 class="table-heading">🏛️ ${esc(at("schemeInfo"))}</h3>
+        <table class="info-table"><tbody>${rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table>` : ""; })()}
+      ${p.meta && p.meta.image ? `<p><img src="${esc(p.meta.image)}" alt="" style="max-width:100%;border-radius:14px"></p>` : ""}
+      ${p.meta && p.meta.lastVerified ? `<p class="muted">✔️ ${esc(at("lastVerified"))}: ${esc(fmtDate(p.meta.lastVerified))}</p>` : ""}
       <div class="notice">⚠️ ${esc(t().notice)}</div>
       <div class="post-actions">
         ${p.official && p.official.url ? `<a class="btn accent" href="${esc(p.official.url)}" target="_blank" rel="noopener">🌐 ${esc(t().officialSite)}: ${esc(p.official.name)} ↗</a>` : ""}
@@ -564,9 +563,9 @@ function renderPost(id) {
     try { await navigator.clipboard.writeText(url); e.target.textContent = "✓ " + t().copied; }
     catch (err) { e.target.textContent = url; }
   });
-  document.title = p.title[lang] + " — Sarkari Jankari";
+  document.title = ((p.meta && p.meta.seo && p.meta.seo.title) || p.title[lang]) + " — Sarkari Jankari";
   const md = document.querySelector('meta[name="description"]');
-  if (md) md.setAttribute("content", p.excerpt[lang]);
+  if (md) md.setAttribute("content", (p.meta && p.meta.seo && p.meta.seo.description) || p.excerpt[lang]);
   const setMeta = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
   setMeta('meta[property="og:title"]', p.title[lang] + " — Sarkari Jankari");
   setMeta('meta[property="og:description"]', p.excerpt[lang]);
@@ -603,7 +602,7 @@ function route() {
   else if (parts[0] === "job-alert" && parts[1]) renderJobAlert(decodeURIComponent(parts[1]));
   else if (parts[0] === "state") renderState(parts[1] ? decodeURIComponent(parts[1]) : null);
   else if (parts[0] === "tools") renderTools();
-  else if (parts[0] === "admin") { renderHome("all"); openAdmin(); }
+  else if (parts[0] === "admin") renderAdminPage();
   else renderHome("all");
   renderNav(hash);
   if (hash !== lastTrackedHash) { lastTrackedHash = hash; trackView(hash); }
@@ -626,8 +625,9 @@ function renderNav(hash) {
 /* ---------- Language / theme / font ---------- */
 function applyChrome() {
   document.documentElement.lang = lang === "hi" ? "hi" : "en";
-  $("#brandName").textContent = t().brand;
-  $("#brandTag").textContent = t().tag;
+  const brandCfg = siteSettings.brand || {};
+  $("#brandName").textContent = (lang === "hi" ? brandCfg.nameHi : brandCfg.nameEn) || t().brand;
+  $("#brandTag").textContent = (lang === "hi" ? brandCfg.tagHi : brandCfg.tagEn) || t().tag;
   $("#langHi").classList.toggle("active", lang === "hi");
   $("#langEn").classList.toggle("active", lang === "en");
   $("#footerDisclaimer").textContent = t().disclaimer;
@@ -772,7 +772,15 @@ const mapDbPost = r => ({
   body: { hi: r.body_hi || "", en: r.body_en || "" },
   tags: r.tags || [],
   official: { name: r.official_name || "", url: r.official_url || "" },
-  is_published: r.is_published !== false
+  is_published: r.is_published !== false,
+  status: r.status || (r.is_published === false ? "draft" : "published"),
+  is_pinned: !!r.is_pinned,
+  schedule_at: r.schedule_at || null,
+  expires_at: r.expires_at || null,
+  meta: r.meta || {},
+  jobInfo: (r.meta && r.meta.jobInfo) || undefined,
+  state: (r.meta && r.meta.state) || undefined,
+  column: (r.meta && r.meta.column) || undefined
 });
 async function fetchDbPosts() {
   const client = await loadSupabase();
@@ -813,201 +821,885 @@ async function checkSession() {
   } catch (e) {}
 }
 
-/* ---------- Admin login + dashboard (sirf admin) ---------- */
-const adminBox = $("#adminBox");
-let editingId = null;      // null = nayi post, warna edit ho rahi post ki id
-let adminFormOpen = false;
+/* ---------- Admin Control Center (sirf admin login par) ---------- */
+const SITE_VERSION = "2026-12-23-admin1";
+const ADMIN_I18N = {
+  hi: {
+    ccTitle:"एडमिन कंट्रोल सेंटर", dashboard:"डैशबोर्ड", allPosts:"सारी पोस्ट", jobs:"नौकरी", schemes:"सरकारी योजना",
+    documents:"दस्तावेज़", loan:"लोन / वित्त", education:"शिक्षा", news:"नई अपडेट", categories:"श्रेणियाँ",
+    seo:"SEO", media:"मीडिया", users:"एडमिन यूज़र", analytics:"एनालिटिक्स", activity:"एक्टिविटी लॉग",
+    backup:"बैकअप / Import-Export", settings:"वेबसाइट सेटिंग", technical:"टेक्निकल जानकारी", trash:"ट्रैश",
+    totalPosts:"कुल पोस्ट", livePosts:"लाइव पोस्ट", activeJobs:"चालू नौकरी फॉर्म", totalSchemes:"कुल योजना",
+    visitorsToday:"आज के विज़िटर (views)", visitorsTotal:"कुल views", pending:"Pending / Draft", publishedToday:"आज प्रकाशित",
+    quickActions:"Quick Actions", addPost:"नई पोस्ट", addJob:"नई नौकरी", addScheme:"नई योजना", addDocument:"नया दस्तावेज़",
+    recentPosts:"ताज़ा पोस्ट", pinnedPosts:"📌 Homepage पर Pin", catCounts:"Category-wise पोस्ट",
+    searchPh:"पोस्ट खोजें (नाम / ID)…", edit:"Edit", del:"Delete", publish:"Publish", draft:"Draft", archive:"Archive",
+    trashBtn:"Trash में डालें", recover:"Recover", pin:"Pin करें", unpin:"Pin हटाएँ", view:"देखें",
+    statusPublished:"Published", statusDraft:"Draft", statusArchived:"Archived", statusTrash:"Trash",
+    scheduled:"Scheduled", expired:"Expiry हो गई", sourceDb:"Database", sourceBuiltin:"posts.js", sourceLocal:"Local",
+    save:"Save करें", cancel:"Cancel", newPost:"नई पोस्ट", editPost:"पोस्ट Edit करें",
+    basicInfo:"मूल जानकारी", jobInfo:"नौकरी की जानकारी", schemeInfo:"योजना की जानकारी", seoInfo:"SEO जानकारी",
+    publishControl:"प्रकाशन नियंत्रण", status:"स्थिति", scheduleDate:"Schedule तारीख़ (इस दिन से दिखे)",
+    expiryDate:"Expiry तारीख़ (इसके बाद छिपे)", pinHome:"Homepage पर Pin करें",
+    lastVerified:"आधिकारिक जानकारी आख़िरी बार जाँची (तारीख़)", state:"राज्य", imageUrl:"Photo का link (URL, चाहें तो)",
+    department:"विभाग", totalVacancy:"कुल पद", salary:"वेतन", qualification:"योग्यता", lastDate:"अंतिम तारीख़",
+    applyStart:"आवेदन शुरू", examStage:"परीक्षा / अगला चरण", feeGeneral:"शुल्क General/OBC/EWS", feeReserved:"शुल्क SC/ST/PwBD",
+    jobType:"नौकरी का प्रकार", jobPlace:"नौकरी का स्थान", benefit:"लाभ", eligibility:"पात्रता / योग्यता",
+    documentsNeeded:"ज़रूरी दस्तावेज़", applyProcess:"आवेदन प्रक्रिया", seoTitle:"SEO Title", seoDesc:"Meta Description", seoKeywords:"Keywords",
+    officialWarn:"Official source link ज़रूर डालें — बिना आधिकारिक link वाली पोस्ट पर भरोसा कम होता है।",
+    saved:"Save हो गया ✓", deleted:"हमेशा के लिए delete हो गई ✓", movedTrash:"Trash में डाल दी ✓",
+    recovered:"Recover हो गई ✓", confirmTrash:"यह पोस्ट Trash में जाएगी और website से छिप जाएगी। पक्का?",
+    confirmPermanent:"यह पोस्ट database से हमेशा के लिए delete हो जाएगी। पक्का delete करें?",
+    builtinNote:"यह पोस्ट posts.js file में है। Edit/Save करने पर इसकी copy database में बन जाएगी और वही दिखेगी। Trash में डालने से यह website से छिप जाएगी, लेकिन file से हटाना code से होगा।",
+    migrationWarn:"⚠️ Database migration अभी नहीं चली है, इसलिए Archive/Trash/Pin/Schedule/Expiry और job-scheme-SEO extra fields database में save नहीं होंगे। Supabase SQL Editor में admin-control-center-migration.sql एक बार चलाएँ, फिर यह panel पूरी power से चलेगा। तब तक Draft/Publish और बाकी काम चलता रहेगा।",
+    importAll:"सारी posts.js पोस्ट database में Import करें", importDone:"Import हो गया ✓",
+    exportJson:"सारी पोस्ट JSON Export (Backup)", importJson:"JSON Import करें",
+    backupNote:"यह Export आपकी पोस्ट का backup है। Database का असली backup Supabase Dashboard से होता है — free plan में automatic backup की guarantee नहीं है, इसलिए समय-समय पर Export लेकर संभालकर रखें।",
+    analyticsNote:"Views हर page खुलने पर गिने जाते हैं (page_views)। यह असली visitor की पहचान नहीं है, सिर्फ़ page खुलने की गिनती है।",
+    topPosts:"सबसे ज़्यादा देखी गई पोस्ट", last7:"पिछले 7 दिन के views", viewsWord:"views",
+    seoAudit:"SEO जाँच — सुधार वाली पोस्ट", missingOfficial:"Official link नहीं है", missingExcerpt:"छोटा सार (excerpt) खाली है",
+    longTitle:"शीर्षक बहुत लंबा है", noVerified:"Last verified तारीख़ नहीं है", seoOk:"सब ठीक है ✓",
+    sitemap:"Sitemap देखें", robots:"Robots.txt देखें",
+    mediaNote:"Website की photo: logo और share photo (og-image) नीचे हैं। Photo upload की storage अभी setup नहीं है — पोस्ट में photo का link (URL) डाल सकते हैं, वह editor में है।",
+    usersNote:"अभी सिर्फ़ Super Admin चलता है — जिसका email admin_users table में है, वही पूरा panel चला सकता है। नया admin जोड़ने के लिए Supabase SQL Editor में admin_users में email जोड़ें और Authentication में उसका user बनाएँ। Editor/Author अलग role और 2FA इस free setup में अभी configure नहीं हैं — ये झूठा button बनाकर नहीं दिखाए गए हैं।",
+    currentAdmin:"आप (Super Admin)", role:"Role",
+    settingsNote:"Website का नाम, tagline और नई category यहाँ से बदल सकते हैं। Migration चली हो तो बदलाव सब visitor को दिखेगा, वरना सिर्फ़ इस browser में रहेगा।",
+    siteNameHi:"Website नाम (Hindi)", siteNameEn:"Website नाम (English)", tagHi:"Tagline (Hindi)", tagEn:"Tagline (English)",
+    addCategory:"नई Category जोड़ें", catId:"Category ID (English, छोटे अक्षर)", catIcon:"Icon (emoji)", catHi:"नाम (Hindi)", catEn:"नाम (English)",
+    techNote:"Website की पूरी technical जानकारी — जो असल में है वही दिखाया गया है।",
+    activityNote:"किस admin ने कब क्या बदला। Migration चली हो तो यह database में save होता है, वरना सिर्फ़ इस browser में।",
+    noActivity:"अभी कोई activity नहीं है।", loginAs:"Login", logout:"लॉगआउट",
+    emptyList:"इसमें कोई पोस्ट नहीं है।", loading:"लोड हो रहा है…", backSite:"← Website देखें",
+    newsNote:"सबसे ताज़ा अपडेट पहले — Pin की हुई पोस्ट सबसे ऊपर।",
+    catNote:"हर category की पोस्ट गिनती। Category पर click करने से उसकी पोस्ट खुलेंगी।",
+    importConfirm:"JSON file की पोस्ट database में Import होंगी, एक ही ID वाली पोस्ट update हो जाएगी। आगे बढ़ें?",
+    importAllConfirm:"posts.js की सारी पोस्ट database में copy होंगी ताकि सब edit/delete हो सकें। आगे बढ़ें?",
+    fileError:"File पढ़ नहीं पाया। सही JSON file चुनें।", dbError:"Database में save नहीं हुआ: ",
+    onlyAdmin:"यह हिस्सा सिर्फ़ एडमिन के लिए है। पोस्ट जोड़ना, edit और delete सिर्फ़ एडमिन लॉगिन से होगा।",
+    loginFail:"लॉगिन नहीं हुआ। Email/password जाँचकर दोबारा कोशिश करें।",
+    notAdmin:"यह email एडमिन सूची में नहीं है, इसलिए डैशबोर्ड नहीं खुला।"
+  },
+  en: {
+    ccTitle:"Admin Control Center", dashboard:"Dashboard", allPosts:"All Posts", jobs:"Jobs", schemes:"Govt Schemes",
+    documents:"Documents", loan:"Loan / Finance", education:"Education", news:"Latest Updates", categories:"Categories",
+    seo:"SEO", media:"Media", users:"Admin Users", analytics:"Analytics", activity:"Activity Log",
+    backup:"Backup / Import-Export", settings:"Website Settings", technical:"Technical Info", trash:"Trash",
+    totalPosts:"Total Posts", livePosts:"Live Posts", activeJobs:"Open Job Forms", totalSchemes:"Total Schemes",
+    visitorsToday:"Views Today", visitorsTotal:"Total Views", pending:"Pending / Draft", publishedToday:"Published Today",
+    quickActions:"Quick Actions", addPost:"Add Post", addJob:"Add Job", addScheme:"Add Scheme", addDocument:"Add Document",
+    recentPosts:"Recent Posts", pinnedPosts:"📌 Pinned on Homepage", catCounts:"Posts by Category",
+    searchPh:"Search posts (name / ID)…", edit:"Edit", del:"Delete", publish:"Publish", draft:"Draft", archive:"Archive",
+    trashBtn:"Move to Trash", recover:"Recover", pin:"Pin", unpin:"Unpin", view:"View",
+    statusPublished:"Published", statusDraft:"Draft", statusArchived:"Archived", statusTrash:"Trash",
+    scheduled:"Scheduled", expired:"Expired", sourceDb:"Database", sourceBuiltin:"posts.js", sourceLocal:"Local",
+    save:"Save", cancel:"Cancel", newPost:"New Post", editPost:"Edit Post",
+    basicInfo:"Basic Information", jobInfo:"Job Information", schemeInfo:"Scheme Information", seoInfo:"SEO Information",
+    publishControl:"Publishing Controls", status:"Status", scheduleDate:"Schedule date (visible from)",
+    expiryDate:"Expiry date (hidden after)", pinHome:"Pin on homepage",
+    lastVerified:"Official info last verified (date)", state:"State", imageUrl:"Photo link (URL, optional)",
+    department:"Department", totalVacancy:"Total posts", salary:"Salary", qualification:"Qualification", lastDate:"Last date",
+    applyStart:"Application starts", examStage:"Exam / next stage", feeGeneral:"Fee General/OBC/EWS", feeReserved:"Fee SC/ST/PwBD",
+    jobType:"Job type", jobPlace:"Job location", benefit:"Benefit", eligibility:"Eligibility",
+    documentsNeeded:"Documents needed", applyProcess:"How to apply", seoTitle:"SEO Title", seoDesc:"Meta Description", seoKeywords:"Keywords",
+    officialWarn:"Always add the official source link — posts without it are trusted less.",
+    saved:"Saved ✓", deleted:"Permanently deleted ✓", movedTrash:"Moved to trash ✓",
+    recovered:"Recovered ✓", confirmTrash:"This post will move to trash and hide from the website. Sure?",
+    confirmPermanent:"This post will be permanently deleted from the database. Delete for sure?",
+    builtinNote:"This post lives in the posts.js file. Saving it creates a database copy that will be shown instead. Moving it to trash hides it from the website, but removing it from the file needs a code change.",
+    migrationWarn:"⚠️ The database migration has not run yet, so Archive/Trash/Pin/Schedule/Expiry and job-scheme-SEO extra fields will not save to the database. Run admin-control-center-migration.sql once in the Supabase SQL Editor for full power. Draft/Publish and everything else keeps working meanwhile.",
+    importAll:"Import all posts.js posts into the database", importDone:"Import done ✓",
+    exportJson:"Export all posts as JSON (Backup)", importJson:"Import JSON",
+    backupNote:"This export is your post backup. Real database backups happen in the Supabase Dashboard — the free plan does not guarantee automatic backups, so export from time to time and keep the file safe.",
+    analyticsNote:"Views are counted each time a page opens (page_views). This is a page-open count, not identified visitors.",
+    topPosts:"Most viewed posts", last7:"Views in the last 7 days", viewsWord:"views",
+    seoAudit:"SEO check — posts to improve", missingOfficial:"No official link", missingExcerpt:"Short summary (excerpt) is empty",
+    longTitle:"Title is very long", noVerified:"No last-verified date", seoOk:"All good ✓",
+    sitemap:"View sitemap", robots:"View robots.txt",
+    mediaNote:"Site images: the logo and share image (og-image) are below. Photo-upload storage is not set up yet — you can add a photo link (URL) to a post in the editor.",
+    usersNote:"Only Super Admin works right now — any email in the admin_users table can run the full panel. To add an admin, insert the email into admin_users in the Supabase SQL Editor and create their Authentication user. Separate Editor/Author roles and 2FA are not configured in this free setup, so no fake buttons are shown for them.",
+    currentAdmin:"You (Super Admin)", role:"Role",
+    settingsNote:"Change the site name, tagline and add categories here. With the migration run, changes show to every visitor; otherwise they stay in this browser only.",
+    siteNameHi:"Site name (Hindi)", siteNameEn:"Site name (English)", tagHi:"Tagline (Hindi)", tagEn:"Tagline (English)",
+    addCategory:"Add a new category", catId:"Category ID (English, lowercase)", catIcon:"Icon (emoji)", catHi:"Name (Hindi)", catEn:"Name (English)",
+    techNote:"Full technical information about the website — only what is real is shown.",
+    activityNote:"Who changed what and when. With the migration run this saves in the database, otherwise in this browser only.",
+    noActivity:"No activity yet.", loginAs:"Logged in as", logout:"Log out",
+    emptyList:"No posts here.", loading:"Loading…", backSite:"← View website",
+    newsNote:"Latest updates first — pinned posts on top.",
+    catNote:"Post count per category. Click a category to open its posts.",
+    importConfirm:"Posts from the JSON file will be imported into the database; posts with the same ID will be updated. Continue?",
+    importAllConfirm:"All posts.js posts will be copied into the database so every post can be edited or deleted. Continue?",
+    fileError:"Could not read the file. Choose a valid JSON file.", dbError:"Could not save to the database: ",
+    onlyAdmin:"This area is for the admin only. Adding, editing and deleting posts requires admin login.",
+    loginFail:"Login failed. Check the email and password and try again.",
+    notAdmin:"This email is not on the admin list, so the dashboard did not open."
+  }
+};
+const at = k => (ADMIN_I18N[lang] && ADMIN_I18N[lang][k]) || ADMIN_I18N.en[k] || k;
+let adminView = "dashboard";
+let adminSearch = "";
+let adminStatusFilter = "all";
+let editingPost = null;   // edit ho rahi post (null = nayi)
+let editorPresetCat = null;
+let dbHasNewCols = false; // migration chali hai ya nahi
+/* siteSettings upar store ke paas declare hai */
 
+const todayStr = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const postStatus = p => p.status || (p.is_published === false ? "draft" : "published");
+function isLivePost(p) {
+  const today = todayStr();
+  return postStatus(p) === "published" &&
+    (!p.schedule_at || p.schedule_at <= today) &&
+    (!p.expires_at || p.expires_at >= today);
+}
+function mergedPosts() {
+  const db = (dbPosts || []).map(p => Object.assign({}, p, { _source: "db" }));
+  const ids = new Set(db.map(p => p.id));
+  const builtin = (window.SITE_POSTS || []).filter(p => !ids.has(p.id))
+    .map(p => Object.assign({}, p, { _source: "builtin" }));
+  const local = store.get("localPosts", []).filter(p => !ids.has(p.id) && !builtin.some(b => b.id === p.id))
+    .map(p => Object.assign({}, p, { _source: "local" }));
+  return db.concat(builtin, local).slice()
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+}
+async function logAudit(action, postId, detail) {
+  const entry = { at: new Date().toISOString(), email: adminUser ? adminUser.email : "", action, post_id: postId || "", detail: detail || "" };
+  const local = store.get("auditLog", []);
+  local.unshift(entry);
+  store.set("auditLog", local.slice(0, 200));
+  const client = await loadSupabase();
+  if (client && dbHasNewCols) {
+    try { await client.from("admin_audit").insert({ admin_email: entry.email, action, post_id: postId || null, detail: entry.detail }); } catch (e) {}
+  }
+}
+function postToRow(p) {
+  const meta = Object.assign({}, p.meta || {});
+  if (p.jobInfo) meta.jobInfo = p.jobInfo;
+  if (p.state) meta.state = p.state;
+  if (p.column) meta.column = p.column;
+  const row = {
+    id: p.id, category: p.category, date: p.date || todayStr(),
+    title_hi: (p.title && p.title.hi) || "", title_en: (p.title && p.title.en) || "",
+    excerpt_hi: (p.excerpt && p.excerpt.hi) || "", excerpt_en: (p.excerpt && p.excerpt.en) || "",
+    body_hi: (p.body && p.body.hi) || "", body_en: (p.body && p.body.en) || "",
+    tags: p.tags || [],
+    official_name: (p.official && p.official.name) || "",
+    official_url: (p.official && p.official.url) || "",
+    is_published: postStatus(p) === "published"
+  };
+  if (dbHasNewCols) {
+    row.status = postStatus(p);
+    row.is_pinned = !!p.is_pinned;
+    row.schedule_at = p.schedule_at || null;
+    row.expires_at = p.expires_at || null;
+    row.meta = meta;
+    row.updated_by = adminUser ? adminUser.email : "";
+  }
+  return row;
+}
+async function savePostRow(p) {
+  const client = await loadSupabase();
+  if (!client || !adminUser) return { error: { message: "no client" } };
+  let res = await client.from("posts").upsert(postToRow(p));
+  if (res.error && dbHasNewCols) {
+    // Migration aadhi ho to bina naye column ke dobara koshish
+    const keep = dbHasNewCols; dbHasNewCols = false;
+    res = await client.from("posts").upsert(postToRow(p));
+    dbHasNewCols = keep;
+  }
+  return res;
+}
+async function refreshAdminData() {
+  await fetchDbPosts();
+  const client = await loadSupabase();
+  if (client) {
+    try {
+      const probe = await client.from("posts").select("status").limit(1);
+      dbHasNewCols = !probe.error;
+    } catch (e) { dbHasNewCols = false; }
+  }
+}
+async function fetchSiteSettings() {
+  const client = await loadSupabase();
+  if (!client) return;
+  try {
+    const { data, error } = await client.from("site_settings").select("key,value");
+    if (!error && data && data.length) {
+      const obj = {};
+      data.forEach(r => { obj[r.key] = r.value; });
+      siteSettings = Object.assign({}, siteSettings, obj);
+      store.set("siteSettings", siteSettings);
+      applyChrome(); route();
+    }
+  } catch (e) {}
+}
+async function saveSiteSetting(key, value) {
+  siteSettings[key] = value;
+  store.set("siteSettings", siteSettings);
+  const client = await loadSupabase();
+  if (client && adminUser && dbHasNewCols) {
+    try { await client.from("site_settings").upsert({ key, value }); } catch (e) {}
+  }
+  await logAudit("settings", "", key);
+}
+
+/* ---------- Admin page (full page, sidebar ke saath) ---------- */
 function applyAdminLabels() {
-  $("#adminTitle").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
-  $("#adminOpen").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
-  if (panelOpen(adminBox) && !adminFormOpen) renderAdmin();
+  const btn = $("#adminOpen");
+  if (btn) btn.textContent = adminUser ? at("ccTitle") : t().adminTitle;
+  const title = $("#adminTitle");
+  if (title) title.textContent = adminUser ? at("ccTitle") : t().adminTitle;
 }
-function openAdmin() {
-  setPanel(adminBox, true);
-  applyAdminLabels();
-  renderAdmin();
-}
+function openAdmin() { location.hash = "#/admin"; }
 $("#adminOpen").addEventListener("click", openAdmin);
-$("#adminClose").addEventListener("click", () => { setPanel(adminBox, false); adminFormOpen = false; });
+const adminCloseBtn = $("#adminClose");
+if (adminCloseBtn) adminCloseBtn.addEventListener("click", () => setPanel($("#adminBox"), false));
 
-function renderAdmin() {
-  const body = $("#adminBody");
-  $("#adminTitle").textContent = adminUser ? t().adminDashTitle : t().adminTitle;
+function statusBadge(p) {
+  const st = postStatus(p);
+  const today = todayStr();
+  let extra = "";
+  if (st === "published" && p.schedule_at && p.schedule_at > today) extra = " · ⏰ " + at("scheduled") + " " + fmtDate(p.schedule_at);
+  if (st === "published" && p.expires_at && p.expires_at < today) extra = " · ⌛ " + at("expired");
+  const label = { published: "✅ " + at("statusPublished"), draft: "📝 " + at("statusDraft"), archived: "🗄️ " + at("statusArchived"), trash: "🗑️ " + at("statusTrash") }[st] || st;
+  return `<span class="cc-badge st-${esc(st)}">${esc(label)}${esc(extra)}</span>`;
+}
+function adminPostRow(p) {
+  const c = catById(p.category);
+  const st = postStatus(p);
+  const src = p._source === "db" ? at("sourceDb") : p._source === "local" ? at("sourceLocal") : at("sourceBuiltin");
+  return `<div class="cc-row">
+    <div class="cc-row-main">
+      <b>${p.is_pinned ? "📌 " : ""}${esc(p.title[lang] || p.title.en || p.id)}</b>
+      <small class="muted">${c ? esc(c.icon + " " + c[lang]) : esc(p.category)} · 📅 ${esc(fmtDate(p.date))} · ${esc(src)} · <code>${esc(p.id)}</code></small>
+      <span>${statusBadge(p)}</span>
+    </div>
+    <div class="cc-row-actions">
+      <a class="btn" href="#/post/${esc(p.id)}">👁️ ${esc(at("view"))}</a>
+      <button type="button" class="btn" data-cc-edit="${esc(p.id)}">✏️ ${esc(at("edit"))}</button>
+      ${st !== "published" ? `<button type="button" class="btn" data-cc-status="published" data-cc-id="${esc(p.id)}">✅ ${esc(at("publish"))}</button>` : ""}
+      ${st === "published" ? `<button type="button" class="btn" data-cc-status="draft" data-cc-id="${esc(p.id)}">📝 ${esc(at("draft"))}</button>` : ""}
+      ${st !== "archived" && st !== "trash" ? `<button type="button" class="btn" data-cc-status="archived" data-cc-id="${esc(p.id)}">🗄️ ${esc(at("archive"))}</button>` : ""}
+      ${st === "trash" || st === "archived" ? `<button type="button" class="btn" data-cc-status="draft" data-cc-id="${esc(p.id)}">♻️ ${esc(at("recover"))}</button>` : ""}
+      <button type="button" class="btn" data-cc-pin="${esc(p.id)}">${p.is_pinned ? "📌 " + esc(at("unpin")) : "📌 " + esc(at("pin"))}</button>
+      ${st !== "trash" ? `<button type="button" class="btn danger" data-cc-trash="${esc(p.id)}">🗑️ ${esc(at("trashBtn"))}</button>` : ""}
+      ${st === "trash" && p._source === "db" ? `<button type="button" class="btn danger" data-cc-permanent="${esc(p.id)}">❌ ${esc(at("del"))}</button>` : ""}
+    </div>
+  </div>`;
+}
+function bindAdminRows(root) {
+  const find = id => mergedPosts().find(p => p.id === id);
+  root.querySelectorAll("[data-cc-edit]").forEach(b => b.addEventListener("click", () => {
+    editingPost = find(b.getAttribute("data-cc-edit"));
+    editorPresetCat = null;
+    adminView = "editor";
+    renderAdminPage();
+  }));
+  root.querySelectorAll("[data-cc-status]").forEach(b => b.addEventListener("click", async () => {
+    const p = find(b.getAttribute("data-cc-id"));
+    if (!p) return;
+    const next = Object.assign({}, p, { status: b.getAttribute("data-cc-status") });
+    next.is_published = next.status === "published";
+    const res = await savePostRow(next);
+    if (res.error) { alert(at("dbError") + res.error.message); return; }
+    await logAudit("status:" + next.status, p.id, p.title.en || p.id);
+    await refreshAdminData(); renderAdminPage(); route();
+  }));
+  root.querySelectorAll("[data-cc-pin]").forEach(b => b.addEventListener("click", async () => {
+    const p = find(b.getAttribute("data-cc-pin"));
+    if (!p) return;
+    const next = Object.assign({}, p, { is_pinned: !p.is_pinned });
+    const res = await savePostRow(next);
+    if (res.error) { alert(at("dbError") + res.error.message); return; }
+    await logAudit(next.is_pinned ? "pin" : "unpin", p.id, p.title.en || p.id);
+    await refreshAdminData(); renderAdminPage();
+  }));
+  root.querySelectorAll("[data-cc-trash]").forEach(b => b.addEventListener("click", async () => {
+    if (!confirm(at("confirmTrash"))) return;
+    const p = find(b.getAttribute("data-cc-trash"));
+    if (!p) return;
+    const next = Object.assign({}, p, { status: "trash", is_published: false });
+    const res = await savePostRow(next);
+    if (res.error) { alert(at("dbError") + res.error.message); return; }
+    await logAudit("trash", p.id, p.title.en || p.id);
+    alert(at("movedTrash"));
+    await refreshAdminData(); renderAdminPage();
+  }));
+  root.querySelectorAll("[data-cc-permanent]").forEach(b => b.addEventListener("click", async () => {
+    if (!confirm(at("confirmPermanent"))) return;
+    const client = await loadSupabase();
+    if (!client) return;
+    const id = b.getAttribute("data-cc-permanent");
+    const { error } = await client.from("posts").delete().eq("id", id);
+    if (error) { alert(at("dbError") + error.message); return; }
+    await logAudit("permanent-delete", id, "");
+    alert(at("deleted"));
+    await refreshAdminData(); renderAdminPage();
+  }));
+}
+function postListHtml(list) {
+  let rows = list;
+  if (adminStatusFilter !== "all") rows = rows.filter(p => postStatus(p) === adminStatusFilter);
+  if (adminSearch) {
+    const q = norm(adminSearch);
+    rows = rows.filter(p => norm(p.id + " " + p.title.hi + " " + p.title.en).includes(q));
+  }
+  const chips = ["all", "published", "draft", "archived", "trash"].map(s =>
+    `<button type="button" class="chip ${adminStatusFilter === s ? "active" : ""}" data-cc-filter="${s}">${s === "all" ? esc(t().all) : esc(at("status" + s[0].toUpperCase() + s.slice(1)))}</button>`).join("");
+  return `<div class="cc-list-tools">
+      <input type="search" id="ccSearch" placeholder="${esc(at("searchPh"))}" value="${esc(adminSearch)}">
+      <div class="chips">${chips}</div>
+    </div>
+    ${rows.length ? rows.map(adminPostRow).join("") : `<div class="empty-box">${esc(at("emptyList"))}</div>`}`;
+}
+function bindListTools(root) {
+  const search = $("#ccSearch", root);
+  if (search) search.addEventListener("input", () => {
+    adminSearch = search.value;
+    const pos = search.selectionStart;
+    renderAdminPage();
+    const again = $("#ccSearch");
+    if (again) { again.focus(); again.setSelectionRange(pos, pos); }
+  });
+  root.querySelectorAll("[data-cc-filter]").forEach(b => b.addEventListener("click", () => {
+    adminStatusFilter = b.getAttribute("data-cc-filter");
+    renderAdminPage();
+  }));
+  bindAdminRows(root);
+}
+async function viewCounts() {
+  let today = "—", total = "—", rows = [];
+  const client = await loadSupabase();
+  if (!client) return { today, total, rows };
+  try {
+    const t0 = await client.from("page_views").select("*", { count: "exact", head: true });
+    if (!t0.error && t0.count != null) total = t0.count;
+    const start = new Date(); start.setHours(0, 0, 0, 0);
+    const t1 = await client.from("page_views").select("*", { count: "exact", head: true }).gte("viewed_at", start.toISOString());
+    if (!t1.error && t1.count != null) today = t1.count;
+    const recent = await client.from("page_views").select("path,post_id,viewed_at").order("viewed_at", { ascending: false }).limit(1000);
+    if (!recent.error && recent.data) rows = recent.data;
+  } catch (e) {}
+  return { today, total, rows };
+}
+
+const CC_MODULES = [
+  ["dashboard", "🏠"], ["all", "🗂️"], ["naukri", "💼"], ["schemes", "🏛️"], ["documents", "🪪"],
+  ["finance", "💰"], ["shiksha", "🎓"], ["news", "🔔"], ["categories", "🧩"], ["seo", "🔍"],
+  ["media", "🖼️"], ["users", "👥"], ["analytics", "📊"], ["activity", "🧾"], ["backup", "💾"],
+  ["settings", "⚙️"], ["technical", "🛠️"], ["trash", "🗑️"]
+];
+const ccModuleLabel = id => ({
+  dashboard: at("dashboard"), all: at("allPosts"), naukri: at("jobs"), schemes: at("schemes"),
+  documents: at("documents"), finance: at("loan"), shiksha: at("education"), news: at("news"),
+  categories: at("categories"), seo: at("seo"), media: at("media"), users: at("users"),
+  analytics: at("analytics"), activity: at("activity"), backup: at("backup"),
+  settings: at("settings"), technical: at("technical"), trash: at("trash")
+}[id] || id);
+function ccModulePosts(id, posts) {
+  if (id === "all") return posts.filter(p => postStatus(p) !== "trash");
+  if (id === "trash") return posts.filter(p => postStatus(p) === "trash");
+  if (id === "schemes") return posts.filter(p => ["yojana", "mahila", "kisan"].includes(p.category) && postStatus(p) !== "trash");
+  if (id === "news") return posts.filter(p => postStatus(p) !== "trash")
+    .slice().sort((a, b) => (b.is_pinned ? 1 : 0) - (a.is_pinned ? 1 : 0) || String(b.date).localeCompare(String(a.date)));
+  return posts.filter(p => p.category === id && postStatus(p) !== "trash");
+}
+async function renderAdminPage() {
+  document.title = at("ccTitle") + " — Sarkari Jankari";
+  const app = $("#app");
   if (!supaConfigured) {
-    body.innerHTML = `<p class="notice">⚠️ ${esc(t().adminSetup)}</p>`;
+    app.innerHTML = `<a class="back-link" href="#/">${esc(at("backSite"))}</a><p class="notice">⚠️ ${esc(t().adminSetup)}</p>`;
     return;
   }
   if (!adminUser) {
-    body.innerHTML = `
-      <p class="muted">${esc(t().adminOnly)}</p>
-      <form id="adminLoginForm">
-        <label>${esc(t().adminEmail)}<input name="email" type="email" required autocomplete="username"></label>
-        <label>${esc(t().adminPassword)}<input name="password" type="password" required autocomplete="current-password"></label>
-        <p class="admin-error" id="adminLoginError" hidden></p>
-        <div class="admin-actions"><button type="submit" class="btn primary">🔐 ${esc(t().adminLogin)}</button></div>
-      </form>`;
+    app.innerHTML = `<a class="back-link" href="#/">${esc(at("backSite"))}</a>
+      <section class="cc-login">
+        <h1>🔐 ${esc(t().adminTitle)}</h1>
+        <p class="muted">${esc(at("onlyAdmin"))}</p>
+        <form id="adminLoginForm">
+          <label>${esc(t().adminEmail)}<input name="email" type="email" required autocomplete="username"></label>
+          <label>${esc(t().adminPassword)}<input name="password" type="password" required autocomplete="current-password"></label>
+          <p class="admin-error" id="adminLoginError" hidden></p>
+          <div class="admin-actions"><button type="submit" class="btn primary">🔐 ${esc(t().adminLogin)}</button></div>
+        </form>
+      </section>`;
     $("#adminLoginForm").addEventListener("submit", async e => {
       e.preventDefault();
       const f = new FormData(e.target);
       const errBox = $("#adminLoginError");
       errBox.hidden = true;
       const client = await loadSupabase();
-      if (!client) { errBox.textContent = t().adminLoginFail; errBox.hidden = false; return; }
+      if (!client) { errBox.textContent = at("loginFail"); errBox.hidden = false; return; }
       const { data, error } = await client.auth.signInWithPassword({
         email: String(f.get("email")).trim(), password: String(f.get("password"))
       });
-      if (error || !data.user) { errBox.textContent = t().adminLoginFail; errBox.hidden = false; return; }
+      if (error || !data.user) { errBox.textContent = at("loginFail"); errBox.hidden = false; return; }
       if (!await verifyAdmin(client, data.user)) {
         await client.auth.signOut();
-        errBox.textContent = t().adminNotAdmin; errBox.hidden = false; return;
+        errBox.textContent = at("notAdmin"); errBox.hidden = false; return;
       }
       adminUser = data.user;
-      await fetchDbPosts();
-      applyAdminLabels(); renderAdmin(); route();
+      await logAudit("login", "", "");
+      await refreshAdminData();
+      applyAdminLabels(); renderAdminPage();
     });
     return;
   }
-  renderDashboard();
-}
-
-async function renderDashboard() {
-  const body = $("#adminBody");
-  body.innerHTML = `<p class="muted">${esc(t().adminLoading)}</p>`;
-  await fetchDbPosts();
-  const posts = dbPosts || [];
-  let viewsToday = "—", viewsTotal = "—";
-  const client = await loadSupabase();
-  if (client) {
-    try {
-      const total = await client.from("page_views").select("*", { count: "exact", head: true });
-      if (!total.error && total.count != null) viewsTotal = total.count;
-      const start = new Date(); start.setHours(0, 0, 0, 0);
-      const today = await client.from("page_views").select("*", { count: "exact", head: true })
-        .gte("viewed_at", start.toISOString());
-      if (!today.error && today.count != null) viewsToday = today.count;
-    } catch (e) {}
-  }
-  const drafts = posts.filter(p => p.is_published === false).length;
-  body.innerHTML = `
-    <div class="admin-top">
-      <span class="muted">👤 ${esc(adminUser.email)}</span>
-      <button type="button" class="btn" id="adminLogoutBtn">${esc(t().adminLogout)}</button>
+  app.innerHTML = `<p class="muted">${esc(at("loading"))}</p>`;
+  await refreshAdminData();
+  const posts = mergedPosts();
+  const counts = {};
+  CC_MODULES.forEach(([id]) => { counts[id] = ["all", "naukri", "schemes", "documents", "finance", "shiksha", "news", "trash"].includes(id) ? ccModulePosts(id, posts).length : null; });
+  app.innerHTML = `
+    <div class="cc-head">
+      <div><h1>🦾 ${esc(at("ccTitle"))}</h1>
+      <small class="muted">${esc(at("loginAs"))}: ${esc(adminUser.email)} · ${esc(at("role"))}: Super Admin</small></div>
+      <div class="cc-head-actions">
+        <a class="btn" href="#/">${esc(at("backSite"))}</a>
+        <button type="button" class="btn" id="ccLogout">${esc(at("logout"))}</button>
+      </div>
     </div>
-    <div class="admin-stats">
-      <div><b>${posts.length}</b><small>${esc(t().statTotalPosts)}</small></div>
-      <div><b>${drafts}</b><small>${esc(t().statDrafts)}</small></div>
-      <div><b>${esc(viewsToday)}</b><small>${esc(t().statViewsToday)}</small></div>
-      <div><b>${esc(viewsTotal)}</b><small>${esc(t().statViewsTotal)}</small></div>
-    </div>
-    <p class="muted admin-note">${esc(t().adminViewsNote)}</p>
-    <h3>${esc(t().adminCatCounts)}</h3>
-    <div class="admin-cat-counts">
-      ${cats().map(c => `<span>${esc(c.icon + " " + c[lang])}: <b>${posts.filter(p => p.category === c.id).length}</b></span>`).join("")}
-    </div>
-    <div class="admin-actions">
-      <button type="button" class="btn primary" id="adminNewBtn">${esc(t().adminNewPost)}</button>
-    </div>
-    <div id="adminFormWrap"></div>
-    <h3>${esc(t().adminPostList)} (${posts.length})</h3>
-    <div id="adminPostList">
-      ${posts.map(p => {
-        const c = catById(p.category);
-        return `<div class="admin-item">
-          <span><b>${esc(p.title[lang] || p.title.en || p.id)}</b><br>
-          <small class="muted">${c ? esc(c.icon + " " + c[lang]) : esc(p.category)} · ${esc(fmtDate(p.date))} · ${p.is_published === false ? "📝 " + esc(t().adminDraft) : "✅ " + esc(t().adminPublished)}</small></span>
-          <button type="button" class="btn" data-edit="${esc(p.id)}">✏️ ${esc(t().adminEdit)}</button>
-          <button type="button" class="btn danger" data-del="${esc(p.id)}">🗑️ ${esc(t().adminDelete)}</button>
-        </div>`;
-      }).join("")}
+    ${dbHasNewCols ? "" : `<p class="notice">⚠️ ${esc(at("migrationWarn"))}</p>`}
+    <div class="cc-layout">
+      <nav class="cc-side" aria-label="Admin modules">
+        ${CC_MODULES.map(([id, icon]) => `<button type="button" class="cc-side-btn ${adminView === id ? "active" : ""}" data-cc-view="${id}">${icon} ${esc(ccModuleLabel(id))}${counts[id] != null ? ` <span class="cc-count">${counts[id]}</span>` : ""}</button>`).join("")}
+      </nav>
+      <section class="cc-main" id="ccMain"></section>
     </div>`;
-  $("#adminLogoutBtn").addEventListener("click", async () => {
+  $("#ccLogout").addEventListener("click", async () => {
+    await logAudit("logout", "", "");
     const c = await loadSupabase();
     if (c) { try { await c.auth.signOut(); } catch (e) {} }
-    adminUser = null; editingId = null; adminFormOpen = false;
+    adminUser = null; editingPost = null; adminView = "dashboard";
     await fetchDbPosts();
-    applyAdminLabels(); renderAdmin(); route();
+    applyAdminLabels(); renderAdminPage();
   });
-  $("#adminNewBtn").addEventListener("click", () => showPostForm(null));
-  body.querySelectorAll("[data-edit]").forEach(b => b.addEventListener("click", () =>
-    showPostForm(posts.find(p => p.id === b.getAttribute("data-edit")))));
-  body.querySelectorAll("[data-del]").forEach(b => b.addEventListener("click", async () => {
-    if (!confirm(t().adminDeleteConfirm)) return;
-    const c = await loadSupabase();
-    if (!c) return;
-    const { error } = await c.from("posts").delete().eq("id", b.getAttribute("data-del"));
-    if (error) { alert(error.message); return; }
-    alert(t().adminDeleted);
-    await fetchDbPosts(); renderDashboard(); route();
+  app.querySelectorAll("[data-cc-view]").forEach(b => b.addEventListener("click", () => {
+    adminView = b.getAttribute("data-cc-view");
+    adminSearch = ""; adminStatusFilter = "all";
+    renderAdminPage();
+  }));
+  const main = $("#ccMain");
+  if (adminView === "editor") { renderEditor(main); return; }
+  if (adminView === "dashboard") return renderCcDashboard(main, posts);
+  if (["all", "naukri", "schemes", "documents", "finance", "shiksha", "news", "trash"].includes(adminView)) {
+    main.innerHTML = `<h2>${esc(ccModuleLabel(adminView))} (${ccModulePosts(adminView, posts).length})</h2>
+      ${adminView === "news" ? `<p class="muted">${esc(at("newsNote"))}</p>` : ""}
+      <div class="admin-actions"><button type="button" class="btn primary" id="ccNewPost">➕ ${esc(at("addPost"))}</button></div>
+      ${postListHtml(ccModulePosts(adminView, posts))}`;
+    $("#ccNewPost").addEventListener("click", () => {
+      editingPost = null;
+      editorPresetCat = { naukri: "naukri", schemes: "yojana", documents: "documents", finance: "finance", shiksha: "shiksha" }[adminView] || null;
+      adminView = "editor"; renderAdminPage();
+    });
+    bindListTools(main);
+    return;
+  }
+  if (adminView === "categories") return renderCcCategories(main, posts);
+  if (adminView === "seo") return renderCcSeo(main, posts);
+  if (adminView === "media") return renderCcMedia(main, posts);
+  if (adminView === "users") {
+    main.innerHTML = `<h2>👥 ${esc(at("users"))}</h2><p class="notice">${esc(at("usersNote"))}</p>
+      <div class="cc-row"><div class="cc-row-main"><b>${esc(adminUser.email)}</b><small class="muted">${esc(at("currentAdmin"))} · ${esc(at("role"))}: Super Admin</small></div></div>`;
+    return;
+  }
+  if (adminView === "analytics") return renderCcAnalytics(main, posts);
+  if (adminView === "activity") return renderCcActivity(main);
+  if (adminView === "backup") return renderCcBackup(main, posts);
+  if (adminView === "settings") return renderCcSettings(main);
+  if (adminView === "technical") return renderCcTechnical(main, posts);
+}
+async function renderCcDashboard(main, posts) {
+  const views = await viewCounts();
+  const today = todayStr();
+  const live = posts.filter(isLivePost);
+  const activeJobs = live.filter(p => p.category === "naukri" && ((p.tags || []).includes("form-open") || (p.tags || []).includes("last-date")));
+  const schemes = posts.filter(p => ["yojana", "mahila", "kisan"].includes(p.category) && postStatus(p) !== "trash");
+  const pending = posts.filter(p => ["draft", "archived"].includes(postStatus(p)) || (postStatus(p) === "published" && p.schedule_at && p.schedule_at > today));
+  const publishedToday = posts.filter(p => p.date === today && postStatus(p) === "published");
+  const pinned = posts.filter(p => p.is_pinned && postStatus(p) !== "trash");
+  const stat = (v, label) => `<div><b>${esc(v)}</b><small>${esc(label)}</small></div>`;
+  main.innerHTML = `
+    <div class="admin-stats cc-stats">
+      ${stat(posts.filter(p => postStatus(p) !== "trash").length, at("totalPosts"))}
+      ${stat(live.length, at("livePosts"))}
+      ${stat(activeJobs.length, at("activeJobs"))}
+      ${stat(schemes.length, at("totalSchemes"))}
+      ${stat(views.today, at("visitorsToday"))}
+      ${stat(views.total, at("visitorsTotal"))}
+      ${stat(pending.length, at("pending"))}
+      ${stat(publishedToday.length, at("publishedToday"))}
+    </div>
+    <h3>${esc(at("quickActions"))}</h3>
+    <div class="admin-actions">
+      <button type="button" class="btn primary" data-cc-new="">➕ ${esc(at("addPost"))}</button>
+      <button type="button" class="btn primary" data-cc-new="naukri">💼 ${esc(at("addJob"))}</button>
+      <button type="button" class="btn primary" data-cc-new="yojana">🏛️ ${esc(at("addScheme"))}</button>
+      <button type="button" class="btn primary" data-cc-new="documents">🪪 ${esc(at("addDocument"))}</button>
+    </div>
+    <h3>${esc(at("catCounts"))}</h3>
+    <div class="admin-cat-counts">
+      ${cats().map(c => `<span>${esc(c.icon + " " + c[lang])}: <b>${posts.filter(p => p.category === c.id && postStatus(p) !== "trash").length}</b></span>`).join("")}
+    </div>
+    ${pinned.length ? `<h3>${esc(at("pinnedPosts"))}</h3>${pinned.map(adminPostRow).join("")}` : ""}
+    <h3>${esc(at("recentPosts"))}</h3>
+    ${posts.filter(p => postStatus(p) !== "trash").slice(0, 8).map(adminPostRow).join("")}`;
+  main.querySelectorAll("[data-cc-new]").forEach(b => b.addEventListener("click", () => {
+    editingPost = null;
+    editorPresetCat = b.getAttribute("data-cc-new") || null;
+    adminView = "editor"; renderAdminPage();
+  }));
+  bindAdminRows(main);
+}
+function renderCcCategories(main, posts) {
+  main.innerHTML = `<h2>🧩 ${esc(at("categories"))}</h2><p class="muted">${esc(at("catNote"))}</p>
+    <div class="cat-grid">
+      ${cats().map(c => `<button type="button" class="cat-card cc-cat-btn" data-cat="${esc(c.id)}" data-cc-cat="${esc(c.id)}">
+        <span class="icon">${esc(c.icon)}</span><b>${esc(c[lang])}</b>
+        <small>${esc(lang === "hi" ? c.hiDesc : c.enDesc)}</small>
+        <span class="count">${posts.filter(p => p.category === c.id && postStatus(p) !== "trash").length} ${esc(t().postsWord)}</span>
+      </button>`).join("")}
+    </div>
+    <p class="muted">${esc(at("settingsNote"))}</p>`;
+  main.querySelectorAll("[data-cc-cat]").forEach(b => b.addEventListener("click", () => {
+    const id = b.getAttribute("data-cc-cat");
+    adminView = ["naukri", "documents", "finance", "shiksha"].includes(id) ? id : "all";
+    adminSearch = "";
+    renderAdminPage().then(() => {
+      if (adminView === "all") {
+        const m = $("#ccMain");
+        m.innerHTML = `<h2>${esc(catById(id) ? catById(id)[lang] : id)}</h2>` + postListHtml(posts.filter(p => p.category === id && postStatus(p) !== "trash"));
+        bindListTools(m);
+      }
+    });
   }));
 }
 
-function showPostForm(post) {
-  editingId = post ? post.id : null;
-  adminFormOpen = true;
+function renderCcSeo(main, posts) {
+  const live = posts.filter(p => postStatus(p) !== "trash");
+  const issues = [];
+  live.forEach(p => {
+    const list = [];
+    if (!p.official || !p.official.url) list.push(at("missingOfficial"));
+    if (!p.excerpt.hi || !p.excerpt.en) list.push(at("missingExcerpt"));
+    if ((p.title.hi || "").length > 90 || (p.title.en || "").length > 90) list.push(at("longTitle"));
+    if (!(p.meta && p.meta.lastVerified)) list.push(at("noVerified"));
+    if (list.length) issues.push({ p, list });
+  });
+  main.innerHTML = `<h2>🔍 ${esc(at("seo"))}</h2>
+    <div class="admin-actions">
+      <a class="btn" href="sitemap.xml" target="_blank" rel="noopener">${esc(at("sitemap"))}</a>
+      <a class="btn" href="robots.txt" target="_blank" rel="noopener">${esc(at("robots"))}</a>
+    </div>
+    <h3>${esc(at("seoAudit"))} (${issues.length})</h3>
+    ${issues.length ? issues.slice(0, 40).map(({ p, list }) => `<div class="cc-row">
+      <div class="cc-row-main"><b>${esc(p.title[lang] || p.id)}</b><small class="muted">${list.map(esc).join(" · ")}</small></div>
+      <div class="cc-row-actions"><button type="button" class="btn" data-cc-edit="${esc(p.id)}">✏️ ${esc(at("edit"))}</button></div>
+    </div>`).join("") : `<div class="empty-box">${esc(at("seoOk"))}</div>`}`;
+  bindAdminRows(main);
+}
+function renderCcMedia(main, posts) {
+  const withImage = posts.filter(p => p.meta && p.meta.image);
+  main.innerHTML = `<h2>🖼️ ${esc(at("media"))}</h2><p class="notice">${esc(at("mediaNote"))}</p>
+    <div class="cc-media-grid">
+      <figure><img src="logo.svg" alt="logo"><figcaption>logo.svg</figcaption></figure>
+      <figure><img src="og-image.png" alt="og image"><figcaption>og-image.png (1200×630)</figcaption></figure>
+    </div>
+    ${withImage.length ? withImage.map(p => `<div class="cc-row"><div class="cc-row-main"><b>${esc(p.title[lang] || p.id)}</b><small class="muted">${esc(p.meta.image)}</small></div></div>`).join("") : ""}`;
+}
+async function renderCcAnalytics(main, posts) {
+  main.innerHTML = `<p class="muted">${esc(at("loading"))}</p>`;
+  const views = await viewCounts();
+  const byPost = {};
+  views.rows.forEach(r => { if (r.post_id) byPost[r.post_id] = (byPost[r.post_id] || 0) + 1; });
+  const top = Object.entries(byPost).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  const days = [];
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(); d.setDate(d.getDate() - i);
+    const key = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    days.push({ key, label: d.toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { weekday: "short" }),
+      count: views.rows.filter(r => String(r.viewed_at).slice(0, 10) === key).length });
+  }
+  const max = Math.max(1, ...days.map(d => d.count));
+  main.innerHTML = `<h2>📊 ${esc(at("analytics"))}</h2><p class="muted">${esc(at("analyticsNote"))}</p>
+    <div class="admin-stats cc-stats">
+      <div><b>${esc(views.today)}</b><small>${esc(at("visitorsToday"))}</small></div>
+      <div><b>${esc(views.total)}</b><small>${esc(at("visitorsTotal"))}</small></div>
+      <div><b>${posts.filter(isLivePost).length}</b><small>${esc(at("livePosts"))}</small></div>
+    </div>
+    <h3>${esc(at("last7"))}</h3>
+    <div class="cc-bars">${days.map(d => `<div class="cc-bar"><span style="height:${Math.round(d.count / max * 100)}%"></span><small>${esc(d.label)}<br>${d.count}</small></div>`).join("")}</div>
+    <h3>${esc(at("topPosts"))}</h3>
+    ${top.length ? top.map(([id, n]) => {
+      const p = posts.find(x => x.id === id);
+      return `<div class="cc-row"><div class="cc-row-main"><b>${esc(p ? (p.title[lang] || id) : id)}</b><small class="muted">${n} ${esc(at("viewsWord"))}</small></div>
+      <div class="cc-row-actions"><a class="btn" href="#/post/${esc(id)}">👁️ ${esc(at("view"))}</a></div></div>`;
+    }).join("") : `<div class="empty-box">${esc(at("emptyList"))}</div>`}`;
+}
+async function renderCcActivity(main) {
+  main.innerHTML = `<p class="muted">${esc(at("loading"))}</p>`;
+  let rows = null;
+  const client = await loadSupabase();
+  if (client && dbHasNewCols) {
+    try {
+      const { data, error } = await client.from("admin_audit").select("*").order("created_at", { ascending: false }).limit(100);
+      if (!error && data) rows = data.map(r => ({ at: r.created_at, email: r.admin_email, action: r.action, post_id: r.post_id || "", detail: r.detail || "" }));
+    } catch (e) {}
+  }
+  if (!rows) rows = store.get("auditLog", []);
+  main.innerHTML = `<h2>🧾 ${esc(at("activity"))}</h2><p class="muted">${esc(at("activityNote"))}</p>
+    ${rows.length ? rows.map(r => `<div class="cc-row"><div class="cc-row-main">
+      <b>${esc(r.action)}${r.post_id ? " · " + esc(r.post_id) : ""}</b>
+      <small class="muted">${esc(new Date(r.at).toLocaleString(lang === "hi" ? "hi-IN" : "en-IN"))} · ${esc(r.email)}${r.detail ? " · " + esc(r.detail) : ""}</small>
+    </div></div>`).join("") : `<div class="empty-box">${esc(at("noActivity"))}</div>`}`;
+}
+function renderCcBackup(main, posts) {
+  main.innerHTML = `<h2>💾 ${esc(at("backup"))}</h2><p class="notice">${esc(at("backupNote"))}</p>
+    <div class="admin-actions">
+      <button type="button" class="btn primary" id="ccExport">⬇️ ${esc(at("exportJson"))}</button>
+      <label class="btn cc-file-btn">⬆️ ${esc(at("importJson"))}<input type="file" id="ccImportFile" accept="application/json,.json" hidden></label>
+      <button type="button" class="btn" id="ccImportAll">📥 ${esc(at("importAll"))}</button>
+    </div>`;
+  $("#ccExport").addEventListener("click", async () => {
+    const data = { exportedAt: new Date().toISOString(), site: "Sarkari Jankari", posts: posts.map(p => {
+      const copy = Object.assign({}, p); delete copy._source; return copy;
+    }) };
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "sarkari-jankari-backup-" + todayStr() + ".json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+    await logAudit("export", "", posts.length + " posts");
+  });
+  $("#ccImportFile").addEventListener("change", async e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    if (!confirm(at("importConfirm"))) return;
+    try {
+      const parsed = JSON.parse(await file.text());
+      const list = Array.isArray(parsed) ? parsed : parsed.posts;
+      if (!Array.isArray(list)) throw new Error("bad");
+      let ok = 0;
+      for (const p of list) {
+        if (!p.id || !p.title) continue;
+        const res = await savePostRow(p);
+        if (!res.error) ok++;
+      }
+      await logAudit("import-json", "", ok + " posts");
+      alert(at("importDone") + " (" + ok + ")");
+      await refreshAdminData(); renderAdminPage();
+    } catch (err) { alert(at("fileError")); }
+  });
+  $("#ccImportAll").addEventListener("click", async () => {
+    if (!confirm(at("importAllConfirm"))) return;
+    let ok = 0;
+    for (const p of (window.SITE_POSTS || [])) {
+      const existing = posts.find(x => x.id === p.id && x._source === "db");
+      if (existing) continue;
+      const res = await savePostRow(p);
+      if (!res.error) ok++;
+    }
+    await logAudit("import-posts-js", "", ok + " posts");
+    alert(at("importDone") + " (" + ok + ")");
+    await refreshAdminData(); renderAdminPage();
+  });
+}
+function renderCcSettings(main) {
+  const brand = siteSettings.brand || {};
+  main.innerHTML = `<h2>⚙️ ${esc(at("settings"))}</h2><p class="muted">${esc(at("settingsNote"))}</p>
+    <form id="ccBrandForm" class="cc-form-grid">
+      <label>${esc(at("siteNameHi"))}<input name="nameHi" value="${esc(brand.nameHi || "")}" placeholder="सरकारी जानकारी"></label>
+      <label>${esc(at("siteNameEn"))}<input name="nameEn" value="${esc(brand.nameEn || "")}" placeholder="Sarkari Jankari"></label>
+      <label>${esc(at("tagHi"))}<input name="tagHi" value="${esc(brand.tagHi || "")}"></label>
+      <label>${esc(at("tagEn"))}<input name="tagEn" value="${esc(brand.tagEn || "")}"></label>
+      <div class="admin-actions"><button type="submit" class="btn primary">💾 ${esc(at("save"))}</button></div>
+    </form>
+    <h3>${esc(at("addCategory"))}</h3>
+    <form id="ccCatForm" class="cc-form-grid">
+      <label>${esc(at("catId"))}<input name="id" required placeholder="result"></label>
+      <label>${esc(at("catIcon"))}<input name="icon" value="📌"></label>
+      <label>${esc(at("catHi"))}<input name="hi" required></label>
+      <label>${esc(at("catEn"))}<input name="en" required></label>
+      <div class="admin-actions"><button type="submit" class="btn primary">➕ ${esc(at("addCategory"))}</button></div>
+    </form>`;
+  $("#ccBrandForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    await saveSiteSetting("brand", { nameHi: f.get("nameHi"), nameEn: f.get("nameEn"), tagHi: f.get("tagHi"), tagEn: f.get("tagEn") });
+    applyChrome();
+    alert(at("saved"));
+  });
+  $("#ccCatForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const id = norm(f.get("id")).replace(/\s+/g, "-");
+    if (!id || cats().some(c => c.id === id)) { alert(at("fileError")); return; }
+    const custom = (siteSettings.categories || []).concat([{ id, icon: f.get("icon") || "📌", hi: f.get("hi"), en: f.get("en"), hiDesc: "", enDesc: "" }]);
+    await saveSiteSetting("categories", custom);
+    alert(at("saved"));
+    renderAdminPage();
+  });
+}
+async function renderCcTechnical(main, posts) {
+  const views = await viewCounts();
+  const supaHost = (() => { try { return new URL(CFG.SUPABASE_URL).host; } catch (e) { return "—"; } })();
+  const lastUpdate = posts.map(p => p.date).sort().pop() || "—";
+  const rows = [
+    [lang === "hi" ? "Website नाम" : "Website name", (siteSettings.brand && (lang === "hi" ? siteSettings.brand.nameHi : siteSettings.brand.nameEn)) || t().brand],
+    ["Live link", "https://sarkari-jaankari-website.vercel.app"],
+    ["GitHub", "GSMAKY/sarkari-jaankari-website"],
+    ["Hosting", "Vercel (free Hobby)"],
+    ["Database", "Supabase — " + supaHost],
+    [lang === "hi" ? "Database migration" : "Database migration", dbHasNewCols ? "✅ " + (lang === "hi" ? "चल चुकी है" : "Done") : "⚠️ " + (lang === "hi" ? "बाकी है — admin-control-center-migration.sql चलाएँ" : "Pending — run admin-control-center-migration.sql")],
+    [at("totalPosts"), String(posts.filter(p => postStatus(p) !== "trash").length)],
+    [lang === "hi" ? "Database में पोस्ट" : "Posts in database", String((dbPosts || []).length)],
+    [lang === "hi" ? "posts.js में पोस्ट" : "Posts in posts.js", String((window.SITE_POSTS || []).length)],
+    [at("categories"), String(cats().length) + " — " + cats().map(c => c[lang]).join(", ")],
+    [lang === "hi" ? "आख़िरी update (post date)" : "Last update (post date)", lastUpdate],
+    [at("visitorsTotal"), String(views.total)],
+    ["Version", SITE_VERSION],
+    [lang === "hi" ? "मुख्य files" : "Main files", "index.html, app.js, posts.js, styles.css, config.js, supabase-schema.sql, admin-control-center-migration.sql, sitemap.xml, robots.txt"],
+    [lang === "hi" ? "Login admin" : "Logged-in admin", adminUser.email]
+  ];
+  main.innerHTML = `<h2>🛠️ ${esc(at("technical"))}</h2><p class="muted">${esc(at("techNote"))}</p>
+    <table class="info-table cc-tech-table"><tbody>
+      ${rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}
+    </tbody></table>`;
+}
+
+function renderEditor(main) {
+  const p = editingPost;
   const f = t().adminFields;
-  const v = (a, b) => esc(post ? (post[a] && post[a][b]) || "" : "");
-  $("#adminFormWrap").innerHTML = `
-    <h3>${esc(post ? t().adminEditPost : t().adminNewPost)}</h3>
-    <form id="adminPostForm">
-      <label>${esc(t().adminSlug)}<input name="slug" value="${esc(post ? post.id : "")}" ${post ? "readonly" : ""} placeholder="pm-kisan-nayi-jaankari"></label>
-      <label>${esc(f.titleHi)}<input name="titleHi" required value="${v("title", "hi")}"></label>
-      <label>${esc(f.titleEn)}<input name="titleEn" required value="${v("title", "en")}"></label>
-      <label>${esc(f.category)}<select name="category">
-        ${cats().map(c => `<option value="${esc(c.id)}" ${post && post.category === c.id ? "selected" : ""}>${esc(c.icon + " " + c[lang])}</option>`).join("")}
-      </select></label>
-      <label>${esc(t().adminDate)}<input name="date" type="date" value="${esc(post ? post.date : new Date().toISOString().slice(0, 10))}"></label>
-      <label>${esc(f.excerptHi)}<textarea name="excerptHi" rows="2" required>${v("excerpt", "hi")}</textarea></label>
-      <label>${esc(f.excerptEn)}<textarea name="excerptEn" rows="2" required>${v("excerpt", "en")}</textarea></label>
-      <label>${esc(f.bodyHi)}<textarea name="bodyHi" rows="7" required>${v("body", "hi")}</textarea></label>
-      <label>${esc(f.bodyEn)}<textarea name="bodyEn" rows="7" required>${v("body", "en")}</textarea></label>
-      <label>${esc(f.tags)}<input name="tags" value="${esc(post ? (post.tags || []).join(", ") : "")}" placeholder="pm kisan, ekyc"></label>
-      <label>${esc(f.officialName)}<input name="officialName" value="${esc(post && post.official ? post.official.name : "")}" placeholder="pmkisan.gov.in"></label>
-      <label>${esc(f.officialUrl)}<input name="officialUrl" value="${esc(post && post.official ? post.official.url : "")}" placeholder="https://"></label>
-      <label class="admin-check"><input type="checkbox" name="isPublished" ${!post || post.is_published !== false ? "checked" : ""}> ${esc(t().adminPublished)}</label>
+  const meta = (p && p.meta) || {};
+  const job = (p && (p.jobInfo || meta.jobInfo)) || {};
+  const scheme = meta.scheme || {};
+  const seo = meta.seo || {};
+  const v = (a, b) => esc(p ? (p[a] && p[a][b]) || "" : "");
+  const mv = x => esc(x || "");
+  const cat = p ? p.category : (editorPresetCat || "yojana");
+  main.innerHTML = `
+    <h2>${esc(p ? at("editPost") : at("newPost"))}</h2>
+    ${p && p._source === "builtin" ? `<p class="notice">ℹ️ ${esc(at("builtinNote"))}</p>` : ""}
+    <form id="ccPostForm">
+      <h3>${esc(at("basicInfo"))}</h3>
+      <div class="cc-form-grid">
+        <label>${esc(t().adminSlug)}<input name="slug" value="${esc(p ? p.id : "")}" ${p ? "readonly" : ""} placeholder="pm-kisan-nayi-jaankari"></label>
+        <label>${esc(f.category)}<select name="category">
+          ${cats().map(c => `<option value="${esc(c.id)}" ${cat === c.id ? "selected" : ""}>${esc(c.icon + " " + c[lang])}</option>`).join("")}
+        </select></label>
+        <label>${esc(f.titleHi)}<input name="titleHi" required value="${v("title", "hi")}"></label>
+        <label>${esc(f.titleEn)}<input name="titleEn" required value="${v("title", "en")}"></label>
+        <label>${esc(t().adminDate)}<input name="date" type="date" value="${esc(p ? p.date : todayStr())}"></label>
+        <label>${esc(at("state"))}<select name="state">
+          ${STATES.map(st => `<option value="${esc(st[0])}" ${(p && (p.state || meta.state) === st[0]) || (!p && st[0] === "all") ? "selected" : ""}>${esc(st[lang === "hi" ? 1 : 2])}</option>`).join("")}
+        </select></label>
+        <label class="cc-wide">${esc(f.excerptHi)}<textarea name="excerptHi" rows="2" required>${v("excerpt", "hi")}</textarea></label>
+        <label class="cc-wide">${esc(f.excerptEn)}<textarea name="excerptEn" rows="2" required>${v("excerpt", "en")}</textarea></label>
+        <label class="cc-wide">${esc(f.bodyHi)}<textarea name="bodyHi" rows="7" required>${v("body", "hi")}</textarea></label>
+        <label class="cc-wide">${esc(f.bodyEn)}<textarea name="bodyEn" rows="7" required>${v("body", "en")}</textarea></label>
+        <label>${esc(f.tags)}<input name="tags" value="${esc(p ? (p.tags || []).join(", ") : "")}" placeholder="pm kisan, ekyc"></label>
+        <label>${esc(at("imageUrl"))}<input name="image" value="${mv(meta.image)}" placeholder="https://"></label>
+        <label>${esc(f.officialName)}<input name="officialName" value="${esc(p && p.official ? p.official.name : "")}" placeholder="pmkisan.gov.in"></label>
+        <label>${esc(f.officialUrl)}<input name="officialUrl" value="${esc(p && p.official ? p.official.url : "")}" placeholder="https://"></label>
+      </div>
+      <p class="muted">⚠️ ${esc(at("officialWarn"))}</p>
+      <h3>💼 ${esc(at("jobInfo"))}</h3>
+      <div class="cc-form-grid">
+        <label>${esc(at("department"))}<input name="jobDepartment" value="${mv(job.department)}"></label>
+        <label>${esc(at("totalVacancy"))}<input name="jobPosts" value="${mv(job.posts)}"></label>
+        <label>${esc(at("salary"))}<input name="jobSalary" value="${mv(job.salary)}"></label>
+        <label>${esc(at("qualification"))}<input name="jobQualification" value="${mv(job.qualification)}"></label>
+        <label>${esc(at("applyStart"))}<input name="jobDate0" value="${mv(job.dates && job.dates[0])}"></label>
+        <label>${esc(at("lastDate"))}<input name="jobLastDate" value="${mv(job.lastDate)}"></label>
+        <label>${esc(at("examStage"))}<input name="jobDate2" value="${mv(job.dates && job.dates[2])}"></label>
+        <label>${esc(at("feeGeneral"))}<input name="jobFee0" value="${mv(job.fees && job.fees[0])}"></label>
+        <label>${esc(at("feeReserved"))}<input name="jobFee1" value="${mv(job.fees && job.fees[1])}"></label>
+        <label>${esc(at("jobType"))}<input name="jobType" value="${mv(job.jobType)}"></label>
+        <label>${esc(at("jobPlace"))}<input name="jobPlace" value="${mv(job.place)}"></label>
+      </div>
+      <h3>🏛️ ${esc(at("schemeInfo"))}</h3>
+      <div class="cc-form-grid">
+        <label class="cc-wide">${esc(at("benefit"))}<textarea name="schemeBenefit" rows="2">${mv(scheme.benefit)}</textarea></label>
+        <label class="cc-wide">${esc(at("eligibility"))}<textarea name="schemeEligibility" rows="2">${mv(scheme.eligibility)}</textarea></label>
+        <label class="cc-wide">${esc(at("documentsNeeded"))}<textarea name="schemeDocuments" rows="2">${mv(scheme.documents)}</textarea></label>
+        <label class="cc-wide">${esc(at("applyProcess"))}<textarea name="schemeApply" rows="2">${mv(scheme.apply)}</textarea></label>
+      </div>
+      <h3>🔍 ${esc(at("seoInfo"))}</h3>
+      <div class="cc-form-grid">
+        <label>${esc(at("seoTitle"))}<input name="seoTitle" value="${mv(seo.title)}"></label>
+        <label>${esc(at("seoKeywords"))}<input name="seoKeywords" value="${mv(seo.keywords)}"></label>
+        <label class="cc-wide">${esc(at("seoDesc"))}<textarea name="seoDesc" rows="2">${mv(seo.description)}</textarea></label>
+      </div>
+      <h3>🚦 ${esc(at("publishControl"))}</h3>
+      <div class="cc-form-grid">
+        <label>${esc(at("status"))}<select name="status">
+          ${["published", "draft", "archived", "trash"].map(s => `<option value="${s}" ${(p ? postStatus(p) : "published") === s ? "selected" : ""}>${esc(at("status" + s[0].toUpperCase() + s.slice(1)))}</option>`).join("")}
+        </select></label>
+        <label>${esc(at("scheduleDate"))}<input name="scheduleAt" type="date" value="${esc(p && p.schedule_at ? p.schedule_at : "")}"></label>
+        <label>${esc(at("expiryDate"))}<input name="expiresAt" type="date" value="${esc(p && p.expires_at ? p.expires_at : "")}"></label>
+        <label>${esc(at("lastVerified"))}<input name="lastVerified" type="date" value="${esc(meta.lastVerified || "")}"></label>
+        <label class="admin-check"><input type="checkbox" name="isPinned" ${p && p.is_pinned ? "checked" : ""}> 📌 ${esc(at("pinHome"))}</label>
+      </div>
       <div class="admin-actions">
-        <button type="submit" class="btn primary">💾 ${esc(t().adminSavePost)}</button>
-        <button type="button" class="btn" id="adminFormCancel">${esc(t().adminCancel)}</button>
+        <button type="submit" class="btn primary">💾 ${esc(at("save"))}</button>
+        <button type="button" class="btn" id="ccEditorCancel">${esc(at("cancel"))}</button>
       </div>
     </form>`;
-  $("#adminFormWrap").scrollIntoView({ behavior: "smooth", block: "start" });
-  $("#adminFormCancel").addEventListener("click", () => {
-    adminFormOpen = false; editingId = null; $("#adminFormWrap").innerHTML = "";
-  });
-  $("#adminPostForm").addEventListener("submit", async e => {
+  $("#ccEditorCancel").addEventListener("click", () => { adminView = "all"; editingPost = null; renderAdminPage(); });
+  $("#ccPostForm").addEventListener("submit", async e => {
     e.preventDefault();
     const fd = new FormData(e.target);
-    const slug = editingId || norm(fd.get("slug") || fd.get("titleEn")).replace(/\s+/g, "-").slice(0, 80);
-    const row = {
-      id: slug,
-      category: fd.get("category"),
-      date: fd.get("date") || new Date().toISOString().slice(0, 10),
-      title_hi: fd.get("titleHi"), title_en: fd.get("titleEn"),
-      excerpt_hi: fd.get("excerptHi"), excerpt_en: fd.get("excerptEn"),
-      body_hi: fd.get("bodyHi"), body_en: fd.get("bodyEn"),
-      tags: String(fd.get("tags") || "").split(",").map(x => x.trim()).filter(Boolean),
-      official_name: fd.get("officialName") || "",
-      official_url: fd.get("officialUrl") || "",
-      is_published: fd.get("isPublished") === "on"
+    const slug = (p && p.id) || norm(fd.get("slug") || fd.get("titleEn")).replace(/\s+/g, "-").slice(0, 80);
+    const jobInfo = {
+      department: fd.get("jobDepartment") || "", posts: fd.get("jobPosts") || "",
+      salary: fd.get("jobSalary") || "", qualification: fd.get("jobQualification") || "",
+      lastDate: fd.get("jobLastDate") || "",
+      dates: [fd.get("jobDate0") || "", fd.get("jobLastDate") || "", fd.get("jobDate2") || ""],
+      fees: [fd.get("jobFee0") || "", fd.get("jobFee1") || ""],
+      jobType: fd.get("jobType") || "", place: fd.get("jobPlace") || ""
     };
-    const client = await loadSupabase();
-    if (!client || !adminUser) return;
-    const res = editingId
-      ? await client.from("posts").update(row).eq("id", editingId)
-      : await client.from("posts").insert(row);
-    if (res.error) { alert(res.error.message); return; }
-    adminFormOpen = false; editingId = null;
-    alert(t().adminSaved);
-    await fetchDbPosts(); renderDashboard(); route();
+    const hasJob = Object.values(jobInfo).some(x => Array.isArray(x) ? x.some(Boolean) : x);
+    const newMeta = Object.assign({}, meta, {
+      image: fd.get("image") || "",
+      lastVerified: fd.get("lastVerified") || "",
+      scheme: { benefit: fd.get("schemeBenefit") || "", eligibility: fd.get("schemeEligibility") || "", documents: fd.get("schemeDocuments") || "", apply: fd.get("schemeApply") || "" },
+      seo: { title: fd.get("seoTitle") || "", description: fd.get("seoDesc") || "", keywords: fd.get("seoKeywords") || "" }
+    });
+    if (hasJob) newMeta.jobInfo = jobInfo;
+    const status = fd.get("status");
+    const post = {
+      id: slug, category: fd.get("category"), date: fd.get("date") || todayStr(),
+      title: { hi: fd.get("titleHi"), en: fd.get("titleEn") },
+      excerpt: { hi: fd.get("excerptHi"), en: fd.get("excerptEn") },
+      body: { hi: fd.get("bodyHi"), en: fd.get("bodyEn") },
+      tags: String(fd.get("tags") || "").split(",").map(x => x.trim()).filter(Boolean),
+      official: { name: fd.get("officialName") || "", url: fd.get("officialUrl") || "" },
+      state: fd.get("state"), column: p ? p.column : undefined,
+      jobInfo: hasJob ? jobInfo : undefined,
+      status, is_published: status === "published",
+      is_pinned: fd.get("isPinned") === "on",
+      schedule_at: fd.get("scheduleAt") || null,
+      expires_at: fd.get("expiresAt") || null,
+      meta: newMeta
+    };
+    const res = await savePostRow(post);
+    if (res.error) { alert(at("dbError") + res.error.message); return; }
+    await logAudit(p ? "edit" : "create", slug, post.title.en);
+    alert(at("saved"));
+    editingPost = null;
+    adminView = "all";
+    await refreshAdminData(); renderAdminPage();
   });
 }
 
 window.addEventListener("hashchange", route);
 setPanel(chatBox, false);
-setPanel(adminBox, false);
+setPanel($("#adminBox"), false);
 applyChrome();
 route();
 // Database ki post aate hi page taaza ho jayega; na mile to
 // posts.js wali post hi dikhti rahengi. Login session bhi check hoga.
 fetchDbPosts().then(ok => { if (ok) route(); });
-checkSession();
+fetchSiteSettings();
+checkSession().then(() => { if ((location.hash || "").startsWith("#/admin")) renderAdminPage(); });
