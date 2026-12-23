@@ -37,7 +37,7 @@ const I18N = {
     botLatest: "Ye rahi taaza jaankari:",
     botCats: "Website par ye shreniyan hain:",
     botFound: "Aapke sawal se milti jaankari mili hai:",
-    botNotFound: "Maaf kijiye, is sawal ki pakki jaankari mere paas nahi hai, aur main galat jaankari nahi dunga. Aap in vishayon par poochh sakte hain: PM Kisan, Ayushman, ration card, Aadhaar, PAN, voter ID, UP Police SI, scholarship, loan savdhani. Ya upar search me likhkar dekhein.",
+    botNotFound: "Maaf kijiye, is sawal ki pakki jaankari mere paas nahi hai, aur main galat jaankari nahi dunga. Aap in vishayon par poochh sakte hain: PM Kisan, Ayushman, ration card, Aadhaar, PAN, voter ID, UP Police bharti, NREGA, PPF, Udyam, pension, scholarship, loan savdhani. Ya upar search me likhkar dekhein.",
     botOpen: "Post kholein", botOfficial: "Official site",
     botThanks: "Dhanyavaad! Aur kuch poochhna ho to likh dijiye.",
     botHelloReply: "Namaste! Kaise madad karun? Yojana, naukri ya document — jo chahiye likh dijiye.",
@@ -98,7 +98,7 @@ const I18N = {
     botLatest: "Here is the latest information:",
     botCats: "This website has these categories:",
     botFound: "I found information matching your question:",
-    botNotFound: "Sorry, I do not have confirmed information on that, and I will not guess. You can ask about: PM Kisan, Ayushman, ration card, Aadhaar, PAN, voter ID, UP Police SI, scholarship, loan safety. Or try the search above.",
+    botNotFound: "Sorry, I do not have confirmed information on that, and I will not guess. You can ask about: PM Kisan, Ayushman, ration card, Aadhaar, PAN, voter ID, UP Police recruitment, NREGA, PPF, Udyam, pension, scholarship, loan safety. Or try the search above.",
     botOpen: "Open post", botOfficial: "Official site",
     botThanks: "Thank you! Ask me anything else.",
     botHelloReply: "Hello! How can I help? Type a scheme, job or document you need.",
@@ -278,7 +278,7 @@ function renderHome(activeCat) {
       </div>
     </section>
 
-    <nav class="big-btns" aria-label="Quick links">
+    <nav class="big-btns" aria-label="${lang === "hi" ? "Jaldi link" : "Quick links"}">
       <a href="#/category/documents">${esc(t().bigKaam)}</a>
       <a href="#/category/yojana">${esc(t().bigYojana)}</a>
       <a href="#/category/naukri">${esc(t().bigNaukri)}</a>
@@ -298,12 +298,12 @@ function renderHome(activeCat) {
         </select>
       </label>
       <form class="search-box home-search" id="heroSearch">
-        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="Search">
+        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="${esc(t().searchBtn)}">
         <button type="submit">🔍 ${esc(t().searchBtn)}</button>
       </form>
     </div>
 
-    <div class="ticker" aria-label="Latest updates"><div class="ticker-track">
+    <div class="ticker" aria-label="${lang === "hi" ? "Taaza jaankari" : "Latest updates"}"><div class="ticker-track">
       ${tickerPosts.concat(tickerPosts).map(p => `<a href="#/post/${esc(p.id)}">🔔 ${esc(p.title[lang])}</a>`).join("")}
     </div></div>
 

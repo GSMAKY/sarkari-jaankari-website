@@ -1442,3 +1442,171 @@ window.SITE_POSTS = [
     if (!byId[p.id]) window.SITE_POSTS.push(p);
   });
 })();
+
+/* Run 4 (23 Dec 2026, 06:07 IST) me jodi gayi post */
+(function () {
+  var byId = {};
+  (window.SITE_POSTS || []).forEach(function (p) { byId[p.id] = p; });
+  var NEW = [
+  {
+    id: "vb-gram-g-rozgar", category: "yojana", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "NREGA ab VB-G RAM G: gaon me 125 din kaam ki guarantee, UP me ₹300 roz", en: "NREGA is now VB-G RAM G: 125 days of guaranteed village work, ₹300 a day in UP" },
+    excerpt: { hi: "1 July 2026 se MGNREGA ki jagah VB-G RAM G kanoon lagu hai. Gramin parivar ko saal me 125 din kaam ki guarantee hai aur UP me majdoori ₹300 roz hai. Purana eKYC wala job card abhi chalega.", en: "From 1 July 2026 the VB-G RAM G Act has replaced MGNREGA. A rural household is guaranteed 125 days of work a year and the wage in UP is ₹300 a day. The old eKYC job card still works for now." },
+    tags: ["nrega", "mgnrega", "vb-g ram g", "job card", "rozgar guarantee", "125 din", "majdoori", "gram panchayat"],
+    official: { name: "rural.gov.in", url: "https://rural.gov.in" },
+    body: {
+      hi: `<h3>Kya badla hai?</h3><p>1 July 2026 se purana <b>MGNREGA (NREGA)</b> kanoon khatm ho gaya hai aur uski jagah <b>Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)</b>, yani <b>VB-G RAM G</b> kanoon lagu hai. Kaam ka tarika lagbhag wahi hai, lekin guarantee badh gayi hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Kaam ki guarantee</td><td>Saal me <b>125 din</b> prati gramin parivar (pehle 100 din thi)</td></tr>
+<tr><td>Majdoori (UP)</td><td>₹300 roz (1 July 2026 se lagu dar; har rajya ki dar alag hai)</td></tr>
+<tr><td>Card</td><td>Naya Gramin Rozgar Guarantee Card banega; tab tak eKYC poora wala purana job card chalega</td></tr>
+<tr><td>Kaam kab milega</td><td>Aavedan ke 15 din ke andar kaam dena hai</td></tr>
+<tr><td>Kaam na mile to</td><td>Berojgari bhatta — pehle 30 din majdoori ka chautha hissa, uske baad aadha</td></tr>
+</tbody></table>
+<h3>Yogyata</h3><ul><li>Gaon me rehne wala parivar, jiske vayask sadasya bina hunar wala sharirik kaam karne ko taiyar hon.</li><li>125 din ki guarantee poore parivar ke liye hai, har vyakti ke liye alag nahi.</li></ul>
+<h3>Kaam kaise maangein?</h3><ol><li>Apni <b>Gram Panchayat</b> me job card / naya card pakka karein aur eKYC poora rakhein.</li><li>Kaam ke liye Panchayat me likhit aavedan dein aur uski raseed lein — 15 din ki ginati isi se hoti hai.</li><li>Majdoori seedha bank khate me aati hai; muster roll aur bhugtan ki jaankari Panchayat aur official portal par dekhi ja sakti hai.</li></ol>
+<p><b>Dhyaan dein:</b> Majdoori ki dar rajya ke hisaab se alag hai, apne rajya ki taaza dar Panchayat se pakki karein. Card banwane ya kaam dilane ke naam par kisi ko paisa na dein — panjikaran muft hai.</p>`,
+      en: `<h3>What has changed?</h3><p>From 1 July 2026 the old <b>MGNREGA (NREGA)</b> law has ended and the <b>Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)</b>, or <b>VB-G RAM G</b>, Act is in force instead. The way work is given is much the same, but the guarantee is bigger.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Work guarantee</td><td><b>125 days</b> a year per rural household (earlier it was 100 days)</td></tr>
+<tr><td>Wage (UP)</td><td>₹300 a day (rate from 1 July 2026; each state has its own rate)</td></tr>
+<tr><td>Card</td><td>A new Gramin Rozgar Guarantee Card will be issued; till then the old job card with completed eKYC remains valid</td></tr>
+<tr><td>When work is given</td><td>Within 15 days of applying</td></tr>
+<tr><td>If work is not given</td><td>Unemployment allowance — one-fourth of the wage for the first 30 days, half after that</td></tr>
+</tbody></table>
+<h3>Eligibility</h3><ul><li>A household living in a village whose adult members are willing to do unskilled manual work.</li><li>The 125-day guarantee is for the whole household, not separately for each person.</li></ul>
+<h3>How to ask for work</h3><ol><li>Confirm your job card / new card at your <b>Gram Panchayat</b> and keep eKYC complete.</li><li>Give a written application for work at the Panchayat and take its receipt — the 15 days are counted from that date.</li><li>Wages come directly into the bank account; muster rolls and payment details can be seen at the Panchayat and on the official portal.</li></ol>
+<p><b>Note:</b> Wage rates differ by state, so confirm your state's latest rate at the Panchayat. Do not pay anyone for a card or for getting work — registration is free.</p>`
+    }
+  },
+  {
+    id: "up-police-constable-2026", category: "naukri", column: "jobs", state: "up", date: "2026-12-23",
+    title: { hi: "UP Police Constable Bharti 2026: 2,954 pad, 12th pass, antim tareekh 10 January 2027", en: "UP Police Constable Recruitment 2026: 2,954 posts, 12th pass, last date 10 January 2027" },
+    excerpt: { hi: "UPPRPB ne Constable Civil Police ke 2,060 aur Special Security Force ke 894 pad nikale hain. Form 11 December 2026 se 10 January 2027 tak uppbpb.gov.in par bharega. Vetan Level 3, ₹21,700–₹69,100 hai.", en: "UPPRPB has announced 2,060 Constable Civil Police and 894 Special Security Force posts. Apply online at uppbpb.gov.in from 11 December 2026 to 10 January 2027. Pay is Level 3, ₹21,700–₹69,100." },
+    tags: ["up police constable", "constable bharti", "upprpb", "12th pass naukri", "police bharti", "form-open", "last-date"],
+    official: { name: "uppbpb.gov.in", url: "https://uppbpb.gov.in" },
+    jobInfo: { posts: "2,954 (Civil Police 2,060 + Special Security Force 894)", salary: "Level 3, ₹21,700–₹69,100", qualification: "12th (Intermediate) pass", lastDate: "10 January 2027",
+      dates: ["11 December 2026", "10 January 2027", "Pariksha ki tareekh board baad me batayega"],
+      fees: ["General / EWS / OBC: ₹500", "SC / ST: ₹400"],
+      jobType: "UP Police (Constable)", place: "Uttar Pradesh" },
+    body: {
+      hi: `<h3>Bharti kya hai?</h3><p>Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) ne vigyapan sankhya <b>PRPB-B (Constable Cadre)-18/2026</b> (10 December 2026) se kul <b>2,954 pad</b> nikale hain — Constable Civil Police ke 2,060 pad (mahila aur purush dono) aur Constable Special Security Force ke 894 pad (sirf purush).</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Pad</td><td>2,954 (Civil Police 2,060 + SSF 894)</td></tr>
+<tr><td>Yogyata</td><td>12th (Intermediate) pass, manyata prapt board se</td></tr>
+<tr><td>Aayu (1 July 2026 ko)</td><td>Purush 18–22 saal, mahila 18–25 saal (UP ke SC/ST/OBC ko niyam anusar chhoot)</td></tr>
+<tr><td>Lambai</td><td>Purush 168 cm, mahila 152 cm (ST ke liye 160 / 147 cm)</td></tr>
+<tr><td>Vetan</td><td>Pay Level 3, ₹21,700–₹69,100, bhatte alag se</td></tr>
+<tr><td>Shulk</td><td>General/EWS/OBC ₹500, SC/ST ₹400 (online)</td></tr>
+<tr><td>Form ki tareekh</td><td>11 December 2026 se <b>10 January 2027</b> tak</td></tr>
+</tbody></table>
+<h3>Form kaise bharein?</h3><ol><li>Official website <b>uppbpb.gov.in</b> par pehle One Time Registration (OTR) karein.</li><li>Constable 2026 ke aavedan link se form bharein, photo aur hastakshar sahi aakar me lagayein.</li><li>Shulk online jama karke form aur raseed ka print nikaal kar rakhein.</li></ol>
+<p><b>Dhyaan dein:</b> Aayu aur aarakshan ke niyam vigyapan me dhyaan se padhein, galat jaankari par form radd ho sakta hai. Naukri ke naam par kisi ko paisa na dein — chayan sirf pariksha se hota hai.</p>`,
+      en: `<h3>What is the recruitment?</h3><p>The Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB), through notice <b>PRPB-B (Constable Cadre)-18/2026</b> dated 10 December 2026, has announced <b>2,954 posts</b> — 2,060 Constable Civil Police posts (men and women) and 894 Constable Special Security Force posts (men only).</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Posts</td><td>2,954 (Civil Police 2,060 + SSF 894)</td></tr>
+<tr><td>Qualification</td><td>12th (Intermediate) pass from a recognised board</td></tr>
+<tr><td>Age (on 1 July 2026)</td><td>Men 18–22 years, women 18–25 years (relaxation for UP SC/ST/OBC as per rules)</td></tr>
+<tr><td>Height</td><td>Men 168 cm, women 152 cm (160 / 147 cm for ST)</td></tr>
+<tr><td>Pay</td><td>Pay Level 3, ₹21,700–₹69,100, allowances extra</td></tr>
+<tr><td>Fee</td><td>General/EWS/OBC ₹500, SC/ST ₹400 (online)</td></tr>
+<tr><td>Application dates</td><td>11 December 2026 to <b>10 January 2027</b></td></tr>
+</tbody></table>
+<h3>How to apply</h3><ol><li>First complete One Time Registration (OTR) on the official website <b>uppbpb.gov.in</b>.</li><li>Fill the form from the Constable 2026 application link and upload photograph and signature in the correct size.</li><li>Pay the fee online and keep a print of the form and receipt.</li></ol>
+<p><b>Note:</b> Read the age and reservation rules in the notice carefully; wrong information can get the form rejected. Never pay anyone for the job — selection is only through the examination.</p>`
+    }
+  },
+  {
+    id: "ppf-khata", category: "finance", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "PPF Khata: ₹500 saal se shuru, 7.1% byaaj aur 15 saal ki sarkari bachat", en: "PPF Account: Start with ₹500 a year, 7.1% interest, 15-year government saving" },
+    excerpt: { hi: "Public Provident Fund me saal me ₹500 se ₹1,50,000 tak jama hota hai. October–December 2026 me byaaj dar 7.1% hai aur khata 15 saal me pakta hai, fir 5-5 saal badhaya ja sakta hai.", en: "In the Public Provident Fund you deposit ₹500 to ₹1,50,000 a year. The interest rate for October–December 2026 is 7.1% and the account matures in 15 years, extendable in 5-year blocks." },
+    tags: ["ppf", "public provident fund", "bachat", "post office", "7.1 percent", "tax bachat"],
+    official: { name: "indiapost.gov.in", url: "https://www.indiapost.gov.in" },
+    body: {
+      hi: `<h3>PPF kya hai?</h3><p>Public Provident Fund (PPF) Bharat sarkar ki lambi avadhi ki bachat yojana hai. Khata dakghar (post office) ya adhikrit bank shakha me khulta hai aur paisa sarkar ke paas surakshit rehta hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Byaaj dar</td><td>7.1% saalana (October–December 2026); sarkar har teen mahine me dar tay karti hai</td></tr>
+<tr><td>Jama rakam</td><td>Saal me kam se kam ₹500, zyada se zyada ₹1,50,000</td></tr>
+<tr><td>Avadhi</td><td>15 saal (khata khulne wale vitt varsh ke ant se); fir 5-5 saal badhaya ja sakta hai</td></tr>
+<tr><td>Khata</td><td>Ek vyakti ka poore desh me ek hi PPF khata</td></tr>
+<tr><td>Kar labh</td><td>Jama rakam par dhara 80C ke tahat chhoot ka pravdhan hai; byaaj par kar nahi lagta</td></tr>
+</tbody></table>
+<h3>Khata kaise kholein?</h3><ol><li>Najdeeki dakghar ya bank shakha me PPF khata kholne ka form bharein.</li><li>Aadhaar, PAN aur photo ke saath kam se kam ₹500 jama karein.</li><li>Har vitt varsh me kam se kam ₹500 jama karte rahein, varna khata band (inactive) ho jata hai.</li></ol>
+<p><b>Dhyaan dein:</b> Byaaj dar badal sakti hai, isliye koi pakki rakam ka vaada karne wale agent se savdhaan rahein — PPF ka koi agent nahi hota. Taaza dar indiapost.gov.in ya vitt mantralaya ki website par dekhein.</p>`,
+      en: `<h3>What is PPF?</h3><p>The Public Provident Fund (PPF) is a long-term savings scheme of the Government of India. The account is opened at a post office or an authorised bank branch and the money stays safe with the government.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Interest rate</td><td>7.1% a year (October–December 2026); the government fixes the rate every quarter</td></tr>
+<tr><td>Deposit</td><td>Minimum ₹500 and maximum ₹1,50,000 in a financial year</td></tr>
+<tr><td>Term</td><td>15 years (from the end of the financial year of opening); then extendable in blocks of 5 years</td></tr>
+<tr><td>Account</td><td>Only one PPF account per person in the whole country</td></tr>
+<tr><td>Tax benefit</td><td>Deduction under section 80C on deposits; interest is tax-free</td></tr>
+</tbody></table>
+<h3>How to open</h3><ol><li>Fill the PPF account opening form at your nearest post office or bank branch.</li><li>Deposit at least ₹500 with Aadhaar, PAN and photograph.</li><li>Keep depositing at least ₹500 every financial year, otherwise the account becomes inactive.</li></ol>
+<p><b>Note:</b> The interest rate can change, so be careful of any agent promising a fixed amount — PPF has no agents. Check the latest rate on indiapost.gov.in or the Finance Ministry website.</p>`
+    }
+  },
+  {
+    id: "udyam-registration", category: "documents", column: "govt", state: "all", date: "2026-12-23",
+    title: { hi: "Udyam Registration: dukaan/karobar ka MSME panjikaran bilkul muft", en: "Udyam Registration: Free MSME registration for your shop or business" },
+    excerpt: { hi: "Chhote karobar ko sarkari pehchan dene wala Udyam Registration udyamregistration.gov.in par muft hota hai. Sirf Aadhaar OTP aur PAN chahiye, koi dastavej upload nahi hota.", en: "Udyam Registration, which gives a small business its government MSME identity, is free on udyamregistration.gov.in. You only need Aadhaar OTP and PAN; no documents are uploaded." },
+    tags: ["udyam", "msme registration", "udyog aadhaar", "karobar panjikaran", "dukaan", "muft registration"],
+    official: { name: "udyamregistration.gov.in", url: "https://udyamregistration.gov.in" },
+    body: {
+      hi: `<h3>Udyam Registration kya hai?</h3><p>Udyam Registration Bharat sarkar ka online panjikaran hai jisse aapke karobar ko <b>MSME</b> (sukshm, laghu ya madhyam udyam) ki sarkari pehchan milti hai. Isse bank loan, sarkari yojanaon aur tender me labh milne me aasani hoti hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Shulk</td><td>Bilkul muft, koi renewal shulk bhi nahi</td></tr>
+<tr><td>Kya chahiye</td><td>Malik ka Aadhaar (mobile juda ho), karobar ka PAN, GSTIN sirf jahan GST lagu ho</td></tr>
+<tr><td>Dastavej</td><td>Koi kagaz upload nahi hota, sw-ghoshna par panjikaran hota hai</td></tr>
+<tr><td>Sukshm (micro) seema</td><td>Nivesh ₹2.5 crore tak aur turnover ₹10 crore tak (1 April 2025 se)</td></tr>
+<tr><td>Official portal</td><td>udyamregistration.gov.in</td></tr>
+</tbody></table>
+<h3>Panjikaran kaise karein?</h3><ol><li><b>udyamregistration.gov.in</b> kholkar New Registration chunein.</li><li>Aadhaar number aur naam daalkar OTP se satyapan karein.</li><li>Karobar ka PAN aur jaankari bharkar submit karein.</li><li>Udyam number aur e-certificate portal se mil jayega.</li></ol>
+<p><b>Dhyaan dein:</b> Internet par kai nakli website Udyam ke naam par paisa maangti hain. Panjikaran sirf official portal par muft hai — kisi ko shulk na dein.</p>`,
+      en: `<h3>What is Udyam Registration?</h3><p>Udyam Registration is the Government of India's online registration that gives your business an official <b>MSME</b> (micro, small or medium enterprise) identity. It helps in getting bank loans, government scheme benefits and tenders.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Fee</td><td>Completely free, with no renewal fee</td></tr>
+<tr><td>What you need</td><td>Owner's Aadhaar (with linked mobile), business PAN, GSTIN only where GST applies</td></tr>
+<tr><td>Documents</td><td>No papers are uploaded; registration is on self-declaration</td></tr>
+<tr><td>Micro limit</td><td>Investment up to ₹2.5 crore and turnover up to ₹10 crore (from 1 April 2025)</td></tr>
+<tr><td>Official portal</td><td>udyamregistration.gov.in</td></tr>
+</tbody></table>
+<h3>How to register</h3><ol><li>Open <b>udyamregistration.gov.in</b> and choose New Registration.</li><li>Enter the Aadhaar number and name and verify with OTP.</li><li>Fill the business PAN and details and submit.</li><li>The Udyam number and e-certificate are issued on the portal.</li></ol>
+<p><b>Note:</b> Many fake websites ask for money in the name of Udyam. Registration is free only on the official portal — do not pay anyone a fee.</p>`
+    }
+  },
+  {
+    id: "up-vidhva-pension", category: "mahila", column: "women", state: "up", date: "2026-12-23",
+    title: { hi: "UP Vidhva Pension: mahila ko ₹1,000 mahina, aavedan sspy-up.gov.in par", en: "UP Widow Pension: ₹1,000 a month for women, apply on sspy-up.gov.in" },
+    excerpt: { hi: "Uttar Pradesh ki Nirashrit Mahila Pension me vidhva mahila ko ₹1,000 mahina milta hai, jo har teen mahine me ₹3,000 bank khate me aata hai. Parivar ki saalana aay ₹2 lakh se zyada na ho.", en: "Under Uttar Pradesh's Nirashrit Mahila Pension, a widow gets ₹1,000 a month, paid as ₹3,000 every quarter into her bank account. Family annual income must not exceed ₹2 lakh." },
+    tags: ["vidhva pension", "nirashrit mahila pension", "up pension", "mahila pension", "sspy", "1000 mahina"],
+    official: { name: "sspy-up.gov.in", url: "https://sspy-up.gov.in" },
+    body: {
+      hi: `<h3>Yojana kya hai?</h3><p>Uttar Pradesh sarkar ki <b>Nirashrit Mahila Pension</b> (vidhva pension) me patra mahila ko <b>₹1,000 mahina</b> pension milti hai. Paisa har mahine nahi, har <b>teen mahine me ₹3,000</b> ki kist me mahila ke apne Aadhaar-jude bank khate me aata hai.</p>
+<table class="info-table"><thead><tr><th>Baatein</th><th>Jaankari</th></tr></thead><tbody>
+<tr><td>Pension</td><td>₹1,000 mahina (teen mahine me ₹3,000)</td></tr>
+<tr><td>Umar</td><td>18 saal ya zyada</td></tr>
+<tr><td>Aay seema</td><td>Parivar ki saalana aay ₹2 lakh tak</td></tr>
+<tr><td>Aavedan</td><td>sspy-up.gov.in par online, muft</td></tr>
+</tbody></table>
+<h3>Yogyata</h3><ul><li>Mahila Uttar Pradesh ki sthayi niwasi ho aur pati ka nidhan ho chuka ho.</li><li>Doosri sarkari pension na mil rahi ho; punarvivah par pension band ho jati hai.</li><li>Apne naam ka bank khata Aadhaar se juda ho.</li></ul>
+<h3>Dastavej</h3><ul><li>Pati ka mrityu praman patra</li><li>Aay praman patra (tehsil se)</li><li>Aadhaar, photo aur bank khata jaankari</li><li>Niwas ka saboot (ration card / voter ID / niwas praman patra)</li></ul>
+<h3>Aavedan kaise karein?</h3><ol><li><b>sspy-up.gov.in</b> kholkar Nirashrit Mahila Pension wala hissa chunein.</li><li>Jaankari bharkar dastavej upload karein aur aavedan sankhya sambhal kar rakhein.</li><li>Har saal satyapan hota hai, isliye jaankari taaza rakhein.</li></ol>
+<p><b>Dhyaan dein:</b> Aay seema aur niyam badal sakte hain, aavedan se pehle portal ya block karyalaya se taaza jaankari pakki karein. Pension dilane ke naam par kisi ko paisa na dein.</p>`,
+      en: `<h3>What is the scheme?</h3><p>Under the Uttar Pradesh government's <b>Nirashrit Mahila Pension</b> (widow pension), an eligible woman gets a pension of <b>₹1,000 a month</b>. The money comes not monthly but as <b>₹3,000 every quarter</b> into her own Aadhaar-seeded bank account.</p>
+<table class="info-table"><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody>
+<tr><td>Pension</td><td>₹1,000 a month (₹3,000 every quarter)</td></tr>
+<tr><td>Age</td><td>18 years or above</td></tr>
+<tr><td>Income limit</td><td>Family annual income up to ₹2 lakh</td></tr>
+<tr><td>Application</td><td>Online on sspy-up.gov.in, free</td></tr>
+</tbody></table>
+<h3>Eligibility</h3><ul><li>The woman is a permanent resident of Uttar Pradesh and her husband has died.</li><li>She is not receiving any other government pension; the pension stops on remarriage.</li><li>She has a bank account in her own name seeded with Aadhaar.</li></ul>
+<h3>Documents</h3><ul><li>Husband's death certificate</li><li>Income certificate (from the tehsil)</li><li>Aadhaar, photograph and bank account details</li><li>Residence proof (ration card / voter ID / domicile certificate)</li></ul>
+<h3>How to apply</h3><ol><li>Open <b>sspy-up.gov.in</b> and choose the Nirashrit Mahila Pension section.</li><li>Fill the details, upload documents and keep the application number safe.</li><li>Verification happens every year, so keep your details updated.</li></ol>
+<p><b>Note:</b> The income limit and rules can change, so confirm the latest position on the portal or at the block office before applying. Do not pay anyone to get the pension started.</p>`
+    }
+  }
+  ];
+  NEW.forEach(function (p) {
+    if (!byId[p.id]) window.SITE_POSTS.push(p);
+  });
+})();
