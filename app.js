@@ -156,14 +156,14 @@ function allPosts() {
     // bhi dikhti rahein taaki ek admin post aane se saari post gayab na hon.
     const db = dbPosts.filter(p => p.is_published !== false || adminUser);
     const ids = new Set(db.map(p => p.id));
-    return db.concat((window.SITE_POSTS || []).filter(p => !ids.has(p.id)))
+    return db.concat((window.SITE_POSTS || []).filter(p => !ids.has(p.id)).slice().reverse())
       .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
   }
   // Database na mile to posts.js wali post (+ is browser ki purani local post)
   const local = store.get("localPosts", []);
   const base = window.SITE_POSTS || [];
   const ids = new Set(local.map(p => p.id));
-  return local.concat(base.filter(p => !ids.has(p.id)))
+  return local.concat(base.filter(p => !ids.has(p.id)).slice().reverse())
     .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
 }
 const postById = id => allPosts().find(p => p.id === id);
