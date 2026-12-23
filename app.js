@@ -37,7 +37,7 @@ const I18N = {
     botLatest: "Ye rahi taaza jaankari:",
     botCats: "Website par ye shreniyan hain:",
     botFound: "Aapke sawal se milti jaankari mili hai:",
-    botNotFound: "Maaf kijiye, is sawal ki pakki jaankari mere paas nahi hai, aur main galat jaankari nahi dunga. Aap in vishayon par poochh sakte hain: PM Kisan, Ayushman, ration card, Aadhaar, PAN, voter ID, UP Police bharti, NREGA, PPF, Udyam, pension, scholarship, loan savdhani. Ya upar search me likhkar dekhein.",
+    botNotFound: "Maaf kijiye, is sawal ki pakki jaankari mere paas nahi hai, aur main galat jaankari nahi dunga. Aap in vishayon par poochh sakte hain: PM Kisan, Ayushman, ration card, Aadhaar, PAN, voter ID, UP Police bharti, NREGA, PPF, Udyam, pension, scholarship, loan savdhani, Ladli Behna, Maiya Samman, IBPS PO, SBI Clerk, railway bharti, khatauni, CIBIL score, Navodaya admission. Ya upar search me likhkar dekhein.",
     botOpen: "Post kholein", botOfficial: "Official site",
     botThanks: "Dhanyavaad! Aur kuch poochhna ho to likh dijiye.",
     botHelloReply: "Namaste! Kaise madad karun? Yojana, naukri ya document — jo chahiye likh dijiye.",
@@ -181,6 +181,7 @@ const STATES = [
   ["up", "उत्तर प्रदेश", "Uttar Pradesh"], ["bihar", "बिहार", "Bihar"],
   ["mp", "मध्य प्रदेश", "Madhya Pradesh"], ["rajasthan", "राजस्थान", "Rajasthan"],
   ["delhi", "दिल्ली", "Delhi"], ["maharashtra", "महाराष्ट्र", "Maharashtra"],
+  ["jharkhand", "झारखंड", "Jharkhand"],
   ["all", "पूरे भारत", "All India"]
 ];
 const stateName = code => { const st = STATES.find(x => x[0] === code); return st ? st[lang === "hi" ? 1 : 2] : code; };

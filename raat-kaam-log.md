@@ -1,0 +1,62 @@
+# Sarkari website — raat bhar kaam log (22-23 Dec 2026)
+
+Baseline (22 Dec 2026, 23:33 IST, pehle run se pehle): kul 36 post live.
+Live: https://sarkari-jaankari-website.vercel.app
+Schedule: sarkari-website-raat-kaam, har 2 ghante, pehla run 23 Dec 00:07 IST.
+23 Dec subah 8:00 IST ke baad final report dekar schedule band karna hai.
+
+Baseline post id (in par duplicate post mat banao):
+pm-kisan-samman-nidhi, ayushman-bharat-card, ration-card-up, aadhaar-update, pan-card-banayein, up-police-si-bharti, up-scholarship, personal-loan-savdhani, voter-id-banayein, pm-awas-yojana, ssc-gd-constable, ssc-cgl, rrb-ntpc, ibps-clerk, upsssc-pet, agniveer-army, ctet, sukanya-samriddhi, pm-matru-vandana, kanya-sumangala-up, lakhpati-didi, pm-fasal-bima, kisan-credit-card, pm-kusum, soil-health-card, pm-vishwakarma, pm-svanidhi, pm-mudra-loan, atal-pension, jan-dhan-khata, ujjwala-yojana, driving-licence, passport-banayein, aay-praman-patra-up, digilocker, epfo-uan
+
+## Runs
+(har run yahan likhe: samay IST, post pehle/baad, jodi gayi post, theek ki gayi kamiya, live verify hua ya sirf local)
+
+### Run 1 — 23 Dec 2026, 00:07 IST (scheduled)
+- Post pehle: 41 (baseline 36 + raat se pehle judi 5: pm-surya-ghar, eshram-card, upsc-civil-services, ssc-mts-havaldar, national-scholarship-portal)
+- Post baad me: 46
+- Jodi gayi 5 post: ayushman-vay-vandana (70+ ₹5 lakh cover), pm-jeevan-jyoti-bima (₹436/₹2 lakh), pm-suraksha-bima (₹20/₹2 lakh), janm-praman-patra (21 din muft panjikaran), ssc-chsl (12th pass LDC/JSA/DEO). Jaankari PIB/Jan Suraksha/SSC notification/CRS se check ki, apne shabdon me Hindi+English.
+- Theek ki gayi kamiya: sitemap.xml me lastmod 2026-12-23 joda (pehle nahi tha); index.html me meta robots + og:locale joda; JSON-LD me url/inLanguage joda; cache version raat1 -> raat2. Saari 41 purani post me title/excerpt/body/official link maujood paya, duplicate id nahi.
+- Test: node --check posts.js/app.js pass, kul 46 post, duplicate nahi.
+- Upload: GitHub commit fc505b0 (posts.js, index.html, sitemap.xml).
+- Live verify: HAAN — live posts.js?v=20261223-raat2 me 5 nayi post id mili, homepage raat2 load karta hai, sitemap lastmod live hai. https://sarkari-jaankari-website.vercel.app
+
+### Run 2 — 23 Dec 2026, 02:07 IST (scheduled)
+- Post pehle: 46
+- Post baad me: 51
+- Jodi gayi 5 post: pm-internship-scheme (18–25 saal, March 2026 naye niyam: ₹9,000 mahina, 6–9 mahine, ₹6,000 grant), pmegp-yojana (15%–35% margin money subsidy, manufacturing ₹50 lakh / service ₹20 lakh project seema), pm-jan-aushadhi (generic dawai branded se 50%–90% sasti), jaati-praman-patra-up (e-District e-Sathi, ₹15 online / ₹30 CSC, 20 din samay seema), ssc-stenographer (12th pass, Grade C 100 wpm / Grade D 80 wpm, shulk ₹100). Jaankari PIB/Sansad jawab/official portal FAQ se check ki, apne shabdon me Hindi+English, naukri post me pad/vetan/fees/tareekh table ke saath.
+- Theek ki gayi kamiya: og:image pehle logo.svg tha (WhatsApp/Facebook SVG share preview nahi dikhate) — 1200x630 tiranga og-image.png banaya, og:image:width/height/alt joda; twitter card summary se summary_large_image kiya aur twitter title/description/image joda; post khulne par og:title/og:description/og:url aur twitter title/description ab post ke hisaab se update hote hain (pehle share preview hamesha homepage wala rehta tha); meta description/keywords me naye topic jode; cache version raat2 -> raat3.
+- Test: node --check posts.js/app.js pass, kul 51 post, duplicate id nahi, saari post me title/excerpt/body/official https link maujood.
+- Upload: GitHub commit 50e05e3 (posts.js, app.js, index.html, og-image.png) main branch par.
+- Live verify: HAAN — live homepage raat3 cache version load karta hai, live posts.js me 5 nayi post id mili, homepage par 51+ post aur PM Internship/SSC Stenographer dikhe, og-image.png live 200 image/png. https://sarkari-jaankari-website.vercel.app
+
+### Run 3 — 23 Dec 2026, 04:07 IST (scheduled)
+- Post pehle: 51
+- Post baad me: 56
+- Jodi gayi 5 post: pm-shram-yogi-maandhan (60 saal ke baad ₹3,000 mahina, yogdan ₹55–₹200), stand-up-india-loan (mahila/SC/ST pehla karobar, ₹10 lakh–₹1 crore), niwas-praman-patra-up (e-District, ₹15 online / ₹30 CSC, 20 din), pmkvy-kaushal-vikas (muft skill training, 15–45 saal), rrb-group-d (10th/ITI, Level 1 basic ₹18,000, shulk ₹500/₹250). Jaankari PIB/Sansad jawab/official portal se check ki, apne shabdon me Hindi+English, naukri post me pad/vetan/fees/tareekh table ke saath.
+- Theek ki gayi kamiya: post se homepage wapas aane par og/twitter share preview purani post wala reh jata tha — route() me ab og:title/description/type/url, twitter title/description aur canonical homepage par reset hote hain; post page par og:type=article aur canonical post ke URL par set hota hai (pehle canonical hamesha homepage tha); meta keywords me naye topic jode; cache version raat3 -> raat4. Official links curl se check kiye — kai sarkari site bot ko block/timeout karti hain (403/000), isliye unhe toota nahi mana gaya, koi link badla nahi.
+- Test: node --check posts.js/app.js pass, kul 56 post, duplicate id nahi, saari post me title/excerpt/body/official https link maujood.
+- Upload: GitHub commit 415d10b (posts.js, app.js, index.html) main branch par.
+- Live verify: HAAN — live homepage par 56+ post, Latest Jobs me RRB Group D post dikhi, site search me PM Shram Yogi Maandhan post mili, committed index.html me raat4 cache version hai. https://sarkari-jaankari-website.vercel.app
+
+### Run 4 — 23 Dec 2026, 06:07 IST (scheduled)
+- Post pehle: 56
+- Post baad me: 61
+- Jodi gayi 5 post: vb-gram-g-rozgar (NREGA ki jagah 1 July 2026 se VB-G RAM G, 125 din guarantee, UP ₹300 roz), up-police-constable-2026 (2,954 pad, 12th pass, fee ₹500/₹400, antim tareekh 10 Jan 2027), ppf-khata (7.1% Oct–Dec 2026, ₹500–₹1,50,000 saal, 15 saal), udyam-registration (MSME panjikaran muft, Aadhaar OTP + PAN), up-vidhva-pension (₹1,000 mahina, teen mahine me ₹3,000, aay seema ₹2 lakh). Jaankari official notice/portal aadharit sroton se check ki, apne shabdon me Hindi+English, naukri post me pad/vetan/fees/tareekh table ke saath.
+- Theek ki gayi kamiya: homepage ke search/quick-links/latest-updates aria-label sirf English me the — ab Hindi mode me Hindi label; chat bot ki "in vishayon par poochh sakte hain" list purani thi — NREGA/PPF/Udyam/pension/UP Police bharti jode; meta keywords me naye topic jode; ek hi tareekh wali nayi post homepage ke Latest Jobs/ticker me peeche reh jati thi (nayi Constable post pehle sirf search me dikhi) — allPosts me same-date par sabse nayi post pehle dikhne ka fix lagaya; cache version raat4 -> raat6.
+- Test: node --check posts.js/app.js pass, kul 61 post, duplicate id nahi, nayi post me title/excerpt/body/official https link maujood.
+- Upload: GitHub commit 301d7d7 (posts.js, app.js, index.html) aur fix commit 4ec3e43 (app.js, index.html) main branch par.
+- Live verify: HAAN — live homepage par 61+ post, Latest Jobs me sabse upar UP Police Constable Bharti 2026 dikhi, live posts.js me nayi post id mili. https://sarkari-jaankari-website.vercel.app
+
+### Final Run — 23 Dec 2026, 08:07 IST (scheduled, 8:00 ke baad)
+- Nayi post nahi jodi (band karne ka niyam).
+- Post kul: 61 (posts.js se verify). Baseline 36 se kul +25; raat ke 4 scheduled run me +20, usse pehle +5.
+- Live verify: HAAN — https://sarkari-jaankari-website.vercel.app khula.
+- Schedule band: cron.update se sarkari-website-raat-kaam enabled=false, cron.view se verify (enabled: false).
+- Final report user ko is run ke result me di gayi.
+
+## Roz ki 25 post — 23 Dec 2026, 09:58 IST (scheduled sarkari-roz-25-post)
+- Post pehle: 61, baad me: 86 (+25, duplicate id nahi).
+- Jodi gayi 25 post: naukri 6 (ibps-po, sbi-clerk, rrb-alp, rrb-technician, delhi-police-constable, agniveer-vayu — sab me pad/vetan/fees/tareekh table, band form band hi likha), mahila 3 (ladli-behna-mp ₹1,500, maiya-samman-jharkhand ₹2,500, one-stop-centre-sakhi helpline 181), kisan 3 (e-nam, agriculture-infrastructure-fund 3% byaaj chhoot, pm-matsya-sampada 40%-60%), documents 4 (abha-health-id, apaar-id, udid-disability-card, up-bhulekh-khatauni), finance 3 (nps-pension, mahila-samman-savings — naya khata band saaf likha, cibil-score-free-check), shiksha 3 (jnvst-navodaya-admission, vidya-lakshmi-education-loan, pm-yasasvi-scholarship), yojana 3 (jal-jeevan-mission, swachh-bharat-shauchalay ₹12,000, one-nation-one-ration-card). Jaankari official vigyapan/portal aadharit sroton se check ki, apne shabdon me Hindi+English, har post me labh/yogyata/dastavej table aur official link.
+- Agency-agents tarika: engineering-frontend-developer (mobile-first, accessibility, minimal change) aur marketing-seo-specialist/content-creator (duplicate primary keyword nahi, search intent, E-E-A-T official link) padhkar lagaya, script nahi chalaya.
+- Theek ki gayi kami: rajya suchi me Jharkhand nahi tha (Maiya Samman post ke liye joda), chat bot ki vishay suchi me naye topic jode, meta keywords badhaye, cache version raat6 -> roz1. Tiranga theme barkarar.
+- Test: node --check posts.js/app.js pass, kul 86 post, duplicate nahi, saari post me title/excerpt/body/official https link, naukri post me jobInfo maujood.
