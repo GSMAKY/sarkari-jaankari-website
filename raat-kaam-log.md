@@ -60,3 +60,5 @@ pm-kisan-samman-nidhi, ayushman-bharat-card, ration-card-up, aadhaar-update, pan
 - Agency-agents tarika: engineering-frontend-developer (mobile-first, accessibility, minimal change) aur marketing-seo-specialist/content-creator (duplicate primary keyword nahi, search intent, E-E-A-T official link) padhkar lagaya, script nahi chalaya.
 - Theek ki gayi kami: rajya suchi me Jharkhand nahi tha (Maiya Samman post ke liye joda), chat bot ki vishay suchi me naye topic jode, meta keywords badhaye, cache version raat6 -> roz1. Tiranga theme barkarar.
 - Test: node --check posts.js/app.js pass, kul 86 post, duplicate nahi, saari post me title/excerpt/body/official https link, naukri post me jobInfo maujood.
+- Upload: GitHub commit d6153e9 (posts.js, app.js, index.html, raat-kaam-log.md) main branch par.
+- Live verify: HAAN — homepage 20261223-roz1 cache version load karta hai, live posts.js me kul 86 post aur nayi post id (ibps-po, ladli-behna-mp, maiya-samman-jharkhand, jnvst-navodaya-admission, one-nation-one-ration-card) mili, homepage HTTP 200. https://sarkari-jaankari-website.vercel.app
