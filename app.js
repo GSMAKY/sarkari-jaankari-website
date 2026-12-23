@@ -47,8 +47,7 @@ const I18N = {
     botOpen: "Post kholein", botOfficial: "Official site",
     botThanks: "Dhanyavaad! Aur kuch poochhna ho to likh dijiye.",
     botHelloReply: "Namaste! Kaise madad karun? Yojana, naukri ya document — jo chahiye likh dijiye.",
-    menuHome:"होम", menuKaam:"सरकारी काम", menuNaukri:"नौकरी", menuYojana:"सरकारी योजना", menuFinance:"फाइनेंस", menuRajya:"राज्यवार", menuTools:"फ्री टूल्स", menuGame:"गेम",
-    gameTitle:"IC Pakdo — मुफ़्त गेम", gameSub:"60 second me girte IC chip, battery aur display toolbox me pakdo. Paani aur short-circuit pakda to jaan jayegi. Combo se score x4 tak!", gamePlay:"🎮 Khel Shuru Karo", gameFull:"Poori screen me khelo ↗", gameNote:"Game bilkul muft hai, download nahi karna. Phone par ungli se aur computer par mouse / arrow key se khelo.", bigGame:"🎮 Muft Game Khelo — IC Pakdo",
+    menuHome:"होम", menuKaam:"सरकारी काम", menuNaukri:"नौकरी", menuYojana:"सरकारी योजना", menuFinance:"फाइनेंस", menuRajya:"राज्यवार", menuTools:"फ्री टूल्स",
     bigKaam:"✓ सभी सरकारी काम", bigYojana:"✓ नई सरकारी योजना", bigNaukri:"✓ सभी सरकारी नौकरी", bigRajya:"✓ राज्यवार सरकारी काम",
     liveNow:"LIVE NOW", chooseState:"अपना राज्य चुनें", allIndia:"पूरे भारत की जानकारी",
     latestArticles:"Latest Articles & Schemes 👇", jobAlert:"नौकरी अलर्ट - Job Alert 👇",
@@ -109,8 +108,7 @@ const I18N = {
     botOpen: "Open post", botOfficial: "Official site",
     botThanks: "Thank you! Ask me anything else.",
     botHelloReply: "Hello! How can I help? Type a scheme, job or document you need.",
-    menuHome:"Home", menuKaam:"Govt Work", menuNaukri:"Jobs", menuYojana:"Schemes", menuFinance:"Finance", menuRajya:"State-wise", menuTools:"Free Tools", menuGame:"Game",
-    gameTitle:"IC Pakdo — Free Game", gameSub:"Catch falling IC chips, batteries and displays in your toolbox in 60 seconds. Avoid water and short circuits. Combos multiply your score up to x4!", gamePlay:"🎮 Play Now", gameFull:"Play full screen ↗", gameNote:"The game is completely free, no download needed. Play with your finger on phone, or mouse / arrow keys on computer.", bigGame:"🎮 Play Free Game — IC Pakdo",
+    menuHome:"Home", menuKaam:"Govt Work", menuNaukri:"Jobs", menuYojana:"Schemes", menuFinance:"Finance", menuRajya:"State-wise", menuTools:"Free Tools",
     bigKaam:"✓ All Govt Work", bigYojana:"✓ New Govt Schemes", bigNaukri:"✓ All Govt Jobs", bigRajya:"✓ State-wise Govt Work",
     liveNow:"LIVE NOW", chooseState:"Choose your state", allIndia:"All India information",
     latestArticles:"Latest Articles & Schemes 👇", jobAlert:"Job Alert 👇",
@@ -284,7 +282,6 @@ function renderHome(activeCat) {
       <a href="#/category/naukri">${esc(t().bigNaukri)}</a>
       <a href="#/state">${esc(t().bigRajya)}</a>
     </nav>
-    <a class="game-banner" href="#/game"><span class="game-banner-icon" aria-hidden="true">🎮</span><span><b>${esc(t().bigGame)}</b><small>${esc(t().gameSub)}</small></span><span class="game-banner-play">${esc(t().gamePlay)}</span></a>
 
     <div class="live-bar">
       <span class="live-brand">SARKARI JANKARI</span>
@@ -400,19 +397,6 @@ function renderState(code) {
   document.title = stateName(code) + " — Sarkari Jankari";
 }
 
-function renderGame() {
-  $("#app").innerHTML = `
-    <a class="back-link" href="#/">${esc(t().back)}</a>
-    <h2 class="band-title">🎮 ${esc(t().gameTitle)}</h2>
-    <p class="muted state-sub">${esc(t().gameSub)}</p>
-    <div class="game-frame-wrap">
-      <iframe class="game-frame" src="game.html" title="${esc(t().gameTitle)}" loading="lazy" allow="autoplay"></iframe>
-    </div>
-    <p class="game-actions"><a class="btn primary" href="game.html" target="_blank" rel="noopener">${esc(t().gameFull)}</a></p>
-    <p class="muted state-sub">${esc(t().gameNote)}</p>`;
-  document.title = t().gameTitle + " — Sarkari Jankari";
-  window.scrollTo(0, 0);
-}
 
 function renderTools() {
   if (window.SJTools) {
@@ -652,7 +636,6 @@ function route() {
   else if (parts[0] === "job-alert" && parts[1]) renderJobAlert(decodeURIComponent(parts[1]));
   else if (parts[0] === "state") renderState(parts[1] ? decodeURIComponent(parts[1]) : null);
   else if (parts[0] === "tools") renderTools();
-  else if (parts[0] === "game") renderGame();
   else if (parts[0] === "admin") renderAdminPage();
   else renderHome("all");
   renderNav(hash);
@@ -667,7 +650,6 @@ function renderNav(hash) {
     { href: "#/category/finance", label: t().menuFinance + " ▾" },
     { href: "#/state", label: t().menuRajya + " ▾" },
     { href: "#/tools", label: t().menuTools + " ▾" },
-    { href: "#/game", label: "🎮 " + t().menuGame },
     { href: "#/saved", label: "★ " + t().saved }
   ];
   $("#topNav").innerHTML = items.map(i =>
