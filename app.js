@@ -54,7 +54,7 @@ const I18N = {
     feeRows:["General / OBC / EWS","SC / ST / PwBD","शुल्क भरने की विधि: Online (official site पर देखें)"],
     vacancyRows:["पद का नाम","विवरण"], jobType:"नौकरी का प्रकार", jobPlace:"नौकरी का स्थान",
     stateTitle:"राज्यवार सरकारी काम", stateSub:"अपना राज्य चुनें — उस राज्य की जानकारी के साथ पूरे भारत वाली जानकारी भी दिखेगी।",
-    toolsTitle:"फ्री टूल्स", toolsSub:"EMI, उम्र और प्रतिशत — बिना किसी शुल्क के, यहीं गिनें।",
+    toolsTitle:"फ्री टूल्स", toolsSub:"41 मुफ़्त tool — EMI, SIP, GST, PDF, photo, उम्र, प्रतिशत और बहुत कुछ, बिना किसी शुल्क के।",
     emiTitle:"EMI Calculator", loanAmt:"Loan राशि (₹)", interest:"ब्याज दर (% सालाना)", years:"समय (साल)", calc:"गिनें",
     ageTitle:"उम्र Calculator", dob:"जन्म तारीख़", pctTitle:"प्रतिशत Calculator", obtained:"प्राप्त अंक", totalMarks:"कुल अंक",
     result:"परिणाम", monthlyEmi:"मासिक EMI", totalPay:"कुल भुगतान", totalInterest:"कुल ब्याज", yourAge:"आपकी उम्र", yearsWord:"साल", monthsWord:"महीने", daysWord:"दिन",
@@ -115,7 +115,7 @@ const I18N = {
     feeRows:["General / OBC / EWS","SC / ST / PwBD","Payment mode: Online (see official site)"],
     vacancyRows:["Post name","Details"], jobType:"Job type", jobPlace:"Job location",
     stateTitle:"State-wise Govt Work", stateSub:"Choose your state — state information is shown along with all-India information.",
-    toolsTitle:"Free Tools", toolsSub:"EMI, age and percentage — calculate here, free.",
+    toolsTitle:"Free Tools", toolsSub:"41 free tools — EMI, SIP, GST, PDF, photo, age, percentage and more, completely free.",
     emiTitle:"EMI Calculator", loanAmt:"Loan amount (₹)", interest:"Interest rate (% per year)", years:"Time (years)", calc:"Calculate",
     ageTitle:"Age Calculator", dob:"Date of birth", pctTitle:"Percentage Calculator", obtained:"Marks obtained", totalMarks:"Total marks",
     result:"Result", monthlyEmi:"Monthly EMI", totalPay:"Total payment", totalInterest:"Total interest", yourAge:"Your age", yearsWord:"years", monthsWord:"months", daysWord:"days",
@@ -392,6 +392,16 @@ function renderState(code) {
 }
 
 function renderTools() {
+  if (window.SJTools) {
+    $("#app").innerHTML = `
+    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <h2 class="band-title">🧮 ${esc(t().toolsTitle)} (${window.SJTools.count})</h2>
+    <p class="muted state-sub">${esc(t().toolsSub)}</p>
+    ${window.SJTools.render(lang)}`;
+    window.SJTools.bind();
+    document.title = t().toolsTitle + " — Sarkari Jankari";
+    return;
+  }
   $("#app").innerHTML = `
     <a class="back-link" href="#/">${esc(t().back)}</a>
     <h2 class="band-title">🧮 ${esc(t().toolsTitle)}</h2>

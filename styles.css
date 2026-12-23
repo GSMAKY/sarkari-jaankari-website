@@ -788,8 +788,16 @@ body.dark a.col-item:hover{color:#ffd9a8}
 }
 .tool-card h3{margin-top:0}
 .tool-card label{display:block; font-weight:800; font-size:.9rem; margin-bottom:12px}
-.tool-card input{width:100%; margin-top:6px; border:2px solid var(--border); border-radius:12px; padding:10px 12px; font:inherit; background:var(--bg); color:var(--text)}
-.tool-result{font-size:1.05rem; line-height:1.7; min-height:1.7em}
+.tool-card input,.tool-card select,.tool-card textarea{width:100%; margin-top:6px; border:2px solid var(--border); border-radius:12px; padding:10px 12px; font:inherit; background:var(--bg); color:var(--text); box-sizing:border-box}
+.tool-card textarea{resize:vertical; min-height:44px}
+.tool-card input[type="file"]{padding:9px 12px}
+.tool-result{font-size:1.05rem; line-height:1.7; min-height:1.7em; overflow-wrap:anywhere}
+.tool-note{font-size:.86rem; opacity:.82; line-height:1.55; margin:10px 0 0}
+.tool-btnrow{display:flex; flex-wrap:wrap; gap:8px; margin:4px 0 12px}
+.tools-head{margin:0 0 18px}
+.tools-head>input{width:100%; box-sizing:border-box; border:2px solid var(--border); border-radius:14px; padding:13px 16px; font:inherit; font-weight:700; background:var(--surface); color:var(--text); margin-bottom:14px}
+.tools-chips{margin-bottom:6px}
+@media (max-width:480px){.tools-grid{grid-template-columns:1fr}.tool-card{padding:18px}}
 /* Post page: rangin dabbe + table */
 .info-boxes{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:24px 0}
 .info-box{border-radius:16px; padding:20px 12px; text-align:center; border:1.5px solid rgba(255,255,255,.6); box-shadow:var(--shadow)}
