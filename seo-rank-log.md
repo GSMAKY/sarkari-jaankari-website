@@ -62,3 +62,16 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js pass, 836 posts, 836 unique id, templated seo description 0 bacha, duplicate excerpt/seo 0, excerpt hi <90 wali posts 35 se 10.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, seo-rank-log.md), phir live verify.
 - Agla kadam: excerpt hi <90 wali bachi 10 posts + meta.seo.description bina wali 161 posts ka batch, ya priority 5 speed (posts.js ~3.88 MB lazy/split, tools.js sirf tools page par). Index ke liye Search Console sabse bada kadam hai (user ka kaam).
+- Upload commit: 8396d38. Live verify PASS (24 Dec ~15:35 IST): /post/itr-refund-status-check-online par naya excerpt "bank validation kyun atakta hai..." dikha, homepage aur sitemap.xml sahi. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 5 — 24 Dec 2026, ~19:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Note: index.html me google-site-verification meta tag maujood hai (Search Console verification ki taiyari dikhti hai); sitemap submit user ko Search Console me khud karna hai — wahi index tez karega.
+- Posts kul: 836.
+- Kiya gaya (priority 3 ka agla batch + priority 5 speed ka hissa):
+  1. Excerpt hi <90 wali bachi aakhri 10 posts (PUC, ration naam jodna, Bhu Naksha, UP Shadi Anudan, HAL apprentice, UP bus pass, RTI, PM JANMAN, Van Dhan, Orunodoi) ka excerpt hi+en unique keyword-first 120-165 akshar — ab excerpt hi <90 wali posts 0.
+  2. meta.seo.description bina wali sabse badi 25 flagship posts (PM Kisan, Ayushman, ration card, Aadhaar, PAN, UP Police SI, UP scholarship, personal loan, voter ID, PM Awas, SSC GD/CGL, RRB NTPC, IBPS Clerk, UPSSSC PET, Agniveer, CTET, Sukanya, Matru Vandana, Kanya Sumangala, Lakhpati Didi, Fasal Bima, KCC, PM-KUSUM, Soil Health) + upar wali 3 posts me meta.seo (title/description/keywords) joda — description 120-165 akshar, tathya sirf post ke title/tags/excerpt se. Script: seo-fix-run5.js (local). No-seo posts 161 se 133.
+  3. Speed: tools.js (60 KB) ab index.html me nahi load hota; sirf /tools page khulne par app.js use lazy load karta hai (load hone tak 3 basic tool dikhte hain, phir poore 41 tool). Cache-Control versioned assets par max-age 3600 se 604800 + stale-while-revalidate (cache version ?v= se bust hota hai).
+  4. Cache version 20261224-sec1 -> 20261224-seo6 (index.html + app.js ke tools loader me; aage bump karte samay dono jagah badalna hai).
+- Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, duplicate excerpt/seo 0, vercel.json valid, local server par index me tools.js nahi aur tools.js seedha 200.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, vercel.json, seo-rank-log.md), phir live verify.
+- Agla kadam: no-seo bachi 133 posts ka agla 25 batch, ya priority 5 ka bada hissa (posts.js 3.88 MB split/lazy — app.js ka bada refactor, dhyaan se), ya priority 4 freshness (band form wali posts par note). Index ke liye Search Console me sitemap submit sabse bada kadam hai (user ka kaam).

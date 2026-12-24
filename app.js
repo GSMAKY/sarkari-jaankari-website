@@ -402,7 +402,25 @@ function renderState(code) {
 }
 
 
+/* tools.js (60 KB) sirf tools page par lazy load hota hai — baaki pages tez.
+   Cache version index.html ke ?v= ke saath badalna hai. */
+let toolsLoading = false;
+function loadToolsJs() {
+  if (window.SJTools || toolsLoading) return;
+  toolsLoading = true;
+  const s = document.createElement("script");
+  s.src = "/tools.js?v=20261224-seo6";
+  s.onload = () => {
+    toolsLoading = false;
+    const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
+    if (onTools && window.SJTools) renderTools();
+  };
+  s.onerror = () => { toolsLoading = false; };
+  document.head.appendChild(s);
+}
+
 function renderTools() {
+  if (!window.SJTools) loadToolsJs();
   if (window.SJTools) {
     $("#app").innerHTML = `
     <a class="back-link" href="/">${esc(t().back)}</a>
