@@ -42,3 +42,13 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check app.js pass.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (app.js, styles.css, index.html, seo-rank-log.md), phir live verify.
 - Agla kadam: priority 3 — kamzor title/meta/tags wali 25 purani posts keyword-first theek karna; ya priority 5 speed (posts.js 3.78 MB split/lazy). Index ke liye Search Console sabse bada kadam hai (user ka kaam).
+- Upload commit: 3bd4d03. Live verify PASS (24 Dec ~08:28 IST): /category/naukri par breadcrumb+intro+FAQ+dusri shreniyan, /post/pm-kisan-samman-nidhi par breadcrumb+tag chips+related, homepage sahi load. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 3 — 24 Dec 2026, ~11:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result (clean URL/sitemap aaj subah hi live hue; Search Console setup user ko khud karna hai — wahi index tez karega).
+- Posts kul: 836 (sitemap 845 URL). Kamzori mili: exactly 25 Rajasthan posts ka excerpt ek hi template par tha ("X ki yogyata, dastavej aur aavedan ki saral jaankari", 67-87 akshar) aur meta.seo.description bhi ek jaisa templated tha — Google ke liye duplicate/kamzor meta.
+- Kiya gaya (priority 3): unhi 25 posts ka excerpt (hi+en) aur meta.seo.description unique, keyword-first, 131-157 akshar me likha — rakam/tathya sirf post ke apne title/tags se, kuch invent nahi. Posts: MAA Chiranjeevi, RGHS, Lado Protsahan, Mukhyamantri Kisan Samman, Vridhjan/Ekal Nari/Divyang pension, Nishulk Bijli, Rasoi Gas, Jan Aadhaar, Post Matric Scholarship, Anuprati Coaching, Palanhar, Patwari, CET, REET, RPSC RAS, VDO, LDC, Ration NFSA, Praman Patra, Jamabandi, Raj Kisan Saathi, Kali Bai Scooter, SSO ID.
+- Cache version 20261224-roz2 -> 20261224-seo4 (index.html).
+- Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, templated excerpt 0 bacha, excerpt hi <90 wali posts 59 se 35.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, seo-rank-log.md), phir live verify.
+- Agla kadam: priority 3 ka agla batch (excerpt hi <90 wali bachi 35 posts me se 25) ya priority 5 speed (posts.js ~3.88 MB lazy/split, tools.js sirf tools page par). Index ke liye Search Console sabse bada kadam hai (user ka kaam).
