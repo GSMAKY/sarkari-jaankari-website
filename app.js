@@ -935,6 +935,7 @@ function loadSupabase() {
     // Library peeche se load hoti hai taaki slow network par page na atke
     const el = document.createElement("script");
     el.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.min.js";
+    el.integrity = "sha384-z4iWwfGok6nwo14qorcgp9QHDhY0q4kM3S2mWKmdxg/N9+jiyxlx6oqp6vHl3t8V"; el.crossOrigin = "anonymous";
     el.async = true;
     const timer = setTimeout(() => resolve(null), 6000);
     el.onload = () => {
@@ -1408,6 +1409,8 @@ async function renderAdminPage() {
       </section>`;
     $("#adminLoginForm").addEventListener("submit", async e => {
       e.preventDefault();
+      const lockUntil = +(sessionStorage.getItem("sj_login_lock") || 0);
+      if (Date.now() < lockUntil) { const eb = $("#adminLoginError"); eb.textContent = "Bahut baar galat koshish hui. 5 minute baad dobara try karein."; eb.hidden = false; return; }
       const f = new FormData(e.target);
       const errBox = $("#adminLoginError");
       errBox.hidden = true;
@@ -1416,7 +1419,13 @@ async function renderAdminPage() {
       const { data, error } = await client.auth.signInWithPassword({
         email: String(f.get("email")).trim(), password: String(f.get("password"))
       });
-      if (error || !data.user) { errBox.textContent = at("loginFail"); errBox.hidden = false; return; }
+      if (error || !data.user) {
+        const n = +(sessionStorage.getItem("sj_login_fails") || 0) + 1;
+        sessionStorage.setItem("sj_login_fails", n);
+        if (n >= 5) { sessionStorage.setItem("sj_login_lock", Date.now() + 5 * 60 * 1000); sessionStorage.removeItem("sj_login_fails"); }
+        errBox.textContent = at("loginFail"); errBox.hidden = false; return;
+      }
+      sessionStorage.removeItem("sj_login_fails"); sessionStorage.removeItem("sj_login_lock");
       if (!await verifyAdmin(client, data.user)) {
         await client.auth.signOut();
         errBox.textContent = at("notAdmin"); errBox.hidden = false; return;
@@ -1658,6 +1667,7 @@ function renderCcBackup(main, posts) {
   $("#ccImportFile").addEventListener("change", async e => {
     const file = e.target.files[0];
     if (!file) return;
+    if (file.size > 10 * 1024 * 1024) { alert("Backup file 10 MB se badi hai, import roka gaya."); e.target.value = ""; return; }
     if (!confirm(at("importConfirm"))) return;
     try {
       const parsed = JSON.parse(await file.text());

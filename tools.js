@@ -463,7 +463,12 @@
   }
   function pickFile(id) {
     var e = document.getElementById(id + "File");
-    return e && e.files && e.files[0] ? e.files[0] : null;
+    var f = e && e.files && e.files[0] ? e.files[0] : null;
+    if (!f) return null;
+    /* Security: sirf photo/PDF, zyada se zyada 25 MB — file browser me hi rehti hai, upload nahi hoti */
+    if (f.size > 25 * 1024 * 1024) { out(id + "Result", L("File bahut badi hai (25 MB se zyada). Chhoti file chunein.", "File too large (over 25 MB). Choose a smaller file.")); return null; }
+    if (!/^(image\/|application\/pdf$)/.test(f.type || "")) { out(id + "Result", L("Sirf photo ya PDF file chunein.", "Choose only a photo or PDF file.")); return null; }
+    return f;
   }
   function needFile(id) {
     out(id + "Result", L("पहले photo चुनें।", "Choose a photo first."));
