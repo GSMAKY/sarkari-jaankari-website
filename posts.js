@@ -2020,7 +2020,1642 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
 { id:"paramparagat-krishi-vikas-yojana-jaivik-kheti", category:"kisan", column:"govt", state:"all", date:"2026-12-24", title:{hi:"Paramparagat Krishi Vikas Yojana: Jaivik kheti par 3 saal me Rs 31,500 prati hectare sahayata",en:"Paramparagat Krishi Vikas Yojana: Rs 31,500 per hectare over 3 years for organic farming"}, excerpt:{hi:"PKVY me jaivik kheti apnane wale kisaanon ko cluster ke zariye sahayata, prashikshan aur PGS pramanikaran milta hai. Poori jaankari padhein.",en:"Under PKVY, farmers adopting organic farming get assistance, training and PGS certification through clusters. Read the full details."}, tags:["PKVY","jaivik kheti","organic farming","PGS","kisan yojana"], official:{name:"PGS-India / Ministry of Agriculture and Farmers Welfare",url:"https://pgsindia-ncof.gov.in/"}, body:{hi:"<p>Rasayanik khaad aur keetnashak ka kharch badhta ja raha hai aur mitti ki sehat bhi bigad rahi hai. Paramparagat Krishi Vikas Yojana (PKVY) kisaanon ko jaivik kheti ki taraf le jaane ke liye hai — isme akele aavedan ki bajaye kisaan samuh/cluster bana kar judte hain, aur unhe jaivik input, prashikshan, pramanikaran aur bechne tak ki madad milti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Yojana</td><td>Paramparagat Krishi Vikas Yojana (PKVY)</td></tr><tr><td>Kul sahayata</td><td>Rs 31,500 prati hectare, 3 saal me</td></tr><tr><td>Seedha kisaan ko</td><td>Rs 15,000 prati hectare DBT se, jaivik input ke liye</td></tr><tr><td>Baaki sahayata</td><td>Marketing/packaging/branding Rs 4,500, pramanikaran Rs 3,000, prashikshan Rs 9,000 prati hectare</td></tr><tr><td>Tarika</td><td>Cluster (samuh) ke roop me, rajya krishi vibhag ke zariye</td></tr><tr><td>Pramanikaran</td><td>PGS (Participatory Guarantee System) ke tahat</td></tr></table><p>Dhyaan rahe, poore Rs 31,500 nakad nahi milte — Rs 15,000 prati hectare DBT se input ke liye milta hai, baaki rakam prashikshan, pramanikaran aur marketing jaise kaamon par cluster ke zariye kharch hoti hai.</p><h3>Yogyata / shartein</h3><ul><li>Kisaan jaivik kheti apnane ke liye taiyaar ho aur cluster me judne ko raazi ho.</li><li>Cluster rajya krishi vibhag dwara chune gaye kshetra me banta hai, isliye har gaon me turant shuru hona zaroori nahi.</li><li>Jaivik paddhati ke niyam manne honge — rasayanik khaad/keetnashak se doori aur record rakhna.</li><li>Utter-purvi rajyon ke liye alag yojana (MOVCDNER) chalti hai.</li></ul><h3>Dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Zameen ke kagaz — khatauni / bhulekh record</li><li>Bank passbook (DBT ke liye)</li><li>Photo</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Apne jile ke krishi vibhag ya block karyalaya se poochhein ki aapke kshetra me PKVY cluster ban raha hai ya nahi.</li><li>Cluster bane to kisaan samuh ke saath judkar panjikaran karwayein.</li><li>Prashikshan me bhaag lein aur jaivik input ki yojana banayein.</li><li>PGS pramanikaran ki prakriya cluster ke saath poori karein.</li><li>Upaj ko jaivik ke roop me bechne ke liye Jaivik Kheti portal jaise madhyam ka upyog kiya ja sakta hai.</li></ol><p><b>Dhyaan dein:</b> Ye vyaktigat online form wali yojana nahi hai; bina cluster ke akele aavedan se labh nahi milega. Apne rajya me is saal ke cluster aur niyam krishi vibhag/portal par check karein.</p>",en:"<p>Chemical fertiliser and pesticide costs keep rising and soil health keeps falling. Paramparagat Krishi Vikas Yojana (PKVY) is meant to move farmers towards organic farming — instead of applying alone, farmers join as a cluster, and receive support for organic inputs, training, certification and even marketing.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Scheme</td><td>Paramparagat Krishi Vikas Yojana (PKVY)</td></tr><tr><td>Total assistance</td><td>Rs 31,500 per hectare over 3 years</td></tr><tr><td>Directly to farmer</td><td>Rs 15,000 per hectare by DBT for organic inputs</td></tr><tr><td>Remaining support</td><td>Marketing/packaging/branding Rs 4,500, certification Rs 3,000, training Rs 9,000 per hectare</td></tr><tr><td>Mode</td><td>Through clusters, via the state agriculture department</td></tr><tr><td>Certification</td><td>Under PGS (Participatory Guarantee System)</td></tr></table><p>Note that the full Rs 31,500 is not paid in cash — Rs 15,000 per hectare comes by DBT for inputs, while the rest is spent through the cluster on training, certification and marketing.</p><h3>Eligibility / conditions</h3><ul><li>The farmer should be willing to adopt organic farming and join a cluster.</li><li>Clusters are formed in areas selected by the state agriculture department, so it may not start in every village immediately.</li><li>Organic practices must be followed — staying away from chemical fertilisers/pesticides and maintaining records.</li><li>A separate scheme (MOVCDNER) runs for the North-Eastern states.</li></ul><h3>Documents</h3><ul><li>Aadhaar card and mobile number</li><li>Land papers — khatauni / land record</li><li>Bank passbook (for DBT)</li><li>Photograph</li></ul><h3>How to apply</h3><ol><li>Ask your district agriculture department or block office whether a PKVY cluster is being formed in your area.</li><li>If a cluster is formed, register along with the farmer group.</li><li>Attend training and plan your organic inputs.</li><li>Complete the PGS certification process with the cluster.</li><li>Platforms like the Jaivik Kheti portal can be used to sell produce as organic.</li></ol><p><b>Note:</b> This is not an individual online-form scheme; applying alone without a cluster will not bring the benefit. Check this year's clusters and rules with your state agriculture department/portal.</p>"} },
 { id:"day-nrlm-mahila-swayam-sahayata-samooh", category:"mahila", column:"govt", state:"all", date:"2026-12-24", title:{hi:"DAY-NRLM: Mahila swaym sahayata samooh se judkar bachat, rin aur rozgaar ka mauka",en:"DAY-NRLM: Join a women's self-help group for savings, credit and livelihood opportunities"}, excerpt:{hi:"Deendayal Antyodaya Yojana ke tahat grameen mahilayein SHG bana kar bachat, bank rin aur aajeevika se jud sakti hain. Jaaniye kaise judein.",en:"Under Deendayal Antyodaya Yojana, rural women can form SHGs to access savings, bank credit and livelihoods. Learn how to join."}, tags:["DAY-NRLM","SHG","mahila samooh","Aajeevika","swayam sahayata samooh"], official:{name:"DAY-NRLM / Ministry of Rural Development",url:"https://aajeevika.gov.in/"}, body:{hi:"<p>Akele mahila ke liye bank se rin lena ya chhota kaam shuru karna aksar mushkil hota hai, lekin 10-20 mahilayein milkar samooh bana lein to tasveer badal jaati hai. Deendayal Antyodaya Yojana – Rashtriya Grameen Aajeevika Mission (DAY-NRLM) ka yahi model hai — grameen garib parivaron ki mahilaon ko swaym sahayata samooh (SHG) me jodkar bachat, bank se jodav aur aajeevika ke avsar diye jaate hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Yojana</td><td>Deendayal Antyodaya Yojana – DAY-NRLM (Aajeevika Mission)</td></tr><tr><td>Mantralaya</td><td>Grameen Vikas Mantralaya, Bharat Sarkar</td></tr><tr><td>Samooh</td><td>Mahila swaym sahayata samooh (SHG), phir gaon sangathan aur cluster sangh</td></tr><tr><td>Labh</td><td>Niyamit bachat, samooh ko sahayata nidhi, bank rin se jodav, prashikshan aur aajeevika madad</td></tr><tr><td>Rakam</td><td>Sahayata/rin ki seema samay-samay par badalti hai — rajya/portal par check karein</td></tr><tr><td>Jodne ka tarika</td><td>Gaon ke SHG ya block Aajeevika karyalaya ke zariye, offline</td></tr></table><p>Samooh ki mahilayein Krishi Sakhi, Pashu Sakhi, Bank Sakhi jaise kaamon ka prashikshan lekar apne gaon me hi seva dekar kama bhi sakti hain. Yuvaon ke liye kaushal prashikshan jaise karyakram bhi mission se jude hain.</p><h3>Yogyata / shartein</h3><ul><li>Mahila grameen kshetra se ho, visheshtah garib/vanchit parivar se.</li><li>Ek parivar se aam taur par ek mahila sadasya samooh se judti hai.</li><li>Niyamit baithak aur bachat ke niyam manne ke liye taiyaar ho.</li><li>Samooh ke bank khate aur record ki prakriya poori karni hoti hai.</li></ul><h3>Dastavej</h3><ul><li>Aadhaar card</li><li>Photo</li><li>Bank khata jaankari (samooh ka sanyukt khata khulta hai)</li><li>Mobile number</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Apne gaon me chal rahe mahila samooh ke baare me pata karein, ya gram panchayat/block Aajeevika karyalaya se sampark karein.</li><li>Samooh nahi hai to aas-paas ki mahilaon ke saath naya samooh banane ki baat block team se karein.</li><li>Samooh ki baithak, bachat aur record shuru karein aur samooh ka bank khata khulwayein.</li><li>Samooh ke sakriya hone par sahayata nidhi aur bank rin ke liye aavedan ki prakriya aage badhti hai.</li><li>Prashikshan lekar kheti, pashupalan, chhota vyapaar ya Sakhi ke kaam se aajeevika shuru karein.</li></ol><p><b>Dhyaan dein:</b> DAY-NRLM me judne ke liye kisi ko fees dene ki zaroorat nahi hai. Rin samooh ke record aur bank ke niyamon par nirbhar karta hai, isliye kisi ke jhoothe vaade par bharosa na karein; sahi jaankari block/jila Aajeevika karyalaya se lein.</p>",en:"<p>For a woman alone, getting a bank loan or starting a small enterprise is often difficult, but when 10-20 women form a group, the picture changes. That is the model of Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM) — women from rural poor households are organised into self-help groups (SHGs) and linked to savings, banks and livelihood opportunities.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Scheme</td><td>Deendayal Antyodaya Yojana – DAY-NRLM (Aajeevika Mission)</td></tr><tr><td>Ministry</td><td>Ministry of Rural Development, Government of India</td></tr><tr><td>Group</td><td>Women's self-help group (SHG), then village organisation and cluster federation</td></tr><tr><td>Benefits</td><td>Regular savings, support funds for the group, bank credit linkage, training and livelihood support</td></tr><tr><td>Amounts</td><td>Support/credit limits change from time to time — check on the state/portal</td></tr><tr><td>How to join</td><td>Through the village SHG or block Aajeevika office, offline</td></tr></table><p>SHG women can also train as Krishi Sakhi, Pashu Sakhi or Bank Sakhi and earn by providing services in their own village. Skill training programmes for youth are also linked to the mission.</p><h3>Eligibility / conditions</h3><ul><li>The woman should be from a rural area, especially a poor/vulnerable household.</li><li>Generally one woman member from each household joins a group.</li><li>She should be ready to follow regular meeting and savings rules.</li><li>The group's bank account and record-keeping process must be completed.</li></ul><h3>Documents</h3><ul><li>Aadhaar card</li><li>Photograph</li><li>Bank account details (a joint group account is opened)</li><li>Mobile number</li></ul><h3>How to apply</h3><ol><li>Find out about the women's group running in your village, or contact the gram panchayat/block Aajeevika office.</li><li>If there is no group, talk to the block team about forming a new group with nearby women.</li><li>Start group meetings, savings and records, and open the group's bank account.</li><li>Once the group is active, the process for support funds and bank credit moves forward.</li><li>Take training and start a livelihood in farming, animal husbandry, a small business or Sakhi work.</li></ol><p><b>Note:</b> No fee is needed to join DAY-NRLM. Credit depends on the group's records and bank rules, so do not trust false promises; get correct information from the block/district Aajeevika office.</p>"} },
 { id:"mission-shakti-mahila-suraksha-sashaktikaran", category:"mahila", column:"govt", state:"all", date:"2026-12-24", title:{hi:"Mission Shakti: Mahila suraksha ke liye One Stop Centre, 181 helpline aur sashaktikaran ki suvidhayein",en:"Mission Shakti: One Stop Centres, 181 helpline and empowerment facilities for women's safety"}, excerpt:{hi:"Mission Shakti ke Sambal aur Samarthya hisso me mahilaon ko turant madad, aashray, helpline aur sashaktikaran ki suvidhayein milti hain.",en:"Mission Shakti's Sambal and Samarthya parts provide women immediate help, shelter, helpline and empowerment facilities."}, tags:["Mission Shakti","mahila suraksha","One Stop Centre","women helpline 181","Sambal Samarthya"], official:{name:"Ministry of Women and Child Development",url:"https://wcd.gov.in/women/mission-shakti"}, body:{hi:"<p>Mahila ya ladki ke saath hinsa, pareshaani ya sankat ho to sabse pehli zaroorat hoti hai turant aur surakshit madad. Mission Shakti Mahila evam Bal Vikas Mantralaya ki ekikrit yojana hai jisme mahila suraksha aur sashaktikaran se judi kai suvidhayein ek saath jodi gayi hain — taaki madad ke liye alag-alag daftar na bhatakna pade.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Yojana</td><td>Mission Shakti — mahila suraksha, suraksha-vyavastha aur sashaktikaran</td></tr><tr><td>Do hisse</td><td>Sambal (suraksha) aur Samarthya (sashaktikaran)</td></tr><tr><td>Sambal me</td><td>One Stop Centre, Mahila Helpline, Beti Bachao Beti Padhao, Nari Adalat</td></tr><tr><td>Samarthya me</td><td>Shakti Sadan, Sakhi Niwas, PM Matru Vandana Yojana, Palna (creche), SANKALP Hub</td></tr><tr><td>Helpline</td><td>Mahila Helpline 181 — toll-free, 24 ghante</td></tr><tr><td>Kahan milegi madad</td><td>Jila star ke One Stop Centre aur rajya/jila mahila evam bal vikas karyalaya</td></tr></table><p>One Stop Centre me ek hi jagah par asthayi aashray, chikitsa madad, police sahayata, paramarsh aur kanooni madad uplabdh karayi jaati hai. Sakhi Niwas kaamkaji mahilaon ke liye hostel aur Shakti Sadan sankat me mahilaon ke liye rahat-punarvaas grih hai.</p><h3>Yogyata / shartein</h3><ul><li>Hinsa ya sankat se prabhavit mahila/ladki One Stop Centre aur 181 helpline ki madad le sakti hai.</li><li>Har ghatak (jaise PM Matru Vandana, Sakhi Niwas, Palna) ki apni alag yogyata shartein hoti hain.</li><li>Suvidha rajya/jile me uplabdhata ke anusaar milti hai.</li></ul><h3>Dastavej</h3><ul><li>Turant madad ke liye dastavej ki shart nahi — pehle suraksha, kagaz baad me</li><li>Pahchan patra (Aadhaar aadi) ho to saath rakhein</li><li>Ghatak vishesh ke liye maange jaane wale kagaz sambandhit karyalaya se confirm karein</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Sankat ho to turant Mahila Helpline 181 par call karein ya nazdeeki One Stop Centre jayein.</li><li>Aapat sthiti me police sahayata ke liye 112 par bhi call kiya ja sakta hai.</li><li>Sashaktikaran ki suvidha (hostel, creche, matritva labh aadi) ke liye jila mahila evam bal vikas karyalaya ya SANKALP Hub se jaankari lein.</li><li>Sambandhit ghatak ke form aur dastavej jama karke aavedan karein.</li></ol><p><b>Dhyaan dein:</b> Mission Shakti ek chhatri yojana hai, isme ek hi form se sab labh nahi milte. Har suvidha ki shartein aur rakam alag hai — sahi jaankari ke liye rajya/portal par check karein ya jila karyalaya se poochhein.</p>",en:"<p>When a woman or girl faces violence, distress or a crisis, the first need is immediate and safe help. Mission Shakti is the Ministry of Women and Child Development's integrated scheme that brings several women safety and empowerment facilities together — so help does not require running between offices.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Scheme</td><td>Mission Shakti — women's safety, security and empowerment</td></tr><tr><td>Two parts</td><td>Sambal (safety) and Samarthya (empowerment)</td></tr><tr><td>Under Sambal</td><td>One Stop Centres, Women Helpline, Beti Bachao Beti Padhao, Nari Adalat</td></tr><tr><td>Under Samarthya</td><td>Shakti Sadan, Sakhi Niwas, PM Matru Vandana Yojana, Palna (creches), SANKALP Hub</td></tr><tr><td>Helpline</td><td>Women Helpline 181 — toll-free, 24 hours</td></tr><tr><td>Where to get help</td><td>District-level One Stop Centre and state/district women and child development office</td></tr></table><p>At a One Stop Centre, temporary shelter, medical help, police assistance, counselling and legal support are provided under one roof. Sakhi Niwas is a hostel for working women and Shakti Sadan is a relief and rehabilitation home for women in distress.</p><h3>Eligibility / conditions</h3><ul><li>A woman/girl affected by violence or in distress can take help from a One Stop Centre and the 181 helpline.</li><li>Each component (such as PM Matru Vandana, Sakhi Niwas, Palna) has its own eligibility conditions.</li><li>Facilities are available as per availability in the state/district.</li></ul><h3>Documents</h3><ul><li>No document is a condition for immediate help — safety first, papers later</li><li>Carry an identity card (such as Aadhaar) if available</li><li>Confirm documents needed for a specific component with the concerned office</li></ul><h3>How to apply</h3><ol><li>In a crisis, immediately call Women Helpline 181 or go to the nearest One Stop Centre.</li><li>In an emergency, police assistance can also be sought on 112.</li><li>For empowerment facilities (hostel, creche, maternity benefit etc.), get information from the district women and child development office or SANKALP Hub.</li><li>Apply by submitting the form and documents of the concerned component.</li></ol><p><b>Note:</b> Mission Shakti is an umbrella scheme; all benefits do not come through one form. Each facility has different conditions and amounts — check on the state/portal or ask the district office for correct information.</p>"} },
-{ id:"nikshay-poshan-yojana-tb-poshan-sahayata", category:"yojana", column:"govt", state:"all", date:"2026-12-24", title:{hi:"Nikshay Poshan Yojana: TB mareez ko ilaaj ke dauran har mahine Rs 1,000 poshan sahayata",en:"Nikshay Poshan Yojana: TB patients get Rs 1,000 per month nutrition support during treatment"}, excerpt:{hi:"Ni-kshay portal par panjikrit TB mareez ko ilaaj ki poori avadhi tak DBT se Rs 1,000 prati mahina milta hai. Alag se form nahi bharna padta.",en:"TB patients registered on the Ni-kshay portal get Rs 1,000 per month by DBT for the full treatment period. No separate form is needed."}, tags:["Nikshay Poshan Yojana","TB","poshan sahayata","DBT","swasthya yojana"], official:{name:"Central TB Division / Ministry of Health and Family Welfare",url:"https://nikshay.in/"}, body:{hi:"<p>TB ka ilaaj sirf dawa se poora nahi hota, shareer ko takat ke liye achha khana bhi chahiye — aur ilaaj ke dauran kaam rukne se ghar ka kharch bhi dabav me aa jaata hai. Nikshay Poshan Yojana isi liye hai: TB mareez ko ilaaj ki poori avadhi tak har mahine poshan ke liye paisa seedha bank khate me bheja jaata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Yojana</td><td>Nikshay Poshan Yojana (Rashtriya TB Unmoolan Karyakram ke tahat)</td></tr><tr><td>Sahayata</td><td>Rs 1,000 prati mahina, ilaaj ki poori avadhi tak</td></tr><tr><td>Kab se badhi</td><td>1 November 2024 se Rs 500 se badhakar Rs 1,000 ki gayi</td></tr><tr><td>Bhugtan</td><td>DBT se seedha mareez ke bank khate me</td></tr><tr><td>Kaun paayega</td><td>Ni-kshay portal par soochit (notified) TB mareez — sarkari ya niji ilaaj, dono</td></tr><tr><td>Helpline</td><td>Ni-kshay Sampark 1800-11-6666 (toll-free)</td></tr></table><p>Chhah mahine ke aam ilaaj me kul lagbhag Rs 6,000 tak sahayata banti hai; ilaaj lamba chale to sahayata bhi utne samay tak milti hai. Kam vajan wale mareezon ke liye atirikt poshan sahayata ke pravdhaan bhi hain, jiski jaankari ilaaj kendra se milegi.</p><h3>Yogyata / shartein</h3><ul><li>Mareez TB se peedit ho aur uska case Ni-kshay portal par soochit/panjikrit ho.</li><li>Ilaaj sarkari aspatal me ho ya niji doctor ke paas, panjikaran hona zaroori hai.</li><li>DBT ke liye mareez ka bank khata jaankari sahi darj honi chahiye.</li></ul><h3>Dastavej</h3><ul><li>Aadhaar card</li><li>Bank passbook / khata jaankari</li><li>Mobile number (SMS jaankari ke liye)</li><li>TB jaanch/ilaaj se jude kagaz ilaaj kendra par dikhayein</li></ul><h3>Kaise karein / aavedan</h3><ol><li>TB ke lakshan hon to nazdeeki sarkari aspatal/TB kendra par muft jaanch karwayein.</li><li>TB ki pushti par ilaaj kendra mareez ko Ni-kshay portal par panjikrit karta hai — alag se poshan yojana ka form nahi bharna padta.</li><li>Apni bank khata jaankari kendra par sahi darj karwayein aur jaanch lein.</li><li>Ilaaj shuru hone ke baad sahayata DBT se khate me aati hai; na aaye to ilaaj kendra ya 1800-11-6666 par sampark karein.</li></ol><p><b>Dhyaan dein:</b> Paisa na aane ki sabse aam wajah bank jaankari galat hona ya panjikaran adhoora hona hai. Kisi bicholiye ko paisa na dein — ye sahayata muft hai aur seedha khate me aati hai.</p>",en:"<p>TB treatment is not completed by medicine alone; the body also needs good food for strength — and when work stops during treatment, household expenses come under pressure. Nikshay Poshan Yojana exists for this: a TB patient is sent money for nutrition directly into the bank account every month for the full duration of treatment.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Scheme</td><td>Nikshay Poshan Yojana (under the National TB Elimination Programme)</td></tr><tr><td>Assistance</td><td>Rs 1,000 per month, for the entire duration of treatment</td></tr><tr><td>Since when increased</td><td>Raised from Rs 500 to Rs 1,000 from 1 November 2024</td></tr><tr><td>Payment</td><td>By DBT directly into the patient's bank account</td></tr><tr><td>Who gets it</td><td>TB patients notified on the Ni-kshay portal — government or private treatment, both</td></tr><tr><td>Helpline</td><td>Ni-kshay Sampark 1800-11-6666 (toll-free)</td></tr></table><p>For a common six-month treatment, total assistance comes to about Rs 6,000; if treatment runs longer, assistance continues for that period. There are also provisions for additional nutrition support for underweight patients, details of which are available at the treatment centre.</p><h3>Eligibility / conditions</h3><ul><li>The patient should have TB and the case should be notified/registered on the Ni-kshay portal.</li><li>Whether treatment is at a government hospital or with a private doctor, registration is necessary.</li><li>The patient's bank account details must be correctly recorded for DBT.</li></ul><h3>Documents</h3><ul><li>Aadhaar card</li><li>Bank passbook / account details</li><li>Mobile number (for SMS updates)</li><li>Show TB test/treatment papers at the treatment centre</li></ul><h3>How to apply</h3><ol><li>If there are TB symptoms, get a free test at the nearest government hospital/TB centre.</li><li>On confirmation of TB, the treatment centre registers the patient on the Ni-kshay portal — no separate form for the nutrition scheme is needed.</li><li>Get your bank account details correctly recorded at the centre and verify them.</li><li>After treatment starts, assistance comes into the account by DBT; if it does not, contact the treatment centre or 1800-11-6666.</li></ol><p><b>Note:</b> The most common reason for non-payment is wrong bank details or incomplete registration. Do not pay any middleman — this assistance is free and comes directly into the account.</p>"} }
+{ id:"nikshay-poshan-yojana-tb-poshan-sahayata", category:"yojana", column:"govt", state:"all", date:"2026-12-24", title:{hi:"Nikshay Poshan Yojana: TB mareez ko ilaaj ke dauran har mahine Rs 1,000 poshan sahayata",en:"Nikshay Poshan Yojana: TB patients get Rs 1,000 per month nutrition support during treatment"}, excerpt:{hi:"Ni-kshay portal par panjikrit TB mareez ko ilaaj ki poori avadhi tak DBT se Rs 1,000 prati mahina milta hai. Alag se form nahi bharna padta.",en:"TB patients registered on the Ni-kshay portal get Rs 1,000 per month by DBT for the full treatment period. No separate form is needed."}, tags:["Nikshay Poshan Yojana","TB","poshan sahayata","DBT","swasthya yojana"], official:{name:"Central TB Division / Ministry of Health and Family Welfare",url:"https://nikshay.in/"}, body:{hi:"<p>TB ka ilaaj sirf dawa se poora nahi hota, shareer ko takat ke liye achha khana bhi chahiye — aur ilaaj ke dauran kaam rukne se ghar ka kharch bhi dabav me aa jaata hai. Nikshay Poshan Yojana isi liye hai: TB mareez ko ilaaj ki poori avadhi tak har mahine poshan ke liye paisa seedha bank khate me bheja jaata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Yojana</td><td>Nikshay Poshan Yojana (Rashtriya TB Unmoolan Karyakram ke tahat)</td></tr><tr><td>Sahayata</td><td>Rs 1,000 prati mahina, ilaaj ki poori avadhi tak</td></tr><tr><td>Kab se badhi</td><td>1 November 2024 se Rs 500 se badhakar Rs 1,000 ki gayi</td></tr><tr><td>Bhugtan</td><td>DBT se seedha mareez ke bank khate me</td></tr><tr><td>Kaun paayega</td><td>Ni-kshay portal par soochit (notified) TB mareez — sarkari ya niji ilaaj, dono</td></tr><tr><td>Helpline</td><td>Ni-kshay Sampark 1800-11-6666 (toll-free)</td></tr></table><p>Chhah mahine ke aam ilaaj me kul lagbhag Rs 6,000 tak sahayata banti hai; ilaaj lamba chale to sahayata bhi utne samay tak milti hai. Kam vajan wale mareezon ke liye atirikt poshan sahayata ke pravdhaan bhi hain, jiski jaankari ilaaj kendra se milegi.</p><h3>Yogyata / shartein</h3><ul><li>Mareez TB se peedit ho aur uska case Ni-kshay portal par soochit/panjikrit ho.</li><li>Ilaaj sarkari aspatal me ho ya niji doctor ke paas, panjikaran hona zaroori hai.</li><li>DBT ke liye mareez ka bank khata jaankari sahi darj honi chahiye.</li></ul><h3>Dastavej</h3><ul><li>Aadhaar card</li><li>Bank passbook / khata jaankari</li><li>Mobile number (SMS jaankari ke liye)</li><li>TB jaanch/ilaaj se jude kagaz ilaaj kendra par dikhayein</li></ul><h3>Kaise karein / aavedan</h3><ol><li>TB ke lakshan hon to nazdeeki sarkari aspatal/TB kendra par muft jaanch karwayein.</li><li>TB ki pushti par ilaaj kendra mareez ko Ni-kshay portal par panjikrit karta hai — alag se poshan yojana ka form nahi bharna padta.</li><li>Apni bank khata jaankari kendra par sahi darj karwayein aur jaanch lein.</li><li>Ilaaj shuru hone ke baad sahayata DBT se khate me aati hai; na aaye to ilaaj kendra ya 1800-11-6666 par sampark karein.</li></ol><p><b>Dhyaan dein:</b> Paisa na aane ki sabse aam wajah bank jaankari galat hona ya panjikaran adhoora hona hai. Kisi bicholiye ko paisa na dein — ye sahayata muft hai aur seedha khate me aati hai.</p>",en:"<p>TB treatment is not completed by medicine alone; the body also needs good food for strength — and when work stops during treatment, household expenses come under pressure. Nikshay Poshan Yojana exists for this: a TB patient is sent money for nutrition directly into the bank account every month for the full duration of treatment.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Scheme</td><td>Nikshay Poshan Yojana (under the National TB Elimination Programme)</td></tr><tr><td>Assistance</td><td>Rs 1,000 per month, for the entire duration of treatment</td></tr><tr><td>Since when increased</td><td>Raised from Rs 500 to Rs 1,000 from 1 November 2024</td></tr><tr><td>Payment</td><td>By DBT directly into the patient's bank account</td></tr><tr><td>Who gets it</td><td>TB patients notified on the Ni-kshay portal — government or private treatment, both</td></tr><tr><td>Helpline</td><td>Ni-kshay Sampark 1800-11-6666 (toll-free)</td></tr></table><p>For a common six-month treatment, total assistance comes to about Rs 6,000; if treatment runs longer, assistance continues for that period. There are also provisions for additional nutrition support for underweight patients, details of which are available at the treatment centre.</p><h3>Eligibility / conditions</h3><ul><li>The patient should have TB and the case should be notified/registered on the Ni-kshay portal.</li><li>Whether treatment is at a government hospital or with a private doctor, registration is necessary.</li><li>The patient's bank account details must be correctly recorded for DBT.</li></ul><h3>Documents</h3><ul><li>Aadhaar card</li><li>Bank passbook / account details</li><li>Mobile number (for SMS updates)</li><li>Show TB test/treatment papers at the treatment centre</li></ul><h3>How to apply</h3><ol><li>If there are TB symptoms, get a free test at the nearest government hospital/TB centre.</li><li>On confirmation of TB, the treatment centre registers the patient on the Ni-kshay portal — no separate form for the nutrition scheme is needed.</li><li>Get your bank account details correctly recorded at the centre and verify them.</li><li>After treatment starts, assistance comes into the account by DBT; if it does not, contact the treatment centre or 1800-11-6666.</li></ol><p><b>Note:</b> The most common reason for non-payment is wrong bank details or incomplete registration. Do not pay any middleman — this assistance is free and comes directly into the account.</p>"} },
+{
+  "id": "ssc-cpo-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "SSC CPO Bharti: Delhi Police aur CAPF me Sub Inspector, yogyata aur aavedan",
+    "en": "SSC CPO Recruitment: Sub Inspector in Delhi Police and CAPFs, Eligibility and How to Apply"
+  },
+  "excerpt": {
+    "hi": "SSC CPO se Delhi Police aur CAPF (BSF, CISF, CRPF, ITBP, SSB) me Sub Inspector bante hain. Pichhle cycle ka form band hai; naya notification aane par ssc.gov.in par aavedan karein.",
+    "en": "SSC CPO recruits Sub Inspectors for Delhi Police and CAPFs (BSF, CISF, CRPF, ITBP, SSB). The last cycle is closed; apply on ssc.gov.in when the new notification arrives."
+  },
+  "tags": [
+    "ssc cpo",
+    "sub inspector",
+    "delhi police si",
+    "capf",
+    "ssc bharti"
+  ],
+  "official": {
+    "name": "ssc.gov.in",
+    "url": "https://ssc.gov.in"
+  },
+  "jobInfo": {
+    "posts": "Pichhle notification ke anusaar 1,871 tentative pad the, naya notification dekhein",
+    "salary": "Pay Level 6 (pichhle notification ke anusaar Rs 35,400-1,12,400), naya notification dekhein",
+    "qualification": "Graduation (kisi bhi vishay me)",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Pichhla cycle: 10 se 30 September 2026 tak form bhare gaye the",
+      "Naya notification aane par tareekhein official site par dekhein"
+    ],
+    "fees": [
+      "Official notification me dekhein"
+    ],
+    "jobType": "Delhi Police / CAPF Sub Inspector (Group B/C)",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>Staff Selection Commission (SSC) har cycle me Delhi Police me Sub Inspector (Executive) aur Kendriya Sashastra Police Balon — BSF, CISF, CRPF, ITBP aur SSB — me Sub Inspector (GD) ki bharti karta hai; kuchh cycle me CISF me Sub Inspector (Fire) ke pad bhi hote hain. Pichhle cycle ke liye aavedan 30 September 2026 ko band ho chuke hain, isliye form band hai aur ab naya notification aane par hi aavedan karein. Tab tak sharirik taiyaari aur padhai dono jaari rakhein, kyunki is bharti me likhit pariksha ke saath sharirik maapdand bhi hote hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Staff Selection Commission (SSC)</td></tr><tr><td>Pad</td><td>Sub Inspector — Delhi Police, CAPF (GD) aur CISF (Fire, yadi notification me ho)</td></tr><tr><td>Yogyata</td><td>Kisi maanyata praapt vishvavidyalaya se graduation</td></tr><tr><td>Chayan</td><td>Computer based pariksha (Paper-I), sharirik maapdand/parikshan (PST/PET), Paper-II, medical aur dastavej jaanch</td></tr><tr><td>Aavedan</td><td>Online, sirf ssc.gov.in par — naya notification aane par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Delhi Police aur CAPF SI (GD) ke liye graduation anivarya hai; antim varsh ke chhatra tabhi aavedan karein jab result notification me di gayi tithi tak aa jaye.</li><li>Pichhle notification me aayu aam taur par 20 se 25 saal thi aur SI (Fire) ke liye alag seema thi; sahi aayu seema aur chhoot naye notification me hi dekhein.</li><li>Delhi Police SI ke liye driving licence sambandhi shart notification me di hoti hai, use dhyaan se padhein.</li><li>Lambai, seena aur daud jaise sharirik maapdand pad ke hisaab se hote hain; taiyaari pehle se shuru karna faydemand rehta hai.</li></ul><h3>Dastavej</h3><ul><li>10vi, 12vi aur graduation ki marksheet/praman patra</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan shreni ka praman patra (yadi lagu ho)</li><li>Driving licence (Delhi Police pad ke liye, notification anusaar)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Naya notification aane par ssc.gov.in kholein aur poora vigyapan PDF padhein.</li><li>One Time Registration (OTR) poora karein, agar pehle se nahi kiya hai.</li><li>CPO form bharein, photo-hastakshar upload karein aur pad ki pasand dhyaan se chunein.</li><li>Shulk online jama karke form submit karein aur print/PDF surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> Padon ki sankhya, tithi aur shulk har cycle me badalte hain. Kisi teesri website ya agent ke bharose paisa na dein; sirf ssc.gov.in par diye gaye notification ko hi antim maanein.</p>",
+    "en": "<p>The Staff Selection Commission (SSC) recruits Sub Inspectors (Executive) for Delhi Police and Sub Inspectors (GD) for the Central Armed Police Forces — BSF, CISF, CRPF, ITBP and SSB — in each cycle; some cycles also include Sub Inspector (Fire) posts in CISF. Applications for the last cycle closed on 30 September 2026, so the form is closed and you should apply only when a new notification arrives. Till then, keep up both physical training and studies, because this recruitment includes physical standards along with written papers.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Staff Selection Commission (SSC)</td></tr><tr><td>Posts</td><td>Sub Inspector — Delhi Police, CAPFs (GD) and CISF (Fire, if notified)</td></tr><tr><td>Qualification</td><td>Graduation from a recognised university</td></tr><tr><td>Selection</td><td>Computer based Paper-I, physical standards/efficiency test (PST/PET), Paper-II, medical examination and document verification</td></tr><tr><td>Application</td><td>Online only at ssc.gov.in, when the new notification arrives</td></tr></table><h3>Eligibility / conditions</h3><ul><li>Graduation is compulsory for Delhi Police and CAPF SI (GD); final-year students should apply only if the result will be declared by the date given in the notification.</li><li>In the last notification the age was generally 20 to 25 years, with a separate limit for SI (Fire); check the exact age limit and relaxations in the new notification.</li><li>Any driving licence condition for Delhi Police SI is stated in the notification, so read it carefully.</li><li>Physical standards such as height, chest and running differ by post; starting preparation early helps.</li></ul><h3>Documents</h3><ul><li>Class 10, Class 12 and graduation marksheets/certificates</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Reservation category certificate, if applicable</li><li>Driving licence for the Delhi Police post, as per the notification</li></ul><h3>How to apply</h3><ol><li>When the new notification arrives, open ssc.gov.in and read the full advertisement PDF.</li><li>Complete One Time Registration (OTR) if you have not done it already.</li><li>Fill the CPO form, upload photo and signature, and choose post preferences carefully.</li><li>Pay the fee online, submit the form and keep a printout/PDF safe.</li></ol><p><b>Note:</b> Vacancies, dates and fees change every cycle. Do not pay any third-party website or agent; treat only the notification on ssc.gov.in as final.</p>"
+  }
+},
+{
+  "id": "upsc-nda-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UPSC NDA Bharti: 12vi ke baad Army, Navy, Air Force officer entry, aaj antim tithi",
+    "en": "UPSC NDA Recruitment: Officer Entry to Army, Navy and Air Force After Class 12, Last Date Today"
+  },
+  "excerpt": {
+    "hi": "NDA aur Naval Academy Pariksha (I) 2027 ke liye UPSC ke anusaar aavedan ki antim tithi 24 December 2026 shaam 6 baje hai. Form sirf upsconline.nic.in par bharein.",
+    "en": "For the NDA and Naval Academy Examination (I) 2027, UPSC lists the last date to apply as 24 December 2026, 6 PM. Apply only on upsconline.nic.in."
+  },
+  "tags": [
+    "upsc nda",
+    "nda bharti",
+    "naval academy",
+    "12vi ke baad naukri",
+    "defence bharti"
+  ],
+  "official": {
+    "name": "upsc.gov.in",
+    "url": "https://upsc.gov.in"
+  },
+  "jobInfo": {
+    "posts": "394 pad (NDA/NA-I 2027 notification ke anusaar)",
+    "salary": "Official notification me dekhein",
+    "qualification": "12vi pass (wing ke hisaab se vishay notification me dekhein)",
+    "lastDate": "24 December 2026, shaam 6 baje tak",
+    "dates": [
+      "Notification: 2 December 2026",
+      "Aavedan ki antim tithi: 24 December 2026 (shaam 6 baje)",
+      "Likhit pariksha: 11 April 2027"
+    ],
+    "fees": [
+      "Rs 100 (General/OBC/EWS purush ummeedvaar)",
+      "Mahila, SC/ST aur nirdisht shreniyon ke liye shulk me chhoot (notification anusaar)"
+    ],
+    "jobType": "Sena adhikari prashikshan (NDA / Naval Academy)",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>Sangh Lok Seva Aayog (UPSC) National Defence Academy (NDA) aur Naval Academy (NA) Pariksha ke dwara 12vi ke baad yuvaon ko Thal Sena, Nausena aur Vayu Sena me adhikari banne ka mauka deta hai. NDA/NA (I) 2027 ka notification 2 December 2026 ko aaya tha aur UPSC ki official website ke anusaar aavedan ki antim tithi badhakar 24 December 2026 shaam 6 baje tak kar di gayi hai, isliye yogy ummeedvaar turant form bharein. Likhit pariksha 11 April 2027 ko prastavit hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Sangh Lok Seva Aayog (UPSC)</td></tr><tr><td>Pad</td><td>NDA Army, Navy, Air Force wing aur Naval Academy cadet entry (kul 394 pad)</td></tr><tr><td>Yogyata</td><td>12vi pass; wing ke hisaab se zaroori vishay notification me dekhein</td></tr><tr><td>Chayan</td><td>Likhit pariksha (Ganit aur Samanya Yogyata), SSB interview aur medical jaanch</td></tr><tr><td>Aavedan</td><td>Online, upsconline.nic.in par, 24 December 2026 shaam 6 baje tak</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Sirf avivahit purush aur mahila ummeedvaar aavedan kar sakte hain; janm tithi ki seema notification me di gayi hai, use pehle jaanch lein.</li><li>Army wing ke liye 12vi pass aur Navy/Air Force ke liye aam taur par Physics aur Ganit ke saath 12vi maangi jati hai; antim shart notification se hi pusht karein.</li><li>12vi me padh rahe chhatra bhi sharton ke saath aavedan kar sakte hain, lekin praman patra nirdharit samay par dena hota hai.</li><li>Sharirik aur medical maapdand sakht hote hain; aankh aur lambai sambandhi niyam notification me padhein.</li></ul><h3>Dastavej</h3><ul><li>10vi ka praman patra (janm tithi ke liye) aur 12vi ki marksheet</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan/shulk chhoot sambandhi praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>upsconline.nic.in kholein aur Universal Registration Number (URN) profile poora karein.</li><li>Common Application Form bharein, fir NDA/NA (I) 2027 ka pariksha form chunein.</li><li>Photo-hastakshar upload karein, wing ki pasand bharein aur shulk online jama karein.</li><li>Form submit karke uski jaankari aur print surakshit rakhein; antim samay ka intezaar na karein.</li></ol><p><b>Dhyaan dein:</b> Antim tithi aaj hi hai aur link shaam 6 baje band ho sakta hai. Form sirf UPSC ke official portal par bharein, kisi anya site par shulk na dein.</p>",
+    "en": "<p>The Union Public Service Commission (UPSC) gives young candidates a route to become officers in the Army, Navy and Air Force after Class 12 through the National Defence Academy (NDA) and Naval Academy (NA) Examination. The NDA/NA (I) 2027 notification was issued on 2 December 2026, and as per UPSC's official website the last date to apply has been extended to 24 December 2026, 6 PM, so eligible candidates should apply immediately. The written examination is scheduled for 11 April 2027.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Union Public Service Commission (UPSC)</td></tr><tr><td>Posts</td><td>NDA Army, Navy and Air Force wings and Naval Academy cadet entry (394 posts in total)</td></tr><tr><td>Qualification</td><td>Class 12 pass; check subject requirements wing-wise in the notification</td></tr><tr><td>Selection</td><td>Written examination (Mathematics and General Ability), SSB interview and medical examination</td></tr><tr><td>Application</td><td>Online at upsconline.nic.in, by 24 December 2026, 6 PM</td></tr></table><h3>Eligibility / conditions</h3><ul><li>Only unmarried male and female candidates can apply; check the date-of-birth limits given in the notification first.</li><li>Class 12 pass is required for the Army wing, while Physics and Mathematics in Class 12 are generally required for Navy/Air Force; confirm the final condition from the notification.</li><li>Students appearing in Class 12 can also apply subject to conditions, but certificates must be produced by the prescribed time.</li><li>Physical and medical standards are strict; read the rules on eyesight and height in the notification.</li></ul><h3>Documents</h3><ul><li>Class 10 certificate (for date of birth) and Class 12 marksheet</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Certificate for reservation/fee exemption, if applicable</li></ul><h3>How to apply</h3><ol><li>Open upsconline.nic.in and complete your Universal Registration Number (URN) profile.</li><li>Fill the Common Application Form, then choose the NDA/NA (I) 2027 examination form.</li><li>Upload photo and signature, fill wing preferences and pay the fee online.</li><li>Submit the form and keep its details and a printout safe; do not wait for the last hour.</li></ol><p><b>Note:</b> The last date is today and the link may close at 6 PM. Fill the form only on UPSC's official portal and do not pay fees on any other site.</p>"
+  }
+},
+{
+  "id": "upsc-cds-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UPSC CDS Bharti: Graduation ke baad IMA, INA, AFA, OTA officer entry, aaj antim tithi",
+    "en": "UPSC CDS Recruitment: IMA, INA, AFA and OTA Officer Entry After Graduation, Last Date Today"
+  },
+  "excerpt": {
+    "hi": "Combined Defence Services (I) 2027 ke liye UPSC ke anusaar aavedan ki antim tithi 24 December 2026 shaam 6 baje hai. Form sirf upsconline.nic.in par bharein.",
+    "en": "For the Combined Defence Services (I) 2027, UPSC lists the last date to apply as 24 December 2026, 6 PM. Apply only on upsconline.nic.in."
+  },
+  "tags": [
+    "upsc cds",
+    "cds bharti",
+    "ima ota",
+    "defence officer",
+    "graduation naukri"
+  ],
+  "official": {
+    "name": "upsc.gov.in",
+    "url": "https://upsc.gov.in"
+  },
+  "jobInfo": {
+    "posts": "451 pad (CDS-I 2027 notification ke anusaar, tentative)",
+    "salary": "Official notification me dekhein",
+    "qualification": "Graduation (academy ke hisaab se vishay notification me dekhein)",
+    "lastDate": "24 December 2026, shaam 6 baje tak",
+    "dates": [
+      "Notification: 2 December 2026",
+      "Aavedan ki antim tithi: 24 December 2026 (shaam 6 baje)",
+      "Likhit pariksha: 11 April 2027"
+    ],
+    "fees": [
+      "Rs 200 (General/OBC/EWS purush ummeedvaar)",
+      "Mahila, SC/ST ummeedvaaron ke liye shulk me chhoot (notification anusaar)"
+    ],
+    "jobType": "Sena adhikari prashikshan (IMA/INA/AFA/OTA)",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>Sangh Lok Seva Aayog (UPSC) Combined Defence Services (CDS) Pariksha ke dwara graduates ko Indian Military Academy (IMA), Indian Naval Academy (INA), Air Force Academy (AFA) aur Officers Training Academy (OTA) me prashikshan ke liye chunta hai. CDS (I) 2027 ka notification 2 December 2026 ko aaya tha aur UPSC ki official website ke anusaar aavedan ki antim tithi 24 December 2026 shaam 6 baje tak hai. Likhit pariksha 11 April 2027 ko prastavit hai, isliye yogy ummeedvaar bina der kiye form bharein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Sangh Lok Seva Aayog (UPSC)</td></tr><tr><td>Academy</td><td>IMA, INA, AFA aur OTA (kul 451 tentative pad)</td></tr><tr><td>Yogyata</td><td>Graduation; academy ke hisaab se zaroori vishay/degree notification me dekhein</td></tr><tr><td>Chayan</td><td>Likhit pariksha, SSB interview aur medical jaanch</td></tr><tr><td>Aavedan</td><td>Online, upsconline.nic.in par, 24 December 2026 shaam 6 baje tak</td></tr></table><h3>Yogyata / shartein</h3><ul><li>IMA aur OTA ke liye kisi maanyata praapt vishvavidyalaya se degree chahiye; INA aur AFA ke liye vishay sambandhi alag shartein notification me di hoti hain.</li><li>Aayu seema academy ke hisaab se alag hoti hai aur vaivahik sthiti sambandhi shartein bhi hoti hain; janm tithi seema pehle jaanch lein.</li><li>Graduation ke antim varsh ke chhatra sharton ke saath aavedan kar sakte hain, lekin degree ka praman nirdharit samay par dena hota hai.</li><li>NCC 'C' praman patra walon ke liye kuchh pad aarakshit hote hain, jiska vivaran notification me hota hai.</li></ul><h3>Dastavej</h3><ul><li>10vi ka praman patra (janm tithi ke liye) aur graduation ki marksheet/degree</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan/shulk chhoot aur NCC praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>upsconline.nic.in kholein aur Universal Registration Number (URN) profile poora karein.</li><li>Common Application Form bharein, fir CDS (I) 2027 ka pariksha form chunein.</li><li>Academy ki pasand dhyaan se bharein, photo-hastakshar upload karein aur shulk online dein.</li><li>Form submit karke print surakshit rakhein; submit ke baad sudhaar ka mauka aam taur par nahi milta.</li></ol><p><b>Dhyaan dein:</b> Antim tithi aaj hi hai. Academy pasand aur jaankari galat bharne par baad me badlaav mushkil hota hai, isliye form shaanti se jaanchkar hi submit karein.</p>",
+    "en": "<p>The Union Public Service Commission (UPSC) selects graduates through the Combined Defence Services (CDS) Examination for training at the Indian Military Academy (IMA), Indian Naval Academy (INA), Air Force Academy (AFA) and Officers Training Academy (OTA). The CDS (I) 2027 notification was issued on 2 December 2026, and as per UPSC's official website the last date to apply is 24 December 2026, 6 PM. The written examination is scheduled for 11 April 2027, so eligible candidates should apply without delay.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Union Public Service Commission (UPSC)</td></tr><tr><td>Academies</td><td>IMA, INA, AFA and OTA (451 tentative posts in total)</td></tr><tr><td>Qualification</td><td>Graduation; check subject/degree requirements academy-wise in the notification</td></tr><tr><td>Selection</td><td>Written examination, SSB interview and medical examination</td></tr><tr><td>Application</td><td>Online at upsconline.nic.in, by 24 December 2026, 6 PM</td></tr></table><h3>Eligibility / conditions</h3><ul><li>A degree from a recognised university is required for IMA and OTA; INA and AFA have separate subject conditions given in the notification.</li><li>Age limits differ by academy and marital-status conditions also apply; check the date-of-birth limits first.</li><li>Final-year graduation students can apply subject to conditions, but proof of degree must be produced by the prescribed time.</li><li>Some vacancies are reserved for NCC 'C' certificate holders, as detailed in the notification.</li></ul><h3>Documents</h3><ul><li>Class 10 certificate (for date of birth) and graduation marksheet/degree</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Reservation/fee exemption and NCC certificates, if applicable</li></ul><h3>How to apply</h3><ol><li>Open upsconline.nic.in and complete your Universal Registration Number (URN) profile.</li><li>Fill the Common Application Form, then choose the CDS (I) 2027 examination form.</li><li>Fill academy preferences carefully, upload photo and signature, and pay the fee online.</li><li>Submit the form and keep a printout safe; corrections after submission are generally not allowed.</li></ol><p><b>Note:</b> The last date is today. Wrong academy preferences or details are hard to change later, so check the form calmly before submitting.</p>"
+  }
+},
+{
+  "id": "afcat-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "AFCAT Bharti: Indian Air Force me Flying aur Ground Duty officer, yogyata aur aavedan",
+    "en": "AFCAT Recruitment: Flying and Ground Duty Officers in the Indian Air Force, Eligibility and How to Apply"
+  },
+  "excerpt": {
+    "hi": "AFCAT se Vayu Sena me Flying Branch aur Ground Duty (Technical/Non-Technical) officer bante hain. Pichhle cycle ka form band hai; naya notification aane par official portal par aavedan karein.",
+    "en": "AFCAT recruits Flying Branch and Ground Duty (Technical/Non-Technical) officers for the Air Force. The last cycle is closed; apply on the official portal when the new notification arrives."
+  },
+  "tags": [
+    "afcat",
+    "indian air force",
+    "flying branch",
+    "ground duty",
+    "defence bharti"
+  ],
+  "official": {
+    "name": "afcat.edcil.co.in",
+    "url": "https://afcat.edcil.co.in"
+  },
+  "jobInfo": {
+    "posts": "Pichhle notification ke anusaar 284 pad the, naya notification dekhein",
+    "salary": "Official notification me dekhein",
+    "qualification": "Graduation (branch ke hisaab se vishay/ank notification me dekhein)",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Pichhla cycle: aavedan 18 December 2026 tak liye gaye the (badhi hui tithi)",
+      "Naya notification aane par tareekhein official portal par dekhein"
+    ],
+    "fees": [
+      "Rs 550 + GST (pichhle notification ke anusaar, naya notification dekhein)",
+      "NCC Special/GATE entry par shulk niyam notification anusaar"
+    ],
+    "jobType": "Indian Air Force adhikari (Flying/Ground Duty)",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>Air Force Common Admission Test (AFCAT) Bharatiya Vayu Sena me adhikari banne ka mukhya raasta hai. Iske dwara Flying Branch aur Ground Duty (Technical aur Non-Technical) branchon me chayan hota hai; saath me NCC Special Entry aur GATE Score Entry jaise raaste bhi notification me diye jate hain. Pichhle cycle (AFCAT 01/2027) ke liye aavedan badhi hui tithi 18 December 2026 tak liye gaye the, isliye form band hai aur ab naya notification aane par hi aavedan karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Indian Air Force (AFCAT)</td></tr><tr><td>Branch</td><td>Flying Branch, Ground Duty Technical aur Ground Duty Non-Technical</td></tr><tr><td>Yogyata</td><td>Graduation; branch ke hisaab se vishay aur ank ki shart notification me</td></tr><tr><td>Chayan</td><td>Online likhit pariksha, AFSB interview, Flying ke liye CPSS aur medical jaanch</td></tr><tr><td>Aavedan</td><td>Online, official AFCAT portal par — naya notification aane par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Flying Branch ke liye aam taur par Physics aur Ganit ke saath 12vi aur graduation me nirdharit ank maange jate hain; sahi shart notification se pusht karein.</li><li>Ground Duty Technical ke liye sambandhit engineering degree aur Non-Technical ke liye graduation sambandhi shartein hoti hain.</li><li>Pichhle notification me Flying ke liye aayu 20-24 saal aur Ground Duty ke liye 20-26 saal thi; nayi seema notification me dekhein.</li><li>Lambai, vajan, aankh aur sharirik maapdand branch ke hisaab se sakht hote hain.</li></ul><h3>Dastavej</h3><ul><li>10vi, 12vi aur graduation ki marksheet/praman patra</li><li>Aadhaar, haal ki photo aur hastakshar</li><li>NCC/GATE sambandhi praman (yadi us entry se aavedan ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Naya notification aane par official AFCAT portal kholein aur poora vigyapan padhein.</li><li>Apni entry (AFCAT/NCC/GATE) chunein aur registration karke login banayein.</li><li>Jaankari, branch pasand aur pariksha shahar bharein, photo-hastakshar upload karein.</li><li>Shulk online jama karke form submit karein aur print surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> Pad, tithi aur shulk har cycle me badalte hain. Sirf official AFCAT portal aur Vayu Sena ke notification ko hi sahi maanein, kisi agent ko paisa na dein.</p>",
+    "en": "<p>The Air Force Common Admission Test (AFCAT) is the main route to become an officer in the Indian Air Force. It recruits for the Flying Branch and Ground Duty (Technical and Non-Technical) branches; NCC Special Entry and GATE Score Entry routes are also given in the notification. Applications for the last cycle (AFCAT 01/2027) were accepted till the extended date of 18 December 2026, so the form is closed and you should apply only when a new notification arrives.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Indian Air Force (AFCAT)</td></tr><tr><td>Branches</td><td>Flying Branch, Ground Duty Technical and Ground Duty Non-Technical</td></tr><tr><td>Qualification</td><td>Graduation; subject and marks conditions branch-wise in the notification</td></tr><tr><td>Selection</td><td>Online written test, AFSB interview, CPSS for Flying, and medical examination</td></tr><tr><td>Application</td><td>Online on the official AFCAT portal, when the new notification arrives</td></tr></table><h3>Eligibility / conditions</h3><ul><li>For the Flying Branch, Class 12 with Physics and Mathematics and prescribed marks in graduation are generally required; confirm the exact condition from the notification.</li><li>Ground Duty Technical needs a relevant engineering degree, while Non-Technical has graduation-related conditions.</li><li>In the last notification, age was 20-24 years for Flying and 20-26 years for Ground Duty; check the new limits in the notification.</li><li>Height, weight, eyesight and physical standards are strict and branch-specific.</li></ul><h3>Documents</h3><ul><li>Class 10, Class 12 and graduation marksheets/certificates</li><li>Aadhaar, recent photograph and signature</li><li>NCC/GATE proof if applying through those entries</li></ul><h3>How to apply</h3><ol><li>When the new notification arrives, open the official AFCAT portal and read the full advertisement.</li><li>Choose your entry (AFCAT/NCC/GATE), register and create a login.</li><li>Fill details, branch preferences and exam cities, and upload photo and signature.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><p><b>Note:</b> Vacancies, dates and fees change every cycle. Trust only the official AFCAT portal and the Air Force notification, and do not pay any agent.</p>"
+  }
+},
+{
+  "id": "indian-coast-guard-navik-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Indian Coast Guard Navik Bharti: Navik GD aur DB, yogyata aur aavedan",
+    "en": "Indian Coast Guard Navik Recruitment: Navik GD and DB, Eligibility and How to Apply"
+  },
+  "excerpt": {
+    "hi": "Coast Guard me Navik (General Duty) ke liye 12vi Physics-Ganit aur Navik (Domestic Branch) ke liye 10vi chahiye. Pichhle cycle ka form band hai; naya notification official site par dekhein.",
+    "en": "Coast Guard Navik (General Duty) needs Class 12 with Physics-Maths and Navik (Domestic Branch) needs Class 10. The last cycle is closed; watch the official site for the new notification."
+  },
+  "tags": [
+    "coast guard navik",
+    "navik gd",
+    "navik db",
+    "cgept",
+    "10vi 12vi naukri"
+  ],
+  "official": {
+    "name": "joinindiancoastguard.cdac.in",
+    "url": "https://joinindiancoastguard.cdac.in"
+  },
+  "jobInfo": {
+    "posts": "Pichhle notification ke anusaar Navik GD 260 aur Navik DB 25 pad the (Yantrik sahit kul 365), naya notification dekhein",
+    "salary": "Pay Level 3, mool vetan Rs 21,700 se shuru (pichhle notification ke anusaar), naya notification dekhein",
+    "qualification": "Navik GD: 12vi Physics + Ganit; Navik DB: 10vi pass",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Pichhla cycle: 6 se 21 October 2026 tak form bhare gaye the",
+      "Naya notification aane par tareekhein official site par dekhein"
+    ],
+    "fees": [
+      "Official notification me dekhein"
+    ],
+    "jobType": "Indian Coast Guard Navik (GD/DB)",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>Bharatiya Tat Rakshak (Indian Coast Guard) samudra tat ki suraksha aur bachaav ka kaam karta hai. Isme Navik (General Duty) aur Navik (Domestic Branch) ke padon par bharti Coast Guard Enrolled Persons Test (CGEPT) ke dwara hoti hai. Pichhle cycle (Batch 01/2027 aur 02/2027) ke liye aavedan 21 October 2026 ko band ho chuke hain, isliye form band hai aur naya notification aane par hi aavedan karein. Pichhle cycle me aavedan SSC portal ke dwara liye gaye the, isliye naya raasta notification me zaroor jaanchein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Indian Coast Guard, Raksha Mantralaya</td></tr><tr><td>Pad</td><td>Navik (General Duty) aur Navik (Domestic Branch)</td></tr><tr><td>Yogyata</td><td>GD: Physics aur Ganit ke saath 12vi; DB: 10vi pass</td></tr><tr><td>Chayan</td><td>Computer based pariksha, sharirik parikshan, dastavej jaanch aur medical</td></tr><tr><td>Aavedan</td><td>Online, notification me diye gaye official portal par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Navik GD ke liye maanyata praapt board se Physics aur Ganit ke saath 12vi pass hona chahiye.</li><li>Navik DB ke liye maanyata praapt board se 10vi pass hona chahiye.</li><li>Aayu seema batch ke hisaab se janm tithi ke roop me di jati hai; naye notification me apni janm tithi zaroor milayein.</li><li>Lambai, seena, vajan aur aankh ke maapdand pad ke hisaab se hote hain aur medical sakht hota hai.</li></ul><h3>Dastavej</h3><ul><li>10vi aur 12vi (GD ke liye) ki marksheet/praman patra</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan shreni ka praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Naya notification aane par joinindiancoastguard.cdac.in aur notification me diya gaya portal kholein.</li><li>Poora vigyapan padhkar pad aur batch ki yogyata jaanchein.</li><li>Online registration karke form bharein, photo-hastakshar upload karein.</li><li>Shulk (yadi ho) online jama karke form submit karein aur print surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> Pad, aayu seema aur aavedan portal har cycle me badal sakte hain. Sirf official Coast Guard/SSC notification ko hi sahi maanein.</p>",
+    "en": "<p>The Indian Coast Guard protects the coastline and carries out sea rescue work. Recruitment for Navik (General Duty) and Navik (Domestic Branch) posts is done through the Coast Guard Enrolled Persons Test (CGEPT). Applications for the last cycle (Batches 01/2027 and 02/2027) closed on 21 October 2026, so the form is closed and you should apply only when a new notification arrives. In the last cycle applications were taken through the SSC portal, so always check the application route in the new notification.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Indian Coast Guard, Ministry of Defence</td></tr><tr><td>Posts</td><td>Navik (General Duty) and Navik (Domestic Branch)</td></tr><tr><td>Qualification</td><td>GD: Class 12 with Physics and Mathematics; DB: Class 10 pass</td></tr><tr><td>Selection</td><td>Computer based test, physical fitness test, document verification and medical</td></tr><tr><td>Application</td><td>Online, on the official portal named in the notification</td></tr></table><h3>Eligibility / conditions</h3><ul><li>Navik GD requires Class 12 with Physics and Mathematics from a recognised board.</li><li>Navik DB requires Class 10 pass from a recognised board.</li><li>Age limits are given as date-of-birth ranges for each batch; match your date of birth in the new notification.</li><li>Height, chest, weight and eyesight standards differ by post and the medical is strict.</li></ul><h3>Documents</h3><ul><li>Class 10 and Class 12 (for GD) marksheets/certificates</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Reservation category certificate, if applicable</li></ul><h3>How to apply</h3><ol><li>When the new notification arrives, open joinindiancoastguard.cdac.in and the portal named in the notification.</li><li>Read the full advertisement and check post and batch eligibility.</li><li>Register online, fill the form and upload photo and signature.</li><li>Pay the fee online if applicable, submit the form and keep a printout safe.</li></ol><p><b>Note:</b> Vacancies, age limits and the application portal can change every cycle. Trust only the official Coast Guard/SSC notification.</p>"
+  }
+},
+{
+  "id": "rrb-je-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "RRB JE Bharti: Railway me Junior Engineer, diploma/degree yogyata aur aavedan",
+    "en": "RRB JE Recruitment: Junior Engineer in Railways, Diploma/Degree Eligibility and How to Apply"
+  },
+  "excerpt": {
+    "hi": "Railway Recruitment Board Junior Engineer aur Depot Material Superintendent padon par bharti karta hai. Pichhle cycle ka form band hai; naya CEN aane par rrbapply.gov.in par aavedan karein.",
+    "en": "Railway Recruitment Boards recruit Junior Engineers and Depot Material Superintendents. The last cycle is closed; apply on rrbapply.gov.in when the new CEN arrives."
+  },
+  "tags": [
+    "rrb je",
+    "junior engineer railway",
+    "railway bharti",
+    "diploma naukri",
+    "rrb"
+  ],
+  "official": {
+    "name": "rrbapply.gov.in",
+    "url": "https://rrbapply.gov.in"
+  },
+  "jobInfo": {
+    "posts": "Pichhle notification ke anusaar 4,487 pad the (sanshodhit), naya notification dekhein",
+    "salary": "Pay Level 6, shuruaati mool vetan Rs 35,400 (pichhle notification ke anusaar), naya notification dekhein",
+    "qualification": "Sambandhit branch me 3 saal ka diploma ya engineering degree",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Pichhla cycle: 14 August se 13 September 2026 tak form bhare gaye the",
+      "Naya CEN aane par tareekhein official site par dekhein"
+    ],
+    "fees": [
+      "Rs 500 (pichhle notification ke anusaar, naya notification dekhein)",
+      "SC/ST/mahila aadi ke liye Rs 250 (pichhle notification ke anusaar)"
+    ],
+    "jobType": "Indian Railways Junior Engineer (Group C)",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>Railway Recruitment Board (RRB) Bharatiya Rail me Junior Engineer (JE) aur Depot Material Superintendent (DMS) jaise takneeki padon par bharti karta hai. Ye pad Civil, Mechanical, Electrical, Signal aur anya branchon me hote hain aur kaam rail patri, machine, bijli aur suraksha vyavastha se juda hota hai. Pichhle cycle (CEN 04/2026) ke liye aavedan 13 September 2026 ko band ho chuke hain, isliye form band hai aur naya notification aane par hi aavedan karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Railway Recruitment Board (RRB)</td></tr><tr><td>Pad</td><td>Junior Engineer aur Depot Material Superintendent</td></tr><tr><td>Yogyata</td><td>Sambandhit branch me 3 saal ka diploma ya BE/BTech degree</td></tr><tr><td>Chayan</td><td>CBT-1, CBT-2, dastavej jaanch aur medical parikshan</td></tr><tr><td>Aavedan</td><td>Online, rrbapply.gov.in par — naya CEN aane par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>JE ke liye pad ki branch se sambandhit diploma ya engineering degree chahiye; branch-wise yogyata CEN ke annexure me di hoti hai.</li><li>Pichhle notification me aayu 18 se 33 saal thi; aarakshit shreniyon ko niyamanusaar chhoot milti hai, sahi seema naye CEN me dekhein.</li><li>Ek ummeedvaar aam taur par ek hi RRB ke liye aavedan karta hai, isliye RRB aur pad pasand sochkar chunein.</li><li>Medical maapdand pad ke hisaab se hote hain, khaaskar aankh sambandhi niyam dhyaan se padhein.</li></ul><h3>Dastavej</h3><ul><li>10vi, 12vi aur diploma/degree ki marksheet/praman patra</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan shreni ka praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Naya CEN aane par rrbapply.gov.in ya apne kshetriya RRB ki website par vigyapan padhein.</li><li>Account banakar vyaktigat aur shaikshik jaankari bharein.</li><li>Ek RRB aur yogy pad chunein, photo-hastakshar upload karein.</li><li>Shulk online jama karke form submit karein aur print surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> Pad, branch aur tithi har CEN me badalte hain. Sirf RRB ke official CEN ko hi antim maanein aur galat branch bharne se bachein.</p>",
+    "en": "<p>Railway Recruitment Boards (RRBs) recruit for technical posts such as Junior Engineer (JE) and Depot Material Superintendent (DMS) in Indian Railways. These posts are in Civil, Mechanical, Electrical, Signal and other branches, and the work relates to track, machines, power and safety systems. Applications for the last cycle (CEN 04/2026) closed on 13 September 2026, so the form is closed and you should apply only when a new notification arrives.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Railway Recruitment Boards (RRBs)</td></tr><tr><td>Posts</td><td>Junior Engineer and Depot Material Superintendent</td></tr><tr><td>Qualification</td><td>Three-year diploma or BE/BTech degree in the relevant branch</td></tr><tr><td>Selection</td><td>CBT-1, CBT-2, document verification and medical examination</td></tr><tr><td>Application</td><td>Online at rrbapply.gov.in, when the new CEN arrives</td></tr></table><h3>Eligibility / conditions</h3><ul><li>JE requires a diploma or engineering degree in the branch of the post; branch-wise eligibility is given in the CEN annexure.</li><li>In the last notification the age was 18 to 33 years; reserved categories get relaxation as per rules, so check the exact limit in the new CEN.</li><li>A candidate generally applies to only one RRB, so choose the RRB and post preferences carefully.</li><li>Medical standards differ by post; read the eyesight rules especially carefully.</li></ul><h3>Documents</h3><ul><li>Class 10, Class 12 and diploma/degree marksheets/certificates</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Reservation category certificate, if applicable</li></ul><h3>How to apply</h3><ol><li>When the new CEN arrives, read the advertisement on rrbapply.gov.in or your regional RRB website.</li><li>Create an account and fill personal and educational details.</li><li>Choose one RRB and eligible posts, and upload photo and signature.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><p><b>Note:</b> Vacancies, branches and dates change with every CEN. Treat only the RRB's official CEN as final and avoid filling a wrong branch.</p>"
+  }
+},
+{
+  "id": "india-post-gds-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "India Post GDS Bharti: 10vi pass par BPM, ABPM aur Dak Sevak, bina pariksha merit se chayan",
+    "en": "India Post GDS Recruitment: BPM, ABPM and Dak Sevak for Class 10 Pass, Selection by Merit Without Exam"
+  },
+  "excerpt": {
+    "hi": "Gramin Dak Sevak bharti me 10vi ke ankon ki merit se chayan hota hai, likhit pariksha nahi hoti. Pichhle schedule ka form band hai; naya notification official portal par dekhein.",
+    "en": "Gramin Dak Sevak selection is by Class 10 marks merit, with no written exam. The last schedule is closed; watch the official portal for the new notification."
+  },
+  "tags": [
+    "india post gds",
+    "gramin dak sevak",
+    "bpm abpm",
+    "10vi pass naukri",
+    "post office bharti"
+  ],
+  "official": {
+    "name": "indiapostgdsonline.gov.in",
+    "url": "https://indiapostgdsonline.gov.in"
+  },
+  "jobInfo": {
+    "posts": "Official notification me dekhein (circle/division ke hisaab se pad hote hain)",
+    "salary": "TRCA: BPM Rs 12,000-29,380, ABPM/Dak Sevak Rs 10,000-24,470 (pichhle notification ke anusaar), naya notification dekhein",
+    "qualification": "10vi pass (Ganit aur English ke saath)",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Pichhla schedule: September 2026 me form bhare gaye the",
+      "Naya notification aane par tareekhein official portal par dekhein"
+    ],
+    "fees": [
+      "Rs 100 (pichhle notification ke anusaar, naya notification dekhein)",
+      "Shulk chhoot ke niyam notification anusaar"
+    ],
+    "jobType": "Gramin Dak Sevak (BPM/ABPM/Dak Sevak)",
+    "place": "Poora Bharat (circle/division anusaar)"
+  },
+  "body": {
+    "hi": "<p>Dak Vibhag (India Post) gaon aur kasbon ke dak gharon ke liye Gramin Dak Sevak (GDS) ki bharti karta hai, jisme Branch Postmaster (BPM), Assistant Branch Postmaster (ABPM) aur Dak Sevak ke pad hote hain. Is bharti ki sabse badi baat hai ki likhit pariksha nahi hoti; chayan 10vi ke ankon ki merit se hota hai. Pichhle schedule ke form band ho chuke hain, isliye form band hai aur naya notification aane par hi aavedan karein. Dhyaan dein, GDS niyamit kendra sarkar karmchari nahi hote aur unki seva shartein GDS niyamon se chalti hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Dak Vibhag, India Post</td></tr><tr><td>Pad</td><td>BPM, ABPM aur Dak Sevak</td></tr><tr><td>Yogyata</td><td>Ganit aur English ke saath 10vi pass, sthaniya bhasha ka gyaan</td></tr><tr><td>Chayan</td><td>10vi ankon ki merit list aur dastavej jaanch (likhit pariksha nahi)</td></tr><tr><td>Aavedan</td><td>Online, official GDS portal par — naya notification aane par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Maanyata praapt board se Ganit aur English vishay ke saath 10vi pass hona anivarya hai.</li><li>Jis circle/division me aavedan karein, wahan ki sthaniya bhasha 10vi tak padhi honi chahiye.</li><li>Aayu aam taur par 18 se 40 saal hoti hai; aarakshit shreniyon ko niyamanusaar chhoot milti hai.</li><li>Computer chalane ka buniyadi gyaan aur cycle chalana aana chahiye; BPM ko dak ghar ke liye jagah ki vyavastha sambandhi shart bhi hoti hai.</li></ul><h3>Dastavej</h3><ul><li>10vi ki marksheet aur praman patra</li><li>Aadhaar, haal ki photo aur hastakshar</li><li>Jati, aay aur nivas sambandhi praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Naya notification aane par official GDS portal kholein aur apne circle ka vigyapan padhein.</li><li>One-time registration karke login banayein.</li><li>Division aur pad ki pasand dhyaan se bharein, dastavej upload karein.</li><li>Shulk online jama karke form submit karein aur print surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> Pad circle/division ke hisaab se hote hain aur pasand galat bharne par merit me nuksaan hota hai. Sirf official portal ke notification ko hi sahi maanein.</p>",
+    "en": "<p>The Department of Posts (India Post) recruits Gramin Dak Sevaks (GDS) for village and small-town post offices, covering Branch Postmaster (BPM), Assistant Branch Postmaster (ABPM) and Dak Sevak posts. The biggest feature of this recruitment is that there is no written exam; selection is by merit of Class 10 marks. Forms for the last schedule are closed, so the form is closed and you should apply only when a new notification arrives. Note that GDS are not regular central government employees and their service conditions are governed by GDS rules.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Department of Posts, India Post</td></tr><tr><td>Posts</td><td>BPM, ABPM and Dak Sevak</td></tr><tr><td>Qualification</td><td>Class 10 pass with Mathematics and English, knowledge of local language</td></tr><tr><td>Selection</td><td>Merit list of Class 10 marks and document verification (no written exam)</td></tr><tr><td>Application</td><td>Online on the official GDS portal, when the new notification arrives</td></tr></table><h3>Eligibility / conditions</h3><ul><li>Class 10 pass with Mathematics and English from a recognised board is compulsory.</li><li>The local language of the circle/division you apply for should have been studied up to Class 10.</li><li>Age is generally 18 to 40 years; reserved categories get relaxation as per rules.</li><li>Basic computer knowledge and ability to ride a bicycle are required; BPM also has a condition about arranging premises for the branch post office.</li></ul><h3>Documents</h3><ul><li>Class 10 marksheet and certificate</li><li>Aadhaar, recent photograph and signature</li><li>Caste, income and domicile certificates, if applicable</li></ul><h3>How to apply</h3><ol><li>When the new notification arrives, open the official GDS portal and read your circle's advertisement.</li><li>Do one-time registration and create a login.</li><li>Fill division and post preferences carefully and upload documents.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><p><b>Note:</b> Vacancies are circle/division-wise and wrong preferences can hurt your merit chances. Trust only the notification on the official portal.</p>"
+  }
+},
+{
+  "id": "sbi-po-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "SBI PO Bharti: State Bank me Probationary Officer, graduation yogyata aur aavedan",
+    "en": "SBI PO Recruitment: Probationary Officer in State Bank, Graduation Eligibility and How to Apply"
+  },
+  "excerpt": {
+    "hi": "SBI PO bank adhikari banne ka bada mauka hai, jisme prelims, mains aur interview hote hain. Pichhle cycle ka form band hai; naya vigyapan SBI careers page par dekhein.",
+    "en": "SBI PO is a major route to becoming a bank officer, with prelims, mains and interview. The last cycle is closed; watch the SBI careers page for the new advertisement."
+  },
+  "tags": [
+    "sbi po",
+    "probationary officer",
+    "bank bharti",
+    "sbi careers",
+    "graduation naukri"
+  ],
+  "official": {
+    "name": "sbi.co.in",
+    "url": "https://sbi.co.in"
+  },
+  "jobInfo": {
+    "posts": "Pichhle notification ke anusaar 1,500 pad the, naya notification dekhein",
+    "salary": "Mool vetan Rs 48,480 se shuru (pichhle notification ke anusaar), naya notification dekhein",
+    "qualification": "Graduation (kisi bhi vishay me)",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Pichhla cycle: 18 June se 8 July 2026 tak form bhare gaye the",
+      "Naya vigyapan aane par tareekhein SBI careers page par dekhein"
+    ],
+    "fees": [
+      "Rs 750 (pichhle notification ke anusaar, naya notification dekhein)",
+      "SC/ST/PwBD ke liye shulk nahi (pichhle notification ke anusaar)"
+    ],
+    "jobType": "State Bank of India Probationary Officer",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>State Bank of India (SBI) Probationary Officer (PO) ke padon par graduates ki bharti karta hai. PO bank ki shakhaon aur karyalayon me adhikari star ka kaam seekhta aur sambhalta hai, isliye ye bank kshetra ki sabse lokpriya bhartiyon me se ek hai. Pichhle cycle ke liye aavedan 8 July 2026 ko band ho chuke hain aur uski prakriya aage badh chuki hai, isliye form band hai aur naya vigyapan aane par hi aavedan karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>State Bank of India (SBI)</td></tr><tr><td>Pad</td><td>Probationary Officer (Junior Management Grade Scale-I)</td></tr><tr><td>Yogyata</td><td>Kisi bhi vishay me graduation</td></tr><tr><td>Chayan</td><td>Prelims pariksha, Mains pariksha, psychometric test, group exercise aur interview</td></tr><tr><td>Aavedan</td><td>Online, SBI careers page se — naya vigyapan aane par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Maanyata praapt vishvavidyalaya se kisi bhi vishay me graduation chahiye; antim varsh ke chhatra sharton ke saath aavedan kar sakte hain.</li><li>Pichhle notification me aayu 21 se 30 saal thi; aarakshit shreniyon ko niyamanusaar chhoot milti hai.</li><li>Prayas (attempt) ki seema shreni ke hisaab se hoti hai, use vigyapan me zaroor jaanchein.</li><li>Chayan ke baad pariviksha (probation) avadhi aur seva sambandhi shartein vigyapan me di hoti hain.</li></ul><h3>Dastavej</h3><ul><li>10vi, 12vi aur graduation ki marksheet/degree</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan shreni ka praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Naya vigyapan aane par SBI ki official website ke careers section me PO vigyapan padhein.</li><li>Apply online link se registration karke form bharein.</li><li>Photo, hastakshar aur zaroori dastavej upload karein.</li><li>Shulk online jama karke form submit karein aur registration number surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> Pad, shulk aur pariksha tithi har cycle me badalte hain. Sirf SBI ki official website ke vigyapan ko hi sahi maanein.</p>",
+    "en": "<p>The State Bank of India (SBI) recruits graduates for Probationary Officer (PO) posts. A PO learns and handles officer-level work in bank branches and offices, making this one of the most popular recruitments in the banking sector. Applications for the last cycle closed on 8 July 2026 and its process has moved ahead, so the form is closed and you should apply only when a new advertisement arrives.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>State Bank of India (SBI)</td></tr><tr><td>Post</td><td>Probationary Officer (Junior Management Grade Scale-I)</td></tr><tr><td>Qualification</td><td>Graduation in any discipline</td></tr><tr><td>Selection</td><td>Prelims examination, Mains examination, psychometric test, group exercise and interview</td></tr><tr><td>Application</td><td>Online from the SBI careers page, when the new advertisement arrives</td></tr></table><h3>Eligibility / conditions</h3><ul><li>Graduation in any discipline from a recognised university is required; final-year students can apply subject to conditions.</li><li>In the last notification the age was 21 to 30 years; reserved categories get relaxation as per rules.</li><li>Attempt limits apply category-wise, so check them in the advertisement.</li><li>Probation period and service conditions after selection are given in the advertisement.</li></ul><h3>Documents</h3><ul><li>Class 10, Class 12 and graduation marksheets/degree</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Reservation category certificate, if applicable</li></ul><h3>How to apply</h3><ol><li>When the new advertisement arrives, read the PO advertisement in the careers section of SBI's official website.</li><li>Register through the apply-online link and fill the form.</li><li>Upload photograph, signature and required documents.</li><li>Pay the fee online, submit the form and keep the registration number safe.</li></ol><p><b>Note:</b> Vacancies, fees and exam dates change every cycle. Trust only the advertisement on SBI's official website.</p>"
+  }
+},
+{
+  "id": "lic-aao-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "LIC AAO Bharti: Assistant Administrative Officer, graduation yogyata aur aavedan",
+    "en": "LIC AAO Recruitment: Assistant Administrative Officer, Graduation Eligibility and How to Apply"
+  },
+  "excerpt": {
+    "hi": "LIC AAO beema kshetra ka adhikari pad hai, jisme Generalist aur Specialist stream hote hain. Abhi naya notification nahi aaya hai; licindia.in ke careers section par nazar rakhein.",
+    "en": "LIC AAO is an officer post in the insurance sector with Generalist and Specialist streams. No new notification is out yet; watch the careers section of licindia.in."
+  },
+  "tags": [
+    "lic aao",
+    "assistant administrative officer",
+    "lic bharti",
+    "insurance naukri",
+    "graduation naukri"
+  ],
+  "official": {
+    "name": "licindia.in",
+    "url": "https://licindia.in"
+  },
+  "jobInfo": {
+    "posts": "Official notification me dekhein (pichhle cycle me Generalist 350 sahit kul 841 pad the)",
+    "salary": "Official notification me dekhein (pichhle notification ke anusaar mool vetan Rs 88,635 se shuru tha)",
+    "qualification": "Generalist: graduation (kisi bhi vishay me); Specialist: pad anusaar yogyata",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Pichhla cycle 2025 me aaya tha, uski prakriya poori ho chuki hai",
+      "Naya notification aane par tareekhein licindia.in par dekhein"
+    ],
+    "fees": [
+      "Official notification me dekhein"
+    ],
+    "jobType": "LIC Assistant Administrative Officer (Class I)",
+    "place": "Poora Bharat"
+  },
+  "body": {
+    "hi": "<p>Bharatiya Jeevan Beema Nigam (LIC) Assistant Administrative Officer (AAO) ke padon par bharti karta hai. Ye LIC ka pravesh star ka adhikari (Class I) pad hai, jisme prashasan, beema aur graahak seva se juda kaam hota hai. Bharti do stream me hoti hai — Generalist, jo kisi bhi vishay ke graduates ke liye hai, aur Specialist, jisme pad ke hisaab se vishesh yogyata maangi jati hai. Abhi naya notification nahi aaya hai aur form band hai, isliye naya notification aane par hi aavedan karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Bharatiya Jeevan Beema Nigam (LIC)</td></tr><tr><td>Pad</td><td>Assistant Administrative Officer — Generalist aur Specialist</td></tr><tr><td>Yogyata</td><td>Generalist: kisi bhi vishay me graduation; Specialist: pad anusaar</td></tr><tr><td>Chayan</td><td>Prelims pariksha, Mains pariksha, interview aur medical jaanch</td></tr><tr><td>Aavedan</td><td>Online, licindia.in ke careers section se — notification aane par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Generalist ke liye maanyata praapt vishvavidyalaya se graduation chahiye; result nirdharit tithi tak aana chahiye.</li><li>Specialist padon (jaise CA, actuary, legal aadi) ke liye alag peshevar yogyata hoti hai, jo vigyapan me di jati hai.</li><li>Aayu seema aur chhoot har vigyapan me di hoti hai; LIC ka koi nishchit saalana calendar nahi hota.</li><li>Aam taur par ek ummeedvaar ek hi stream/pad ke liye aavedan kar sakta hai, niyam vigyapan me jaanchein.</li></ul><h3>Dastavej</h3><ul><li>10vi, 12vi aur graduation ki marksheet/degree</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan shreni aur specialist yogyata ka praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Notification aane par licindia.in ke careers section me AAO vigyapan PDF padhein.</li><li>Apni stream chunein aur online registration karke form bharein.</li><li>Photo, hastakshar aur dastavej upload karein.</li><li>Shulk online jama karke form submit karein aur print surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> Bina official vigyapan ke koi pad sankhya ya tithi sahi nahi maani jayegi. Sirf licindia.in par aaye vigyapan ko hi antim maanein.</p>",
+    "en": "<p>The Life Insurance Corporation of India (LIC) recruits for Assistant Administrative Officer (AAO) posts. This is LIC's entry-level officer (Class I) post, involving administration, insurance and customer service work. Recruitment is in two streams — Generalist, open to graduates of any discipline, and Specialist, which needs specific professional qualifications for each post. No new notification is out yet and the form is closed, so apply only when a new notification arrives.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Life Insurance Corporation of India (LIC)</td></tr><tr><td>Post</td><td>Assistant Administrative Officer — Generalist and Specialist</td></tr><tr><td>Qualification</td><td>Generalist: graduation in any discipline; Specialist: as per post</td></tr><tr><td>Selection</td><td>Prelims examination, Mains examination, interview and medical examination</td></tr><tr><td>Application</td><td>Online from the careers section of licindia.in, when the notification arrives</td></tr></table><h3>Eligibility / conditions</h3><ul><li>Generalist requires graduation from a recognised university; the result must be declared by the prescribed date.</li><li>Specialist posts (such as CA, actuary, legal etc.) have separate professional qualifications given in the advertisement.</li><li>Age limits and relaxations are given in each advertisement; LIC does not follow a fixed annual calendar.</li><li>Generally a candidate can apply for only one stream/post; check the rule in the advertisement.</li></ul><h3>Documents</h3><ul><li>Class 10, Class 12 and graduation marksheets/degree</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Reservation category and specialist qualification certificates, if applicable</li></ul><h3>How to apply</h3><ol><li>When the notification arrives, read the AAO advertisement PDF in the careers section of licindia.in.</li><li>Choose your stream, register online and fill the form.</li><li>Upload photograph, signature and documents.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><p><b>Note:</b> Without an official advertisement, no vacancy figure or date should be treated as correct. Trust only the advertisement published on licindia.in.</p>"
+  }
+},
+{
+  "id": "fci-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "FCI Bharti: Food Corporation me Manager aur Assistant Grade III, yogyata aur aavedan",
+    "en": "FCI Recruitment: Manager and Assistant Grade III in Food Corporation, Eligibility and How to Apply"
+  },
+  "excerpt": {
+    "hi": "FCI me Manager (Category II) aur Assistant Grade III (Category III) padon par bharti hoti hai. Abhi naya official notification nahi aaya hai; viral pad sankhya par bharosa na karein.",
+    "en": "FCI recruits Manager (Category II) and Assistant Grade III (Category III) posts. No fresh official notification is out yet; do not trust viral vacancy figures."
+  },
+  "tags": [
+    "fci bharti",
+    "food corporation",
+    "assistant grade iii",
+    "fci manager",
+    "graduation naukri"
+  ],
+  "official": {
+    "name": "fci.gov.in",
+    "url": "https://fci.gov.in"
+  },
+  "jobInfo": {
+    "posts": "Official notification me dekhein (abhi koi pad ghoshit nahi hai)",
+    "salary": "Official notification me dekhein",
+    "qualification": "Pad ke hisaab se graduation/diploma (official notification me dekhein)",
+    "lastDate": "Notification aane par (form band hai)",
+    "dates": [
+      "Abhi naya official notification nahi aaya hai",
+      "Notification aane par tareekhein fci.gov.in par dekhein"
+    ],
+    "fees": [
+      "Official notification me dekhein"
+    ],
+    "jobType": "Food Corporation of India (Category II/III)",
+    "place": "Poora Bharat (zone anusaar)"
+  },
+  "body": {
+    "hi": "<p>Bharatiya Khadya Nigam (Food Corporation of India, FCI) desh me anaaj ki khareed, bhandaran aur vitran ka kaam karta hai. Isme Manager (Category II) aur Assistant Grade III (Category III) jaise padon par bharti hoti hai, jisme godam, gunvatta jaanch, lekha aur prashasan se juda kaam hota hai. Abhi FCI ka naya official notification nahi aaya hai aur form band hai, isliye naya notification aane par hi aavedan karein. Social media par ghoom rahi badi pad sankhyaon ko official ghoshna na maanein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Aayojak</td><td>Food Corporation of India (FCI)</td></tr><tr><td>Pad</td><td>Manager (Category II), Assistant Grade III (Category III) aadi</td></tr><tr><td>Yogyata</td><td>Pad ke hisaab se graduation/diploma, notification me dekhein</td></tr><tr><td>Chayan</td><td>Online pariksha aur dastavej jaanch (pad anusaar, notification me)</td></tr><tr><td>Aavedan</td><td>Online, fci.gov.in ke recruitment section se — notification aane par</td></tr></table><h3>Yogyata / shartein</h3><ul><li>Manager padon ke liye aam taur par sambandhit vishay me graduation ya peshevar yogyata maangi jati hai.</li><li>Assistant Grade III ke alag-alag padon (General, Depot, Technical, Accounts aadi) ki yogyata alag hoti hai.</li><li>Aayu seema, zone pasand aur chhoot ke niyam vigyapan me diye jate hain; purane cycle ke niyam naye par lagu maanna sahi nahi hai.</li><li>Typing/computer sambandhi shart kuchh padon par ho sakti hai, use vigyapan me jaanchein.</li></ul><h3>Dastavej</h3><ul><li>10vi, 12vi aur graduation/diploma ki marksheet/praman patra</li><li>Aadhaar ya anya photo pehchan patra, haal ki photo aur hastakshar</li><li>Aarakshan shreni ka praman patra (yadi lagu ho)</li></ul><h3>Kaise karein / aavedan</h3><ol><li>Notification aane par fci.gov.in ke recruitment section me vigyapan number ke saath PDF padhein.</li><li>Vigyapan me diye gaye online portal par registration karein.</li><li>Pad aur zone ki pasand dhyaan se bharein, dastavej upload karein.</li><li>Shulk online jama karke form submit karein aur print surakshit rakhein.</li></ol><p><b>Dhyaan dein:</b> FCI khud farzi bharti aur agenton se savdhaan rehne ki chetavni deta hai. Naukri ke naam par kisi ko paisa na dein; sirf fci.gov.in ke vigyapan ko hi sahi maanein.</p>",
+    "en": "<p>The Food Corporation of India (FCI) handles procurement, storage and distribution of food grains in the country. It recruits for posts such as Manager (Category II) and Assistant Grade III (Category III), involving warehouse, quality checking, accounts and administration work. No fresh official FCI notification is out yet and the form is closed, so apply only when a new notification arrives. Do not treat large vacancy figures circulating on social media as an official announcement.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Conducted by</td><td>Food Corporation of India (FCI)</td></tr><tr><td>Posts</td><td>Manager (Category II), Assistant Grade III (Category III) etc.</td></tr><tr><td>Qualification</td><td>Graduation/diploma as per post; see the notification</td></tr><tr><td>Selection</td><td>Online examination and document verification (as per post, in the notification)</td></tr><tr><td>Application</td><td>Online from the recruitment section of fci.gov.in, when the notification arrives</td></tr></table><h3>Eligibility / conditions</h3><ul><li>Manager posts generally require graduation in a relevant subject or a professional qualification.</li><li>Assistant Grade III posts (General, Depot, Technical, Accounts etc.) have different qualifications.</li><li>Age limits, zone preferences and relaxation rules are given in the advertisement; old-cycle rules should not be assumed for the new one.</li><li>Typing/computer conditions may apply to some posts; check them in the advertisement.</li></ul><h3>Documents</h3><ul><li>Class 10, Class 12 and graduation/diploma marksheets/certificates</li><li>Aadhaar or other photo ID, recent photograph and signature</li><li>Reservation category certificate, if applicable</li></ul><h3>How to apply</h3><ol><li>When the notification arrives, read the PDF with its advertisement number in the recruitment section of fci.gov.in.</li><li>Register on the online portal named in the advertisement.</li><li>Fill post and zone preferences carefully and upload documents.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><p><b>Note:</b> FCI itself warns candidates about fake recruitment and agents. Do not pay anyone in the name of a job; trust only the advertisement on fci.gov.in.</p>"
+  }
+},
+{
+  "id": "pm-garib-kalyan-anna-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Garib Kalyan Anna Yojana: Muft Ration Kisko Aur Kitna Milta Hai",
+    "en": "PM Garib Kalyan Anna Yojana: Who Gets Free Ration and How Much"
+  },
+  "excerpt": {
+    "hi": "NFSA ration card par Antyodaya parivar ko 35 kg aur Priority parivar ke har sadasya ko 5 kg anaaj har mahine muft milta hai.",
+    "en": "NFSA card holders get free foodgrains monthly: 35 kg per Antyodaya household and 5 kg per Priority Household member."
+  },
+  "tags": [
+    "PMGKAY",
+    "muft ration",
+    "NFSA",
+    "ration card"
+  ],
+  "official": {
+    "name": "Department of Food and Public Distribution (DFPD)",
+    "url": "https://dfpd.gov.in/pradhan-mantri-garib-kalyan-anna-yojana/en"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri Garib Kalyan Anna Yojana, jise PMGKAY kaha jata hai, National Food Security Act ke labharthiyon ko sarkari ration dukaan se muft anaaj dene ki yojana hai. Iska maksad hai ki garib parivar ko har mahine chawal, gehu ya mota anaaj bina paisa diye mile, taaki khane ki buniyadi zaroorat par bojh kam ho. Yojana April 2020 me shuru hui thi aur kendra sarkar ne muft anaaj ki vyavastha 1 January 2024 se December 2028 tak badha di hai. Iske liye alag se form bharne ki zaroorat nahi hoti; sahi NFSA ration card hi iska aadhar hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Baatein</th><th>Jaankari</th></tr><tr><td>Antyodaya (AAY) parivar</td><td>35 kg anaaj prati parivar prati mahina, muft</td></tr><tr><td>Priority (PHH) parivar</td><td>5 kg anaaj prati sadasya prati mahina, muft</td></tr><tr><td>Anaaj</td><td>Chawal, gehu ya mota anaaj, rajya ke hisab se</td></tr><tr><td>Avadhi</td><td>December 2028 tak muft vitran ghoshit</td></tr></table><h3>Yogyata</h3><ul><li>Parivar ke paas rajya dwara jaari valid Antyodaya ya Priority ration card ho.</li><li>Card me sadasyon ke naam sahi darj hon, kyunki PHH me anaaj sadasya ke hisab se milta hai.</li><li>Jinka card nahi hai, unhe pehle rajya ke khadya vibhag se NFSA card ke liye aavedan karna hoga.</li></ul><h3>Dastavej</h3><ul><li>Ration card</li><li>Aadhaar card, jahan e-KYC ya angutha satyapan manga jaye</li><li>Card me naam jodne ke liye janm praman ya parivar sambandhi kagaz, rajya niyam anusar</li></ul><h3>Kaise karein</h3><ol><li>Apne kshetra ki sarkari uchit mulya dukaan par mahine ke vitran samay par jayein.</li><li>Ration card dikhayein aur jahan lagu ho wahan biometric satyapan karein.</li><li>Taul kar anaaj lein aur raseed zaroor maangein.</li><li>Anaaj kam mile ya paisa manga jaye to jila khadya adhikari ya rajya ki shikayat vyavastha me shikayat karein.</li></ol><h3>Dhyaan dein</h3><p>Muft anaaj ke badle koi paisa dena nahi hai. Rajya ke hisab se anaaj ka prakar aur vitran ki tareekh alag ho sakti hai, isliye apne rajya ki jaankari official site par check karein. Card me galat naam ya purana pata ho to pehle use sudharwayein, warna labh ruk sakta hai.</p>",
+    "en": "<p>The Pradhan Mantri Garib Kalyan Anna Yojana, known as PMGKAY, gives free foodgrains through fair price shops to beneficiaries covered under the National Food Security Act. Its purpose is simple: poor households should receive rice, wheat or coarse grains every month without paying, so that basic food needs do not become a burden. The scheme began in April 2020, and the central government has extended free distribution from 1 January 2024 to December 2028. There is no separate application form for PMGKAY; a valid NFSA ration card is the basis of the benefit.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Antyodaya (AAY) household</td><td>35 kg foodgrains per household per month, free</td></tr><tr><td>Priority (PHH) household</td><td>5 kg foodgrains per person per month, free</td></tr><tr><td>Grains</td><td>Rice, wheat or coarse grains, as per state allocation</td></tr><tr><td>Period</td><td>Free distribution announced till December 2028</td></tr></table><h3>Eligibility</h3><ul><li>The family must hold a valid Antyodaya or Priority ration card issued by the state.</li><li>Member names should be correctly entered, because PHH grain is calculated per person.</li><li>Families without a card must first apply for an NFSA ration card through the state food department.</li></ul><h3>Documents</h3><ul><li>Ration card</li><li>Aadhaar card, where e-KYC or fingerprint verification is asked</li><li>Birth or family documents for adding a member, as per state rules</li></ul><h3>How to avail</h3><ol><li>Visit your area fair price shop during the monthly distribution period.</li><li>Show the ration card and complete biometric verification where applicable.</li><li>Take the weighed grain and always ask for the receipt.</li><li>If grain is short or money is demanded, complain to the district food officer or the state grievance system.</li></ol><h3>Please note</h3><p>No money is to be paid for this free grain. The type of grain and distribution dates can differ by state, so check your state details on the official site. Correct any wrong name or old address on the card first, otherwise the benefit may stop.</p>"
+  }
+},
+{
+  "id": "esanjeevani-telemedicine",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "eSanjeevani: Ghar Baithe Muft Online Doctor Salah Kaise Lein",
+    "en": "eSanjeevani: How to Consult a Doctor Online for Free from Home"
+  },
+  "excerpt": {
+    "hi": "Swasthya Mantralaya ki eSanjeevani OPD se mobile ya computer par muft video salah aur e-prescription milta hai.",
+    "en": "The Health Ministry's eSanjeevani OPD gives free video consultation and an e-prescription on mobile or computer."
+  },
+  "tags": [
+    "eSanjeevani",
+    "telemedicine",
+    "online doctor",
+    "muft OPD"
+  ],
+  "official": {
+    "name": "eSanjeevani, Ministry of Health and Family Welfare",
+    "url": "https://esanjeevani.mohfw.gov.in"
+  },
+  "body": {
+    "hi": "<p>eSanjeevani Bharat sarkar ki rashtriya telemedicine seva hai, jise Swasthya aur Parivar Kalyan Mantralaya chalata hai aur C-DAC ne banaya hai. Isse mareez ghar baithe mobile ya computer par doctor se video par baat kar sakta hai aur online prescription pa sakta hai. Iske do roop hain: eSanjeevani OPD, jisme mareez seedha doctor se judta hai, aur Ayushman Arogya Mandir wala model, jisme gaon ke swasthya kendra ka karmchari mareez ko bade aspatal ke doctor se video par jodta hai. Dono me salah muft hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Baatein</th><th>Jaankari</th></tr><tr><td>Fees</td><td>Salah bilkul muft</td></tr><tr><td>Madhyam</td><td>Mobile, tablet ya computer par video call</td></tr><tr><td>Prescription</td><td>Online e-prescription milta hai</td></tr><tr><td>Portal</td><td>esanjeevani.mohfw.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Bharat ka koi bhi nagrik mobile number ke saath register kar sakta hai; aay ya card ki shart nahi hai.</li><li>Camera aur microphone wala device aur theek internet chahiye.</li><li> Kuch vishesh OPD, jaise CGHS, sirf unke labharthiyon ke liye hoti hain.</li></ul><h3>Dastavej</h3><ul><li>Mobile number, OTP ke liye</li><li>ABHA ID ho to rakhein, record judne me madad milti hai</li><li>Purani report ya prescription, upload karne ke liye</li></ul><h3>Kaise karein</h3><ol><li>Official portal kholein ya eSanjeevani app install karein.</li><li>Mobile number aur OTP se register ya login karein.</li><li>Apni takleef likhein, report upload karein aur sahi OPD chunein.</li><li>Token lekar online line me pratiksha karein; baari aane par video par doctor se baat karein.</li><li>Salah ke baad e-prescription download karke dawa lein.</li></ol><h3>Dhyaan dein</h3><p>Ye seva aapatkaal ke liye nahi hai. Seene me dard, saans ki takleef, behoshi ya gambheer chot ho to turant 108 par ambulance bulayein ya najdeeki aspatal jayein. OPD ka samay rajya ke hisab se badal sakta hai, isliye samay official site par check karein.</p>",
+    "en": "<p>eSanjeevani is the Government of India's national telemedicine service, run by the Ministry of Health and Family Welfare and developed by C-DAC. It lets a patient speak to a doctor by video from home on a mobile or computer and receive an online prescription. It works in two ways: eSanjeevani OPD, where the patient connects directly with a doctor, and the Ayushman Arogya Mandir model, where a health worker at the village centre connects the patient by video to a doctor at a larger hospital. Consultation is free in both.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Fee</td><td>Consultation is completely free</td></tr><tr><td>Medium</td><td>Video call on mobile, tablet or computer</td></tr><tr><td>Prescription</td><td>Online e-prescription is given</td></tr><tr><td>Portal</td><td>esanjeevani.mohfw.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Any citizen in India can register with a mobile number; there is no income or card condition.</li><li>A device with camera and microphone and a reasonable internet connection are needed.</li><li>Some special OPDs, such as CGHS, are only for their own beneficiaries.</li></ul><h3>Documents</h3><ul><li>Mobile number for OTP</li><li>ABHA ID if available, as it helps link records</li><li>Old reports or prescriptions to upload</li></ul><h3>How to use</h3><ol><li>Open the official portal or install the eSanjeevani app.</li><li>Register or log in with your mobile number and OTP.</li><li>Write your problem, upload reports and choose the right OPD.</li><li>Take a token, wait in the online queue, and speak to the doctor by video when your turn comes.</li><li>Download the e-prescription after the consultation and buy medicines accordingly.</li></ol><h3>Please note</h3><p>This service is not for emergencies. For chest pain, breathing trouble, unconsciousness or serious injury, call 108 for an ambulance or go to the nearest hospital at once. OPD timings can differ by state, so check timings on the official site.</p>"
+  }
+},
+{
+  "id": "tele-manas-helpline",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Tele-MANAS 14416: Mansik Tanav Ke Liye Muft 24x7 Helpline",
+    "en": "Tele-MANAS 14416: Free 24x7 Helpline for Mental Health Support"
+  },
+  "excerpt": {
+    "hi": "Tanav, chinta ya neend ki pareshani ho to 14416 par muft aur gopniya salah din-raat milti hai.",
+    "en": "For stress, anxiety or sleep problems, free and confidential counselling is available day and night on 14416."
+  },
+  "tags": [
+    "Tele-MANAS",
+    "14416",
+    "mental health",
+    "helpline"
+  ],
+  "official": {
+    "name": "Tele-MANAS, Ministry of Health and Family Welfare",
+    "url": "https://telemanas.mohfw.gov.in"
+  },
+  "body": {
+    "hi": "<p>Tele-MANAS, yani Tele Mental Health Assistance and Networking Across States, Swasthya Mantralaya ki mansik swasthya seva hai. Ye 10 October 2022 ko shuru hui thi taaki door-daraz ke ilaakon me rehne wale log bhi bina aspatal gaye salah pa sakein. Rashtriya toll-free number 14416 par call karne se prashikshit counsellor baat karta hai, samasya samajhta hai aur zaroorat padne par jila mansik swasthya karyakram ya visheshagya se jodta hai. Seva muft, gopniya aur 24 ghante, saaton din uplabdh hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Baatein</th><th>Jaankari</th></tr><tr><td>Helpline</td><td>14416, toll-free</td></tr><tr><td>Samay</td><td>24x7, din-raat</td></tr><tr><td>Fees</td><td>Muft aur gopniya</td></tr><tr><td>Bhasha</td><td>Apni bhasha chunne ki suvidha, kai bhashaon me seva</td></tr></table><h3>Yogyata</h3><ul><li>Koi bhi vyakti tanav, chinta, udaasi, neend ki pareshani ya mansik dabav me call kar sakta hai.</li><li>Parivar ke sadasya aur dekhbhal karne wale bhi margdarshan ke liye call kar sakte hain.</li><li>Koi form, registration ya fees nahi hai.</li></ul><h3>Dastavej</h3><ul><li>Koi dastavej zaroori nahi hai</li><li>Sirf phone se call karna hai</li><li>Pehle se ilaaj chal raha ho to dawa ki jaankari paas rakhein</li></ul><h3>Kaise karein</h3><ol><li>Phone me 14416 number save karke call karein.</li><li>Apni pasand ki bhasha chunein, call rajya ki Tele-MANAS cell se judti hai.</li><li>Counsellor ko apni pareshani aaram se batayein.</li><li>Zaroorat ho to counsellor aage ki salah, video consultation ya najdeeki seva ka rasta batata hai.</li></ol><h3>Dhyaan dein</h3><p>Counsellor phone par dawa nahi likhta; dawa ke liye doctor ki salah alag se leni hoti hai. Agar koi vyakti turant khatre me ho ya khud ko nuksan pahunchane ki sthiti ho, to helpline ke saath-saath 112 par call karein ya najdeeki aapatkaal seva tak turant pahunchein. Madad maangna kamzori nahi hai.</p>",
+    "en": "<p>Tele-MANAS, short for Tele Mental Health Assistance and Networking Across States, is the Health Ministry's mental health service. It was launched on 10 October 2022 so that people in remote areas could also get counselling without travelling to a hospital. On calling the national toll-free number 14416, a trained counsellor listens, understands the problem and, where needed, links the caller to the District Mental Health Programme or a specialist. The service is free, confidential and available 24 hours a day, seven days a week.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Helpline</td><td>14416, toll-free</td></tr><tr><td>Timing</td><td>24x7, day and night</td></tr><tr><td>Fee</td><td>Free and confidential</td></tr><tr><td>Language</td><td>Choice of language, service in many languages</td></tr></table><h3>Eligibility</h3><ul><li>Anyone facing stress, anxiety, sadness, sleep problems or mental pressure can call.</li><li>Family members and caregivers can also call for guidance.</li><li>There is no form, registration or fee.</li></ul><h3>Documents</h3><ul><li>No document is required</li><li>Only a phone call is needed</li><li>If treatment is already going on, keep medicine details nearby</li></ul><h3>How to use</h3><ol><li>Save 14416 in your phone and call.</li><li>Choose your preferred language; the call is routed to your state's Tele-MANAS cell.</li><li>Tell the counsellor your problem calmly and in your own words.</li><li>If needed, the counsellor guides you to further counselling, video consultation or a nearby service.</li></ol><h3>Please note</h3><p>A counsellor does not prescribe medicines on the phone; medicines need a doctor's advice separately. If someone is in immediate danger or may harm themselves, call 112 along with the helpline or reach the nearest emergency service at once. Asking for help is not a weakness.</p>"
+  }
+},
+{
+  "id": "janani-shishu-suraksha-karyakram",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Janani Shishu Suraksha Karyakram: Sarkari Aspatal Me Muft Delivery",
+    "en": "Janani Shishu Suraksha Karyakram: Free Delivery in Government Hospitals"
+  },
+  "excerpt": {
+    "hi": "Sarkari aspatal me delivery, caesarean, dawa, jaanch, khoon, khana aur transport muft milta hai; bimar shishu ko bhi 1 saal tak muft ilaaj.",
+    "en": "Delivery, caesarean, medicines, tests, blood, diet and transport are free in public hospitals; sick infants up to one year also get free care."
+  },
+  "tags": [
+    "JSSK",
+    "muft delivery",
+    "garbhavati",
+    "NHM"
+  ],
+  "official": {
+    "name": "National Health Mission (NHM)",
+    "url": "https://nhm.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Janani Shishu Suraksha Karyakram, yani JSSK, Rashtriya Swasthya Mission ke tahat chalne wala karyakram hai. Iska uddeshya hai ki paiso ki kami ke karan koi garbhavati mahila delivery me deri na kare aur maa-bachche ki jaan jokhim me na pade. Sarkari swasthya sansthan me delivery karane wali har garbhavati mahila ko bina kharch ke seva milti hai, caesarean operation samet. Ek saal tak ke bimar navjaat aur shishu ko bhi isi tarah muft ilaaj ka adhikar hai. Iske liye aay ya jaati ki shart nahi hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Seva</th><th>Jaankari</th></tr><tr><td>Delivery aur caesarean</td><td>Sarkari sansthan me muft</td></tr><tr><td>Dawa, jaanch, khoon</td><td>Muft, zaroorat ke hisab se</td></tr><tr><td>Khana</td><td>Normal delivery par 3 din, caesarean par 7 din tak muft</td></tr><tr><td>Transport</td><td>Ghar se aspatal, referral aur wapas ghar tak muft</td></tr></table><h3>Yogyata</h3><ul><li>Sarkari swasthya sansthan me delivery karane wali har garbhavati mahila.</li><li>Garbhavastha ya delivery ke baad ki jatilta ke liye bharti mahila.</li><li>Ek saal ki umar tak ka bimar navjaat ya shishu.</li></ul><h3>Dastavej</h3><ul><li>Maa-bachcha suraksha card ya garbhavastha jaanch card</li><li>Aadhaar card, uplabdh ho to</li><li>Purani jaanch report, agar ho</li></ul><h3>Kaise karein</h3><ol><li>Garbhavastha ka panjikaran najdeeki sarkari swasthya kendra, PHC ya CHC me karayein.</li><li>Delivery ke samay sarkari aspatal jayein; transport ke liye rajya ki muft ambulance seva ka upyog karein.</li><li>Bharti ke samay JSSK ke tahat muft seva ki jaankari counter par spasht karein.</li><li>Koi paisa manga jaye to aspatal prabandhan ya jila swasthya adhikari se shikayat karein.</li></ol><h3>Dhyaan dein</h3><p>JSSK me nakad paisa nahi milta, seva muft milti hai. Nakad sahayta wali Janani Suraksha Yojana isse alag hai aur dono ka labh niyam anusar ek saath mil sakta hai. Niji aspatal me ye adhikar lagu nahi hota. Transport number rajya ke hisab se alag ho sakta hai, official site par check karein.</p>",
+    "en": "<p>Janani Shishu Suraksha Karyakram, or JSSK, runs under the National Health Mission. Its aim is that no pregnant woman should delay delivery for want of money and put the life of mother and child at risk. Every pregnant woman delivering in a government health institution is entitled to zero-expense care, including caesarean section. A sick newborn or infant up to one year of age has the same right to free treatment. There is no condition of income or caste.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Service</th><th>Detail</th></tr><tr><td>Delivery and caesarean</td><td>Free in government institutions</td></tr><tr><td>Medicines, tests, blood</td><td>Free, as required</td></tr><tr><td>Diet</td><td>Free up to 3 days for normal delivery, 7 days for caesarean</td></tr><tr><td>Transport</td><td>Free from home to hospital, for referral and drop back home</td></tr></table><h3>Eligibility</h3><ul><li>Every pregnant woman delivering in a government health institution.</li><li>Women admitted for complications during pregnancy or after delivery.</li><li>Sick newborns and infants up to one year of age.</li></ul><h3>Documents</h3><ul><li>Mother and child protection card or antenatal card</li><li>Aadhaar card, if available</li><li>Previous test reports, if any</li></ul><h3>How to avail</h3><ol><li>Register the pregnancy at the nearest government health centre, PHC or CHC.</li><li>Go to a government hospital for delivery; use the state's free ambulance service for transport.</li><li>At admission, clearly mention free services under JSSK at the counter.</li><li>If money is demanded, complain to the hospital management or district health officer.</li></ol><h3>Please note</h3><p>JSSK gives free services, not cash in hand. The cash assistance scheme, Janani Suraksha Yojana, is separate, and both can be availed together as per rules. This entitlement does not apply in private hospitals. Transport numbers can differ by state, so check the official site.</p>"
+  }
+},
+{
+  "id": "pm-surakshit-matritva-abhiyan",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Surakshit Matritva Abhiyan: Har Mahine Ki 9 Tareekh Ko Muft Garbh Jaanch",
+    "en": "PM Surakshit Matritva Abhiyan: Free Pregnancy Check-up on the 9th of Every Month"
+  },
+  "excerpt": {
+    "hi": "Garbhavastha ke dusre-teesre charan me sarkari kendra par doctor dwara muft jaanch, test aur dawa milti hai.",
+    "en": "In the second and third trimesters, free check-up by a doctor, tests and medicines are given at government facilities."
+  },
+  "tags": [
+    "PMSMA",
+    "garbh jaanch",
+    "matritva",
+    "9 tareekh"
+  ],
+  "official": {
+    "name": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+    "url": "https://pmsma.mohfw.gov.in/about-scheme/"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri Surakshit Matritva Abhiyan, yani PMSMA, Swasthya Mantralaya ka karyakram hai jo June 2016 me shuru hua. Iske tahat har mahine ki 9 tareekh ko nirdharit sarkari swasthya kendron par garbhavati mahilaon ki muft aur gunvatta wali jaanch hoti hai. Khaas dhyaan garbhavastha ke dusre aur teesre charan par hai, taaki kam se kam ek baar doctor ya visheshagya mahila ko dekhe, jokhim wali garbhavastha samay par pehchani jaye aur sahi ilaaj shuru ho sake. Ye jaanch aam garbh jaanch ke alawa hoti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Baatein</th><th>Jaankari</th></tr><tr><td>Jaanch ka din</td><td>Har mahine ki 9 tareekh</td></tr><tr><td>Fees</td><td>Bilkul muft</td></tr><tr><td>Sevayein</td><td>Doctor jaanch, khoon-peshab test, dusre charan me ek ultrasound, IFA aur calcium jaisi dawa</td></tr><tr><td>Toll-free number</td><td>1800-180-1104</td></tr></table><h3>Yogyata</h3><ul><li>Garbhavastha ke dusre ya teesre charan me har garbhavati mahila.</li><li>Koi aay seema ya card ki shart nahi hai.</li><li>Jokhim wali garbhavastha me mahila ko laal sticker se chihnit karke aage ki dekhbhal di jati hai; jokhim na ho to hara sticker milta hai.</li></ul><h3>Dastavej</h3><ul><li>Maa-bachcha suraksha card ya garbh jaanch card</li><li>Purani report aur ultrasound report, agar ho</li><li>Aadhaar card, uplabdh ho to</li></ul><h3>Kaise karein</h3><ol><li>Apne najdeeki PHC, CHC, jila aspatal ya shahari swasthya kendra par PMSMA clinic ki jaankari lein.</li><li>Mahine ki 9 tareekh ko card aur report lekar kendra pahunchein.</li><li>Doctor ki jaanch, test aur salah ek hi jagah lein.</li><li>Agli jaanch aur delivery ki yojana ASHA ya ANM se samajh kar likh lein.</li></ol><h3>Dhyaan dein</h3><p>9 tareekh ko chhutti padne par vyavastha rajya ke hisab se badal sakti hai, isliye jaane se pehle kendra ya official site par check karein. Jaanch me jokhim mile to ghabrayein nahi, doctor ke bataye samay par dobara jaanch aur bade aspatal me delivery ki yojana banana hi suraksha hai.</p>",
+    "en": "<p>The Pradhan Mantri Surakshit Matritva Abhiyan, or PMSMA, is a Health Ministry programme launched in June 2016. Under it, pregnant women receive free and quality antenatal care at designated government health facilities on the 9th of every month. The focus is on the second and third trimesters, so that a doctor or specialist examines the woman at least once, high-risk pregnancy is identified in time, and correct treatment can begin. This check-up is in addition to routine antenatal care.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Check-up day</td><td>9th of every month</td></tr><tr><td>Fee</td><td>Completely free</td></tr><tr><td>Services</td><td>Doctor examination, blood and urine tests, one ultrasound in the second trimester, medicines such as IFA and calcium</td></tr><tr><td>Toll-free number</td><td>1800-180-1104</td></tr></table><h3>Eligibility</h3><ul><li>Every pregnant woman in the second or third trimester.</li><li>There is no income limit or card condition.</li><li>A high-risk pregnancy is marked with a red sticker for further care; where no risk is found, a green sticker is given.</li></ul><h3>Documents</h3><ul><li>Mother and child protection card or antenatal card</li><li>Previous reports and ultrasound report, if any</li><li>Aadhaar card, if available</li></ul><h3>How to avail</h3><ol><li>Ask your nearest PHC, CHC, district hospital or urban health facility about the PMSMA clinic.</li><li>Reach the facility on the 9th of the month with your card and reports.</li><li>Get the doctor's examination, tests and counselling at one place.</li><li>Note down the next check-up and delivery plan after discussing with the ASHA or ANM.</li></ol><h3>Please note</h3><p>If the 9th is a holiday, arrangements may change as per the state, so check with the facility or the official site before going. If a risk is found, do not panic; returning on the doctor's advised date and planning delivery at a bigger hospital is the real safety step.</p>"
+  }
+},
+{
+  "id": "rashtriya-arogya-nidhi",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Rashtriya Arogya Nidhi: Gambheer Bimari Ke Ilaaj Ke Liye 15 Lakh Tak Sahayta",
+    "en": "Rashtriya Arogya Nidhi: Up to Rs 15 Lakh Help for Serious Illness Treatment"
+  },
+  "excerpt": {
+    "hi": "Garibi rekha se neeche ke mareez ko sarkari super-speciality aspatal me jaanleva bimari ke ilaaj ke liye ek baar ki aarthik sahayta milti hai.",
+    "en": "Poor patients below the poverty line get one-time financial help for life-threatening illness treatment in government super-speciality hospitals."
+  },
+  "tags": [
+    "Rashtriya Arogya Nidhi",
+    "RAN",
+    "ilaaj sahayta",
+    "BPL"
+  ],
+  "official": {
+    "name": "Ministry of Health and Family Welfare, Poor Patients Financial Support",
+    "url": "https://mohfw.gov.in/?q=Major-Programmes/poor-patients-financial-support"
+  },
+  "body": {
+    "hi": "<p>Rashtriya Arogya Nidhi, yani RAN, Swasthya Mantralaya ki umbrella yojana hai. Iske tahat garibi rekha se neeche jeevan yapan karne wale mareez ko, jo dil, gurda, liver, cancer jaisi jaanleva bimari se peedit ho aur sarkari super-speciality aspatal me ilaaj kara raha ho, ek baar ki aarthik sahayta di jati hai. Paisa mareez ke haath me nahi milta; rakam seedha ilaaj karne wale aspatal ko jaari hoti hai. Cancer ke liye Health Minister's Cancer Patient Fund aur kuch durlabh bimariyon ke liye alag ghatak bhi isi umbrella me hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Ghatak</th><th>Adhikam sahayta</th></tr><tr><td>Rashtriya Arogya Nidhi</td><td>15 lakh rupaye tak</td></tr><tr><td>Health Minister's Cancer Patient Fund</td><td>15 lakh rupaye tak</td></tr><tr><td>Durlabh bimari ghatak</td><td>20 lakh rupaye tak, nirdharit bimariyon par</td></tr><tr><td>Bhugtan</td><td>Seedha aspatal ko, mareez ko nakad nahi</td></tr></table><h3>Yogyata</h3><ul><li>Mareez rajya ki garibi rekha se neeche ho.</li><li>Bimari jaanleva ho aur ilaaj sarkari super-speciality aspatal ya sansthan me ho raha ho.</li><li>Ayushman Bharat me cover na hone wale ilaaj ke liye bhi niyam anusar aavedan ho sakta hai.</li></ul><h3>Dastavej</h3><ul><li>Aay praman patra ya garibi sambandhi praman</li><li>Ilaaj karne wale doctor ke hastakshar aur Medical Superintendent ke prati-hastakshar wala nirdharit form</li><li>Bimari ki report aur ilaaj ka anumaanit kharch</li><li>Aadhaar aur ration card ki copy</li></ul><h3>Kaise karein</h3><ol><li>Sarkari aspatal me ilaaj shuru karke wahan ke sahayta kendra ya Medical Superintendent karyalaya se RAN form lein.</li><li>Form ke saath aay praman aur report jodkar aspatal me jama karein.</li><li>Kuch rajyon me online prakriya hai, jahan aspatal RAN ID banakar aavedan aage badhata hai.</li><li>Manzoori ke baad rakam aspatal ko jaati hai; sthiti aspatal se hi poochte rahein.</li></ol><h3>Dhyaan dein</h3><p>Niji aspatal ke ilaaj par ye sahayta nahi milti. Har bimari cover nahi hoti, isliye pehle aspatal aur official site par check karein ki bimari suchi me hai ya nahi. Kisi dalal ko paisa na dein; aavedan aspatal ke madhyam se hi hota hai.</p>",
+    "en": "<p>Rashtriya Arogya Nidhi, or RAN, is an umbrella scheme of the Health Ministry. Under it, a patient living below the poverty line who suffers from a life-threatening disease relating to the heart, kidney, liver or cancer and is taking treatment in a government super-speciality hospital receives one-time financial assistance. The money is not given in cash to the patient; it is released directly to the treating hospital. The Health Minister's Cancer Patient Fund for cancer and a separate component for specified rare diseases are part of the same umbrella.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Component</th><th>Maximum assistance</th></tr><tr><td>Rashtriya Arogya Nidhi</td><td>Up to Rs 15 lakh</td></tr><tr><td>Health Minister's Cancer Patient Fund</td><td>Up to Rs 15 lakh</td></tr><tr><td>Rare diseases component</td><td>Up to Rs 20 lakh, for specified diseases</td></tr><tr><td>Payment</td><td>Directly to the hospital, no cash to patient</td></tr></table><h3>Eligibility</h3><ul><li>The patient must be below the state poverty line.</li><li>The disease must be life-threatening and treatment must be in a government super-speciality hospital or institute.</li><li>Treatment not covered under Ayushman Bharat may also be considered as per rules.</li></ul><h3>Documents</h3><ul><li>Income certificate or poverty proof</li><li>Prescribed form signed by the treating doctor and countersigned by the Medical Superintendent</li><li>Disease reports and estimated cost of treatment</li><li>Copy of Aadhaar and ration card</li></ul><h3>How to apply</h3><ol><li>Start treatment in a government hospital and take the RAN form from its help desk or the Medical Superintendent's office.</li><li>Submit the form with income proof and reports in the hospital.</li><li>In some states the process is online, where the hospital generates a RAN ID and forwards the application.</li><li>After approval the amount goes to the hospital; keep asking the hospital for status.</li></ol><h3>Please note</h3><p>This help is not available for treatment in a private hospital. Not every disease is covered, so first check with the hospital and on the official site whether the disease is in the list. Do not pay any middleman; the application moves only through the hospital.</p>"
+  }
+},
+{
+  "id": "pm-national-dialysis-programme",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM National Dialysis Programme: BPL Mareezon Ke Liye Muft Dialysis",
+    "en": "PM National Dialysis Programme: Free Dialysis for BPL Patients"
+  },
+  "excerpt": {
+    "hi": "Gurda rog ke BPL mareezon ko jila aspatal ke dialysis kendra par muft haemodialysis milta hai.",
+    "en": "BPL kidney patients get free haemodialysis at district hospital dialysis centres."
+  },
+  "tags": [
+    "PMNDP",
+    "dialysis",
+    "gurda rog",
+    "muft ilaaj"
+  ],
+  "official": {
+    "name": "PM National Dialysis Programme Portal, MoHFW",
+    "url": "https://pmndp.mohfw.gov.in"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri National Dialysis Programme, yani PMNDP, 2016-17 me Rashtriya Swasthya Mission ke tahat shuru hua. Chronic kidney disease ke mareez ko baar-baar dialysis karana padta hai aur niji kendra par iska kharch garib parivar ke liye bahut bhari hota hai. Isi liye jila aspatalon me dialysis kendra banaye gaye hain, jahan garibi rekha se neeche ke mareezon ko dialysis muft milta hai. Haemodialysis ke saath 2020 se peritoneal dialysis bhi karyakram me shamil hai. Kendra sarkari vyavastha ya PPP model se chal sakte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Baatein</th><th>Jaankari</th></tr><tr><td>Kisko muft</td><td>BPL mareezon ko sarkari kendra par</td></tr><tr><td>Seva</td><td>Haemodialysis aur peritoneal dialysis</td></tr><tr><td>Sthan</td><td>Jila aspatal aur rajya ke dialysis kendra</td></tr><tr><td>Portal</td><td>ABHA ID se panjikaran, ek jagah se dusri jagah portability</td></tr></table><h3>Yogyata</h3><ul><li>Doctor dwara dialysis ki zaroorat pramanit chronic kidney disease ka mareez.</li><li>Muft seva ke liye BPL ya rajya dwara maanya garibi praman.</li><li>Gair-BPL mareez ko rajya niyam anusar riyayati dar par seva mil sakti hai.</li></ul><h3>Dastavej</h3><ul><li>BPL card, ration card ya aay praman, rajya niyam anusar</li><li>Aadhaar card aur ABHA ID, ho to</li><li>Gurda rog ki report aur doctor ka referral</li></ul><h3>Kaise karein</h3><ol><li>Sarkari aspatal ke doctor ya nephrologist se jaanch aur dialysis ka referral lein.</li><li>Jila aspatal ke dialysis kendra par jakar slot aur panjikaran ki jaankari lein.</li><li>ABHA ID ke saath PMNDP portal par panjikaran karayein, taaki record aur portability bani rahe.</li><li>Kendra dwara diye gaye samay par niyamit dialysis karayein aur report sambhal kar rakhein.</li></ol><h3>Dhyaan dein</h3><p>Muft dialysis ka matlab session ka kharch hai; kuch dawa, jaanch ya aane-jaane ka kharch alag ho sakta hai, isliye kendra se pehle spasht pooch lein. Slot ki uplabdhata kendra ke hisab se badalti hai. Apne jile ke kendra ki sthiti official site par check karein.</p>",
+    "en": "<p>The Pradhan Mantri National Dialysis Programme, or PMNDP, was launched in 2016-17 under the National Health Mission. A chronic kidney disease patient needs dialysis again and again, and at a private centre this cost is very heavy for a poor family. Dialysis centres have therefore been set up in district hospitals, where patients below the poverty line receive dialysis free of cost. Along with haemodialysis, peritoneal dialysis is also included in the programme since 2020. Centres may run in-house or through the PPP mode.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Free for whom</td><td>BPL patients at government centres</td></tr><tr><td>Services</td><td>Haemodialysis and peritoneal dialysis</td></tr><tr><td>Place</td><td>District hospitals and state dialysis centres</td></tr><tr><td>Portal</td><td>Registration with ABHA ID, portability across centres</td></tr></table><h3>Eligibility</h3><ul><li>A chronic kidney disease patient whose need for dialysis is certified by a doctor.</li><li>BPL or state-accepted poverty proof for the free service.</li><li>Non-BPL patients may get the service at subsidised rates as per state rules.</li></ul><h3>Documents</h3><ul><li>BPL card, ration card or income proof, as per state rules</li><li>Aadhaar card and ABHA ID, if available</li><li>Kidney disease reports and doctor's referral</li></ul><h3>How to avail</h3><ol><li>Get examined by a government hospital doctor or nephrologist and take a dialysis referral.</li><li>Visit the district hospital dialysis centre and ask about slots and registration.</li><li>Get registered on the PMNDP portal with ABHA ID so records and portability are maintained.</li><li>Take dialysis regularly at the time given by the centre and keep reports safely.</li></ol><h3>Please note</h3><p>Free dialysis covers the session; some medicines, tests or travel may cost separately, so ask the centre clearly in advance. Slot availability varies by centre. Check the position of your district centre on the official site.</p>"
+  }
+},
+{
+  "id": "mission-vatsalya",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Mission Vatsalya: Bachchon Ki Suraksha, Sponsorship Aur Child Helpline 1098",
+    "en": "Mission Vatsalya: Child Protection, Sponsorship and Child Helpline 1098"
+  },
+  "excerpt": {
+    "hi": "Dekhbhal aur suraksha ke zarooratmand bachchon ke liye sponsorship, foster care, sanstha dekhbhal aur 1098 helpline ki vyavastha hai.",
+    "en": "Children in need of care and protection get sponsorship, foster care, institutional care and the 1098 helpline."
+  },
+  "tags": [
+    "Mission Vatsalya",
+    "child helpline 1098",
+    "bachcha suraksha",
+    "sponsorship"
+  ],
+  "official": {
+    "name": "Ministry of Women and Child Development",
+    "url": "https://wcd.gov.in/offerings/mission-vatsalya-scheme"
+  },
+  "body": {
+    "hi": "<p>Mission Vatsalya Mahila aur Bal Vikas Mantralaya ki kendra-prayojit yojana hai, jisne purani Child Protection Services yojana ko apne me samahit kiya hai. Iska aadhar Juvenile Justice Act, 2015 hai. Yojana ka maksad hai ki dekhbhal aur suraksha ke zarooratmand bachche, aur kanoon se takraav me aaye bachche, surakshit mahaul me bade hon aur koi bachcha peeche na chhoote. Rajya sarkarein jila star par District Child Protection Unit aur Child Welfare Committee ke madhyam se isey chalati hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Seva</th><th>Jaankari</th></tr><tr><td>Child Helpline</td><td>1098, aapatkaal me 112 se judi vyavastha</td></tr><tr><td>Gair-sanstha dekhbhal</td><td>Sponsorship, foster care, god lena aur after care</td></tr><tr><td>Sanstha dekhbhal</td><td>Children Home, Open Shelter, vishesh god lene wali agency aadi</td></tr><tr><td>Sponsorship sahayta</td><td>Guidelines anusar prati bachcha prati mahina anudaan; vartaman rakam official site par check karein</td></tr></table><h3>Yogyata</h3><ul><li>Anath, besahara, shoshan ya upeksha ke shikar aur dekhbhal ke zarooratmand bachche.</li><li>Sponsorship me bachcha apne ya rishtedaar parivar ke saath rehta hai, taaki garibi ke karan use sanstha na jana pade.</li><li>Antim nirnay Child Welfare Committee aur jila ikai ki jaanch ke baad hota hai.</li></ul><h3>Dastavej</h3><ul><li>Bachche ki umar aur pehchan sambandhi kagaz, uplabdh ho to</li><li>Parivar ki aay aur sthiti sambandhi jaankari</li><li>School ya swasthya record, agar ho</li></ul><h3>Kaise karein</h3><ol><li>Bachcha turant khatre me ho to 1098 ya 112 par call karein.</li><li>Sponsorship ya dekhbhal ke liye jile ki District Child Protection Unit se sampark karein.</li><li>Ikai ghar ki sthiti ki jaanch karke mamla Child Welfare Committee ke saamne rakhti hai.</li><li>Manzoori ke baad sahayta aur dekhbhal ki vyavastha niyam anusar shuru hoti hai.</li></ol><h3>Dhyaan dein</h3><p>God lene ki prakriya sirf kanooni agency aur court ke madhyam se hoti hai; kisi vyakti ko paisa dekar bachcha lena kanoon ke khilaf hai. Sponsorship ki rakam aur aay seema guidelines se badal sakti hai, isliye aavedan se pehle official site par check karein.</p>",
+    "en": "<p>Mission Vatsalya is a centrally sponsored scheme of the Ministry of Women and Child Development, which subsumed the earlier Child Protection Services scheme. Its basis is the Juvenile Justice Act, 2015. The aim is that children in need of care and protection, and children in conflict with law, grow up in a safe environment and no child is left behind. State governments run it at district level through the District Child Protection Unit and the Child Welfare Committee.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Service</th><th>Detail</th></tr><tr><td>Child Helpline</td><td>1098, integrated with emergency response 112</td></tr><tr><td>Non-institutional care</td><td>Sponsorship, foster care, adoption and after care</td></tr><tr><td>Institutional care</td><td>Children Homes, Open Shelters, specialised adoption agencies etc.</td></tr><tr><td>Sponsorship support</td><td>Monthly grant per child as per guidelines; check the current amount on the official site</td></tr></table><h3>Eligibility</h3><ul><li>Orphaned, destitute, abused or neglected children and children in need of care and protection.</li><li>Under sponsorship the child stays with their own or extended family, so poverty alone does not force the child into an institution.</li><li>The final decision is taken after enquiry by the Child Welfare Committee and the district unit.</li></ul><h3>Documents</h3><ul><li>Age and identity papers of the child, if available</li><li>Information about family income and situation</li><li>School or health records, if any</li></ul><h3>How to avail</h3><ol><li>If a child is in immediate danger, call 1098 or 112.</li><li>For sponsorship or care, contact the District Child Protection Unit of your district.</li><li>The unit enquires into the home situation and places the case before the Child Welfare Committee.</li><li>After approval, assistance and care arrangements begin as per rules.</li></ol><h3>Please note</h3><p>Adoption happens only through legal agencies and the court; taking a child by paying any person is against the law. The sponsorship amount and income limits can change with guidelines, so check the official site before applying.</p>"
+  }
+},
+{
+  "id": "ddu-gky-kaushal-rozgar",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "DDU-GKY: Grameen Yuvaon Ke Liye Muft Kaushal Prashikshan Aur Rozgar",
+    "en": "DDU-GKY: Free Skill Training and Jobs for Rural Youth"
+  },
+  "excerpt": {
+    "hi": "15 se 35 saal ke garib grameen yuvaon ko muft prashikshan ke saath naukri se jodne ka lakshya rakha jata hai.",
+    "en": "Poor rural youth aged 15 to 35 get free training linked to placement in jobs."
+  },
+  "tags": [
+    "DDU-GKY",
+    "kaushal prashikshan",
+    "grameen rozgar",
+    "placement"
+  ],
+  "official": {
+    "name": "DDU-GKY, Ministry of Rural Development",
+    "url": "https://ddugky.gov.in"
+  },
+  "body": {
+    "hi": "<p>Deen Dayal Upadhyaya Grameen Kaushalya Yojana, yani DDU-GKY, Grameen Vikas Mantralaya ka placement se juda kaushal prashikshan karyakram hai. Ye 25 September 2014 ko Rashtriya Grameen Aajeevika Mission ke tahat shuru hua. Iska maksad hai ki garib grameen yuva hunar seekhkar niyamit naukri pa sake aur parivar ki aay badhe. Prashikshan muft hota hai aur prashikshan sansthaon ko prashikshit ummeedwaron ke kam se kam 70 pratishat ko rozgar se jodne ka lakshya diya jata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Baatein</th><th>Jaankari</th></tr><tr><td>Umar</td><td>Aam taur par 15 se 35 saal</td></tr><tr><td>Umar me chhoot</td><td>Mahilaon aur vishesh samoohon ke liye 45 saal tak</td></tr><tr><td>Fees</td><td>Prashikshan muft; aavas-bhojan vyavastha course anusar</td></tr><tr><td>Placement lakshya</td><td>Kam se kam 70 pratishat prashikshit ummeedwar</td></tr></table><h3>Yogyata</h3><ul><li>Garib grameen parivar ka yuva, jiski pehchan BPL, Antyodaya, MGNREGA, SHG ya SECC jaisi suchi se ho sakti hai.</li><li>SC/ST, mahila, alpsankhyak aur divyangjan ke liye samavesh ke lakshya nirdharit hain.</li><li>Course ke hisab se shiksha ki shart alag ho sakti hai.</li></ul><h3>Dastavej</h3><ul><li>Aadhaar card aur photo</li><li>Shiksha praman patra, course anusar</li><li>Jaati, aay ya BPL sambandhi praman, jahan manga jaye</li><li>Bank khata jaankari</li></ul><h3>Kaise karein</h3><ol><li>Official portal par candidate registration karein ya gram panchayat, block karyalaya se prashikshan kendra ki jaankari lein.</li><li>Apni ruchi aur yogyata ke hisab se course chunein aur counselling me bhaag lein.</li><li>Dastavej satyapan ke baad batch me prashikshan shuru karein.</li><li>Prashikshan ke baad placement aur uske baad ki sahayta ke liye kendra ke sampark me rahein.</li></ol><h3>Dhyaan dein</h3><p>Registration ka matlab seat pakki nahi hai; seat course, batch aur yogyata par nirbhar hai. Kisi ko prashikshan ke naam par fees na dein. Portal aur course ki vartaman sthiti official site par check karein, kyunki panjikaran vyavastha samay ke saath badal sakti hai.</p>",
+    "en": "<p>The Deen Dayal Upadhyaya Grameen Kaushalya Yojana, or DDU-GKY, is the Rural Development Ministry's placement-linked skill training programme. It was launched on 25 September 2014 under the National Rural Livelihoods Mission. Its aim is that poor rural youth learn a skill, get a regular job and raise family income. Training is free, and training agencies are given a target of placing at least 70 percent of trained candidates in employment.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Age</td><td>Normally 15 to 35 years</td></tr><tr><td>Age relaxation</td><td>Up to 45 years for women and special groups</td></tr><tr><td>Fee</td><td>Training free; boarding arrangements as per course</td></tr><tr><td>Placement target</td><td>At least 70 percent of trained candidates</td></tr></table><h3>Eligibility</h3><ul><li>Youth from a poor rural household, identified through lists such as BPL, Antyodaya, MGNREGA, SHG or SECC.</li><li>Inclusion targets are fixed for SC/ST, women, minorities and persons with disabilities.</li><li>Education requirements can differ by course.</li></ul><h3>Documents</h3><ul><li>Aadhaar card and photograph</li><li>Education certificate, as per course</li><li>Caste, income or BPL proof where asked</li><li>Bank account details</li></ul><h3>How to apply</h3><ol><li>Register as a candidate on the official portal, or ask the gram panchayat or block office about training centres.</li><li>Choose a course as per your interest and eligibility and attend counselling.</li><li>Start training in the batch after document verification.</li><li>After training, stay in touch with the centre for placement and post-placement support.</li></ol><h3>Please note</h3><p>Registration does not guarantee a seat; it depends on the course, batch and eligibility. Do not pay anyone a fee in the name of training. Check the current portal and course position on the official site, as the registration system can change over time.</p>"
+  }
+},
+{
+  "id": "pm-daksh-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM-DAKSH Yojana: SC, OBC Aur Safai Karmiyon Ke Liye Muft Kaushal Prashikshan",
+    "en": "PM-DAKSH Yojana: Free Skill Training for SC, OBC and Sanitation Workers"
+  },
+  "excerpt": {
+    "hi": "18 se 45 saal ke lakshit samoohon ko muft prashikshan aur niyam anusar stipend ki vyavastha rahi hai.",
+    "en": "Target groups aged 18 to 45 have been given free training with stipend as per rules."
+  },
+  "tags": [
+    "PM-DAKSH",
+    "kaushal prashikshan",
+    "SC OBC",
+    "stipend"
+  ],
+  "official": {
+    "name": "PM-DAKSH, Department of Social Justice and Empowerment",
+    "url": "https://pmdaksh.dosje.gov.in/aboutus"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri Dakshata Aur Kushalata Sampanna Hitgrahi Yojana, yani PM-DAKSH, Samajik Nyay aur Adhikarita Mantralaya ki kendriya yojana hai, jo 2020-21 me shuru hui. Iska maksad Anusuchit Jaati, Pichda Varg, aarthik roop se kamzor varg, ghumantu-janjati samooh aur safai karmiyon samet kachra beenne walon ke kaushal ko badhakar unhe naukri ya swarozgar se jodna hai. Prashikshan trainee ke liye muft raha hai aur kharch sarkar anudaan se uthati hai. Isme up-skilling, short term training aur udyamita vikas karyakram shamil rahe hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Baatein</th><th>Jaankari</th></tr><tr><td>Umar</td><td>18 se 45 saal</td></tr><tr><td>Lakshit samooh</td><td>SC, OBC, EWS/EBC, DNT, safai karmi aur kachra beenne wale</td></tr><tr><td>Fees</td><td>Trainee ke liye muft</td></tr><tr><td>Stipend</td><td>Non-residential short term training me SC aur safai karmiyon ko 1500, OBC/EWS/DNT ko 1000 rupaye prati mahina, niyam anusar</td></tr></table><h3>Yogyata</h3><ul><li>SC, safai karmi aur DNT ummeedwaron ke liye aay seema nahi rahi hai.</li><li>OBC aur EWS ke liye parivar ki varshik aay 3 lakh rupaye se kam ki shart rahi hai.</li><li>Course ke hisab se shiksha aur anya shartein alag ho sakti hain.</li></ul><h3>Dastavej</h3><ul><li>Aadhaar card aur photo</li><li>Jaati praman patra, jahan lagu ho</li><li>Aay praman patra, OBC/EWS ke liye</li><li>Shiksha praman aur bank khata jaankari</li></ul><h3>Kaise karein</h3><ol><li>Official PM-DAKSH portal par chal rahe course aur panjikaran ki sthiti dekhein.</li><li>Apne samooh aur ruchi ke hisab se course chunein.</li><li>Online panjikaran karke dastavej satyapan ke liye prashikshan sanstha se sampark karein.</li><li>Prashikshan poora karke praman patra aur rozgar sahayta ki jaankari lein.</li></ol><h3>Dhyaan dein</h3><p>Yojana ki manzoori aur vartaman sthiti samay ke saath badal sakti hai; kuch reporton me ise aage PM Kaushal Vikas Yojana se jodne ki baat aayi hai. Isliye aavedan se pehle official site par check karein ki panjikaran khula hai ya nahi aur stipend ke vartaman niyam kya hain. Fees maangne wale se savdhaan rahein.</p>",
+    "en": "<p>The Pradhan Mantri Dakshata Aur Kushalata Sampanna Hitgrahi Yojana, or PM-DAKSH, is a central sector scheme of the Ministry of Social Justice and Empowerment, launched in 2020-21. Its aim is to raise the skills of Scheduled Castes, Other Backward Classes, economically weaker sections, de-notified and nomadic tribes and sanitation workers including waste pickers, and link them to jobs or self-employment. Training has been free for the trainee, with the government bearing the cost through grants. It has included up-skilling, short term training and entrepreneurship development programmes.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Point</th><th>Detail</th></tr><tr><td>Age</td><td>18 to 45 years</td></tr><tr><td>Target groups</td><td>SC, OBC, EWS/EBC, DNT, sanitation workers and waste pickers</td></tr><tr><td>Fee</td><td>Free for the trainee</td></tr><tr><td>Stipend</td><td>In non-residential short term training, Rs 1,500 per month for SC and sanitation workers and Rs 1,000 for OBC/EWS/DNT, as per rules</td></tr></table><h3>Eligibility</h3><ul><li>There has been no income limit for SC, sanitation worker and DNT candidates.</li><li>For OBC and EWS, annual family income below Rs 3 lakh has been the condition.</li><li>Education and other conditions can differ by course.</li></ul><h3>Documents</h3><ul><li>Aadhaar card and photograph</li><li>Caste certificate, where applicable</li><li>Income certificate for OBC/EWS</li><li>Education proof and bank account details</li></ul><h3>How to apply</h3><ol><li>Check running courses and registration status on the official PM-DAKSH portal.</li><li>Choose a course as per your group and interest.</li><li>Register online and contact the training institution for document verification.</li><li>Complete the training and collect information about the certificate and employment support.</li></ol><h3>Please note</h3><p>The scheme's approval and current status can change over time; some reports mention its merger with PM Kaushal Vikas Yojana going forward. So before applying, check on the official site whether registration is open and what the current stipend rules are. Beware of anyone demanding a fee.</p>"
+  }
+},
+{
+  "id": "voter-id-sudhar-form-8",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Voter ID Sudhar Form 8: Naam, Pata, Photo Kaise Theek Karein",
+    "en": "Voter ID Correction Form 8: How to Fix Name, Address and Photo"
+  },
+  "excerpt": {
+    "hi": "Voter ID me galti hai to Form 8 se online sudhar karein, bina fees ke. Poori prakriya yahan hai.",
+    "en": "Fix errors in your voter ID free of cost with Form 8 online. Here is the complete process."
+  },
+  "tags": [
+    "voter id",
+    "form 8",
+    "epic",
+    "election commission"
+  ],
+  "official": {
+    "name": "Voters' Service Portal, Election Commission of India",
+    "url": "https://voters.eci.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Voter ID card par naam ki spelling, janm tithi, pata ya photo galat ho to ghabrane ki zaroorat nahi hai. Election Commission of India ne iske liye Form 8 rakha hai. Isi ek form se aap matdata soochi me sudhar, ghar badalne par pata transfer, kharab ya khoya hua card dobara mangwana aur divyangta chinhit karwana jaise kaam kar sakte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Form</th><td>Form 8</td></tr><tr><th>Portal</th><td>voters.eci.gov.in</td></tr><tr><th>Fees</th><td>Bilkul muft</td></tr><tr><th>Kya sudhar sakta hai</th><td>Naam, janm tithi, pata, photo, mobile number, sambandhi ka naam</td></tr><tr><th>Samay</th><td>Aavedan ke baad jaanch hoti hai, samay kshetra par nirbhar hai</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Aapka naam pehle se matdata soochi me darj hona chahiye.</li><li>EPIC number pata hona chahiye, jo card par chhapa hota hai.</li><li>Online aavedan ke liye Aadhaar se juda mobile number par OTP se e-sign ki zaroorat pad sakti hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Naam sudhar ke liye Aadhaar, PAN, passport ya dasvi ka praman patra jaisa saboot.</li><li>Janm tithi ke liye janm praman patra, school praman patra ya passport.</li><li>Pata badalne ke liye bijli bill, bank passbook ya anya pata saboot.</li></ul><h3>Kaise karein</h3><ol><li>voters.eci.gov.in kholein aur mobile number se login ya sign-up karein.</li><li>Form 8 chunein aur apna EPIC number daalein.</li><li>Sudhar wala vikalp chun kar jin jaankariyon ko theek karna hai unhe tick karein.</li><li>Sahi jaankari bharein aur har sudhar ka saboot upload karein.</li><li>Ghoshna bharkar preview dekhein, e-sign karke submit karein aur reference number sambhal lein.</li></ol><h3>Dhyaan dein</h3><p>Galat ghoshna karna kanoonan dandniya hai, isliye sirf wahi jaankari bharein jo saboot se milti ho. Agar online e-sign me dikkat aaye to BLO ya ERO karyalaya me kagazi Form 8 bhi diya ja sakta hai.</p>",
+    "en": "<p>If your name spelling, date of birth, address or photo is wrong on your voter ID card, there is no need to worry. The Election Commission of India provides Form 8 for this purpose. With this single form you can correct entries in the electoral roll, shift your address after moving house, get a replacement card for a lost or damaged one, and mark disability status.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Form</th><td>Form 8</td></tr><tr><th>Portal</th><td>voters.eci.gov.in</td></tr><tr><th>Fee</th><td>Completely free</td></tr><tr><th>What can be corrected</th><td>Name, date of birth, address, photo, mobile number, relative's name</td></tr><tr><th>Time</th><td>Verification follows application; time depends on the area</td></tr></table><h3>Eligibility and conditions</h3><ul><li>Your name must already be entered in the electoral roll.</li><li>You should know your EPIC number printed on the card.</li><li>Online application may need e-sign through OTP on the Aadhaar-linked mobile number.</li></ul><h3>Documents required</h3><ul><li>For name correction, proof such as Aadhaar, PAN, passport or Class 10 certificate.</li><li>For date of birth, birth certificate, school certificate or passport.</li><li>For address change, electricity bill, bank passbook or other address proof.</li></ul><h3>How to apply</h3><ol><li>Open voters.eci.gov.in and log in or sign up with your mobile number.</li><li>Choose Form 8 and enter your EPIC number.</li><li>Select the correction option and tick the entries you want to fix.</li><li>Fill the correct details and upload proof for each correction.</li><li>Complete the declaration, check the preview, e-sign and submit; keep the reference number safe.</li></ol><h3>Please note</h3><p>Making a false declaration is punishable by law, so enter only details that match your proof. If online e-sign does not work, a paper Form 8 can also be submitted to the BLO or ERO office.</p>"
+  }
+},
+{
+  "id": "pan-card-sudhar",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PAN Card Sudhar Online: Naam, Janm Tithi, Photo Kaise Badlein",
+    "en": "PAN Card Correction Online: How to Change Name, Date of Birth and Photo"
+  },
+  "excerpt": {
+    "hi": "PAN number wahi rahega, sirf galat jaankari theek hogi. Protean aur UTIITSL se online sudhar ki jaankari.",
+    "en": "Your PAN number stays the same; only wrong details are corrected. Online correction through Protean and UTIITSL explained."
+  },
+  "tags": [
+    "pan card",
+    "pan correction",
+    "protean",
+    "utiitsl"
+  ],
+  "official": {
+    "name": "Protean (PAN services)",
+    "url": "https://www.protean-tinpan.com/"
+  },
+  "body": {
+    "hi": "<p>PAN card par naam, pita ka naam, janm tithi, photo ya hastakshar galat ho to naya PAN banwane ki galti kabhi na karein. Ek vyakti ke paas ek se zyada PAN hona dandniya ho sakta hai. Sahi tarika hai sudhar ka aavedan, jisme PAN number bilkul wahi rehta hai aur sirf galat jaankari badal jati hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Form</th><td>PAN CR-01 (vyaktiyon ke liye)</td></tr><tr><th>Kahan karein</th><td>Protean ya UTIITSL portal</td></tr><tr><th>Fees</th><td>Card ke saath lagbhag Rs 101 paperless / Rs 107 kagaz sahit</td></tr><tr><th>PAN number</th><td>Wahi rehta hai, naya nahi banta</td></tr><tr><th>e-PAN</th><td>Sirf e-PAN par fees kam lagti hai</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Jiske naam PAN hai wahi sudhar ke liye aavedan kare.</li><li>Jo jaankari badalni hai uska pakka saboot hona chahiye.</li><li>Paperless tarike ke liye Aadhaar se juda mobile number chahiye.</li></ul><h3>Zaroori dastavej</h3><ul><li>Maujuda PAN card ki copy.</li><li>Naam ya janm tithi ke saboot ke roop me Aadhaar, passport, janm praman patra ya school praman patra.</li><li>Pata saboot ke liye Aadhaar, bijli bill ya bank statement.</li></ul><h3>Kaise karein</h3><ol><li>Protean ya UTIITSL ki official website par Changes or Correction wala vikalp chunein.</li><li>Apna PAN number aur vyaktigat jaankari bharein.</li><li>Jin jaankariyon ko badalna hai unke saamne tick karein aur sahi jaankari likhein.</li><li>Saboot upload karein ya paperless e-KYC aur e-sign pura karein.</li><li>Fees online bharein aur acknowledgement number sambhal lein.</li></ol><h3>Dhyaan dein</h3><p>Fees aur form ke naam samay ke saath badal sakte hain, isliye aavedan se pehle official portal par taaza jaankari padhein. Sirf card dobara chhapwana hai aur jaankari sahi hai to reprint seva alag hai, usse sudhar nahi hota.</p>",
+    "en": "<p>If the name, father's name, date of birth, photo or signature on your PAN card is wrong, never make the mistake of applying for a new PAN. Holding more than one PAN can attract a penalty. The correct route is a correction request, in which the PAN number remains exactly the same and only the wrong details change.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Form</th><td>PAN CR-01 (for individuals)</td></tr><tr><th>Where to apply</th><td>Protean or UTIITSL portal</td></tr><tr><th>Fee</th><td>About Rs 101 paperless / Rs 107 with documents, with card</td></tr><tr><th>PAN number</th><td>Stays the same; no new PAN is created</td></tr><tr><th>e-PAN</th><td>Lower fee if only e-PAN is needed</td></tr></table><h3>Eligibility and conditions</h3><ul><li>The person in whose name the PAN exists should apply for correction.</li><li>You must have solid proof of the detail to be changed.</li><li>The paperless route needs a mobile number linked with Aadhaar.</li></ul><h3>Documents required</h3><ul><li>Copy of the existing PAN card.</li><li>Proof of name or date of birth such as Aadhaar, passport, birth certificate or school certificate.</li><li>Address proof such as Aadhaar, electricity bill or bank statement.</li></ul><h3>How to apply</h3><ol><li>Choose the Changes or Correction option on the official Protean or UTIITSL website.</li><li>Enter your PAN number and personal details.</li><li>Tick the details you want to change and write the correct information.</li><li>Upload proof or complete paperless e-KYC and e-sign.</li><li>Pay the fee online and keep the acknowledgement number safe.</li></ol><h3>Please note</h3><p>Fees and form names can change over time, so read the latest information on the official portal before applying. If details are correct and you only need the card reprinted, the reprint service is separate and cannot change any detail.</p>"
+  }
+},
+{
+  "id": "vahan-rc-transfer",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Vahan RC Transfer: Dusre ke Naam Gaadi Kaise Karein",
+    "en": "Vehicle RC Transfer: How to Transfer a Vehicle to Another Name"
+  },
+  "excerpt": {
+    "hi": "Purani gaadi kharidne par RC transfer zaroor karwayein. Form 29, 30, fees aur samay seema ki jaankari.",
+    "en": "Always get the RC transferred when buying a used vehicle. Forms 29 and 30, fees and time limits explained."
+  },
+  "tags": [
+    "rc transfer",
+    "parivahan",
+    "vahan",
+    "rto"
+  ],
+  "official": {
+    "name": "Parivahan Sewa, Ministry of Road Transport and Highways",
+    "url": "https://parivahan.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Purani bike ya car kharidne par sirf chaabi aur kagaz lena kaafi nahi hota. Jab tak Registration Certificate yani RC khariddaar ke naam transfer nahi hoti, sarkari record me gaadi purane malik ki hi rehti hai aur challan ya koi vivaad hone par dono ko pareshani hoti hai. Bechne wala Form 29 se bikri ki suchna deta hai aur khariddaar Form 30 se transfer ka aavedan karta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Form</th><td>Bechne wala Form 29, khariddaar Form 30</td></tr><tr><th>Portal</th><td>parivahan.gov.in (Vahan seva)</td></tr><tr><th>Kendriya fees</th><td>Motorcycle lagbhag Rs 150, private car Rs 300, smart card par extra</td></tr><tr><th>Samay seema</th><td>Same rajya me jald aavedan karein, dusre rajya ke liye zyada samay milta hai</td></tr><tr><th>NOC</th><td>Dusre rajya/RTO ki gaadi par Form 28</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Gaadi par koi loan baki hai to pehle bank ki sthiti saaf karein.</li><li>Pending challan aur tax baki ho to transfer ruk sakta hai.</li><li>Beema aur PUC valid hona chahiye.</li></ul><h3>Zaroori dastavej</h3><ul><li>Asli RC aur bechne wale ke hastakshar wala Form 29.</li><li>Dono ke hastakshar wala Form 30.</li><li>Valid beema praman patra aur PUC praman patra.</li></ul><h3>Kaise karein</h3><ol><li>Paise dene se pehle Vahan par gaadi ka record, malik ka naam, loan aur challan jaanch lein.</li><li>Parivahan portal par Vehicle Related Services me apna rajya chunein.</li><li>Gaadi number daalkar Transfer of Ownership vikalp chunein.</li><li>Khariddaar ki jaankari bharein, dastavej upload karein aur fees online bharein.</li><li>Aavedan number lekar RTO me dastavej jaanch ke liye jayein jahan zaroori ho.</li></ol><h3>Dhyaan dein</h3><p>Fees, dastavej aur online prakriya rajya ke hisaab se badal sakti hai, isliye apne rajya ke Vahan page par dikhne wale nirdesh hi antim maanein. Der karne par jurmana lag sakta hai, isliye bikri ke turant baad aavedan karein.</p>",
+    "en": "<p>When buying a used bike or car, taking only the keys and papers is not enough. Until the Registration Certificate, or RC, is transferred to the buyer's name, the vehicle remains the old owner's in government records, and any challan or dispute troubles both sides. The seller reports the sale through Form 29 and the buyer applies for transfer through Form 30.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Forms</th><td>Seller Form 29, buyer Form 30</td></tr><tr><th>Portal</th><td>parivahan.gov.in (Vahan services)</td></tr><tr><th>Central fee</th><td>Motorcycle about Rs 150, private car Rs 300, extra for smart card</td></tr><tr><th>Time limit</th><td>Apply promptly within the same state; more time for other states</td></tr><tr><th>NOC</th><td>Form 28 for vehicle from another state/RTO</td></tr></table><h3>Eligibility and conditions</h3><ul><li>If a loan is pending on the vehicle, clear the bank position first.</li><li>Pending challans and tax dues can stop the transfer.</li><li>Insurance and PUC should be valid.</li></ul><h3>Documents required</h3><ul><li>Original RC and Form 29 signed by the seller.</li><li>Form 30 signed by both parties.</li><li>Valid insurance certificate and PUC certificate.</li></ul><h3>How to apply</h3><ol><li>Before paying, check the vehicle record, owner name, loan and challans on Vahan.</li><li>On the Parivahan portal, choose your state under Vehicle Related Services.</li><li>Enter the vehicle number and select Transfer of Ownership.</li><li>Fill the buyer's details, upload documents and pay the fee online.</li><li>Take the application number and visit the RTO for document verification where required.</li></ol><h3>Please note</h3><p>Fees, documents and the online process can differ by state, so treat the instructions on your state's Vahan page as final. Delay can attract a penalty, so apply immediately after the sale.</p>"
+  }
+},
+{
+  "id": "puc-certificate-vahan",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PUC Certificate: Vahan ka Pradushan Praman Patra Kaise Banwayein",
+    "en": "PUC Certificate: How to Get the Pollution Under Control Certificate"
+  },
+  "excerpt": {
+    "hi": "PUC ki nayi validity, kahan banwayein aur online sthiti kaise dekhein, saral bhasha me.",
+    "en": "New PUC validity, where to get it made and how to check status online, in simple language."
+  },
+  "tags": [
+    "puc",
+    "pollution certificate",
+    "parivahan",
+    "vahan"
+  ],
+  "official": {
+    "name": "Parivahan PUC Portal",
+    "url": "https://puc.parivahan.gov.in/"
+  },
+  "body": {
+    "hi": "<p>PUC yani Pollution Under Control praman patra batata hai ki aapki gaadi se nikalne wala dhuaan nirdharit seema ke andar hai. Petrol, diesel aur CNG gaadiyon ke liye ye praman patra zaroori hai aur bina valid PUC ke gaadi chalane par bhaari jurmana ho sakta hai. November 2026 me niyam badle hain aur ab validity gaadi ke emission standard, umar aur private ya commercial hone par nirbhar karti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Kahan banwayein</th><td>Rajya dwara adhikrit PUC kendra par gaadi le jakar</td></tr><tr><th>Online sthiti</th><td>puc.parivahan.gov.in</td></tr><tr><th>Validity</th><td>Emission standard aur gaadi ki umar par nirbhar, November 2026 se naye niyam</td></tr><tr><th>Fees</th><td>Rajya aur gaadi ke prakar ke hisaab se badalti hai, kendra par pata karein</td></tr><tr><th>Jurmano ka khatra</th><td>Bina valid PUC ke bhaari jurmana ho sakta hai</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Gaadi ka registration ek saal se purana ho to valid PUC saath rakhna zaroori hai.</li><li>Test ke samay gaadi sahi haalat me ho, warna praman patra nahi milega.</li><li>Purana praman patra khatm hone se pehle naya karwana behtar hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Gaadi ki RC ya registration number.</li><li>Gaadi khud test ke liye kendra par le jani hogi.</li><li>Purana PUC praman patra ho to saath rakhein.</li></ul><h3>Kaise karein</h3><ol><li>Apne sheher ke adhikrit PUC kendra par gaadi le jayein, aksar petrol pump par ye suvidha hoti hai.</li><li>Registration number batayein aur nirdharit fees bharein.</li><li>Kendra par dhuein ki jaanch hogi aur report system me darj hogi.</li><li>Praman patra lekar us par chhapi antim tithi dhyaan se padhein.</li><li>Sthiti dekhne ke liye puc.parivahan.gov.in par gaadi number aur chassis ke antim ank daalein.</li></ol><h3>Dhyaan dein</h3><p>Fees har rajya me alag ho sakti hai, isliye kendra par pehle fees pooch lein aur raseed zaroor lein. Koi website agar bina test ke PUC banane ka dawa kare to usse bachein, aisa praman patra nakli ho sakta hai.</p>",
+    "en": "<p>The PUC, or Pollution Under Control certificate, shows that the exhaust from your vehicle is within the prescribed limit. It is compulsory for petrol, diesel and CNG vehicles, and driving without a valid PUC can invite a heavy fine. Rules changed in November 2026 and validity now depends on the vehicle's emission standard, its age, and whether it is private or commercial.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Where to get it</th><td>At a state-authorised PUC centre with the vehicle</td></tr><tr><th>Online status</th><td>puc.parivahan.gov.in</td></tr><tr><th>Validity</th><td>Depends on emission standard and vehicle age; new rules from November 2026</td></tr><tr><th>Fee</th><td>Varies by state and vehicle type; confirm at the centre</td></tr><tr><th>Fine risk</th><td>Heavy fine possible without a valid PUC</td></tr></table><h3>Eligibility and conditions</h3><ul><li>If the vehicle registration is more than a year old, carrying a valid PUC is compulsory.</li><li>The vehicle should be in proper condition at test time, otherwise the certificate will not be issued.</li><li>It is better to renew before the old certificate expires.</li></ul><h3>Documents required</h3><ul><li>Vehicle RC or registration number.</li><li>The vehicle itself must be taken to the centre for testing.</li><li>Keep the old PUC certificate with you if available.</li></ul><h3>How to get it</h3><ol><li>Take the vehicle to an authorised PUC centre in your city; this facility is often available at petrol pumps.</li><li>Give the registration number and pay the prescribed fee.</li><li>The exhaust will be tested at the centre and the report entered in the system.</li><li>Take the certificate and carefully read the expiry date printed on it.</li><li>To check status, enter the vehicle number and last characters of the chassis number on puc.parivahan.gov.in.</li></ol><h3>Please note</h3><p>Fees can differ in every state, so ask the fee at the centre first and always take a receipt. Avoid any website claiming to make a PUC without a test, as such a certificate can be fake.</p>"
+  }
+},
+{
+  "id": "police-satypan-praman-patra-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Police Satyapan: Kirayedaar, Karmchari aur Ghar Kamgar Verification",
+    "en": "UP Police Verification: Tenant, Employee and Domestic Help Verification"
+  },
+  "excerpt": {
+    "hi": "UP me kirayedaar, karmchari ya ghar kamgar ka police satyapan UPCOP app aur CCTNS portal se kaise karein.",
+    "en": "How to do police verification of a tenant, employee or domestic help in UP through the UPCOP app and CCTNS portal."
+  },
+  "tags": [
+    "police verification",
+    "upcop",
+    "cctns",
+    "up police"
+  ],
+  "official": {
+    "name": "UP Police Citizen Portal (CCTNS)",
+    "url": "https://cctnsup.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Uttar Pradesh me kirayedaar, PG me rehne wale, dukaan ya daftar ke karmchari aur ghar me kaam karne wale vyakti ka police satyapan karwana aam baat hai aur kai jagah sthaniya aadesh ke tahat zaroori bhi hota hai. Isse malik ko bharosa milta hai ki vyakti ke khilaf police record me kuch pratikool nahi hai. UP Police ye seva apne nagrik portal CCTNS aur UPCOP mobile app par deti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Sevayein</th><td>Kirayedaar/PG, karmchari, ghar kamgar satyapan</td></tr><tr><th>Portal/App</th><td>cctnsup.gov.in aur UPCOP app</td></tr><tr><th>Fees</th><td>Aam taur par Rs 50 online, portal par dikhne wali fees hi antim</td></tr><tr><th>Praman patra</th><td>Digital hastakshar sahit online</td></tr><tr><th>Shart</th><td>Satyapan wala vyakti UP ka niwasi ho</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Aavedan malik ya niyokta ki taraf se kiya jata hai.</li><li>Vyakti ka vartaman aur sthayi pata sahi-sahi bharein.</li><li>Galat jaankari dene par aavedan radd ho sakta hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Satyapan wale vyakti ki taaza passport size photo.</li><li>Pehchan saboot jaise Aadhaar, voter ID ya driving licence.</li><li>Pata saboot aur vartaman pate ki poori jaankari.</li></ul><h3>Kaise karein</h3><ol><li>cctnsup.gov.in par khata banayein ya UPCOP app me mobile number se register karein.</li><li>Login karke sahi seva chunein, jaise Tenant/PG Verification ya Employee Verification.</li><li>Vyakti ki jaankari bharein aur photo, pehchan aur pata saboot upload karein.</li><li>Portal par dikhne wali fees online bharein aur aavedan number sambhal lein.</li><li>Jaanch ke baad sthiti portal par dekhein aur praman patra download kar lein.</li></ol><h3>Dhyaan dein</h3><p>Fees aur prakriya samay ke saath badal sakti hai, isliye bhugtan se pehle portal par dikhne wali jaankari hi sahi maanein. Jan Seva Kendra se karwane par kendra ka alag shulk lag sakta hai, raseed zaroor lein.</p>",
+    "en": "<p>In Uttar Pradesh, police verification of a tenant, a PG resident, a shop or office employee, and a domestic help is common and in many places compulsory under local orders. It gives the owner confidence that there is nothing adverse against the person in police records. UP Police provides this service on its citizen portal CCTNS and the UPCOP mobile app.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Services</th><td>Tenant/PG, employee, domestic help verification</td></tr><tr><th>Portal/App</th><td>cctnsup.gov.in and UPCOP app</td></tr><tr><th>Fee</th><td>Generally Rs 50 online; fee shown on portal is final</td></tr><tr><th>Certificate</th><td>Online with digital signature</td></tr><tr><th>Condition</th><td>Person to be verified should be a UP resident</td></tr></table><h3>Eligibility and conditions</h3><ul><li>The application is made by the owner or employer.</li><li>Fill the person's current and permanent address correctly.</li><li>Giving wrong information can lead to rejection.</li></ul><h3>Documents required</h3><ul><li>Recent passport-size photo of the person to be verified.</li><li>Identity proof such as Aadhaar, voter ID or driving licence.</li><li>Address proof and complete details of the current address.</li></ul><h3>How to apply</h3><ol><li>Create an account on cctnsup.gov.in or register on the UPCOP app with your mobile number.</li><li>Log in and choose the correct service, such as Tenant/PG Verification or Employee Verification.</li><li>Fill the person's details and upload photo, identity and address proof.</li><li>Pay the fee shown on the portal online and keep the application number safe.</li><li>After verification, check status on the portal and download the certificate.</li></ol><h3>Please note</h3><p>Fees and process can change with time, so treat the information shown on the portal before payment as correct. Getting it done through a Jan Seva Kendra may involve a separate centre charge; always take a receipt.</p>"
+  }
+},
+{
+  "id": "charitra-praman-patra-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Charitra Praman Patra UP: Police Character Certificate Kaise Banwayein",
+    "en": "Character Certificate UP: How to Get the Police Character Certificate"
+  },
+  "excerpt": {
+    "hi": "Naukri aur bharti ke liye UP Police ka charitra praman patra online kaise milega, poori jaankari.",
+    "en": "How to get the UP Police character certificate online for jobs and recruitment, complete information."
+  },
+  "tags": [
+    "character certificate",
+    "charitra praman patra",
+    "up police",
+    "cctns"
+  ],
+  "official": {
+    "name": "UP Police Citizen Portal (CCTNS)",
+    "url": "https://cctnsup.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Sarkari naukri, bharti, theka ya kuch niji naukriyon me charitra praman patra manga jata hai. Uttar Pradesh me ye praman patra tehsil ya e-District se nahi banta, ye UP Police ki seva hai kyunki apradh record police ke paas hi hota hai. Portal par is seva ka naam Character Verification hai aur aavedan CCTNS nagrik portal ya UPCOP app se hota hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Seva ka naam</th><td>Character Verification</td></tr><tr><th>Portal/App</th><td>cctnsup.gov.in aur UPCOP app</td></tr><tr><th>Fees</th><td>Aam taur par Rs 50 online</td></tr><tr><th>Jaari karta hai</th><td>Jila police adhikshak karyalaya</td></tr><tr><th>Samay</th><td>Jaanch ke baad, aam taur par kuch saptah lag sakte hain</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Aavedak Uttar Pradesh ka niwasi ho aur uska pata UP me ho.</li><li>Naam, pita ka naam aur janm tithi pehchan saboot se bilkul milni chahiye.</li><li>Dusre rajya me rahe hain to wahan ka satyapan wahi ki police karegi.</li></ul><h3>Zaroori dastavej</h3><ul><li>Pehchan saboot jaise Aadhaar card.</li><li>Pata saboot jaise ration card, bijli bill ya kirayanama.</li><li>Taaza passport size photo.</li></ul><h3>Kaise karein</h3><ol><li>uppolice.gov.in ke nagrik seva link se ya seedha cctnsup.gov.in par jayein aur khata banayein.</li><li>Login karke Character Verification seva chunein.</li><li>Jaankari bilkul pehchan saboot ke anusaar bharein aur dastavej upload karein.</li><li>Fees online bharein aur aavedan number note kar lein.</li><li>Sthiti portal par dekhte rahein, manzoori ke baad praman patra download karke print nikaal lein.</li></ol><h3>Dhyaan dein</h3><p>Fees aur samay badal sakta hai, portal par dikhne wali jaankari hi antim maanein. School ya college ka charitra praman patra isse alag hota hai aur sansthan se milta hai.</p>",
+    "en": "<p>A character certificate is asked for in government jobs, recruitment, contracts and some private jobs. In Uttar Pradesh this certificate is not made at the tehsil or e-District; it is a UP Police service because criminal records are held by the police. On the portal this service is named Character Verification and application is through the CCTNS citizen portal or the UPCOP app.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Service name</th><td>Character Verification</td></tr><tr><th>Portal/App</th><td>cctnsup.gov.in and UPCOP app</td></tr><tr><th>Fee</th><td>Generally Rs 50 online</td></tr><tr><th>Issued by</th><td>District police chief's office</td></tr><tr><th>Time</th><td>After verification; generally a few weeks</td></tr></table><h3>Eligibility and conditions</h3><ul><li>The applicant should be a resident of Uttar Pradesh with an address in UP.</li><li>Name, father's name and date of birth must exactly match the identity proof.</li><li>If you lived in another state, that state's police will verify that address.</li></ul><h3>Documents required</h3><ul><li>Identity proof such as Aadhaar card.</li><li>Address proof such as ration card, electricity bill or rent agreement.</li><li>Recent passport-size photograph.</li></ul><h3>How to apply</h3><ol><li>Go through the citizen services link on uppolice.gov.in or directly to cctnsup.gov.in and create an account.</li><li>Log in and choose the Character Verification service.</li><li>Fill details exactly as per identity proof and upload documents.</li><li>Pay the fee online and note the application number.</li><li>Keep checking status on the portal; after approval download and print the certificate.</li></ol><h3>Please note</h3><p>Fee and time can change; treat information shown on the portal as final. A school or college character certificate is different and comes from the institution.</p>"
+  }
+},
+{
+  "id": "uttaradhikari-praman-patra-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Uttaradhikari Praman Patra UP: Varis Praman Patra Kaise Banwayein",
+    "en": "Legal Heir Certificate UP: How to Get the Varis Certificate"
+  },
+  "excerpt": {
+    "hi": "Bank, pension aur beema ke daave ke liye tehsil se uttaradhikari praman patra banwane ki prakriya.",
+    "en": "Process to get a legal heir certificate from the tehsil for bank, pension and insurance claims."
+  },
+  "tags": [
+    "uttaradhikari",
+    "legal heir",
+    "varis",
+    "tehsil"
+  ],
+  "official": {
+    "name": "e-District Uttar Pradesh",
+    "url": "https://edistrict.up.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Parivar ke kisi sadasya ke nidhan ke baad bank khata, pension, beema ya sarkari dues ke daave ke liye aksar uttaradhikari praman patra manga jata hai, jise varis praman patra bhi kehte hain. Uttar Pradesh me ye praman patra us tehsil se banta hai jahan mritak rehte the. Revenue karmchari, khaas taur par lekhpal ki report ke baad tehsildar hastakshar karte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Kahan banta hai</th><td>Mritak ke kshetra ki tehsil</td></tr><tr><th>Online</th><td>Kuch jilon me e-District/Jan Seva Kendra se, sab jagah pakka nahi</td></tr><tr><th>Fees</th><td>Rajya bhar ki ek fees pakki nahi, jila/tehsil par nirbhar, pehle pata karein</td></tr><tr><th>Report</th><td>Lekhpal/revenue karmchari ki jaanch</td></tr><tr><th>Seema</th><td>Ye succession certificate nahi hai</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Aavedan koi bhi varis kar sakta hai, aam taur par pati-patni, beta ya beti.</li><li>Sabhi varison ke naam shamil karna zaroori hai, kisi ko chhodna galat hai.</li><li>Vivaad ho to tehsil praman patra rok sakti hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Mritak ka mrityu praman patra.</li><li>Sabhi varison ke naam, sambandh aur umar wala shapath patra.</li><li>Aavedak aur varison ke pehchan saboot.</li></ul><h3>Kaise karein</h3><ol><li>Pehle mrityu praman patra aur gaon ho to parivar register ki nakal le lein.</li><li>Sabhi varison ki soochi ke saath shapath patra taiyaar karwayein.</li><li>Tehsil me aavedan dein, ya jile me online seva ho to e-District/Jan Seva Kendra se bharein.</li><li>Lekhpal jaanch ke samay sahi jaankari dein aur zaroorat par upasthit rahein.</li><li>Report ke baad tehsildar ke hastakshar wala praman patra prapt karein aur copy sambhal lein.</li></ol><h3>Dhyaan dein</h3><p>Fees aur samay jile ke hisaab se badal sakta hai, kisi dusre jile ki rakam par bharosa na karein. Jhootha shapath patra dene par praman patra radd ho sakta hai aur kanooni karwai bhi ho sakti hai.</p>",
+    "en": "<p>After the death of a family member, a legal heir certificate, also called varis praman patra, is often asked for claims related to bank accounts, pension, insurance or government dues. In Uttar Pradesh this certificate is issued by the tehsil where the deceased lived. The tehsildar signs after a report by revenue staff, mainly the lekhpal.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Where issued</th><td>Tehsil of the area where the deceased lived</td></tr><tr><th>Online</th><td>Through e-District/Jan Seva Kendra in some districts; not certain everywhere</td></tr><tr><th>Fee</th><td>No single statewide fee confirmed; depends on district/tehsil, check first</td></tr><tr><th>Report</th><td>Verification by lekhpal/revenue staff</td></tr><tr><th>Limit</th><td>This is not a succession certificate</td></tr></table><h3>Eligibility and conditions</h3><ul><li>Any heir can apply, generally the spouse, son or daughter.</li><li>Names of all heirs must be included; leaving anyone out is wrong.</li><li>If there is a dispute, the tehsil may stop the certificate.</li></ul><h3>Documents required</h3><ul><li>Death certificate of the deceased.</li><li>Affidavit listing all heirs with relationship and age.</li><li>Identity proof of the applicant and heirs.</li></ul><h3>How to apply</h3><ol><li>First obtain the death certificate and, in a village, a copy of the family register.</li><li>Get an affidavit prepared with the list of all heirs.</li><li>Apply at the tehsil, or through e-District/Jan Seva Kendra if the service is online in your district.</li><li>Give correct information during lekhpal verification and remain present if needed.</li><li>After the report, collect the certificate signed by the tehsildar and keep a copy safe.</li></ol><h3>Please note</h3><p>Fee and time can vary by district; do not rely on figures from another district. A false affidavit can lead to cancellation of the certificate and legal action.</p>"
+  }
+},
+{
+  "id": "janm-praman-patra-sudhar",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Janm Praman Patra Sudhar: Naam aur Janm Tithi Kaise Theek Karein",
+    "en": "Birth Certificate Correction: How to Fix Name and Date of Birth"
+  },
+  "excerpt": {
+    "hi": "Janm praman patra me galti sudharne ka sahi tarika, naam jodna aur naam badalna alag-alag hai.",
+    "en": "The right way to correct errors in a birth certificate; name addition and name change are different."
+  },
+  "tags": [
+    "birth certificate",
+    "janm praman patra",
+    "crs",
+    "correction"
+  ],
+  "official": {
+    "name": "Civil Registration System (CRS)",
+    "url": "https://dc.crsorgi.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Janm praman patra me naam ki spelling, mata-pita ke naam ya janm tithi galat ho to baad me school, passport aur sarkari kaam me dikkat aati hai. Sudhar wahi registrar kar sakta hai jiske yahan janm darj hua tha, chahe aap ab kahin aur rehte hon. Rashtriya star par Civil Registration System portal hai, lekin asal kaam rajya ya nagar nikay ke portal aur karyalaya se hota hai, isliye pehle praman patra par chhapa jaari karne wala karyalaya dekhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Sudhar kaun karega</th><td>Jis registrar ke yahan janm darj hua</td></tr><tr><th>Portal</th><td>dc.crsorgi.gov.in ya rajya/nagar nikay portal</td></tr><tr><th>Naam jodna</th><td>Aam taur par 12 mahine ke andar muft, baad me fees lag sakti hai</td></tr><tr><th>Fees</th><td>Rajya/karyalaya par nirbhar, pehle pata karein</td></tr><tr><th>Poora naam badalna</th><td>Shapath patra/gazette lag sakta hai</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Vayask vyakti apne liye, nabalig ke liye mata-pita aavedan karte hain.</li><li>Sudhar ke liye sahi jaankari ka pakka saboot chahiye.</li><li>Janm tithi badalna sabse kathin hota hai, hospital record majboot saboot hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Asli janm praman patra aur uski copy.</li><li>Hospital discharge summary ya janm se sambandhit record.</li><li>Mata-pita ke Aadhaar aur aavedak ka pehchan saboot.</li></ul><h3>Kaise karein</h3><ol><li>Praman patra par jaari karne wale karyalaya ka naam dekhein.</li><li>Us karyalaya ya uske portal par sudhar ka aavedan karein, registration number taiyaar rakhein.</li><li>Jo jaankari badalni hai use chunein aur saboot upload ya jama karein.</li><li>Karyalaya ki fees bharein aur raseed lein.</li><li>Jaanch ke baad sudhra hua praman patra lein aur sab jaankari milakar dekhein.</li></ol><h3>Dhyaan dein</h3><p>Fees aur samay har rajya aur nagar nikay me alag ho sakta hai, kisi website par dikhi rakam ko pakka na maanein. Asli dastavej saath le jayein, karyalaya asal dekhkar copy rakhta hai.</p>",
+    "en": "<p>If the spelling of the name, parents' names or date of birth is wrong in a birth certificate, it creates problems later in school, passport and government work. Only the registrar where the birth was registered can make the correction, even if you now live elsewhere. At the national level there is the Civil Registration System portal, but actual work happens through the state or municipal portal and office, so first look at the issuing office printed on the certificate.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Who corrects</th><td>The registrar where the birth was registered</td></tr><tr><th>Portal</th><td>dc.crsorgi.gov.in or state/municipal portal</td></tr><tr><th>Name addition</th><td>Generally free within 12 months; fee may apply later</td></tr><tr><th>Fee</th><td>Depends on state/office; check first</td></tr><tr><th>Full name change</th><td>Affidavit/gazette may be needed</td></tr></table><h3>Eligibility and conditions</h3><ul><li>An adult applies for themselves; parents apply for a minor.</li><li>Solid proof of the correct detail is needed for correction.</li><li>Changing date of birth is the hardest; hospital record is strong proof.</li></ul><h3>Documents required</h3><ul><li>Original birth certificate and its copy.</li><li>Hospital discharge summary or birth-related record.</li><li>Parents' Aadhaar and applicant's identity proof.</li></ul><h3>How to apply</h3><ol><li>Look at the issuing office name on the certificate.</li><li>Apply for correction at that office or its portal; keep the registration number ready.</li><li>Choose the detail to change and upload or submit proof.</li><li>Pay the office fee and take a receipt.</li><li>After verification, collect the corrected certificate and check all details.</li></ol><h3>Please note</h3><p>Fees and time can differ in every state and municipality; do not treat amounts shown on any website as certain. Carry original documents; the office checks the original and keeps a copy.</p>"
+  }
+},
+{
+  "id": "ration-card-me-naam-jodna-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Ration Card Me Naam Jodna UP: Baccha ya Bahu Ka Naam Kaise Jodein",
+    "en": "Adding Name in Ration Card UP: How to Add a Child or Daughter-in-law"
+  },
+  "excerpt": {
+    "hi": "UP ration card me naye sadasya ka naam jodne ki online prakriya aur zaroori kagaz.",
+    "en": "Online process and required papers to add a new member to a UP ration card."
+  },
+  "tags": [
+    "ration card",
+    "fcs up",
+    "naam jodna",
+    "nfsa"
+  ],
+  "official": {
+    "name": "Food and Civil Supplies Department, UP",
+    "url": "https://fcs.up.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Ghar me baccha paida ho ya shaadi ke baad bahu aaye to ration card me naam jodna zaroori hai, tabhi us sadasya ke hisse ka ration milega. Uttar Pradesh me ye kaam Khadya evam Rasad Vibhag ke portal fcs.up.gov.in se hota hai, jahan login karke sanshodhan ya naya sadasya jodne ka vikalp milta hai. Jo log online nahi kar sakte ve Jan Seva Kendra, tehsil aapoorti karyalaya ya block karyalaya se bhi aavedan kar sakte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Portal</th><td>fcs.up.gov.in</td></tr><tr><th>Kaam</th><td>Naya sadasya jodna (baccha, bahu aadi)</td></tr><tr><th>Jaanch</th><td>Aapoorti nirikshak dwara</td></tr><tr><th>Offline</th><td>Jan Seva Kendra/tehsil aapoorti karyalaya</td></tr><tr><th>Shart</th><td>Ek vyakti ka naam do cardon me na ho</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Parivar ke paas UP ka sakriya ration card hona chahiye.</li><li>Naya sadasya asal me usi parivar ka hissa ho.</li><li>Bahu ke mamle me maike ke card se naam hatne ka saboot lag sakta hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Maujuda ration card aur mukhiya ka Aadhaar.</li><li>Bacche ke liye janm praman patra aur mata-pita ke Aadhaar.</li><li>Bahu ke liye Aadhaar, vivah praman patra aur maike ke card se naam hatne ka saboot.</li></ul><h3>Kaise karein</h3><ol><li>fcs.up.gov.in par login karein, pehli baar hai to khata banayein.</li><li>Sanshodhan ya naya sadasya jodne wala vikalp chunein.</li><li>Naye sadasya ka naam Aadhaar ke anusaar, janm tithi aur mukhiya se sambandh bharein.</li><li>Zaroori dastavej upload karke aavedan submit karein aur reference number sambhal lein.</li><li>Sthiti portal par dekhte rahein, jaanch ke liye bulawa aaye to asal kagaz dikhayein.</li></ol><h3>Dhyaan dein</h3><p>Portal ke screen aur nirdesh samay ke saath badal sakte hain, isliye aavedan ke samay dikhne wale nirdesh dhyaan se padhein. Kendra se karwane par kendra shulk alag lag sakta hai, raseed zaroor lein.</p>",
+    "en": "<p>When a child is born in the family or a daughter-in-law arrives after marriage, adding the name to the ration card is necessary, only then will that member's share of ration be received. In Uttar Pradesh this work is done through the Food and Civil Supplies Department portal fcs.up.gov.in, where after login the modification or add new member option is available. Those who cannot do it online can also apply through a Jan Seva Kendra, tehsil supply office or block office.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Portal</th><td>fcs.up.gov.in</td></tr><tr><th>Work</th><td>Add new member (child, daughter-in-law etc.)</td></tr><tr><th>Verification</th><td>By supply inspector</td></tr><tr><th>Offline</th><td>Jan Seva Kendra/tehsil supply office</td></tr><tr><th>Condition</th><td>One person's name should not be in two cards</td></tr></table><h3>Eligibility and conditions</h3><ul><li>The family should have an active UP ration card.</li><li>The new member should genuinely be part of that family.</li><li>For a daughter-in-law, proof of removal from parental card may be needed.</li></ul><h3>Documents required</h3><ul><li>Existing ration card and head of family's Aadhaar.</li><li>For a child, birth certificate and parents' Aadhaar.</li><li>For a daughter-in-law, Aadhaar, marriage certificate and proof of removal from parental card.</li></ul><h3>How to apply</h3><ol><li>Log in to fcs.up.gov.in; create an account if it is the first time.</li><li>Choose the modification or add new member option.</li><li>Fill the new member's name as per Aadhaar, date of birth and relation with the head.</li><li>Upload required documents, submit the application and keep the reference number safe.</li><li>Keep checking status on the portal; show original papers if called for verification.</li></ol><h3>Please note</h3><p>Portal screens and instructions can change with time, so read the instructions shown at application time carefully. Getting it done through a centre may involve a separate centre charge; always take a receipt.</p>"
+  }
+},
+{
+  "id": "bhu-naksha-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Bhu Naksha UP: Khet Ka Naksha Online Kaise Dekhein",
+    "en": "Bhu Naksha UP: How to See Your Field Map Online"
+  },
+  "excerpt": {
+    "hi": "Gata number se apne khet ka naksha upbhunaksha.gov.in par muft dekhein, bina login ke.",
+    "en": "See your field map free on upbhunaksha.gov.in using the gata number, without login."
+  },
+  "tags": [
+    "bhu naksha",
+    "upbhunaksha",
+    "khasra",
+    "khatauni"
+  ],
+  "official": {
+    "name": "UP BhuNaksha Portal",
+    "url": "https://upbhunaksha.gov.in/"
+  },
+  "body": {
+    "hi": "<p>Apne khet ki aakriti, seema aur padosi gaaton ki sthiti dekhne ke liye Uttar Pradesh ka bhu naksha portal upbhunaksha.gov.in hai. Yahan gaon ke nakse par har gata yani khasra number ka plot dikhta hai. Naksha dekhna muft hai aur aam taur par login ki zaroorat nahi padti.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Portal</th><td>upbhunaksha.gov.in</td></tr><tr><th>Fees</th><td>Naksha dekhna muft</td></tr><tr><th>Login</th><td>Aam taur par zaroorat nahi</td></tr><tr><th>Chahiye</th><td>Jila, tehsil, gaon aur gata/khasra number</td></tr><tr><th>Khatauni</th><td>upbhulekh.gov.in par</td></tr></table><h3>Yogyata aur shartein</h3><ul><li>Gata number pata hona chahiye, portal naam se khoj nahi karta.</li><li>Gaon ka naksha online uplabdh ho tabhi dikhega.</li><li>Naksha sandarbh ke liye hai, paimaish ka badal nahi hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Koi dastavej upload nahi karna, sirf gata number chahiye.</li><li>Gata number na pata ho to khatauni ki nakal taiyaar rakhein.</li><li>Jila, tehsil aur gaon ka sahi naam pata rakhein.</li></ul><h3>Kaise karein</h3><ol><li>Pehle khatauni se apna gata yani khasra number note karein.</li><li>upbhunaksha.gov.in kholein, nakse wali screen aayegi.</li><li>Location me jila, phir tehsil, phir gaon chunein.</li><li>Plot No. me gata number daalkar khojein, naksha us plot par chala jayega.</li><li>Plot par click karke jaankari dekhein aur zaroorat ho to map report save ya print karein.</li></ol><h3>Dhyaan dein</h3><p>Naksha dekhne ke naam par paise maangne wali website ya app se bachein, official portal muft khulta hai. Naksha satellite tasveer se milakar bana hai, isliye chhoti galti sambhav hai aur lambai ko sarkari naap na samjhein.</p>",
+    "en": "<p>To see the shape, boundary and neighbouring plots of your field, Uttar Pradesh has the bhu naksha portal upbhunaksha.gov.in. Here every gata, or khasra number plot, is shown on the village map. Viewing the map is free and generally no login is needed.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Portal</th><td>upbhunaksha.gov.in</td></tr><tr><th>Fee</th><td>Viewing the map is free</td></tr><tr><th>Login</th><td>Generally not needed</td></tr><tr><th>Needed</th><td>District, tehsil, village and gata/khasra number</td></tr><tr><th>Khatauni</th><td>On upbhulekh.gov.in</td></tr></table><h3>Eligibility and conditions</h3><ul><li>You should know the gata number; the portal does not search by name.</li><li>The map will show only if the village map is available online.</li><li>The map is for reference, not a substitute for measurement.</li></ul><h3>Documents required</h3><ul><li>No document to upload; only the gata number is needed.</li><li>If you do not know the gata number, keep a khatauni copy ready.</li><li>Know the correct names of district, tehsil and village.</li></ul><h3>How to view</h3><ol><li>First note your gata or khasra number from the khatauni.</li><li>Open upbhunaksha.gov.in; the map screen will appear.</li><li>In Location, choose district, then tehsil, then village.</li><li>Enter the gata number in Plot No. and search; the map will move to that plot.</li><li>Click the plot to see details and save or print the map report if needed.</li></ol><h3>Please note</h3><p>Avoid websites or apps asking money in the name of viewing the map; the official portal opens free. The map is made by matching with satellite imagery, so small errors are possible and lengths should not be treated as official measurement.</p>"
+  }
+},
+{
+  "id": "post-matric-sc-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Post Matric SC Scholarship: Class 10 ke baad fees aur allowance kaise mile",
+    "en": "Post Matric SC Scholarship: Fees and allowance after Class 10"
+  },
+  "excerpt": {
+    "hi": "SC chhatron ke liye Class 11 se aage ki padhai me non-refundable fees aur saalana academic allowance ki madad. Parivar aay seema aur aavedan portal jaanein.",
+    "en": "Help with non-refundable fees and a yearly academic allowance for SC students studying after Class 10. Check the income limit and application portal."
+  },
+  "tags": [
+    "post matric scholarship",
+    "sc scholarship",
+    "nsp",
+    "scholarships.gov.in",
+    "chhatravritti"
+  ],
+  "official": {
+    "name": "National Scholarship Portal (scholarships.gov.in)",
+    "url": "https://scholarships.gov.in"
+  },
+  "body": {
+    "hi": "<p>Post Matric Scholarship for SC Students un chhatron ke liye hai jo Class 10 ke baad aage padh rahe hain. Isme course ki lazmi non-refundable fees, jaise tuition fees, ke saath saalana academic allowance mil sakta hai. Allowance ki rakam course aur hosteller ya day scholar sthiti par nirbhar karti hai, isliye apne course ki sahi rakam official site par check karein.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Labharthi</td><td>Class 11 se PhD tak padhne wale SC chhatra</td></tr><tr><td>Aay seema</td><td>Mata-pita ya abhibhavak ki saalana aay Rs 2.5 lakh tak</td></tr><tr><td>Madad</td><td>Non-refundable fees aur academic allowance</td></tr><tr><td>Aavedan</td><td>National Scholarship Portal ya rajya ka scholarship portal</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Aavedak apne rajya ya kendra shasit pradesh me adhisoochit Scheduled Caste se ho.</li><li>Padhai Bharat ke manyata prapt sansthan me Class 11 ya usse upar ke course me ho.</li><li>Parivar ki kul saalana aay Rs 2.5 lakh se zyada na ho.</li><li>Pichhli pariksha pass karke agle star par badha ho aur sansthan se satyapan ho.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Jati praman patra aur aay praman patra</li><li>Pichhli class ki marksheet aur vartaman admission ki raseed</li><li>Aadhaar aur Aadhaar-seeded bank account ki jaankari</li><li>Photo aur sansthan dwara manga gaya koi aur praman</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>Pehle dekhein ki aapka rajya NSP par aavedan leta hai ya apne rajya portal par.</li><li>Portal par One Time Registration karke profile aur bank jaankari sahi bharein.</li><li>Scheme chun kar form bharein, dastavej upload karein aur submit karein.</li><li>Apne school ya college se samay par verification karwayein aur status dekhte rahein.</li></ol>\n<p><b>Dhyaan dein:</b> Aay seema badhane ki khabrein aati rahi hain, lekin jab tak official notification na aaye Rs 2.5 lakh hi maanein. Antim tareekh rajya ke hisab se alag ho sakti hai, isliye official site par check karein.</p>",
+    "en": "<p>The Post Matric Scholarship for SC Students supports students who continue studying after Class 10. It can cover compulsory non-refundable course fees, including tuition, along with a yearly academic allowance. The allowance depends on the course and on whether the student is a hosteller or a day scholar, so confirm the exact amount for your course on the official website before applying.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Who it is for</td><td>SC students from Class 11 up to PhD level</td></tr><tr><td>Income limit</td><td>Parents or guardian income up to Rs 2.5 lakh a year</td></tr><tr><td>Support</td><td>Non-refundable fees plus academic allowance</td></tr><tr><td>Where to apply</td><td>National Scholarship Portal or the state scholarship portal</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>The applicant must belong to a Scheduled Caste notified for their state or union territory.</li><li>Study must be in a recognised institution in India, in Class 11 or a higher course.</li><li>Total family income must not exceed Rs 2.5 lakh a year from all sources.</li><li>The student should have passed the previous examination and moved to the next stage, with institute verification.</li></ul>\n<h3>Documents</h3>\n<ul><li>Caste certificate and income certificate</li><li>Previous class marksheet and current admission receipt</li><li>Aadhaar and details of an Aadhaar-seeded bank account</li><li>Photograph and any other proof asked by the institution</li></ul>\n<h3>How to apply</h3>\n<ol><li>First check whether your state accepts applications on NSP or on its own portal.</li><li>Complete One Time Registration and fill your profile and bank details carefully.</li><li>Select the scheme, fill the form, upload documents and submit it.</li><li>Get verification done by your school or college in time and keep checking the status.</li></ol>\n<p><b>Please note:</b> Reports about raising the income limit keep appearing, but treat Rs 2.5 lakh as the limit until an official notification says otherwise. Last dates differ by state, so always check the official website.</p>"
+  }
+},
+{
+  "id": "aicte-pragati-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "AICTE Pragati Scholarship: Technical padhai wali ladkiyon ko Rs 50,000 saalana",
+    "en": "AICTE Pragati Scholarship: Rs 50,000 a year for girls in technical courses"
+  },
+  "excerpt": {
+    "hi": "AICTE-approved degree ya diploma course me padhne wali ladkiyon ke liye saalana Rs 50,000. Aay seema Rs 8 lakh aur ek parivar se adhiktam do ladkiyan.",
+    "en": "Rs 50,000 a year for girls in AICTE-approved degree or diploma courses. Family income up to Rs 8 lakh and at most two girls per family."
+  },
+  "tags": [
+    "aicte pragati",
+    "girls scholarship",
+    "technical education",
+    "nsp",
+    "ladkiyon ki scholarship"
+  ],
+  "official": {
+    "name": "AICTE (aicte-india.org)",
+    "url": "https://www.aicte-india.org"
+  },
+  "body": {
+    "hi": "<p>AICTE Pragati Scholarship ka maksad ladkiyon ko technical shiksha me aage badhana hai. Ye un chhatraon ke liye hai jo AICTE-approved sansthan me degree ya diploma course ke pehle saal me admission leti hain, ya lateral entry se dusre saal me aati hain. Chayan aam taur par qualifying pariksha ke ankon ki merit par hota hai.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Rakam</td><td>Rs 50,000 prati varsh, DBT se</td></tr><tr><td>Seat</td><td>Degree ke liye 5,000 aur diploma ke liye 5,000 prati varsh</td></tr><tr><td>Aay seema</td><td>Parivar aay Rs 8 lakh prati varsh tak</td></tr><tr><td>Aavedan</td><td>National Scholarship Portal, scholarships.gov.in</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Aavedak ladki ho aur AICTE-approved technical degree ya diploma me admission liya ho.</li><li>Admission pehle saal me ho, ya lateral entry se dusre saal me ho.</li><li>Parivar ki kul aay Rs 8 lakh prati varsh se zyada na ho.</li><li>Ek parivar se adhiktam do ladkiyon ko ye scholarship mil sakti hai.</li><li>Qualifying pariksha pass karne aur admission ke beech ka gap do saal se zyada na ho.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Rajya sarkar dwara jaari aay praman patra</li><li>Class 10 ya 12 ki marksheet, course ke hisab se</li><li>Admission ka praman aur fees raseed</li><li>Aadhaar aur apne naam ka Aadhaar-seeded bank account</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>scholarships.gov.in par One Time Registration karein.</li><li>Pragati ki degree ya diploma scheme apne course ke hisab se chunein.</li><li>Form bhar kar dastavej upload karein aur submit karein.</li><li>College se verification karwayein aur portal par status dekhein.</li></ol>\n<p><b>Dhyaan dein:</b> 2026-27 ke liye antim tareekh ko lekar alag-alag khabrein aayi hain. Kisi purani khabar par bharosa na karein, aavedan se pehle NSP aur AICTE ki official site par check karein.</p>",
+    "en": "<p>The AICTE Pragati Scholarship aims to help more girls continue into technical education. It is meant for students admitted to the first year of a degree or diploma course in an AICTE-approved institution, or entering the second year through lateral entry. Selection is generally based on merit in the qualifying examination, within the seats allotted to each state.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Amount</td><td>Rs 50,000 per year, paid through DBT</td></tr><tr><td>Seats</td><td>5,000 for degree and 5,000 for diploma courses each year</td></tr><tr><td>Income limit</td><td>Family income up to Rs 8 lakh a year</td></tr><tr><td>Where to apply</td><td>National Scholarship Portal, scholarships.gov.in</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>The applicant must be a girl admitted to an AICTE-approved technical degree or diploma course.</li><li>Admission should be to the first year, or to the second year through lateral entry.</li><li>Total family income must not exceed Rs 8 lakh a year from all sources.</li><li>At most two girls from one family can receive this scholarship.</li><li>The gap between passing the qualifying exam and taking admission should not exceed two years.</li></ul>\n<h3>Documents</h3>\n<ul><li>Income certificate issued by the state government</li><li>Class 10 or Class 12 marksheet, as applicable to the course</li><li>Proof of admission and fee receipt</li><li>Aadhaar and an Aadhaar-seeded bank account in the student's name</li></ul>\n<h3>How to apply</h3>\n<ol><li>Complete One Time Registration on scholarships.gov.in.</li><li>Choose the Pragati degree or diploma scheme matching your course.</li><li>Fill the form, upload the documents and submit it.</li><li>Get institute verification completed and track the status on the portal.</li></ol>\n<p><b>Please note:</b> Different reports have mentioned different last dates for 2026-27. Do not rely on an old news item; check the current date on NSP and the AICTE official website before applying.</p>"
+  }
+},
+{
+  "id": "inspire-she-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "INSPIRE SHE Scholarship: Science padhne par Rs 5,000 mahina tak madad",
+    "en": "INSPIRE SHE Scholarship: Up to Rs 5,000 a month for science students"
+  },
+  "excerpt": {
+    "hi": "Basic aur natural science me BSc ya integrated MSc karne wale pratibhashali chhatron ke liye saalana Rs 60,000 scholarship aur mentorship grant ka pravdhan.",
+    "en": "Rs 60,000 a year plus a mentorship grant for talented students doing BSc or integrated MSc in basic and natural sciences."
+  },
+  "tags": [
+    "inspire scholarship",
+    "she",
+    "dst",
+    "science scholarship",
+    "bsc scholarship"
+  ],
+  "official": {
+    "name": "INSPIRE Portal (online-inspire.gov.in)",
+    "url": "https://www.online-inspire.gov.in"
+  },
+  "body": {
+    "hi": "<p>INSPIRE Scholarship for Higher Education, yaani SHE, Vigyan aur Praudyogiki Vibhag ki yojana hai. Iska maksad un chhatron ko basic aur natural science me aage badhana hai jinhone Class 12 ya pratiyogi parikshaon me bahut achha pradarshan kiya hai. Scholarship BSc, BS, chaar saal ke BSc Research aur integrated MSc ya MS jaise course ke liye mil sakti hai.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Rakam</td><td>Rs 5,000 prati mahina, yaani Rs 60,000 prati varsh</td></tr><tr><td>Mentorship grant</td><td>Rs 20,000 prati varsh tak, sharton ke saath</td></tr><tr><td>Avadhi</td><td>Adhiktam paanch saal ya course poora hone tak</td></tr><tr><td>Aavedan</td><td>online-inspire.gov.in par online</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Umar aam taur par 17 se 22 saal ke beech ho aur Class 12 sambandhit batch me pass ki ho.</li><li>Manyata prapt sansthan me eligible science course me admission liya ho.</li><li>Class 12 board me top 1 percent me sthan, ya JEE ya NEET me top 10,000 rank, ya NTSE, JBNSTS ya International Olympiad jaisi uplabdhi ho.</li><li>Scholarship jaari rakhne ke liye padhai me nirdharit ank ya CGPA laana zaroori hai.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Class 12 ki marksheet aur board se sambandhit praman</li><li>Rank card ya talent scholarship ka praman, jo lagu ho</li><li>Admission ka praman aur sansthan ki jaankari</li><li>Aadhaar-seeded bank account aur photo</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>online-inspire.gov.in par naye user ke roop me register karein.</li><li>Apni eligibility category sahi chunein aur form bharein.</li><li>Dastavej upload karke antim tareekh se pehle submit karein.</li><li>Chayan suchi aur aage ke nirdesh portal par dekhte rahein.</li></ol>\n<p><b>Dhyaan dein:</b> 2025 batch ke liye aavedan ki antim tareekh 7 December 2026 batayi gayi thi, jo ab beet chuki hai. Agle batch ki ghoshna ke liye official site par check karein aur kisi ko fees na dein.</p>",
+    "en": "<p>The INSPIRE Scholarship for Higher Education, called SHE, is run by the Department of Science and Technology. It encourages students who performed very well in Class 12 or competitive examinations to continue in basic and natural sciences. Eligible courses include BSc, BS, four-year BSc with Research, and integrated MSc or MS programmes at recognised institutions in India.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Amount</td><td>Rs 5,000 per month, that is Rs 60,000 per year</td></tr><tr><td>Mentorship grant</td><td>Up to Rs 20,000 per year, subject to conditions</td></tr><tr><td>Duration</td><td>Maximum five years or until course completion</td></tr><tr><td>Where to apply</td><td>Online at online-inspire.gov.in</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>Age is generally between 17 and 22 years, with Class 12 passed in the relevant batch.</li><li>The student must be admitted to an eligible science course at a recognised institution.</li><li>Qualifying routes include top 1 percent in the Class 12 board, a rank within the top 10,000 in JEE or NEET, or NTSE, JBNSTS or International Olympiad achievement.</li><li>Prescribed marks or CGPA must be maintained to continue receiving the scholarship.</li></ul>\n<h3>Documents</h3>\n<ul><li>Class 12 marksheet and board-related proof</li><li>Rank card or talent scholarship certificate, whichever applies</li><li>Proof of admission and institution details</li><li>Aadhaar-seeded bank account details and photograph</li></ul>\n<h3>How to apply</h3>\n<ol><li>Register as a new user on online-inspire.gov.in.</li><li>Choose the correct eligibility category and fill the form carefully.</li><li>Upload documents and submit before the last date.</li><li>Keep checking the portal for the selection list and further instructions.</li></ol>\n<p><b>Please note:</b> For the 2025 batch, the last date was reported as 7 December 2026, which has now passed. Check the official website for the next batch announcement and never pay anyone a fee to apply.</p>"
+  }
+},
+{
+  "id": "pm-research-fellowship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Research Fellowship: PhD chhatron ko Rs 70,000 se Rs 80,000 mahina",
+    "en": "PM Research Fellowship: Rs 70,000 to Rs 80,000 a month for PhD scholars"
+  },
+  "excerpt": {
+    "hi": "Science aur engineering me PhD karne wale chune hue chhatron ke liye badi fellowship aur saalana Rs 2 lakh research grant. Pehle PMRF sansthan me PhD admission zaroori hai.",
+    "en": "A generous fellowship plus Rs 2 lakh yearly research grant for selected PhD scholars in science and engineering. PhD admission at a PMRF institute comes first."
+  },
+  "tags": [
+    "pmrf",
+    "pm research fellowship",
+    "phd fellowship",
+    "research",
+    "iit phd"
+  ],
+  "official": {
+    "name": "PMRF (pmrf.in)",
+    "url": "https://pmrf.in"
+  },
+  "body": {
+    "hi": "<p>Prime Minister's Research Fellowship, yaani PMRF, science aur engineering me PhD karne wale pratibhashali chhatron ke liye hai. Ye aam scholarship form jaisi nahi hai. Pehle kisi PMRF granting institute, jaise IIT, IISc, IISER ya chune hue kendriya sansthanon me PhD me admission lena hota hai, phir sansthan ke madhyam se namankan hota hai.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Fellowship</td><td>Pehle 2 saal Rs 70,000, teesre saal Rs 75,000, chauthe-paanchve saal Rs 80,000 prati mahina</td></tr><tr><td>Research grant</td><td>Rs 2 lakh prati varsh tak</td></tr><tr><td>Entry</td><td>Direct entry aur lateral entry, dono raaste</td></tr><tr><td>Official site</td><td>pmrf.in</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>PMRF granting institute me full-time PhD me admission liya ho.</li><li>Direct entry ke liye qualifying degree me kam se kam 8.0 CGPA ho; kuch raaston me GATE score ya JRF jaisi shart bhi hai.</li><li>Lateral entry ke liye PhD ke pehle do saal ke andar ho aur coursework me kam se kam 8.5 CGPA ho.</li><li>Research prastav aur sansthan ki sifarish bhi chayan me mahatvapurn hai.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Degree aur marksheet ya CGPA ka praman</li><li>GATE, JRF ya anya qualifying pariksha ka score, jo lagu ho</li><li>PhD admission ka praman</li><li>Research prastav aur sifarish patra</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>Apne PMRF granting institute me PhD admission ki prakriya poori karein.</li><li>Sansthan ke PMRF convener se namankan ki samay-seema poochhein.</li><li>Portal par maangi gayi jaankari aur dastavej sansthan ke nirdesh se bharein.</li><li>Chayan aur review ki jaankari pmrf.in aur apne sansthan se lete rahein.</li></ol>\n<p><b>Dhyaan dein:</b> PMRF portal par sanctioned seats bhar jaane aur aage ke admission ki manzoori ki pratiksha ki jaankari aayi thi. Naya aavedan khula hai ya nahi, ye pmrf.in par check karein.</p>",
+    "en": "<p>The Prime Minister's Research Fellowship, or PMRF, supports talented PhD scholars in science and engineering. It does not work like an ordinary scholarship form. A student must first secure PhD admission at a PMRF granting institute such as an IIT, IISc, IISER or another selected central institution, and is then nominated through that institute.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Fellowship</td><td>Rs 70,000 a month in years 1-2, Rs 75,000 in year 3, Rs 80,000 in years 4-5</td></tr><tr><td>Research grant</td><td>Up to Rs 2 lakh per year</td></tr><tr><td>Entry routes</td><td>Direct entry and lateral entry</td></tr><tr><td>Official website</td><td>pmrf.in</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>The scholar must hold full-time PhD admission at a PMRF granting institute.</li><li>Direct entry generally needs at least 8.0 CGPA in the qualifying degree; some routes also require a GATE score or JRF qualification.</li><li>Lateral entry is for scholars within the first two years of PhD with at least 8.5 CGPA in coursework.</li><li>The research proposal and institute recommendation also matter in selection.</li></ul>\n<h3>Documents</h3>\n<ul><li>Degree and marksheet or CGPA proof</li><li>GATE, JRF or other qualifying examination score, where applicable</li><li>Proof of PhD admission</li><li>Research proposal and recommendation letters</li></ul>\n<h3>How to apply</h3>\n<ol><li>Complete PhD admission at your PMRF granting institute.</li><li>Ask the institute PMRF convener about nomination timelines.</li><li>Submit the details and documents asked on the portal, as guided by the institute.</li><li>Follow selection and review updates on pmrf.in and through your institute.</li></ol>\n<p><b>Please note:</b> The PMRF portal had indicated that sanctioned seats were filled and further admission approval was awaited. Check pmrf.in to confirm whether fresh nominations are currently open.</p>"
+  }
+},
+{
+  "id": "begum-hazrat-mahal-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Begum Hazrat Mahal Scholarship: Sthiti pehle jaanein, purani khabar par aavedan na karein",
+    "en": "Begum Hazrat Mahal Scholarship: Check the status before trusting old news"
+  },
+  "excerpt": {
+    "hi": "Alpsankhyak samudaay ki Class 9 se 12 ki ladkiyon ke liye rahi is scholarship ko 2022-23 se anya yojanaon me milaya gaya bataya gaya hai. Taaza sthiti official site par dekhein.",
+    "en": "This scholarship for minority-community girls in Classes 9 to 12 was reported subsumed into other schemes from 2022-23. Check the current status officially."
+  },
+  "tags": [
+    "begum hazrat mahal",
+    "minority girls scholarship",
+    "maef",
+    "class 9 12 scholarship"
+  ],
+  "official": {
+    "name": "Maulana Azad Education Foundation (maef.nic.in)",
+    "url": "https://maef.nic.in"
+  },
+  "body": {
+    "hi": "<p>Begum Hazrat Mahal National Scholarship alpsankhyak samudaayon ki pratibhashali ladkiyon ke liye thi, jo Class 9 se 12 tak padhti thi. Ise Maulana Azad Education Foundation, Alpsankhyak Mamle Mantralaya ke antargat chalata tha. Lekin iski vartaman sthiti ko lekar savdhani zaroori hai, kyunki internet par purani guidelines aur purani antim tareekhein ab bhi ghoom rahi hain.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Class</td><td>Class 9 se 12 tak ki ladkiyan</td></tr><tr><td>Antimi prakashit rakam</td><td>Class 9-10 ke liye Rs 5,000, Class 11-12 ke liye Rs 6,000</td></tr><tr><td>Aay seema</td><td>Parivar aay Rs 2 lakh prati varsh tak</td></tr><tr><td>Sthiti</td><td>2022-23 se Pre-Matric aur Post-Matric yojanaon me milayi gayi batayi gayi</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Muslim, Christian, Sikh, Buddhist, Jain ya Parsi samudaay ki ladki ho.</li><li>Class 9, 10, 11 ya 12 me manyata prapt school me padhti ho.</li><li>Pichhli class me kam se kam 50 percent ank ya barabar grade ho.</li><li>Mata-pita ya abhibhavak ki saalana aay Rs 2 lakh se zyada na ho.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Pichhli class ki marksheet</li><li>Aay praman patra aur samudaay sambandhi ghoshna ya praman</li><li>School me admission ka praman</li><li>Aadhaar-seeded bank account ki jaankari</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>Pehle maef.nic.in aur scholarships.gov.in par dekhein ki is naam se taaza aavedan khula hai ya nahi.</li><li>Agar taaza scheme suchi me na dikhe, to kisi agent ko paisa na dein.</li><li>Apni class ke hisab se Pre-Matric ya Post-Matric minority scholarship ki jaankari dekhein.</li><li>Sirf official portal par hi aavedan karein aur raseed sambhal kar rakhein.</li></ol>\n<p><b>Dhyaan dein:</b> Sansad me diye gaye jawab ke anusar ye scheme 2022-23 se anya scholarship yojanaon me mila di gayi thi. Isliye purane blog ki tareekh dekh kar form na bharein, official site par check karein.</p>",
+    "en": "<p>The Begum Hazrat Mahal National Scholarship was meant for meritorious girls from minority communities studying in Classes 9 to 12. It was implemented by the Maulana Azad Education Foundation under the Ministry of Minority Affairs. Its present status needs care, because old guidelines and old last dates for this scheme still circulate widely on the internet.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Classes</td><td>Girls studying in Classes 9 to 12</td></tr><tr><td>Last published amount</td><td>Rs 5,000 for Classes 9-10, Rs 6,000 for Classes 11-12</td></tr><tr><td>Income limit</td><td>Family income up to Rs 2 lakh a year</td></tr><tr><td>Status</td><td>Reported subsumed into Pre-Matric and Post-Matric schemes from 2022-23</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>The student should be a girl from the Muslim, Christian, Sikh, Buddhist, Jain or Parsi community.</li><li>She should study in Class 9, 10, 11 or 12 at a recognised school.</li><li>She should have at least 50 percent marks or equivalent grade in the previous class.</li><li>Parents or guardian income should not exceed Rs 2 lakh a year.</li></ul>\n<h3>Documents</h3>\n<ul><li>Previous class marksheet</li><li>Income certificate and community declaration or proof</li><li>Proof of school admission</li><li>Aadhaar-seeded bank account details</li></ul>\n<h3>How to apply</h3>\n<ol><li>First check maef.nic.in and scholarships.gov.in to see whether a fresh application under this name is open.</li><li>If it does not appear in the current scheme list, do not pay any agent.</li><li>Look at the Pre-Matric or Post-Matric minority scholarship matching your class.</li><li>Apply only on the official portal and keep the acknowledgement safe.</li></ol>\n<p><b>Please note:</b> According to a reply given in Parliament, this scheme was subsumed into other scholarship schemes from 2022-23. Do not fill a form based on an old blog date; check the official website.</p>"
+  }
+},
+{
+  "id": "post-office-monthly-income-scheme",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Post Office Monthly Income Scheme: Har mahine byaj, 5 saal me mool rakam wapas",
+    "en": "Post Office Monthly Income Scheme: Monthly interest, principal back in 5 years"
+  },
+  "excerpt": {
+    "hi": "Ek baar jama karke har mahine byaj paane ki sarkari bachat yojana. Oct-Dec 2026 me byaj dar 7.4 percent saalana rahi, seema single Rs 9 lakh aur joint Rs 15 lakh.",
+    "en": "A government savings scheme paying interest every month on a one-time deposit. Rate was 7.4 percent a year in Oct-Dec 2026; limits Rs 9 lakh single, Rs 15 lakh joint."
+  },
+  "tags": [
+    "post office mis",
+    "monthly income scheme",
+    "pomis",
+    "bachat yojana",
+    "india post"
+  ],
+  "official": {
+    "name": "India Post (indiapost.gov.in)",
+    "url": "https://www.indiapost.gov.in"
+  },
+  "body": {
+    "hi": "<p>Post Office Monthly Income Scheme, yaani MIS, un logon ke liye upyogi hai jo ek baar paisa jama karke har mahine niyamit byaj chahte hain. Khata paanch saal ke liye khulta hai. Har mahine byaj milta hai aur avadhi poori hone par mool rakam wapas mil jaati hai. Ye bazaar se juda nivesh nahi hai, lekin byaj par tax lag sakta hai.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Byaj dar</td><td>Oct-Dec 2026 me khule khate par 7.4 percent saalana, mahina bhugtan</td></tr><tr><td>Avadhi</td><td>5 saal</td></tr><tr><td>Nyuntam jama</td><td>Rs 1,000, phir Rs 1,000 ke gunank me</td></tr><tr><td>Adhiktam</td><td>Single khata Rs 9 lakh, joint khata Rs 15 lakh</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Bharat ka vayask nagrik single ya joint khata khol sakta hai.</li><li>Joint khate me adhiktam teen vayask ho sakte hain.</li><li>Ek vyakti ke sabhi MIS khaton ki kul seema niyamon ke anusar lagu hoti hai.</li><li>Samay se pehle band karne par katauti ke niyam lagu ho sakte hain.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Aadhaar aur PAN card</li><li>Pate ka praman aur photo</li><li>Post office bachat khata ya bank khate ki jaankari, byaj ke liye</li><li>Nominee ki jaankari</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>Nikat ke post office jayein aur MIS khata kholne ka form lein.</li><li>Form bhar kar dastavej aur jama rakam dein.</li><li>Byaj kis khate me aayega, ye spasht likhein.</li><li>Passbook ya raseed sambhal kar rakhein aur har mahine byaj jaanchein.</li></ol>\n<p><b>Dhyaan dein:</b> Byaj dar har timahi me badal sakti hai. Upar di gayi 7.4 percent dar Oct-Dec 2026 ke liye thi. Khata kholne se pehle official site par check karein.</p>",
+    "en": "<p>The Post Office Monthly Income Scheme, or MIS, suits people who want regular monthly interest from a one-time deposit. The account runs for five years. Interest is paid every month, and the principal is returned when the term ends. It is not linked to the stock market, but the interest can be taxable in your hands.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Interest rate</td><td>7.4 percent a year for accounts opened in Oct-Dec 2026, paid monthly</td></tr><tr><td>Term</td><td>5 years</td></tr><tr><td>Minimum deposit</td><td>Rs 1,000, then in multiples of Rs 1,000</td></tr><tr><td>Maximum</td><td>Rs 9 lakh in a single account, Rs 15 lakh in a joint account</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>An adult resident can open a single or joint account.</li><li>A joint account can have up to three adults.</li><li>The overall limit across all MIS accounts of one person applies as per rules.</li><li>Premature closure can attract a deduction under the scheme rules.</li></ul>\n<h3>Documents</h3>\n<ul><li>Aadhaar and PAN card</li><li>Address proof and photograph</li><li>Post office savings account or bank account details for interest credit</li><li>Nominee details</li></ul>\n<h3>How to apply</h3>\n<ol><li>Visit your nearest post office and take the MIS account opening form.</li><li>Fill the form and submit documents with the deposit amount.</li><li>Clearly mention the account where monthly interest should be credited.</li><li>Keep the passbook or receipt safe and check the interest every month.</li></ol>\n<p><b>Please note:</b> Interest rates can change every quarter. The 7.4 percent rate above applied to Oct-Dec 2026. Check the current rate on the official website before opening an account.</p>"
+  }
+},
+{
+  "id": "post-office-time-deposit",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Post Office Time Deposit: Bank FD jaisi bachat, 1 se 5 saal ke vikalp",
+    "en": "Post Office Time Deposit: FD-like savings for 1 to 5 years"
+  },
+  "excerpt": {
+    "hi": "Post office me 1, 2, 3 ya 5 saal ke liye paisa rakhne ki yojana. Oct-Dec 2026 me dar 6.9 percent se 7.5 percent saalana ke beech rahi.",
+    "en": "Keep money at the post office for 1, 2, 3 or 5 years. Rates in Oct-Dec 2026 ranged from 6.9 percent to 7.5 percent a year."
+  },
+  "tags": [
+    "post office td",
+    "time deposit",
+    "post office fd",
+    "bachat",
+    "india post"
+  ],
+  "official": {
+    "name": "India Post (indiapost.gov.in)",
+    "url": "https://www.indiapost.gov.in"
+  },
+  "body": {
+    "hi": "<p>Post Office Time Deposit ko aam bhasha me post office ki FD bhi kaha jata hai. Isme paisa ek nishchit samay ke liye rakha jata hai aur byaj dar khata kholte samay tay ho jaati hai. Aap apni zaroorat ke hisab se ek, do, teen ya paanch saal ki avadhi chun sakte hain. Paanch saal wale vikalp par tax sambandhi labh ke niyam alag se jaanchne chahiye.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Avadhi</th><th>Byaj dar, Oct-Dec 2026</th></tr><tr><td>1 saal</td><td>6.9 percent saalana</td></tr><tr><td>2 saal</td><td>7.0 percent saalana</td></tr><tr><td>3 saal</td><td>7.1 percent saalana</td></tr><tr><td>5 saal</td><td>7.5 percent saalana</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Vayask vyakti single ya joint khata khol sakta hai.</li><li>Nyuntam jama Rs 1,000 hai, uske baad nirdharit gunank me jama hota hai.</li><li>Adhiktam jama ki koi samanya seema nahi batayi jaati.</li><li>Samay se pehle nikaasi par byaj sambandhi katauti ho sakti hai.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Aadhaar aur PAN card</li><li>Pate ka praman aur photo</li><li>Nominee ki jaankari</li><li>Post office bachat khata ho to uski jaankari</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>Post office me Time Deposit khata kholne ka form lein.</li><li>Avadhi aur rakam chun kar form bharein.</li><li>Dastavej aur paisa jama karke passbook ya raseed lein.</li><li>Maturity ki tareekh note karein aur samay par renewal ya bhugtan ka vikalp chunein.</li></ol>\n<p><b>Dhyaan dein:</b> Upar ki darein Oct-Dec 2026 me khule khaton ke liye thi aur har timahi badal sakti hain. Paisa jama karne se pehle official site par check karein.</p>",
+    "en": "<p>The Post Office Time Deposit is often called the post office FD. Money is kept for a fixed period and the interest rate is locked when the account is opened. You can choose a term of one, two, three or five years according to your need. Tax benefits linked to the five-year option should be checked separately under the rules that apply to you.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Term</th><th>Interest rate, Oct-Dec 2026</th></tr><tr><td>1 year</td><td>6.9 percent a year</td></tr><tr><td>2 years</td><td>7.0 percent a year</td></tr><tr><td>3 years</td><td>7.1 percent a year</td></tr><tr><td>5 years</td><td>7.5 percent a year</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>An adult can open a single or joint account.</li><li>The minimum deposit is Rs 1,000, with further amounts in prescribed multiples.</li><li>No general maximum deposit limit is stated for this account.</li><li>Premature withdrawal can lead to an interest-related deduction.</li></ul>\n<h3>Documents</h3>\n<ul><li>Aadhaar and PAN card</li><li>Address proof and photograph</li><li>Nominee details</li><li>Post office savings account details, if you have one</li></ul>\n<h3>How to apply</h3>\n<ol><li>Take the Time Deposit account opening form at the post office.</li><li>Choose the term and amount and fill the form.</li><li>Submit documents and money, and collect the passbook or receipt.</li><li>Note the maturity date and choose renewal or payout in time.</li></ol>\n<p><b>Please note:</b> The rates above applied to accounts opened in Oct-Dec 2026 and can change every quarter. Check the current rate on the official website before depositing money.</p>"
+  }
+},
+{
+  "id": "rbi-retail-direct",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "RBI Retail Direct: Sarkari bond aur T-Bill seedha RBI se kaise kharidein",
+    "en": "RBI Retail Direct: Buy government bonds and T-Bills directly through RBI"
+  },
+  "excerpt": {
+    "hi": "Aam niveshak bina beech wale ke sarkari pratibhootiyan kharid sakta hai. RDG khata kholna muft hai, nyuntam nivesh aam taur par Rs 10,000 se shuru hota hai.",
+    "en": "Individual investors can buy government securities without an intermediary. The RDG account is free and investment generally starts at Rs 10,000."
+  },
+  "tags": [
+    "rbi retail direct",
+    "g-sec",
+    "t-bill",
+    "sarkari bond",
+    "nivesh"
+  ],
+  "official": {
+    "name": "RBI Retail Direct (rbiretaildirect.org.in)",
+    "url": "https://rbiretaildirect.org.in"
+  },
+  "body": {
+    "hi": "<p>RBI Retail Direct aam niveshakon ko sarkari pratibhootiyon me seedha nivesh ka mauka deta hai. Is portal par Retail Direct Gilt, yaani RDG khata kholkar aap Government Securities, Treasury Bills aur State Development Loans ke liye boli laga sakte hain. Khata kholna aur rakhna muft bataya gaya hai, lekin bond ki keemat aur munafa bazaar ki sthiti se badal sakta hai.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Khata</td><td>Retail Direct Gilt khata, RBI ke paas</td></tr><tr><td>Kya kharid sakte hain</td><td>G-Sec, T-Bill, SDL aur samay par uplabdh anya sarkari vikalp</td></tr><tr><td>Nyuntam</td><td>Aam taur par Rs 10,000 face value se</td></tr><tr><td>Portal</td><td>rbiretaildirect.org.in</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Niveshak vyaktigat roop se khata khol sakta hai, joint khata bhi sambhav hai.</li><li>Bharat me rupee bachat bank khata hona chahiye.</li><li>PAN aur KYC ke liye manya dastavej zaroori hai.</li><li>Valid email aur mobile number hona chahiye.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>PAN card</li><li>KYC ke liye officially valid document</li><li>Bank khate ki jaankari</li><li>Nominee ki jaankari</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>rbiretaildirect.org.in par register karein.</li><li>KYC poora karke bank khata jodein aur nominee bharein.</li><li>Neelami ka calendar dekhein aur apni samajh ke hisab se rakam ki boli lagayein.</li><li>Bhugtan, byaj aur maturity ki jaankari portal par dekhte rahein.</li></ol>\n<p><b>Dhyaan dein:</b> Sarkari bond surakshit maane jate hain, lekin samay se pehle bechne par keemat kam ya zyada ho sakti hai. Nivesh se pehle yield, avadhi aur tax samjhein aur official site par check karein.</p>",
+    "en": "<p>RBI Retail Direct lets individual investors invest directly in government securities. By opening a Retail Direct Gilt, or RDG, account on the portal, you can bid for Government Securities, Treasury Bills and State Development Loans. Opening and maintaining the account is stated to be free, but bond prices and returns can move with market conditions.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Account</td><td>Retail Direct Gilt account maintained with RBI</td></tr><tr><td>What you can buy</td><td>G-Secs, T-Bills, SDLs and other government options when available</td></tr><tr><td>Minimum</td><td>Generally from Rs 10,000 face value</td></tr><tr><td>Portal</td><td>rbiretaildirect.org.in</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>An individual investor can open an account, and a joint account is also possible.</li><li>A rupee savings bank account in India is required.</li><li>PAN and a valid document for KYC are necessary.</li><li>A valid email address and mobile number are needed.</li></ul>\n<h3>Documents</h3>\n<ul><li>PAN card</li><li>Officially valid document for KYC</li><li>Bank account details</li><li>Nominee details</li></ul>\n<h3>How to apply</h3>\n<ol><li>Register on rbiretaildirect.org.in.</li><li>Complete KYC, link your bank account and add nominee details.</li><li>Check the auction calendar and bid an amount you understand well.</li><li>Track payment, interest and maturity details on the portal.</li></ol>\n<p><b>Please note:</b> Government bonds are considered safe, but selling before maturity can fetch a lower or higher price. Understand yield, tenure and tax before investing, and check the official website.</p>"
+  }
+},
+{
+  "id": "pm-vaya-vandana-yojana",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Vaya Vandana Yojana band hai: Nayi policy nahi milegi, purani chalti rahegi",
+    "en": "PM Vaya Vandana Yojana is closed: No new policy, old policies continue"
+  },
+  "excerpt": {
+    "hi": "Varishth nagrikon ke liye LIC dwara chalayi gayi ye pension yojana 31 March 2023 ke baad naye grahakon ke liye band hai. Koi nayi policy ka dawa kare to savdhaan rahein.",
+    "en": "This LIC pension scheme for senior citizens closed to new buyers after 31 March 2023. Be careful if anyone offers a fresh policy."
+  },
+  "tags": [
+    "pmvvy",
+    "pm vaya vandana",
+    "lic pension",
+    "varishth nagrik",
+    "band yojana"
+  ],
+  "official": {
+    "name": "LIC (licindia.in)",
+    "url": "https://licindia.in"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri Vaya Vandana Yojana, yaani PMVVY, 60 saal ya usse zyada umar ke varishth nagrikon ke liye pension yojana thi. Ise sirf LIC chalata tha. Sabse zaroori baat ye hai ki ye yojana naye grahakon ke liye band ho chuki hai. LIC ke anusar plan 31 March 2023 tak hi bikri ke liye uplabdh tha, uske baad nayi policy nahi milti.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Sthiti</td><td>Naye aavedan ke liye band, 31 March 2023 ke baad</td></tr><tr><td>Sanchalak</td><td>LIC, Plan No. 856</td></tr><tr><td>Purani policy</td><td>10 saal ki avadhi tak pension jaari</td></tr><tr><td>Antimi dar</td><td>Antimi varshon ki policy par 7.40 percent saalana, sharton ke saath</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Yojana chalte samay 60 saal ya usse zyada umar ke vyakti patra the.</li><li>Adhiktam kharid rakam Rs 15 lakh prati varishth nagrik thi.</li><li>Pension mahina, timahi, chhah mahina ya saalana vikalp se mil sakti thi.</li><li>Ab nayi yogyata ka koi aavedan nahi liya jata, kyunki bikri band hai.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>Purani policy ke liye policy bond aur policy number</li><li>Pehchan aur pate ka praman</li><li>Bank khate ki jaankari, pension ke liye</li><li>Nominee sambandhi jaankari, sudhaar ho to</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>Nayi policy kharidne ka prayas na karein, kyunki aavedan band hai.</li><li>Agar purani policy hai, to LIC branch ya licindia.in par uski sthiti dekhein.</li><li>Pension, loan ya surrender sambandhi shartein apni policy bond me padhein.</li><li>Koi vyakti nayi PMVVY policy ka dawa kare to pehle LIC se pushti karein.</li></ol>\n<p><b>Dhyaan dein:</b> PMVVY ko dobara kholne ki koi pushti jaankari nahi mili hai. Varishth nagrik aaj ke vikalpon ke liye SCSS jaise chalu sarkari vikalp official site par check karein.</p>",
+    "en": "<p>Pradhan Mantri Vaya Vandana Yojana, or PMVVY, was a pension scheme for senior citizens aged 60 years and above. It was operated only by LIC. The most important point is that the scheme is closed to new buyers. According to LIC, the plan was available for sale only up to 31 March 2023, and no new policy can be bought after that date.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Status</td><td>Closed for new applications after 31 March 2023</td></tr><tr><td>Operator</td><td>LIC, Plan No. 856</td></tr><tr><td>Existing policies</td><td>Pension continues for the 10-year term</td></tr><tr><td>Last rate</td><td>7.40 percent a year on final-year policies, subject to terms</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>While the scheme was open, people aged 60 years and above were eligible.</li><li>The maximum purchase price was Rs 15 lakh per senior citizen.</li><li>Pension could be taken monthly, quarterly, half-yearly or yearly.</li><li>No fresh eligibility application is accepted now because sales are closed.</li></ul>\n<h3>Documents</h3>\n<ul><li>Policy bond and policy number for an existing policy</li><li>Identity and address proof</li><li>Bank account details for pension credit</li><li>Nominee details, if any correction is needed</li></ul>\n<h3>How to proceed</h3>\n<ol><li>Do not try to buy a new policy, because applications are closed.</li><li>If you hold an old policy, check its status at an LIC branch or on licindia.in.</li><li>Read pension, loan and surrender conditions in your own policy bond.</li><li>If anyone claims to sell a fresh PMVVY policy, verify with LIC first.</li></ol>\n<p><b>Please note:</b> No confirmed reopening of PMVVY was found. Senior citizens should check currently open government options such as SCSS on the official website.</p>"
+  }
+},
+{
+  "id": "floating-rate-savings-bond",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Floating Rate Savings Bond: 7 saal ka sarkari bond, byaj har 6 mahine badal sakta hai",
+    "en": "Floating Rate Savings Bond: 7-year government bond with rate reset every 6 months"
+  },
+  "excerpt": {
+    "hi": "July-Dec 2026 ke liye byaj dar 8.05 percent saalana rahi. Dar NSC dar se 0.35 percent zyada rakhi jaati hai aur har chhah mahine me badal sakti hai.",
+    "en": "The rate for July-Dec 2026 was 8.05 percent a year. It is set 0.35 percent above the NSC rate and can change every six months."
+  },
+  "tags": [
+    "floating rate savings bond",
+    "rbi bond",
+    "sarkari bond",
+    "frsb",
+    "nivesh"
+  ],
+  "official": {
+    "name": "RBI Retail Direct (rbiretaildirect.org.in)",
+    "url": "https://rbiretaildirect.org.in"
+  },
+  "body": {
+    "hi": "<p>Floating Rate Savings Bonds, 2020 (Taxable) Bharat Sarkar ka saat saal ka bond hai. Iski khaas baat ye hai ki byaj dar poori avadhi ke liye tay nahi rehti. Dar National Savings Certificate, yaani NSC ki dar se 0.35 percent zyada rakhi jaati hai aur har chhah mahine me, 1 January aur 1 July ko, dobara tay hoti hai. Byaj bhi chhah mahine par milta hai.</p>\n<h3>Mukhya jaankari</h3>\n<table class=\"info-table\"><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Byaj dar</td><td>1 July se 31 Dec 2026 tak 8.05 percent saalana</td></tr><tr><td>Formula</td><td>NSC dar 7.70 percent aur 0.35 percent adhik</td></tr><tr><td>Avadhi</td><td>7 saal</td></tr><tr><td>Nyuntam</td><td>Rs 1,000, phir Rs 1,000 ke gunank me</td></tr></table>\n<h3>Yogyata</h3>\n<ul><li>Bharat me rehne wala vyakti is bond me nivesh kar sakta hai, niyamon ke anusar.</li><li>Adhiktam nivesh ki samanya seema nahi batayi jaati.</li><li>Paisa saat saal ke liye band rehta hai; varishth nagrikon ke liye seemit samay-purv nikaasi ke niyam hain.</li><li>Byaj taxable hai aur TDS ke niyam lagu ho sakte hain.</li></ul>\n<h3>Dastavej</h3>\n<ul><li>PAN card aur pehchan ka praman</li><li>Pate ka praman</li><li>Bank khate ki jaankari, byaj aur maturity ke liye</li><li>Nominee ki jaankari</li></ul>\n<h3>Kaise karein</h3>\n<ol><li>RBI Retail Direct portal ya adhikrit bank shakha se jaankari lein.</li><li>Form bhar kar KYC aur bank jaankari dein.</li><li>Rakam jama karke bond ki raseed ya holding statement sambhalein.</li><li>Har chhah mahine me nayi dar aur byaj credit jaanchein.</li></ol>\n<p><b>Dhyaan dein:</b> 8.05 percent dar sirf July-Dec 2026 ke liye thi. Agli dar NSC dar ke hisab se kam ya zyada ho sakti hai, isliye nivesh se pehle official site par check karein.</p>",
+    "en": "<p>Floating Rate Savings Bonds, 2020 (Taxable) are seven-year bonds issued by the Government of India. Their special feature is that the interest rate is not fixed for the whole term. The rate is set 0.35 percent above the National Savings Certificate, or NSC, rate and is reset every six months on 1 January and 1 July. Interest is also paid half-yearly.</p>\n<h3>Key information</h3>\n<table class=\"info-table\"><tr><th>Point</th><th>Details</th></tr><tr><td>Interest rate</td><td>8.05 percent a year from 1 July to 31 Dec 2026</td></tr><tr><td>Formula</td><td>NSC rate of 7.70 percent plus 0.35 percent</td></tr><tr><td>Term</td><td>7 years</td></tr><tr><td>Minimum</td><td>Rs 1,000, then in multiples of Rs 1,000</td></tr></table>\n<h3>Eligibility</h3>\n<ul><li>A person resident in India can invest in this bond, as per the rules.</li><li>No general maximum investment limit is stated.</li><li>Money stays locked for seven years; limited early exit rules exist for senior citizens.</li><li>Interest is taxable and TDS rules can apply.</li></ul>\n<h3>Documents</h3>\n<ul><li>PAN card and identity proof</li><li>Address proof</li><li>Bank account details for interest and maturity credit</li><li>Nominee details</li></ul>\n<h3>How to apply</h3>\n<ol><li>Get details from the RBI Retail Direct portal or an authorised bank branch.</li><li>Fill the form and submit KYC and bank details.</li><li>Deposit the amount and keep the bond receipt or holding statement safe.</li><li>Check the new rate and interest credit every six months.</li></ol>\n<p><b>Please note:</b> The 8.05 percent rate applied only to July-Dec 2026. The next rate can go down or up with the NSC rate, so check the official website before investing.</p>"
+  }
+},
+{
+  "id": "pm-aasha-yojana",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM AASHA Yojana: Dalhan-Tilhan par MSP ka Suraksha Kavach",
+    "en": "PM AASHA Scheme: MSP Price Protection for Pulses and Oilseeds"
+  },
+  "excerpt": {
+    "hi": "Fasal ka bhaav MSP se neeche gire to PM AASHA ke tahat kharid ya keemat ke antar ka bhugtan mil sakta hai. Janiye kaun si faslein aur kaise registration karein.",
+    "en": "When market prices fall below MSP, PM AASHA supports procurement or price-difference payment. See covered crops and how to register."
+  },
+  "tags": [
+    "PM AASHA",
+    "MSP",
+    "dalhan",
+    "tilhan",
+    "NAFED",
+    "kisan"
+  ],
+  "official": {
+    "name": "Ministry of Agriculture and Farmers Welfare",
+    "url": "https://agriwelfare.gov.in"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri Annadata Aay Sanrakshan Abhiyan, yaani PM AASHA, 2018 me shuru hua keemat-suraksha ka bada dhancha hai. Iska maksad saaf hai: jab bazaar me dalhan, tilhan ya khopra ka bhaav ghoshit Minimum Support Price (MSP) se neeche chala jaye, to kisan ko majboori me sasti fasal na bechni pade. Iske chaar hisse hain: Price Support Scheme (PSS) me sarkari agency MSP par kharid karti hai, Price Deficiency Payment Scheme (PDPS) me kharid ke bina keemat ka antar seedha khate me aata hai, Market Intervention Scheme (MIS) jaldi kharab hone wali bagwani upaj ke liye hai, aur Price Stabilization Fund upbhoktaon ke liye bhandar rakhta hai. Kharid aam taur par NAFED aur NCCF jaisi kendriya agencies rajya sarkar ke anurodh par karti hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Shuruaat</th><td>September 2018</td></tr><tr><th>Faslein</th><td>Suchit dalhan, tilhan aur khopra</td></tr><tr><th>PDPS bhugtan</th><td>MSP aur bazaar bhaav ka antar, MSP ke 15% tak</td></tr><tr><th>Kharid agency</th><td>NAFED, NCCF aadi</td></tr><tr><th>Bhugtan</th><td>Seedha kisan ke bank khate me</td></tr></table><h3>Yogyata</h3><ul><li>Kisan pehle se registered ho aur zameen ka record sahi ho</li><li>Fasal us season ke liye suchit ho aur Fair Average Quality ki ho</li><li>Kharid usi rajya me ghoshit ho jahan fasal bechi ja rahi hai</li><li>PDPS me bikri suchit mandi me pardarshi nilami se ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Zameen ka record (khatauni)</li><li>Bank passbook, khata Aadhaar se juda ho</li><li>Mobile number</li><li>Fasal aur bovaai se judi jaankari, jahan maangi jaye</li></ul><h3>Kaise karein</h3><ol><li>Season shuru hone se pehle NAFED ke e-Samridhi ya NCCF ke e-Samyukti portal par, ya najdeeki kharid kendra par registration karein</li><li>Apne rajya me us fasal ki kharid ghoshit hui hai ya nahi, yeh jila krishi karyalaya se confirm karein</li><li>Fasal saaf-suthri karke ghoshit kendra ya mandi me tay samay par le jayein</li><li>Quality jaanch ke baad tol aur rasid sambhal kar rakhein</li><li>Bhugtan bank khate me aane par SMS aur passbook se milan karein</li></ol><h3>Dhyaan dein</h3><p>Har season har rajya me har fasal ki kharid nahi hoti; yeh rajya ke anurodh aur kendra ki manjuri par nirbhar hai. Tur, urad aur masur ke liye vishesh vyavastha ki ghoshna samay-samay par hoti hai, isliye registration se pehle apne jile ki taja ghoshna zaroor dekhein. Kisi bicholiye ko registration ke naam par paise na dein.</p>",
+    "en": "<p>The Pradhan Mantri Annadata Aay Sanrakshan Abhiyan, or PM AASHA, launched in 2018, is the government's main price-support framework. Its purpose is simple: when market prices of pulses, oilseeds or copra fall below the announced Minimum Support Price (MSP), farmers should not be forced into distress sales. It has four components. Under the Price Support Scheme (PSS), agencies procure at MSP. Under the Price Deficiency Payment Scheme (PDPS), the price difference is paid directly without physical procurement. The Market Intervention Scheme (MIS) covers perishable horticultural produce, and the Price Stabilization Fund maintains buffer stocks for consumers. Procurement is usually done by central agencies such as NAFED and NCCF at the request of state governments.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Launched</th><td>September 2018</td></tr><tr><th>Crops</th><td>Notified pulses, oilseeds and copra</td></tr><tr><th>PDPS payment</th><td>Difference between MSP and market price, up to 15% of MSP</td></tr><tr><th>Agencies</th><td>NAFED, NCCF and others</td></tr><tr><th>Payment</th><td>Directly into the farmer's bank account</td></tr></table><h3>Eligibility</h3><ul><li>Farmer must be pre-registered with valid land records</li><li>Crop must be notified for that season and of Fair Average Quality</li><li>Procurement must be announced in the state of sale</li><li>Under PDPS, sale must happen through transparent auction in a notified market yard</li></ul><h3>Documents needed</h3><ul><li>Aadhaar card</li><li>Land record</li><li>Bank passbook with Aadhaar-linked account</li><li>Mobile number</li><li>Crop and sowing details where asked</li></ul><h3>How to apply</h3><ol><li>Register before the season on NAFED's e-Samridhi or NCCF's e-Samyukti portal, or at the nearest procurement centre</li><li>Confirm with the district agriculture office whether procurement for your crop is announced in your state</li><li>Take cleaned produce to the notified centre or mandi within the stipulated period</li><li>Keep the weighment and quality receipt safely</li><li>Match the bank credit with SMS and passbook entries</li></ol><h3>Please note</h3><p>Procurement is not automatic for every crop in every state each season; it depends on the state's request and central approval. Special arrangements for tur, urad and masur are announced from time to time, so check your district's latest notification before registering. Never pay any middleman for registration.</p>"
+  }
+},
+{
+  "id": "rashtriya-krishi-vikas-yojana",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Rashtriya Krishi Vikas Yojana (RKVY): Rajya ke Project se Kisan ko Laabh Kaise Mile",
+    "en": "Rashtriya Krishi Vikas Yojana (RKVY): How Farmers Benefit Through State Projects"
+  },
+  "excerpt": {
+    "hi": "RKVY me kisan ko kendra se seedha paisa nahi milta; rajya sarkar project banati hai. Samjhiye iska paisa kahan lagta hai aur laabh kahan se milega.",
+    "en": "RKVY does not pay farmers directly from the Centre; states design projects. Understand where the money goes and how to access benefits."
+  },
+  "tags": [
+    "RKVY",
+    "PM-RKVY",
+    "krishi vikas",
+    "rajya yojana",
+    "kisan"
+  ],
+  "official": {
+    "name": "RKVY Portal, Department of Agriculture and Farmers Welfare",
+    "url": "https://rkvy.nic.in"
+  },
+  "body": {
+    "hi": "<p>Rashtriya Krishi Vikas Yojana 2007 me shuru hui thi aur ab Pradhan Mantri RKVY ke roop me kai krishi karyakramon ko ek chhat ke neeche laati hai, jaise mitti swasthya, varsha-aadharit kshetra vikas, paramparagat kheti, krishi yantrikaran aur Per Drop More Crop. Is yojana ki khaasiyat yeh hai ki kendra rajyon ko paisa aur azaadi deta hai ki ve apni mitti, jalvayu aur zaroorat ke hisaab se project chunein. Aam rajyon me kharch ka anupaat kendra aur rajya ke beech 60:40 rehta hai, poorvottar aur Himalayi rajyon me 90:10, aur kendra shasit pradeshon me kendra poora kharch uthata hai. Isi liye ek rajya me jo suvidha milti hai, dusre rajya me usi naam se mile, yeh zaroori nahi.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Shuruaat</th><td>2007</td></tr><tr><th>Prakriti</th><td>Kendra-prayojit yojana, rajya project banate hain</td></tr><tr><th>Kharch anupaat</th><td>60:40 aam rajya, 90:10 poorvottar/Himalayi rajya</td></tr><tr><th>Mukhya kshetra</th><td>Mitti, sinchai, jaivik kheti, yantra, fasal vividhikaran</td></tr><tr><th>Seedha cash</th><td>Kisan ko kendra se seedha bhugtan nahi</td></tr></table><h3>Yogyata</h3><ul><li>Laabh rajya ke approved project ke hisaab se milta hai</li><li>Kisan, samooh, FPO ya agri-startup apne rajya ki sharton par shamil ho sakte hain</li><li>Agri-startup ghatak me naye vichaar aur project report zaroori hoti hai</li><li>Har ghatak ki yogyata alag hai, isliye rajya ki ghoshna padhein</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar aur bank vivaran</li><li>Zameen ya samooh se juda record, jahan laagu ho</li><li>Project prastaav ya DPR, startup/FPO ke liye</li><li>Rajya vibhaag dwara maange gaye anya dastavej</li></ul><h3>Kaise karein</h3><ol><li>Pehle apne rajya ke krishi vibhaag ki website ya jila krishi karyalaya se pata karein ki is saal kaun se project chal rahe hain</li><li>Apni zaroorat se milta ghatak chunein, jaise yantra, sinchai ya jaivik kheti</li><li>Block ya jila star par aavedan ki antim tithi aur form ki jaankari lein</li><li>Form ke saath maange gaye dastavej jama karke rasid lein</li><li>Chayan soochi aur subsidy ki sthiti rajya portal par dekhte rahein</li></ol><h3>Dhyaan dein</h3><p>RKVY portal rajyon ke project ki nigrani ke liye hai, kisan ke vyaktigat aavedan ke liye nahi. Koi vyakti kendra se RKVY ka paisa dilane ke naam par fees maange to savdhaan rahein. Apne rajya ki yojana, rakam aur antim tithi hi asal jaankari hai, kyunki yeh rajya ke hisaab se badalti hai.</p>",
+    "en": "<p>The Rashtriya Krishi Vikas Yojana began in 2007 and now, as PM-RKVY, brings several agriculture programmes under one umbrella, including soil health, rainfed area development, organic farming, farm mechanisation and Per Drop More Crop. Its special feature is that the Centre gives states both funds and freedom to choose projects suited to their soil, climate and priorities. In general states the cost is shared 60:40 between Centre and state, 90:10 in North Eastern and Himalayan states, and fully by the Centre in Union Territories. That is why a facility available in one state may not exist under the same name in another.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Launched</th><td>2007</td></tr><tr><th>Nature</th><td>Centrally sponsored; states design projects</td></tr><tr><th>Cost sharing</th><td>60:40 general states, 90:10 NE/Himalayan states</td></tr><tr><th>Focus areas</th><td>Soil, irrigation, organic farming, machinery, crop diversification</td></tr><tr><th>Direct cash</th><td>No direct payment from Centre to farmer</td></tr></table><h3>Eligibility</h3><ul><li>Benefits depend on the state's approved projects</li><li>Farmers, groups, FPOs or agri-startups may join as per state conditions</li><li>The agri-startup component needs a new idea and project report</li><li>Each component has separate eligibility, so read the state notification</li></ul><h3>Documents needed</h3><ul><li>Aadhaar and bank details</li><li>Land or group records where applicable</li><li>Project proposal or DPR for startups/FPOs</li><li>Other documents asked by the state department</li></ul><h3>How to apply</h3><ol><li>First check your state agriculture department website or district agriculture office for projects running this year</li><li>Choose the component matching your need, such as machinery, irrigation or organic farming</li><li>Get the application form and last date at block or district level</li><li>Submit documents and keep the receipt</li><li>Track selection lists and subsidy status on the state portal</li></ol><h3>Please note</h3><p>The RKVY portal monitors state projects; it is not for individual farmer applications. Beware of anyone charging a fee to get RKVY money from the Centre. Your state's scheme, amount and last date are the real information, because they vary by state.</p>"
+  }
+},
+{
+  "id": "krishi-yantra-subsidy-smam",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Krishi Yantra Subsidy (SMAM): Tractor aur Machine par 40-50% Tak Anudan",
+    "en": "Farm Machinery Subsidy (SMAM): 40-50% Assistance on Tractors and Implements"
+  },
+  "excerpt": {
+    "hi": "Chhote, SC/ST aur mahila kisanon ko machine ki keemat par 50% tak, anya kisanon ko 40% tak subsidy mil sakti hai. Aavedan ka sahi tarika janiye.",
+    "en": "Small, SC/ST and women farmers may get up to 50% subsidy on machinery, others up to 40%. Learn the correct application route."
+  },
+  "tags": [
+    "SMAM",
+    "krishi yantra",
+    "tractor subsidy",
+    "machine anudan",
+    "agrimachinery"
+  ],
+  "official": {
+    "name": "DBT Agri Machinery Portal",
+    "url": "https://agrimachinery.nic.in"
+  },
+  "body": {
+    "hi": "<p>Sub-Mission on Agricultural Mechanization, yaani SMAM, kisanon ko tractor, power tiller, bovaai machine, harvester aur anya krishi yantra kharidne me madad karta hai. Ab yeh PM-RKVY ke ghatak ke roop me chalta hai, lekin aavedan ka mukhya portal agrimachinery.nic.in hi hai. Vyaktigat kharid par chhote aur seemant kisan, SC/ST kisan, mahila kisan aur poorvottar/Himalayi kshetra ke kisanon ko machine ki keemat ka 50% tak, jabki anya kisanon ko 40% tak anudan mil sakta hai. Dhyaan rahe, pratishat ke saath har machine ke liye adhiktam seema bhi tay hai; jo rakam kam hogi, wahi milegi. Samooh, FPO aur panchayat ke liye Custom Hiring Centre aur Farm Machinery Bank par alag, badi sahayata ka pravdhaan hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Subsidy dar</th><td>50% vishesh varg, 40% anya kisan</td></tr><tr><th>Seema</th><td>Har machine ke liye adhiktam rakam tay</td></tr><tr><th>Portal</th><td>agrimachinery.nic.in (DBT Agri Machinery)</td></tr><tr><th>Chayan</th><td>Lakshya aur budget ke hisaab se, kai rajyon me lottery</td></tr><tr><th>Bhugtan</th><td>DBT se bank khate me</td></tr></table><h3>Yogyata</h3><ul><li>Aavedak kisan ho aur uske naam zameen ka record ho, rajya ke niyam anusaar</li><li>Machine suchit model ho aur adhikrit dealer se kharidi jaye</li><li>Pehle manjuri, phir kharid ka niyam kai rajyon me laagu hai</li><li>Ek kisan ko ek machine par ek baar hi laabh, niyamon ke anusaar</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Zameen ka record</li><li>Bank passbook</li><li>Jaati praman patra, SC/ST varg ke liye</li><li>Machine ka quotation aur dealer vivaran</li></ul><h3>Kaise karein</h3><ol><li>agrimachinery.nic.in par kisan ke roop me registration karein</li><li>Apne rajya me aavedan khula hai ya nahi aur lakshya kitna hai, yeh dekhein</li><li>Machine aur model chun kar online aavedan karein</li><li>Chayan ya manjuri patra milne ke baad hi machine kharidein</li><li>Bill, photo aur jaanch ke baad subsidy DBT se khate me aati hai</li></ol><h3>Dhyaan dein</h3><p>Subsidy ki rakam machine, model aur rajya ke hisaab se badal sakti hai, isliye kharid se pehle jila krishi karyalaya se vartaman seema confirm karein. Manjuri se pehle kharidi gayi machine par aksar anudan nahi milta. Koi 'PM Kisan Tractor Yojana' ke naam par badi rakam ka vaada kare to pehle official portal par jaanch karein.</p>",
+    "en": "<p>The Sub-Mission on Agricultural Mechanization, or SMAM, helps farmers buy tractors, power tillers, seed drills, harvesters and other farm implements. It now works as a component of PM-RKVY, but applications mainly run through agrimachinery.nic.in. For individual purchase, small and marginal farmers, SC/ST farmers, women farmers and farmers of North Eastern and Himalayan regions may get up to 50% of the machine cost, while other farmers may get up to 40%. Along with the percentage, a maximum ceiling is fixed for each machine; whichever amount is lower is paid. Groups, FPOs and panchayats have separate, larger support for Custom Hiring Centres and Farm Machinery Banks.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Subsidy rate</th><td>50% special categories, 40% other farmers</td></tr><tr><th>Ceiling</th><td>Maximum amount fixed per machine</td></tr><tr><th>Portal</th><td>agrimachinery.nic.in (DBT Agri Machinery)</td></tr><tr><th>Selection</th><td>As per target and budget; lottery in many states</td></tr><tr><th>Payment</th><td>DBT into bank account</td></tr></table><h3>Eligibility</h3><ul><li>Applicant must be a farmer with land records as per state rules</li><li>Machine must be a listed model bought from an authorised dealer</li><li>Approval first, purchase later rule applies in many states</li><li>One benefit per machine per farmer as per rules</li></ul><h3>Documents needed</h3><ul><li>Aadhaar card</li><li>Land record</li><li>Bank passbook</li><li>Caste certificate for SC/ST category</li><li>Machine quotation and dealer details</li></ul><h3>How to apply</h3><ol><li>Register as a farmer on agrimachinery.nic.in</li><li>Check whether applications are open in your state and what the target is</li><li>Select machine and model and apply online</li><li>Buy the machine only after selection or approval letter</li><li>After bill, photo and verification, subsidy reaches the account by DBT</li></ol><h3>Please note</h3><p>Subsidy amounts vary by machine, model and state, so confirm the current ceiling with the district agriculture office before buying. Machines bought before approval often do not get assistance. If anyone promises a large amount in the name of a 'PM Kisan Tractor Yojana', verify it on the official portal first.</p>"
+  }
+},
+{
+  "id": "pmfme-khadya-prasanskaran-yojana",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PMFME Yojana: Khadya Prasanskaran Unit par 35% Subsidy, 10 Lakh Tak",
+    "en": "PMFME Scheme: 35% Subsidy up to Rs 10 Lakh for Food Processing Units"
+  },
+  "excerpt": {
+    "hi": "Achaar, masala, aata, tel ya anya khadya unit lagana hai to PMFME me credit-linked subsidy mil sakti hai. Shartein aur aavedan samjhiye.",
+    "en": "Planning a pickle, spice, flour or oil unit? PMFME offers credit-linked subsidy. Understand conditions and application steps."
+  },
+  "tags": [
+    "PMFME",
+    "food processing",
+    "khadya prasanskaran",
+    "ODOP",
+    "subsidy"
+  ],
+  "official": {
+    "name": "Ministry of Food Processing Industries",
+    "url": "https://mofpi.gov.in/schemes/pmfme"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri Formalisation of Micro Food Processing Enterprises, yaani PMFME, June 2020 me Khadya Prasanskaran Udyog Mantralaya dwara shuru ki gayi. Iska maksad chhoti aur asangathit khadya ikaiyon ko aupcharik banana, unhe bank loan, training aur bazaar se jodna hai. Vyaktigat ya samooh ikai ke liye eligible project cost par 35% credit-linked capital subsidy milti hai, adhiktam 10 lakh rupaye prati ikai. Isme plant-machinery aur takneeki civil kaam shamil hai, lekin zameen ki keemat shamil nahi. Labharthi ko kam se kam 10% apna yogdaan dena hota hai aur baaki rakam bank loan se aati hai. Yojana One District One Product (ODOP) drishti par chalti hai, taaki jile ke khaas utpaad ko badhava mile.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Subsidy</th><td>35% eligible cost, adhiktam 10 lakh prati ikai</td></tr><tr><th>Apna yogdaan</th><td>Kam se kam 10%</td></tr><tr><th>Sajha suvidha</th><td>35%, adhiktam 3 crore tak, samooh/FPO ke liye</td></tr><tr><th>SHG seed capital</th><td>40,000 prati sadasya, adhiktam 4 lakh prati SHG</td></tr><tr><th>Mantralaya</th><td>Khadya Prasanskaran Udyog Mantralaya</td></tr></table><h3>Yogyata</h3><ul><li>Maujuda ya nayi micro khadya prasanskaran ikai ho</li><li>Project bank loan ke yogya ho aur DPR sahi bana ho</li><li>Zameen apni ya kiraye/lease par ho, kagaz saaf hon</li><li>FSSAI aur anya panjikaran ki shartein poori karni hongi</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar, PAN aur bank vivaran</li><li>Project report (DPR) aur machinery quotation</li><li>Zameen/kiraya samjhauta ke kagaz</li><li>Udyam panjikaran, jahan laagu ho</li><li>Photo aur pata praman</li></ul><h3>Kaise karein</h3><ol><li>Apne jile ke ODOP utpaad aur PMFME ki vartaman sthiti jila sansadhan vyakti (DRP) se confirm karein</li><li>Online MIS portal par aavedan aur DPR jama karein</li><li>Jila star ki jaanch ke baad aavedan bank ko bheja jata hai</li><li>Bank loan manjur kare to apna yogdaan jama karke unit sthapit karein</li><li>Jaanch ke baad subsidy loan khate me samaayojit hoti hai</li></ol><h3>Dhyaan dein</h3><p>Yeh subsidy nakad haath me nahi milti; yeh bank loan se judi hai, isliye loan ki manjuri sabse badi shart hai. Yojana ki avadhi aur aavedan ki sthiti samay-samay par badalti hai, isliye DPR par kharch karne se pehle rajya nodal agency ya DRP se confirm karein ki aavedan khule hain ya nahi.</p>",
+    "en": "<p>The Pradhan Mantri Formalisation of Micro Food Processing Enterprises, or PMFME, was launched in June 2020 by the Ministry of Food Processing Industries. It aims to formalise small, unorganised food units and connect them with bank credit, training and markets. Individual or group units can get 35% credit-linked capital subsidy on eligible project cost, up to Rs 10 lakh per unit. Plant, machinery and technical civil work are included, but land cost is not. The beneficiary must contribute at least 10% and the balance comes as a bank loan. The scheme follows the One District One Product (ODOP) approach to promote each district's special product.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Subsidy</th><td>35% of eligible cost, up to Rs 10 lakh per unit</td></tr><tr><th>Own contribution</th><td>Minimum 10%</td></tr><tr><th>Common infrastructure</th><td>35%, up to Rs 3 crore for groups/FPOs</td></tr><tr><th>SHG seed capital</th><td>Rs 40,000 per member, up to Rs 4 lakh per SHG</td></tr><tr><th>Ministry</th><td>Ministry of Food Processing Industries</td></tr></table><h3>Eligibility</h3><ul><li>Existing or new micro food processing unit</li><li>Project must be bankable with a sound DPR</li><li>Land owned or on rent/lease with clear papers</li><li>FSSAI and other registration conditions must be met</li></ul><h3>Documents needed</h3><ul><li>Aadhaar, PAN and bank details</li><li>Project report (DPR) and machinery quotations</li><li>Land or rent agreement papers</li><li>Udyam registration where applicable</li><li>Photo and address proof</li></ul><h3>How to apply</h3><ol><li>Confirm your district's ODOP product and current PMFME status with the District Resource Person (DRP)</li><li>Apply with DPR on the online MIS portal</li><li>After district scrutiny, the application goes to the bank</li><li>On loan sanction, deposit your contribution and set up the unit</li><li>After verification, subsidy is adjusted in the loan account</li></ol><h3>Please note</h3><p>This subsidy is not paid in cash; it is linked to a bank loan, so loan sanction is the key condition. The scheme period and application status change from time to time, so before spending on a DPR, confirm with the state nodal agency or DRP whether applications are open.</p>"
+  }
+},
+{
+  "id": "madhumakkhi-palan-honey-mission",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Madhumakkhi Palan: Honey Mission me 50-75% Tak Sahayata, Registration Kaise Karein",
+    "en": "Beekeeping: 50-75% Assistance under Honey Mission and How to Register"
+  },
+  "excerpt": {
+    "hi": "Shahad ke saath fasal ki paidavaar bhi badh sakti hai. National Beekeeping and Honey Mission ki sahayata dar aur Madhukranti registration janiye.",
+    "en": "Honey plus better crop pollination. Know assistance rates under the National Beekeeping and Honey Mission and Madhukranti registration."
+  },
+  "tags": [
+    "madhumakkhi palan",
+    "honey mission",
+    "NBHM",
+    "shahad",
+    "Madhukranti"
+  ],
+  "official": {
+    "name": "National Bee Board",
+    "url": "https://nbb.gov.in"
+  },
+  "body": {
+    "hi": "<p>National Beekeeping and Honey Mission (NBHM) Krishi Mantralaya ki kendriya yojana hai, jise National Bee Board chalata hai. Iska uddeshya vaigyanik madhumakkhi palan, shudh shahad utpaadan aur paragan se fasal paidavaar badhana hai. Project aadharit sahayata me vyaktigat labharthi, society, firm ya company ko aam rajyon me 50%, jabki SHG, sahkari samiti, FPO jaise samoohon ko 75% tak sahayata ka pravdhaan hai. Poorvottar aur Himalayi rajyon me yeh dar 90% tak hai. Kisan ke apne bee box aur colony ke liye aksar rajya bagwani mission (MIDH) ke tahat alag sahayata milti hai, jiski dar aur seema rajya ke hisaab se hoti hai. Isliye pehle yeh tay karein ki aap vyaktigat palak hain ya samooh project lagana chahte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Vyaktigat sahayata</th><td>50% (aam rajya, project aadhar par)</td></tr><tr><th>Samooh/FPO/SHG</th><td>75% tak</td></tr><tr><th>Poorvottar/Himalayi rajya</th><td>90% tak</td></tr><tr><th>Nodal agency</th><td>National Bee Board</td></tr><tr><th>Registration</th><td>Madhukranti portal</td></tr></table><h3>Yogyata</h3><ul><li>Vyaktigat palak, SHG, FPO, sahkari samiti ya firm aavedan kar sakte hain</li><li>Training lena laabhdayak aur kai jagah zaroori hota hai</li><li>Apiary ke liye upyukt jagah aur phoolon wala kshetra ho</li><li>Samooh project ke liye panjikaran aur prastaav zaroori hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar aur bank vivaran</li><li>Training praman patra, yadi ho</li><li>Samooh/FPO panjikaran kagaz, jahan laagu ho</li><li>Project prastaav aur lagat anumaan</li><li>Zameen ya jagah se juda kagaz</li></ul><h3>Kaise karein</h3><ol><li>Madhukranti portal par palak ke roop me registration karein</li><li>Najdeeki KVK ya jila bagwani karyalaya se training ki jaankari lein</li><li>Vyaktigat box ke liye rajya bagwani mission ki yojana aur dar confirm karein</li><li>Samooh project ho to prastaav jila/rajya samiti ke maadhyam se National Bee Board tak bheja jata hai</li><li>Manjuri ke baad hi kharid aur sthapna karein, bill sambhal kar rakhein</li></ol><h3>Dhyaan dein</h3><p>Sahayata ki dar project ke prakar aur rajya ke hisaab se badalti hai; keval pratishat dekh kar bada kharch na karein. Shahad bechne ke liye shuddhata, packing aur FSSAI se judi shartein bhi samajh lein. Yojana ki vartaman avadhi aur naye prastaav ki sthiti National Bee Board ya rajya bagwani vibhaag se confirm karein.</p>",
+    "en": "<p>The National Beekeeping and Honey Mission (NBHM) is a central scheme of the Agriculture Ministry, implemented by the National Bee Board. It promotes scientific beekeeping, quality honey production and higher crop yields through pollination. Under project-based assistance, individuals, societies, firms or companies in general states may get 50%, while groups such as SHGs, cooperatives and FPOs may get up to 75%. In North Eastern and Himalayan states the rate goes up to 90%. For a farmer's own bee boxes and colonies, support often comes through the state horticulture mission (MIDH), with rates and limits varying by state. So first decide whether you are an individual beekeeper or planning a group project.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Individual assistance</th><td>50% (general states, project based)</td></tr><tr><th>Groups/FPOs/SHGs</th><td>Up to 75%</td></tr><tr><th>NE/Himalayan states</th><td>Up to 90%</td></tr><tr><th>Nodal agency</th><td>National Bee Board</td></tr><tr><th>Registration</th><td>Madhukranti portal</td></tr></table><h3>Eligibility</h3><ul><li>Individual beekeepers, SHGs, FPOs, cooperatives or firms may apply</li><li>Training is useful and required in many places</li><li>Suitable apiary site with flowering area</li><li>Group projects need registration and a proposal</li></ul><h3>Documents needed</h3><ul><li>Aadhaar and bank details</li><li>Training certificate, if any</li><li>Group/FPO registration papers where applicable</li><li>Project proposal and cost estimate</li><li>Land or site related papers</li></ul><h3>How to apply</h3><ol><li>Register as a beekeeper on the Madhukranti portal</li><li>Ask the nearest KVK or district horticulture office about training</li><li>For individual boxes, confirm the state horticulture mission scheme and rate</li><li>Group proposals go through district/state committees to the National Bee Board</li><li>Purchase and install only after approval, and keep bills safely</li></ol><h3>Please note</h3><p>Assistance rates vary by project type and state; do not spend heavily just by looking at percentages. Also understand purity, packing and FSSAI conditions for selling honey. Confirm the mission's current period and status of new proposals with the National Bee Board or state horticulture department.</p>"
+  }
+},
+{
+  "id": "pm-kisan-maandhan-yojana",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Kisan Maandhan Yojana: 55-200 Rupaye Mahina Jama, 60 Saal ke Baad 3,000 Pension",
+    "en": "PM Kisan Maandhan Yojana: Pay Rs 55-200 Monthly, Get Rs 3,000 Pension after 60"
+  },
+  "excerpt": {
+    "hi": "18-40 saal ke chhote-seemant kisan ke liye swaichhik pension yojana. Anshdaan, yogyata aur CSC se namankan ka tarika janiye.",
+    "en": "Voluntary pension scheme for small and marginal farmers aged 18-40. Know contribution, eligibility and CSC enrolment."
+  },
+  "tags": [
+    "PM Kisan Maandhan",
+    "kisan pension",
+    "PM-KMY",
+    "maandhan"
+  ],
+  "official": {
+    "name": "Maandhan Portal",
+    "url": "https://maandhan.in"
+  },
+  "body": {
+    "hi": "<p>Pradhan Mantri Kisan Maan-Dhan Yojana chhote aur seemant kisanon ke budhape ke liye swaichhik aur anshdaan-aadharit pension yojana hai, jo 9 August 2019 se laagu hai. Isme 18 se 40 saal ki umar me judne wala kisan har mahine chhoti rakam jama karta hai aur kendra sarkar utni hi rakam apni ore se jodti hai. 60 saal poore hone par kisan ko kam se kam 3,000 rupaye mahina pension milti hai. Kisan ki mrityu ke baad jeevan saathi ko uski aadhi, yaani 1,500 rupaye mahina, parivaar pension ka pravdhaan hai. Pension fund ka prabandhan LIC karta hai. Jitni kam umar me judenge, mahina anshdaan utna kam hoga, isliye yuva kisan ke liye yeh khaas upyogi hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Pension</th><td>60 saal ke baad 3,000 rupaye mahina</td></tr><tr><th>Parivaar pension</th><td>Jeevan saathi ko 1,500 rupaye mahina</td></tr><tr><th>Anshdaan</th><td>55 se 200 rupaye mahina, umar ke hisaab se</td></tr><tr><th>Sarkar ka yogdaan</th><td>Kisan ke barabar rakam</td></tr><tr><th>Fund prabandhak</th><td>LIC</td></tr></table><h3>Yogyata</h3><ul><li>Umar 18 se 40 saal ke beech ho</li><li>Kheti yogya zameen 2 hectare tak ho</li><li>Naam rajya ke bhu-abhilekh me darj ho, niyamon ke anusaar</li><li>NPS, EPFO, ESIC, aaykar daata ya sarkari karmchari jaise bahar rakhe vargon me na ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Bank passbook ya khata vivaran</li><li>Mobile number</li><li>Zameen se juda record, maange jaane par</li></ul><h3>Kaise karein</h3><ol><li>Najdeeki Common Service Centre (CSC) jayein, namankan muft hai</li><li>Aadhaar aur bank vivaran dekar umar ke hisaab se anshdaan jaanein</li><li>Auto-debit ki sahmati dein taaki har mahine rakam kat-ti rahe</li><li>Maandhan card aur rasid sambhal kar rakhein</li><li>Bank khata badle to CSC ya portal par vivaran turant update karein</li></ol><h3>Dhyaan dein</h3><p>Yeh pension rakam tay hai aur mehangai ke saath apne aap nahi badhti, isliye ise budhape ki ek sahayata samjhein, poori aay ka vikalp nahi. Anshdaan beech me rukne par niyamon ke hisaab se asar pad sakta hai, isliye judne se pehle CSC par bahar nikalne aur mrityu ki sthiti ke niyam bhi pooch lein.</p>",
+    "en": "<p>The Pradhan Mantri Kisan Maan-Dhan Yojana is a voluntary, contributory old-age pension scheme for small and marginal farmers, effective from 9 August 2019. A farmer joining between 18 and 40 years pays a small monthly amount and the Central Government contributes an equal amount. On attaining 60 years, the farmer receives a minimum pension of Rs 3,000 per month. After the pensioner's death, the spouse is entitled to half of it, that is Rs 1,500 per month as family pension. LIC manages the pension fund. The younger you join, the lower the monthly contribution, which makes it especially useful for young farmers.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Pension</th><td>Rs 3,000 per month after age 60</td></tr><tr><th>Family pension</th><td>Rs 1,500 per month to spouse</td></tr><tr><th>Contribution</th><td>Rs 55 to Rs 200 per month by entry age</td></tr><tr><th>Government share</th><td>Equal to farmer's contribution</td></tr><tr><th>Fund manager</th><td>LIC</td></tr></table><h3>Eligibility</h3><ul><li>Age between 18 and 40 years</li><li>Cultivable land up to 2 hectares</li><li>Name in state land records as per rules</li><li>Not in excluded categories such as NPS, EPFO, ESIC, income-tax payer or government employee</li></ul><h3>Documents needed</h3><ul><li>Aadhaar card</li><li>Bank passbook or account details</li><li>Mobile number</li><li>Land record if asked</li></ul><h3>How to apply</h3><ol><li>Visit the nearest Common Service Centre (CSC); enrolment is free</li><li>Give Aadhaar and bank details and know contribution by your age</li><li>Give auto-debit consent so the amount is deducted monthly</li><li>Keep the Maandhan card and receipt safely</li><li>Update details at CSC or portal if your bank account changes</li></ol><h3>Please note</h3><p>The pension amount is fixed and does not rise automatically with inflation, so treat it as one support in old age, not a full income replacement. Stopping contributions midway can affect benefits as per rules, so ask at the CSC about exit and death-related provisions before joining.</p>"
+  }
+},
+{
+  "id": "kisan-fpo-gathan-yojana",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Kisan FPO Gathan Yojana: Samooh Banakar Behtar Daam aur Loan ki Suvidha",
+    "en": "Farmer FPO Formation Scheme: Better Prices and Credit through Collective Strength"
+  },
+  "excerpt": {
+    "hi": "10,000 FPO yojana me equity grant, management sahayata aur credit guarantee ka pravdhaan hai. Samjhiye FPO kaise banta hai aur vartaman sthiti kya hai.",
+    "en": "The 10,000 FPO scheme provides equity grant, management support and credit guarantee. Understand how an FPO is formed and the current status."
+  },
+  "tags": [
+    "FPO",
+    "kisan samooh",
+    "SFAC",
+    "equity grant",
+    "credit guarantee"
+  ],
+  "official": {
+    "name": "Small Farmers' Agribusiness Consortium (SFAC)",
+    "url": "https://sfacindia.com"
+  },
+  "body": {
+    "hi": "<p>Farmer Producer Organisation, yaani FPO, kisanon ki apni company ya sahkari sanstha hoti hai. Akele kisan ko beej-khaad mehenga milta hai aur upaj sasti bikti hai, lekin samooh me kharid-bikri, grading, packing aur transport ka kharch bat jata hai aur saude ki taakat badhti hai. Kendriya yojana '10,000 FPO ka gathan aur protsahan' 29 February 2020 ko shuru hui. Isme har naye FPO ko paanch saal tak handholding, teen saal me management kharch ke liye 18 lakh rupaye tak sahayata, prati kisan sadasya 2,000 rupaye tak matching equity grant (adhiktam 15 lakh prati FPO) aur 2 crore rupaye tak ke project loan par credit guarantee ka pravdhaan hai. SFAC, NABARD aur NCDC iski mukhya karyanvayan agencies hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Shuruaat</th><td>29 February 2020</td></tr><tr><th>Management sahayata</th><td>18 lakh tak, 3 saal me</td></tr><tr><th>Equity grant</th><td>2,000 prati sadasya, adhiktam 15 lakh prati FPO</td></tr><tr><th>Credit guarantee</th><td>2 crore tak ke project loan par</td></tr><tr><th>Agencies</th><td>SFAC, NABARD, NCDC aadi</td></tr></table><h3>Yogyata</h3><ul><li>Kisan samooh FPO ke roop me panjikrit ho</li><li>Sadasya kisan hon aur share poonji jama karein</li><li>Board me kam se kam ek mahila sadasya ka pravdhaan hai</li><li>Vyavsay yojana aur hisaab-kitaab pardarshi ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Sadasyon ke Aadhaar aur bank vivaran</li><li>Zameen se juda vivaran</li><li>FPO panjikaran kagaz</li><li>Share poonji ka record</li><li>Vyavsay yojana</li></ul><h3>Kaise karein</h3><ol><li>Apne kshetra ki karyanvayan agency ya jila krishi karyalaya se sampark karein</li><li>Pehle confirm karein ki naye FPO is yojana me liye ja rahe hain ya nahi</li><li>Samooh banakar Cluster Based Business Organisation ke margdarshan me panjikaran karein</li><li>Share poonji jama karke equity grant ke liye aavedan karein</li><li>Bank loan ke liye project report ke saath credit guarantee ki prakriya samjhein</li></ol><h3>Dhyaan dein</h3><p>10,000 FPO ka lakshya February 2025 me poora ho chuka hai aur bane hue FPO ko sahayata yojana avadhi tak jaari hai. Isliye naya samooh banane se pehle SFAC, NABARD ya jila karyalaya se confirm karein ki naye FPO liye ja rahe hain ya nahi. Equity grant aur guarantee FPO ko milti hai, kisi ek kisan ke khate me nahi.</p>",
+    "en": "<p>A Farmer Producer Organisation, or FPO, is a company or cooperative owned by farmers themselves. A lone farmer buys inputs dear and sells produce cheap, but collective purchase and sale, grading, packing and transport share costs and increase bargaining power. The central scheme for formation and promotion of 10,000 FPOs was launched on 29 February 2020. Each new FPO gets handholding for five years, management-cost support up to Rs 18 lakh over three years, matching equity grant up to Rs 2,000 per farmer member (maximum Rs 15 lakh per FPO) and credit guarantee on project loans up to Rs 2 crore. SFAC, NABARD and NCDC are the main implementing agencies.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Launched</th><td>29 February 2020</td></tr><tr><th>Management support</th><td>Up to Rs 18 lakh over 3 years</td></tr><tr><th>Equity grant</th><td>Rs 2,000 per member, up to Rs 15 lakh per FPO</td></tr><tr><th>Credit guarantee</th><td>On project loan up to Rs 2 crore</td></tr><tr><th>Agencies</th><td>SFAC, NABARD, NCDC and others</td></tr></table><h3>Eligibility</h3><ul><li>Farmer group must be registered as an FPO</li><li>Members must be farmers who contribute share capital</li><li>At least one woman member on the Board as per provision</li><li>Transparent business plan and accounts</li></ul><h3>Documents needed</h3><ul><li>Members' Aadhaar and bank details</li><li>Land-related details</li><li>FPO registration papers</li><li>Share capital records</li><li>Business plan</li></ul><h3>How to apply</h3><ol><li>Contact the implementing agency for your area or district agriculture office</li><li>First confirm whether new FPOs are being taken up under the scheme</li><li>Form the group and register with guidance of the Cluster Based Business Organisation</li><li>Collect share capital and apply for equity grant</li><li>Understand credit guarantee process with project report for bank loan</li></ol><h3>Please note</h3><p>The target of 10,000 FPOs was achieved in February 2025 and support to formed FPOs continues for the scheme period. Before forming a new group, confirm with SFAC, NABARD or the district office whether new FPOs are being accepted. Equity grant and guarantee go to the FPO, not to any individual farmer's account.</p>"
+  }
+},
+{
+  "id": "beti-bachao-beti-padhao",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Beti Bachao Beti Padhao: Yojana ka Asli Maksad, Cash ka Vaada Kyun Galat Hai",
+    "en": "Beti Bachao Beti Padhao: Real Purpose of the Scheme and Why Cash Promises Are False"
+  },
+  "excerpt": {
+    "hi": "Yeh yojana beti ki suraksha aur shiksha ke liye jila star par chalti hai, vyaktigat cash ke liye nahi. Sahi jaankari aur madad ke number janiye.",
+    "en": "This scheme works at district level for girls' protection and education, not for individual cash. Know correct facts and helpline numbers."
+  },
+  "tags": [
+    "Beti Bachao Beti Padhao",
+    "BBBP",
+    "Mission Shakti",
+    "beti shiksha"
+  ],
+  "official": {
+    "name": "Ministry of Women and Child Development",
+    "url": "https://wcd.gov.in"
+  },
+  "body": {
+    "hi": "<p>Beti Bachao Beti Padhao 22 January 2015 ko Panipat, Haryana se shuru hui. Iska maksad girte bal ling anupaat ko rokna, ling-aadharit garbhpaat band karna aur beti ki suraksha, shiksha aur bhagidari badhana hai. Ab yeh Mission Shakti ke Sambal up-yojana ka hissa hai aur desh ke sabhi jilon me chalti hai. Isme kendra sarkar jila prashasan ko jagrukta, shiksha aur samnvay ke kaamon ke liye varshik rakam deti hai, jo jile ke janm ling anupaat ke hisaab se 20 lakh, 30 lakh ya 40 lakh rupaye tak hoti hai. Sabse zaroori baat: is yojana me kisi vyakti ya parivaar ko seedha cash, DBT ya form bharne par paisa dene ka koi pravdhaan nahi hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Shuruaat</th><td>22 January 2015, Panipat</td></tr><tr><th>Vartaman dhancha</th><td>Mission Shakti - Sambal</td></tr><tr><th>Jila sahayata</th><td>20-40 lakh varshik, ling anupaat ke hisaab se</td></tr><tr><th>Vyaktigat cash</th><td>Koi pravdhaan nahi</td></tr><tr><th>Helpline</th><td>Mahila 181, Childline 1098, Emergency 112</td></tr></table><h3>Yogyata</h3><ul><li>Yeh vyaktigat aavedan wali yojana nahi hai</li><li>Laabh jila star ke karyakramon se samudaay ko milta hai</li><li>Beti ki shiksha ke liye rajya ki chhatravritti aur anya yojanaen alag se dekhein</li><li>Sukanya Samriddhi jaisi bachat yojana isse alag hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Is yojana ke liye koi form ya dastavej nahi chahiye</li><li>School pravesh ke liye janm praman patra upyogi hai</li><li>Chhatravritti ke liye us yojana ke dastavej alag hote hain</li></ul><h3>Kaise karein</h3><ol><li>Apne jile ke Mahila evam Bal Vikas karyalaya se sthaniya karyakramon ki jaankari lein</li><li>Beti ka janm panjikaran aur samay par teekakaran karayein</li><li>School me pravesh aur upasthiti par dhyaan dein, chhatravritti ki jaankari school se lein</li><li>Ling jaanch ya dabav ki shikayat ho to 181 ya 112 par sampark karein</li><li>Koi cash ke naam par form bharwaye to turant savdhaan ho jayein</li></ol><h3>Dhyaan dein</h3><p>Beti Bachao Beti Padhao ke naam par cash incentive ke farzi form aur website samay-samay par saamne aate rahe hain. Kisi ko fees, OTP ya bank vivaran na dein. Beti ke liye paisa jodna hai to Sukanya Samriddhi Yojana aur rajya ki beti-yojanaon ki jaankari bank, post office ya official website se alag se lein.</p>",
+    "en": "<p>Beti Bachao Beti Padhao was launched on 22 January 2015 from Panipat, Haryana. It aims to stop the declining child sex ratio, prevent gender-biased sex-selective elimination and promote the survival, protection, education and participation of the girl child. It is now part of the Sambal sub-scheme of Mission Shakti and covers all districts of the country. The Centre gives district administrations annual funds for awareness, education and convergence activities, ranging from Rs 20 lakh to Rs 40 lakh depending on the district's sex ratio at birth. Most importantly, there is no provision for direct cash, DBT or money on filling a form to any individual or family under this scheme.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Launched</th><td>22 January 2015, Panipat</td></tr><tr><th>Current structure</th><td>Mission Shakti - Sambal</td></tr><tr><th>District support</th><td>Rs 20-40 lakh yearly by sex ratio</td></tr><tr><th>Individual cash</th><td>No provision</td></tr><tr><th>Helplines</th><td>Women 181, Childline 1098, Emergency 112</td></tr></table><h3>Eligibility</h3><ul><li>This is not an individual application scheme</li><li>Benefits reach the community through district programmes</li><li>For girls' education, check state scholarships separately</li><li>Savings schemes like Sukanya Samriddhi are separate</li></ul><h3>Documents needed</h3><ul><li>No form or document needed for this scheme</li><li>Birth certificate is useful for school admission</li><li>Scholarships have their own document requirements</li></ul><h3>How to apply</h3><ol><li>Ask your district Women and Child Development office about local programmes</li><li>Ensure birth registration and timely immunisation of your daughter</li><li>Focus on school enrolment and attendance; ask the school about scholarships</li><li>Report sex determination or pressure on 181 or 112</li><li>Be alert if anyone gets a form filled promising cash</li></ol><h3>Please note</h3><p>Fake forms and websites promising cash incentives in the name of Beti Bachao Beti Padhao have appeared from time to time. Do not give anyone fees, OTP or bank details. To save for your daughter, separately check Sukanya Samriddhi Yojana and state girl-child schemes at a bank, post office or official website.</p>"
+  }
+},
+{
+  "id": "sakhi-niwas-working-women-hostel",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Sakhi Niwas: Kaamkaji Mahilaon ke Liye Surakshit Hostel, Aay Seema aur Aavedan",
+    "en": "Sakhi Niwas: Safe Hostel for Working Women, Income Limit and How to Apply"
+  },
+  "excerpt": {
+    "hi": "Doosre shahar me naukri ya training ke liye gayi mahilaon ko Sakhi Niwas me surakshit aur sasta niwas mil sakta hai. Yogyata aur prakriya janiye.",
+    "en": "Women who moved to another city for job or training can get safe, affordable stay in Sakhi Niwas. Know eligibility and process."
+  },
+  "tags": [
+    "Sakhi Niwas",
+    "working women hostel",
+    "Mission Shakti",
+    "mahila hostel"
+  ],
+  "official": {
+    "name": "Ministry of Women and Child Development",
+    "url": "https://wcd.gov.in/offerings/sakhi--niwas---working--women--hostel"
+  },
+  "body": {
+    "hi": "<p>Sakhi Niwas Mission Shakti ke Samarthya up-yojana ke tahat chalne wali kaamkaji mahila hostel yojana hai. Iska maksad shahari, ardh-shahari aur grameen kshetron me, jahan mahilaon ke liye rozgaar ke avsar hain, surakshit aur suvidhajanak niwas uplabdh karana hai. Yeh un mahilaon ke liye hai jo akeli, vidhva, talaqshuda, alag reh rahi hain, ya vivahit hain lekin pati ya parivaar usi kshetra me nahi rehta, aur unke liye bhi jo naukri ke liye training le rahi hain. Hostel me rehne wali mahilaon ke bachchon ke liye day care centre bhi is yojana ka mahatvapurna hissa hai. Aavedan kendriya online portal se nahi, hostel prabandhan ya jila karyalaya se hota hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Mission Shakti - Samarthya</td></tr><tr><th>Aay seema</th><td>Metro me 50,000, anya jagah 35,000 rupaye mahina tak</td></tr><tr><th>Suvidha</th><td>Niwas ke saath bachchon ke liye day care</td></tr><tr><th>Aavedan</th><td>Offline, hostel ya jila WCD karyalaya</td></tr><tr><th>Helpline</th><td>Mahila helpline 181</td></tr></table><h3>Yogyata</h3><ul><li>Kaamkaji mahila ho ya naukri ke liye training le rahi ho</li><li>Parivaar usi shahar/kshetra me na rehta ho</li><li>Sakul aay metro me 50,000 aur anya jagah 35,000 rupaye mahina se adhik na ho</li><li>Hostel ke niyam aur samay seema ka paalan karein</li></ul><h3>Zaroori dastavej</h3><ul><li>Pahchan patra, jaise Aadhaar</li><li>Naukri ya training ka praman</li><li>Aay praman patra</li><li>Photo aur sthaniya pata vivaran</li><li>Bachcha saath ho to uska vivaran</li></ul><h3>Kaise karein</h3><ol><li>Apne shahar ke jila Mahila evam Bal Vikas karyalaya se Sakhi Niwas ki soochi aur khaali jagah poochhein</li><li>Hostel prabandhan se milkar kiraya/user charge aur niyam samjhein</li><li>Form bhar kar dastavej jama karein</li><li>Chayan hone par pravesh aur day care suvidha ki pushti lein</li><li>Koi samasya ho to hostel samiti ya 181 helpline par sampark karein</li></ol><h3>Dhyaan dein</h3><p>Har shahar me Sakhi Niwas ho aur jagah khaali ho, yeh zaroori nahi; yeh maang-aadharit yojana hai aur sthiti rajya/jile ke hisaab se badalti hai. User charge aay aur kamre ke prakar ke hisaab se tay hota hai, isliye pravesh se pehle likhit me rakam aur niyam confirm karein.</p>",
+    "en": "<p>Sakhi Niwas is the working women hostel scheme under the Samarthya sub-scheme of Mission Shakti. It aims to provide safe and conveniently located accommodation in urban, semi-urban and rural areas where employment opportunities for women exist. It is meant for women who are single, widowed, divorced or separated, married women whose husband or immediate family does not reside in the same area, and women undergoing training for a job. A day care centre for children of residents is an important part of the scheme. Applications are not made on a central online portal; they are handled by the hostel management or district office.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Mission Shakti - Samarthya</td></tr><tr><th>Income limit</th><td>Up to Rs 50,000/month in metros, Rs 35,000 elsewhere</td></tr><tr><th>Facility</th><td>Stay plus day care for children</td></tr><tr><th>Application</th><td>Offline, hostel or district WCD office</td></tr><tr><th>Helpline</th><td>Women helpline 181</td></tr></table><h3>Eligibility</h3><ul><li>Working woman or undergoing job training</li><li>Family does not reside in the same city/area</li><li>Gross income not above Rs 50,000 in metros and Rs 35,000 elsewhere</li><li>Follow hostel rules and stay period</li></ul><h3>Documents needed</h3><ul><li>Identity proof such as Aadhaar</li><li>Employment or training proof</li><li>Income proof</li><li>Photo and local address details</li><li>Child's details if accompanying</li></ul><h3>How to apply</h3><ol><li>Ask the district Women and Child Development office for the list of Sakhi Niwas and vacancies</li><li>Meet hostel management and understand user charges and rules</li><li>Fill the form and submit documents</li><li>On selection, confirm admission and day care facility</li><li>For any problem, contact the hostel committee or 181 helpline</li></ol><h3>Please note</h3><p>A Sakhi Niwas may not exist or have vacancies in every city; it is a demand-driven scheme and status varies by state and district. User charges depend on income and room type, so confirm the amount and rules in writing before admission.</p>"
+  }
+},
+{
+  "id": "mahila-e-haat",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Mahila E-Haat: Mahilaon ke Utpaad ke Liye Online Bazaar, Vartaman Sthiti Bhi Janiye",
+    "en": "Mahila E-Haat: Online Marketplace for Women's Products, Know the Current Status"
+  },
+  "excerpt": {
+    "hi": "Mahila E-Haat mahila udyamiyon aur SHG ke utpaad online dikhane ka manch tha. Iska tarika aur portal ki vartaman sthiti par savdhani janiye.",
+    "en": "Mahila E-Haat was a platform to showcase products of women entrepreneurs and SHGs online. Know how it worked and the caution on portal status."
+  },
+  "tags": [
+    "Mahila E-Haat",
+    "mahila udyami",
+    "SHG",
+    "online bazaar",
+    "RMK"
+  ],
+  "official": {
+    "name": "Mahila E-Haat, Rashtriya Mahila Kosh",
+    "url": "https://mahilaehaat-rmk.gov.in"
+  },
+  "body": {
+    "hi": "<p>Mahila E-Haat 7 March 2016 ko Mahila evam Bal Vikas Mantralaya ne Rashtriya Mahila Kosh (RMK) ke tahat shuru kiya tha. Yeh mahila udyamiyon, mahila swayam sahayata samoohon aur mahila-netritva wale sangathanon ke liye seedha online vipanan manch tha, jahan ve apne utpaad ki photo, vivaran, keemat aur sampark number dikha sakti thi. Graahak seedha vikreta se sampark karke sauda karta tha aur bhugtan bhi seedha vikreta ko milta tha, isliye bicholiya aur commission ka kharch bachta tha. 18 saal se adhik umar ki Bharatiya mahila, mahila SHG aur mahila udyam isme bhaag le sakte the. Utpaad aam taur par 30 din tak dikhaya jata tha.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Shuruaat</th><td>7 March 2016</td></tr><tr><th>Sanstha</th><td>Rashtriya Mahila Kosh, WCD Mantralaya</td></tr><tr><th>Kiske liye</th><td>Mahila udyami, SHG, mahila sangathan</td></tr><tr><th>Bhugtan</th><td>Graahak seedha vikreta ko</td></tr><tr><th>Portal</th><td>mahilaehaat-rmk.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>18 saal se adhik umar ki Bharatiya mahila ho</li><li>Mahila SHG ya mahila-netritva wala udyam ho</li><li>Utpaad ya seva kanooni ho</li><li>Sampark ke liye mobile number uplabdh ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Pahchan patra</li><li>SHG/sangathan panjikaran, jahan laagu ho</li><li>Utpaad ki saaf photo aur vivaran</li><li>Bank/UPI vivaran graahak bhugtan ke liye</li><li>Undertaking, yadi portal maange</li></ul><h3>Kaise karein</h3><ol><li>Pehle official portal khul raha hai ya nahi aur naya panjikaran ho raha hai ya nahi, yeh confirm karein</li><li>Portal sakriya ho to panjikaran karke utpaad ki photo, keemat aur sampark jodein</li><li>Graahak ke sampark par keemat, delivery aur bhugtan pehle tay karein</li><li>Bhugtan surakshit madhyam se lein aur order ka record rakhein</li><li>Portal band mile to GeM, Women Entrepreneurship Platform ya rajya ke mahila bazaar jaise vikalp dekhein</li></ol><h3>Dhyaan dein</h3><p>Kuchh reporton ke anusaar Rashtriya Mahila Kosh band hone ke baad Mahila E-Haat portal sakriya nahi raha aur naya panjikaran nahi ho raha. Isliye kisi teesri website par iske naam par fees ya OTP bilkul na dein. Pehle official portal aur WCD Mantralaya ki website par vartaman sthiti confirm karein, tabhi aage badhein.</p>",
+    "en": "<p>Mahila E-Haat was launched on 7 March 2016 by the Ministry of Women and Child Development under the Rashtriya Mahila Kosh (RMK). It was a direct online marketing platform for women entrepreneurs, women's self-help groups and women-led organisations to display product photos, descriptions, prices and contact numbers. Buyers contacted sellers directly and payment also went directly to the seller, saving middlemen and commission. Indian women above 18 years, women's SHGs and women-led enterprises could participate. Products were generally displayed for thirty days.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Launched</th><td>7 March 2016</td></tr><tr><th>Institution</th><td>Rashtriya Mahila Kosh, WCD Ministry</td></tr><tr><th>For whom</th><td>Women entrepreneurs, SHGs, women organisations</td></tr><tr><th>Payment</th><td>Buyer directly to seller</td></tr><tr><th>Portal</th><td>mahilaehaat-rmk.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Indian woman above 18 years</li><li>Women's SHG or women-led enterprise</li><li>Product or service must be legal</li><li>Mobile number available for contact</li></ul><h3>Documents needed</h3><ul><li>Identity proof</li><li>SHG/organisation registration where applicable</li><li>Clear product photo and description</li><li>Bank/UPI details for buyer payment</li><li>Undertaking if the portal asks</li></ul><h3>How to apply</h3><ol><li>First confirm whether the official portal opens and new registration is happening</li><li>If active, register and add product photo, price and contact</li><li>Fix price, delivery and payment with the buyer in advance</li><li>Take payment through safe means and keep order records</li><li>If the portal is closed, explore alternatives like GeM, Women Entrepreneurship Platform or state women's markets</li></ol><h3>Please note</h3><p>According to some reports, after the Rashtriya Mahila Kosh was discontinued, the Mahila E-Haat portal is no longer functional and new registrations are not being accepted. Never pay fees or share OTP on any third-party website in its name. Confirm the current status on the official portal and WCD Ministry website before proceeding.</p>"
+  }
+},
   ];
   NEW.forEach(function (p) {
     if (!byId[p.id]) window.SITE_POSTS.push(p);
