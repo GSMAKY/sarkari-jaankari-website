@@ -177,7 +177,9 @@ const STATES = [
   ["up", "उत्तर प्रदेश", "Uttar Pradesh"], ["bihar", "बिहार", "Bihar"],
   ["mp", "मध्य प्रदेश", "Madhya Pradesh"], ["rajasthan", "राजस्थान", "Rajasthan"],
   ["delhi", "दिल्ली", "Delhi"], ["maharashtra", "महाराष्ट्र", "Maharashtra"],
-  ["jharkhand", "झारखंड", "Jharkhand"],
+  ["jharkhand", "झारखंड", "Jharkhand"], ["haryana", "हरियाणा", "Haryana"],
+  ["uttarakhand", "उत्तराखंड", "Uttarakhand"], ["chhattisgarh", "छत्तीसगढ़", "Chhattisgarh"],
+  ["karnataka", "कर्नाटक", "Karnataka"], ["west-bengal", "पश्चिम बंगाल", "West Bengal"],
   ["all", "पूरे भारत", "All India"]
 ];
 const stateName = code => { const st = STATES.find(x => x[0] === code); return st ? st[lang === "hi" ? 1 : 2] : code; };
