@@ -219,11 +219,11 @@ function postCard(p) {
   const saved = bookmarks().includes(p.id);
   return `<article class="post-card" data-cat="${esc(p.category)}">
     <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
-    <h3><a href="#/post/${esc(p.id)}">${p.is_pinned ? "📌 " : ""}${esc(p.title[lang])}</a></h3>
+    <h3><a href="/post/${esc(p.id)}">${p.is_pinned ? "📌 " : ""}${esc(p.title[lang])}</a></h3>
     <p>${esc(p.excerpt[lang])}</p>
     <div class="card-foot">
       <button type="button" class="bookmark-btn ${saved ? "saved" : ""}" data-bookmark="${esc(p.id)}">${saved ? "★ " + esc(t().savedBtn) : "☆ " + esc(t().save)}</button>
-      <a class="read-btn" href="#/post/${esc(p.id)}">${esc(t().readMore)}</a>
+      <a class="read-btn" href="/post/${esc(p.id)}">${esc(t().readMore)}</a>
     </div>
   </article>`;
 }
@@ -259,7 +259,7 @@ function tickLiveClock() {
 function columnList(col, posts) {
   const list = posts.filter(p => postColumn(p) === col).slice(0, 6);
   return list.length ? list.map(p =>
-    `<a class="col-item" href="#/post/${esc(p.id)}"><span>${esc(p.title[lang])}</span><small>📅 ${esc(fmtDate(p.date))}</small></a>`).join("")
+    `<a class="col-item" href="/post/${esc(p.id)}"><span>${esc(p.title[lang])}</span><small>📅 ${esc(fmtDate(p.date))}</small></a>`).join("")
     : `<div class="col-item muted">${esc(t().noResult)}</div>`;
 }
 function renderHome(activeCat) {
@@ -279,9 +279,9 @@ function renderHome(activeCat) {
     </section>
 
     <nav class="big-btns" aria-label="${lang === "hi" ? "Jaldi link" : "Quick links"}">
-      <a href="#/category/documents">${esc(t().bigKaam)}</a>
-      <a href="#/category/yojana">${esc(t().bigYojana)}</a>
-      <a href="#/category/naukri">${esc(t().bigNaukri)}</a>
+      <a href="/category/documents">${esc(t().bigKaam)}</a>
+      <a href="/category/yojana">${esc(t().bigYojana)}</a>
+      <a href="/category/naukri">${esc(t().bigNaukri)}</a>
       <a href="#/state">${esc(t().bigRajya)}</a>
     </nav>
 
@@ -304,12 +304,12 @@ function renderHome(activeCat) {
     </div>
 
     <div class="ticker" aria-label="${lang === "hi" ? "Taaza jaankari" : "Latest updates"}"><div class="ticker-track">
-      ${tickerPosts.concat(tickerPosts).map(p => `<a href="#/post/${esc(p.id)}">🔔 ${esc(p.title[lang])}</a>`).join("")}
+      ${tickerPosts.concat(tickerPosts).map(p => `<a href="/post/${esc(p.id)}">🔔 ${esc(p.title[lang])}</a>`).join("")}
     </div></div>
 
     <h2 class="band-title">${esc(t().latestArticles)}</h2>
     <div class="article-boxes">
-      ${pinnedFirst.slice(0, 8).map((p, i) => `<a href="#/post/${esc(p.id)}" style="background:linear-gradient(135deg,${articleColors[i % articleColors.length]},${articleColors[(i + 3) % articleColors.length]})">${esc(p.title[lang])}</a>`).join("")}
+      ${pinnedFirst.slice(0, 8).map((p, i) => `<a href="/post/${esc(p.id)}" style="background:linear-gradient(135deg,${articleColors[i % articleColors.length]},${articleColors[(i + 3) % articleColors.length]})">${esc(p.title[lang])}</a>`).join("")}
     </div>
 
     <h2 class="band-title">${esc(t().jobAlert)}</h2>
@@ -321,15 +321,15 @@ function renderHome(activeCat) {
 
     <h2 class="band-title">${esc(t().latestJobsSchemes)}</h2>
     <div class="four-cols">
-      <section class="info-col"><h3>${esc(t().colJobs)}</h3>${columnList("jobs", posts)}<a class="col-more" href="#/category/naukri">${esc(t().viewAll)}</a></section>
-      <section class="info-col"><h3>${esc(t().colGovt)}</h3>${columnList("govt", posts)}<a class="col-more" href="#/category/yojana">${esc(t().viewAll)}</a></section>
-      <section class="info-col"><h3>${esc(t().colWomen)}</h3>${columnList("women", posts)}<a class="col-more" href="#/category/mahila">${esc(t().viewAll)}</a></section>
-      <section class="info-col"><h3>${esc(t().colFarmer)}</h3>${columnList("farmer", posts)}<a class="col-more" href="#/category/kisan">${esc(t().viewAll)}</a></section>
+      <section class="info-col"><h3>${esc(t().colJobs)}</h3>${columnList("jobs", posts)}<a class="col-more" href="/category/naukri">${esc(t().viewAll)}</a></section>
+      <section class="info-col"><h3>${esc(t().colGovt)}</h3>${columnList("govt", posts)}<a class="col-more" href="/category/yojana">${esc(t().viewAll)}</a></section>
+      <section class="info-col"><h3>${esc(t().colWomen)}</h3>${columnList("women", posts)}<a class="col-more" href="/category/mahila">${esc(t().viewAll)}</a></section>
+      <section class="info-col"><h3>${esc(t().colFarmer)}</h3>${columnList("farmer", posts)}<a class="col-more" href="/category/kisan">${esc(t().viewAll)}</a></section>
     </div>
 
     <h2 class="section-title">${esc(t().categories)}</h2>
     <div class="cat-grid">
-      ${cats().map(c => `<a class="cat-card" data-cat="${esc(c.id)}" href="#/category/${esc(c.id)}">
+      ${cats().map(c => `<a class="cat-card" data-cat="${esc(c.id)}" href="/category/${esc(c.id)}">
         <span class="icon">${esc(c.icon)}</span><b>${esc(c[lang])}</b>
         <small>${esc(lang === "hi" ? c.hiDesc : c.enDesc)}</small>
         <span class="count">${posts.filter(p => p.category === c.id).length} ${esc(t().postsWord)}</span>
@@ -363,7 +363,7 @@ function renderJobAlert(kind) {
   const titles = { "last-date": t().lastDateAlert, "form-open": t().formApplying, "upcoming": t().upcomingJobs };
   const posts = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(kind));
   $("#app").innerHTML = `
-    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="band-title">🔔 ${esc(titles[kind] || t().jobAlert)}</h2>
     <div class="job-alert-btns">
       <a class="ja-red" href="#/job-alert/last-date">${esc(t().lastDateAlert)}</a>
@@ -379,7 +379,7 @@ function renderState(code) {
   if (code && !STATES.some(st => st[0] === code)) code = null;
   if (!code) {
     $("#app").innerHTML = `
-      <a class="back-link" href="#/">${esc(t().back)}</a>
+      <a class="back-link" href="/">${esc(t().back)}</a>
       <h2 class="band-title">📍 ${esc(t().stateTitle)}</h2>
       <p class="muted state-sub">${esc(t().stateSub)}</p>
       <div class="state-grid">
@@ -403,7 +403,7 @@ function renderState(code) {
 function renderTools() {
   if (window.SJTools) {
     $("#app").innerHTML = `
-    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="band-title">🧮 ${esc(t().toolsTitle)} (${window.SJTools.count})</h2>
     <p class="muted state-sub">${esc(t().toolsSub)}</p>
     ${window.SJTools.render(lang)}`;
@@ -412,7 +412,7 @@ function renderTools() {
     return;
   }
   $("#app").innerHTML = `
-    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="band-title">🧮 ${esc(t().toolsTitle)}</h2>
     <p class="muted state-sub">${esc(t().toolsSub)}</p>
     <div class="tools-grid">
@@ -466,7 +466,7 @@ function renderTools() {
 function bindChips() {
   document.querySelectorAll("[data-chip]").forEach(btn => btn.addEventListener("click", () => {
     const id = btn.getAttribute("data-chip");
-    location.hash = id === "all" ? "#/" : "#/category/" + id;
+    if (id === "all") { history.pushState(null,"","/"); route(); } else { history.pushState(null,"","/category/" + id); route(); }
   }));
 }
 function bindBookmarks() {
@@ -480,21 +480,28 @@ function bindBookmarks() {
 
 function renderCategory(id) {
   const c = catById(id);
-  if (!c) { location.hash = "#/"; return; }
+  if (!c) { history.pushState(null,"","/"); route(); return; }
   const posts = allPosts().filter(p => p.category === id);
   $("#app").innerHTML = `
-    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="section-title">${esc(c.icon + " " + c[lang])}</h2>
     ${chips(id)}
     ${grid(posts)}`;
   bindChips(); bindBookmarks();
   document.title = c[lang] + " — Sarkari Jankari";
+  const catUrl = "https://sarkarijaankari.vercel.app/category/" + c.id;
+  const mdC = document.querySelector('meta[name="description"]');
+  if (mdC) mdC.setAttribute("content", (lang === "hi" ? c.hiDesc : c.enDesc) || c[lang]);
+  const canonC = document.querySelector('link[rel="canonical"]');
+  if (canonC) canonC.setAttribute("href", catUrl);
+  const ogC = document.querySelector('meta[property="og:url"]');
+  if (ogC) ogC.setAttribute("content", catUrl);
 }
 
 function renderSearch(q) {
   const results = searchPosts(q);
   $("#app").innerHTML = `
-    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="section-title">🔍 "${esc(q)}" — ${results.length} ${esc(t().resultsFor)}</h2>
     ${grid(results)}`;
   bindBookmarks();
@@ -504,7 +511,7 @@ function renderSearch(q) {
 function renderSaved() {
   const posts = allPosts().filter(p => bookmarks().includes(p.id));
   $("#app").innerHTML = `
-    <a class="back-link" href="#/">${esc(t().back)}</a>
+    <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="section-title">★ ${esc(t().saved)}</h2>
     ${grid(posts)}`;
   bindBookmarks();
@@ -513,13 +520,13 @@ function renderSaved() {
 
 function renderPost(id) {
   const p = postById(id);
-  if (!p) { location.hash = "#/"; return; }
+  if (!p) { history.pushState(null,"","/"); route(); return; }
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
-  const related = allPosts().filter(x => x.category === p.category && x.id !== p.id).slice(0, 3);
-  const url = location.href;
+  const related = allPosts().filter(x => x.category === p.category && x.id !== p.id).slice(0, 6);
+  const url = "https://sarkarijaankari.vercel.app/post/" + p.id;
   $("#app").innerHTML = `
-    <a class="back-link" href="#/category/${esc(p.category)}">${esc(t().back)}</a>
+    <a class="back-link" href="/category/${esc(p.category)}">${esc(t().back)}</a>
     <article class="post-page">
       <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
       <h1>${esc(p.title[lang])}</h1>
@@ -602,12 +609,22 @@ function renderPost(id) {
     document.head.appendChild(ld);
   }
   ld.textContent = JSON.stringify({
-    "@context": "https://schema.org", "@type": "Article",
-    headline: p.title[lang], description: p.excerpt[lang],
-    datePublished: p.date, inLanguage: lang === "hi" ? "hi" : "en",
-    mainEntityOfPage: url,
-    author: { "@type": "Organization", name: "Sarkari Jankari" },
-    publisher: { "@type": "Organization", name: "Sarkari Jankari" }
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Article",
+        headline: p.title[lang], description: p.excerpt[lang],
+        datePublished: p.date, dateModified: (p.meta && p.meta.lastVerified) || p.date,
+        inLanguage: lang === "hi" ? "hi" : "en",
+        mainEntityOfPage: url, url: url,
+        keywords: (p.tags || []).join(", "),
+        author: { "@type": "Organization", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" },
+        publisher: { "@type": "Organization", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
+        { "@type": "ListItem", position: 2, name: c ? c[lang] : p.category, item: "https://sarkarijaankari.vercel.app/category/" + p.category },
+        { "@type": "ListItem", position: 3, name: p.title[lang], item: url }
+      ] }
+    ]
   });
   window.scrollTo(0, 0);
 }
@@ -623,14 +640,17 @@ function route() {
   setMeta0('meta[property="og:title"]', "Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़");
   setMeta0('meta[property="og:description"]', t().heroSub);
   setMeta0('meta[property="og:type"]', "website");
-  setMeta0('meta[property="og:url"]', "https://sarkari-jaankari-website.vercel.app/");
+  setMeta0('meta[property="og:url"]', "https://sarkarijaankari.vercel.app/");
   setMeta0('meta[name="twitter:title"]', "Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़");
   setMeta0('meta[name="twitter:description"]', t().heroSub);
   const canon0 = document.querySelector('link[rel="canonical"]');
-  if (canon0) canon0.setAttribute("href", "https://sarkari-jaankari-website.vercel.app/");
+  if (canon0) canon0.setAttribute("href", "https://sarkarijaankari.vercel.app/");
+  const pathParts = location.pathname.replace(/^\//, "").replace(/\/$/, "").split("/").filter(Boolean);
+  const cleanRoute = (pathParts[0] === "post" || pathParts[0] === "category" || pathParts[0] === "tools") ? pathParts : null;
+  const hashParts = hash.replace(/^#\//, "").split("/");
+  const parts = (hash.length > 2 ? hashParts : (cleanRoute || hashParts));
   const oldLd = document.getElementById("postLd");
-  if (oldLd && !hash.startsWith("#/post/")) oldLd.remove();
-  const parts = hash.replace(/^#\//, "").split("/");
+  if (oldLd && parts[0] !== "post") oldLd.remove();
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
   else if (parts[0] === "search" && parts[1]) renderSearch(decodeURIComponent(parts.slice(1).join("/")));
@@ -640,18 +660,19 @@ function route() {
   else if (parts[0] === "tools") renderTools();
   else if (parts[0] === "admin") renderAdminPage();
   else renderHome("all");
-  renderNav(hash);
-  if (hash !== lastTrackedHash) { lastTrackedHash = hash; trackView(hash); }
+  renderNav(cleanRoute ? "/" + cleanRoute.join("/") : hash);
+  const trackKey = cleanRoute ? "/" + cleanRoute.join("/") : hash;
+  if (trackKey !== lastTrackedHash) { lastTrackedHash = trackKey; trackView(trackKey); }
 }
 function renderNav(hash) {
   const items = [
     { href: "#/", label: t().menuHome },
-    { href: "#/category/documents", label: t().menuKaam + " ▾" },
-    { href: "#/category/naukri", label: t().menuNaukri + " ▾" },
-    { href: "#/category/yojana", label: t().menuYojana + " ▾" },
-    { href: "#/category/finance", label: t().menuFinance + " ▾" },
+    { href: "/category/documents", label: t().menuKaam + " ▾" },
+    { href: "/category/naukri", label: t().menuNaukri + " ▾" },
+    { href: "/category/yojana", label: t().menuYojana + " ▾" },
+    { href: "/category/finance", label: t().menuFinance + " ▾" },
     { href: "#/state", label: t().menuRajya + " ▾" },
-    { href: "#/tools", label: t().menuTools + " ▾" },
+    { href: "/tools", label: t().menuTools + " ▾" },
     { href: "#/saved", label: "★ " + t().saved }
   ];
   $("#topNav").innerHTML = items.map(i =>
@@ -743,15 +764,15 @@ function botAnswer(question) {
   if (/^(hi|hello|hey|namaste|namaskar|ram ram)\b/.test(q)) return { text: L.botHelloReply };
   if (/(thank|dhanyavaad|shukriya|धन्यवाद|शुक्रिया)/.test(q)) return { text: L.botThanks };
   if (/(latest|taaza|taza|nayi post|new post|ताज़ा|नई पोस्ट)/.test(q)) {
-    return { text: L.botLatest, links: allPosts().slice(0, 4).map(p => ({ label: "📄 " + p.title[lang], href: "#/post/" + p.id, postId: p.id })) };
+    return { text: L.botLatest, links: allPosts().slice(0, 4).map(p => ({ label: "📄 " + p.title[lang], href: "/post/" + p.id, postId: p.id })) };
   }
   if (/(categor|shreni|kya kya hai|website me kya|श्रेणी)/.test(q)) {
-    return { text: L.botCats, links: cats().map(c => ({ label: c.icon + " " + c[lang], href: "#/category/" + c.id })) };
+    return { text: L.botCats, links: cats().map(c => ({ label: c.icon + " " + c[lang], href: "/category/" + c.id })) };
   }
   const results = searchPosts(question).slice(0, 3);
   if (!results.length) return { text: L.botNotFound };
   const top = results[0];
-  const links = results.map(p => ({ label: "📄 " + L.botOpen + ": " + p.title[lang], href: "#/post/" + p.id, postId: p.id }));
+  const links = results.map(p => ({ label: "📄 " + L.botOpen + ": " + p.title[lang], href: "/post/" + p.id, postId: p.id }));
   if (top.official && safeUrl(top.official.url)) links.push({ label: "🌐 " + L.botOfficial + ": " + top.official.name, href: safeUrl(top.official.url), external: true });
   return { text: L.botFound + "\n\n" + top.title[lang] + "\n" + top.excerpt[lang], links };
 }
@@ -832,7 +853,7 @@ async function trackView(hash) {
   if (!hash || hash.startsWith("#/admin")) return;
   const client = await loadSupabase();
   if (!client) return;
-  const postId = hash.startsWith("#/post/") ? decodeURIComponent(hash.slice(7)) : null;
+  const postId = hash.startsWith("#/post/") ? decodeURIComponent(hash.slice(7)) : (hash.startsWith("/post/") ? decodeURIComponent(hash.slice(6)) : null);
   try { await client.from("page_views").insert({ path: hash, post_id: postId }); } catch (e) {}
 }
 async function verifyAdmin(client, user) {
@@ -1112,7 +1133,7 @@ function adminPostRow(p) {
       <span>${statusBadge(p)}</span>
     </div>
     <div class="cc-row-actions">
-      <a class="btn" href="#/post/${esc(p.id)}">👁️ ${esc(at("view"))}</a>
+      <a class="btn" href="/post/${esc(p.id)}">👁️ ${esc(at("view"))}</a>
       <button type="button" class="btn" data-cc-edit="${esc(p.id)}">✏️ ${esc(at("edit"))}</button>
       ${st !== "published" ? `<button type="button" class="btn" data-cc-status="published" data-cc-id="${esc(p.id)}">✅ ${esc(at("publish"))}</button>` : ""}
       ${st === "published" ? `<button type="button" class="btn" data-cc-status="draft" data-cc-id="${esc(p.id)}">📝 ${esc(at("draft"))}</button>` : ""}
@@ -1245,11 +1266,11 @@ async function renderAdminPage() {
   document.title = at("ccTitle") + " — Sarkari Jankari";
   const app = $("#app");
   if (!supaConfigured) {
-    app.innerHTML = `<a class="back-link" href="#/">${esc(at("backSite"))}</a><p class="notice">⚠️ ${esc(t().adminSetup)}</p>`;
+    app.innerHTML = `<a class="back-link" href="/">${esc(at("backSite"))}</a><p class="notice">⚠️ ${esc(t().adminSetup)}</p>`;
     return;
   }
   if (!adminUser) {
-    app.innerHTML = `<a class="back-link" href="#/">${esc(at("backSite"))}</a>
+    app.innerHTML = `<a class="back-link" href="/">${esc(at("backSite"))}</a>
       <section class="cc-login">
         <h1>🔐 ${esc(t().adminTitle)}</h1>
         <p class="muted">${esc(at("onlyAdmin"))}</p>
@@ -1470,7 +1491,7 @@ async function renderCcAnalytics(main, posts) {
     ${top.length ? top.map(([id, n]) => {
       const p = posts.find(x => x.id === id);
       return `<div class="cc-row"><div class="cc-row-main"><b>${esc(p ? (p.title[lang] || id) : id)}</b><small class="muted">${n} ${esc(at("viewsWord"))}</small></div>
-      <div class="cc-row-actions"><a class="btn" href="#/post/${esc(id)}">👁️ ${esc(at("view"))}</a></div></div>`;
+      <div class="cc-row-actions"><a class="btn" href="/post/${esc(id)}">👁️ ${esc(at("view"))}</a></div></div>`;
     }).join("") : `<div class="empty-box">${esc(at("emptyList"))}</div>`}`;
 }
 async function renderCcActivity(main) {
@@ -1730,6 +1751,15 @@ function renderEditor(main) {
   });
 }
 
+document.addEventListener("click", e => {
+  const link = e.target.closest && e.target.closest('a[href^="/post/"], a[href^="/category/"], a[href="/tools"], a[href="/"]');
+  if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || link.target === "_blank") return;
+  e.preventDefault();
+  if (location.pathname !== link.getAttribute("href")) history.pushState(null, "", link.getAttribute("href"));
+  if (location.hash) history.replaceState(null, "", link.getAttribute("href"));
+  route();
+});
+window.addEventListener("popstate", route);
 window.addEventListener("hashchange", route);
 setPanel(chatBox, false);
 setPanel($("#adminBox"), false);

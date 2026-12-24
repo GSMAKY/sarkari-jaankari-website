@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /admin
 
-Sitemap: https://sarkari-jaankari-website.vercel.app/sitemap.xml
+Sitemap: https://sarkarijaankari.vercel.app/sitemap.xml
