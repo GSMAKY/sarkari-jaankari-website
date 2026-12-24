@@ -478,15 +478,112 @@ function bindBookmarks() {
   }));
 }
 
+
+/* ---------- Category SEO intro + FAQ (priority 2/6, Run 2) ---------- */
+const CAT_SEO = {
+  yojana: {
+    hiIntro: "सरकारी योजना की सही जानकारी एक जगह — PM Kisan, Ayushman Card, आवास, पेंशन और दूसरी केंद्र व राज्य योजनाओं में कौन पात्र है, कौन से दस्तावेज़ लगते हैं, आवेदन कैसे होता है और स्थिति (status) कैसे देखें। हर पोस्ट में आधिकारिक पोर्टल का link दिया है, ताकि आप आवेदन या जानकारी हमेशा सरकारी website से ही पक्की कर सकें।",
+    enIntro: "Government scheme information in one place — who is eligible for PM Kisan, Ayushman Card, housing, pension and other central and state schemes, which documents are needed, how to apply and how to check status. Every post links to the official portal so you can always confirm details on the government website.",
+    hiFaq: [["किसी योजना के लिए आवेदन कहाँ करें?", "हर पोस्ट में उस योजना के आधिकारिक पोर्टल का link दिया है। आवेदन हमेशा आधिकारिक website या नज़दीकी जन सेवा केंद्र (CSC) से करें, किसी अनजान link पर पैसे या OTP न दें।"],
+            ["योजना की स्थिति (status) कैसे देखें?", "पोस्ट में बताए गए आधिकारिक पोर्टल पर अपना पंजीकरण नंबर, मोबाइल नंबर या आधार नंबर डालकर स्थिति देखी जा सकती है। तरीका हर योजना का अलग होता है, इसलिए संबंधित पोस्ट पढ़ें।"],
+            ["क्या यहाँ दी जानकारी अंतिम है?", "नहीं। योजना के नियम समय-समय पर बदल सकते हैं। अंतिम और सही जानकारी के लिए पोस्ट में दिए आधिकारिक पोर्टल पर ज़रूर जाँच करें।"]],
+    enFaq: [["Where should I apply for a scheme?", "Every post links to that scheme's official portal. Always apply on the official website or at a nearby Common Service Centre (CSC); never pay money or share an OTP on an unknown link."],
+            ["How can I check my scheme status?", "On the official portal named in the post, using your registration number, mobile number or Aadhaar number. The method differs by scheme, so read the related post."],
+            ["Is the information here final?", "No. Scheme rules can change over time. Always confirm the latest details on the official portal linked in the post."]]
+  },
+  naukri: {
+    hiIntro: "सरकारी नौकरी और भर्ती की जानकारी — नई vacancy, पदों की संख्या, योग्यता, आयु सीमा, आवेदन शुल्क, अंतिम तारीख और आवेदन का तरीका। हर भर्ती पोस्ट में आधिकारिक notification का link है; form भरने से पहले अंतिम तारीख और योग्यता आधिकारिक website पर ज़रूर मिलाएँ।",
+    enIntro: "Government job and recruitment information — new vacancies, number of posts, eligibility, age limit, application fee, last date and how to apply. Every recruitment post links to the official notification; always confirm the last date and eligibility on the official website before filling the form.",
+    hiFaq: [["सरकारी भर्ती का form कहाँ भरें?", "हर पोस्ट में भर्ती बोर्ड या विभाग की आधिकारिक website का link दिया है। Form केवल वहीं भरें; नौकरी दिलाने के नाम पर पैसे माँगने वालों से सावधान रहें।"],
+            ["अंतिम तारीख कैसे पता करें?", "पोस्ट में अंतिम तारीख दी होती है, लेकिन तारीख बढ़ या बदल सकती है। Form भरने से पहले आधिकारिक notification में तारीख पक्की करें।"],
+            ["Admit card और result कहाँ मिलेगा?", "Admit card और result उसी आधिकारिक website पर जारी होते हैं जहाँ से form भरा था। संबंधित पोस्ट में link दिया रहता है।"]],
+    enFaq: [["Where should I fill a government job form?", "Every post links to the recruiting board or department's official website. Fill the form only there, and beware of anyone asking for money in the name of a job."],
+            ["How do I know the last date?", "The post shows the last date, but dates can be extended or changed. Confirm the date in the official notification before applying."],
+            ["Where will the admit card and result appear?", "On the same official website where the form was filled. The related post carries that link."]]
+  },
+  documents: {
+    hiIntro: "आधार कार्ड, PAN कार्ड, राशन कार्ड, वोटर ID, जन्म प्रमाण पत्र और दूसरे सरकारी दस्तावेज़ बनवाने, सुधारने और download करने की आसान जानकारी। हर काम का सही आधिकारिक link पोस्ट में दिया है, ताकि आप फर्जी website से बच सकें।",
+    enIntro: "Simple guidance for making, correcting and downloading Aadhaar card, PAN card, ration card, voter ID, birth certificate and other government documents. Each post gives the correct official link so you can avoid fake websites.",
+    hiFaq: [["दस्तावेज़ में नाम या पता कैसे सुधारें?", "सुधार का तरीका हर दस्तावेज़ का अलग है — कुछ online होते हैं, कुछ के लिए केंद्र जाना पड़ता है। संबंधित पोस्ट में पूरा तरीका और आधिकारिक link दिया है।"],
+            ["क्या दस्तावेज़ download करना मुफ़्त है?", "ज़्यादातर सरकारी दस्तावेज़ आधिकारिक पोर्टल से मुफ़्त या मामूली शुल्क में download होते हैं। किसी अनजान website को ज़्यादा पैसे न दें।"],
+            ["OTP किसी को देना चाहिए?", "नहीं। आधार या बैंक से जुड़ा OTP कभी किसी को न दें, चाहे वह खुद को अधिकारी ही क्यों न बताए।"]],
+    enFaq: [["How do I correct a name or address in a document?", "The process differs by document — some corrections are online, others need a visit to a centre. The related post gives the full process and official link."],
+            ["Is downloading documents free?", "Most government documents can be downloaded free or for a small fee from the official portal. Do not pay extra to unknown websites."],
+            ["Should I share an OTP with anyone?", "No. Never share an Aadhaar or bank OTP with anyone, even if they claim to be an official."]]
+  },
+  finance: {
+    hiIntro: "लोन, EMI, बैंक खाता, क्रेडिट स्कोर और पैसों से जुड़ी सावधानी की जानकारी — कौन सा लोन सही है, ब्याज कैसे समझें, और फर्जी loan app व ठगी से कैसे बचें। कोई भी लोन लेने से पहले शर्तें और कुल चुकौती ज़रूर समझें।",
+    enIntro: "Guidance on loans, EMI, bank accounts, credit score and money safety — which loan suits you, how to understand interest, and how to avoid fake loan apps and fraud. Always understand the terms and total repayment before taking any loan.",
+    hiFaq: [["लोन लेने से पहले क्या जाँचें?", "ब्याज दर, कुल चुकौती, processing fee और देर से भुगतान का जुर्माना ज़रूर देखें। केवल RBI से पंजीकृत बैंक या NBFC से ही लोन लें।"],
+            ["फर्जी loan app कैसे पहचानें?", "जो app पहले पैसे माँगे, OTP माँगे या बिना जाँच तुरंत लोन का वादा करे, उससे सावधान रहें। कंपनी का पंजीकरण जाँचकर ही आगे बढ़ें।"],
+            ["क्रेडिट स्कोर क्यों ज़रूरी है?", "अच्छा क्रेडिट स्कोर होने पर लोन आसानी से और कम ब्याज पर मिलता है। समय पर EMI और bill भरने से स्कोर सुधरता है।"]],
+    enFaq: [["What should I check before taking a loan?", "Check the interest rate, total repayment, processing fee and late-payment penalty. Borrow only from an RBI-registered bank or NBFC."],
+            ["How do I spot a fake loan app?", "Be careful with any app that asks for money or an OTP first, or promises an instant loan without checks. Verify the company's registration before proceeding."],
+            ["Why does credit score matter?", "A good credit score makes loans easier to get and cheaper. Paying EMIs and bills on time improves your score."]]
+  },
+  shiksha: {
+    hiIntro: "छात्रवृत्ति (scholarship), शिक्षा योजना, परीक्षा और पढ़ाई से जुड़ी सरकारी मदद की जानकारी — कौन आवेदन कर सकता है, कौन से दस्तावेज़ लगते हैं और आवेदन कहाँ करना है। हर पोस्ट में आधिकारिक पोर्टल का link दिया है।",
+    enIntro: "Information on scholarships, education schemes, exams and government support for studies — who can apply, which documents are needed and where to apply. Every post links to the official portal.",
+    hiFaq: [["छात्रवृत्ति के लिए आवेदन कहाँ करें?", "केंद्र की छात्रवृत्ति National Scholarship Portal पर और राज्य की छात्रवृत्ति राज्य के पोर्टल पर भरी जाती है। संबंधित पोस्ट में सही link दिया है।"],
+            ["छात्रवृत्ति में कौन से दस्तावेज़ लगते हैं?", "आमतौर पर आधार, बैंक खाता, पिछली परीक्षा की marksheet, आय और जाति प्रमाण पत्र लगते हैं। सही सूची पोस्ट और आधिकारिक पोर्टल पर देखें।"],
+            ["छात्रवृत्ति की स्थिति कैसे देखें?", "जिस पोर्टल पर आवेदन किया था, वहीं login करके आवेदन की स्थिति देखी जा सकती है।"]],
+    enFaq: [["Where should I apply for a scholarship?", "Central scholarships are filled on the National Scholarship Portal and state scholarships on the state portal. The related post gives the correct link."],
+            ["Which documents are needed for a scholarship?", "Usually Aadhaar, bank account, previous exam marksheet, income and caste certificates. See the exact list in the post and on the official portal."],
+            ["How can I check scholarship status?", "Log in to the same portal where you applied to see your application status."]]
+  },
+  mahila: {
+    hiIntro: "महिलाओं और बेटियों के लिए सरकारी योजनाओं की जानकारी — लाडली, सुकन्या, मातृत्व सहायता, स्वरोज़गार और दूसरी महिला योजनाओं में पात्रता, दस्तावेज़ और आवेदन का तरीका। हर पोस्ट में आधिकारिक link दिया है।",
+    enIntro: "Government schemes for women and daughters — eligibility, documents and how to apply for Ladli, Sukanya, maternity support, self-employment and other women-focused schemes. Every post carries the official link.",
+    hiFaq: [["महिला योजना के लिए आवेदन कहाँ करें?", "हर पोस्ट में योजना के आधिकारिक पोर्टल या विभाग का link दिया है। कई योजनाओं का आवेदन आंगनवाड़ी या जन सेवा केंद्र से भी होता है।"],
+            ["क्या हर महिला हर योजना के लिए पात्र है?", "नहीं, हर योजना की पात्रता अलग होती है — आय, आयु या परिवार की स्थिति जैसी शर्तें होती हैं। पोस्ट में पात्रता ध्यान से पढ़ें।"],
+            ["योजना का पैसा कहाँ आता है?", "ज़्यादातर योजनाओं का पैसा सीधे लाभार्थी के बैंक खाते में आता है, इसलिए खाता आधार से जुड़ा और चालू रखें।"]],
+    enFaq: [["Where should I apply for a women scheme?", "Every post links to the scheme's official portal or department. Many schemes also accept applications through Anganwadi or Common Service Centres."],
+            ["Is every woman eligible for every scheme?", "No, eligibility differs by scheme — conditions such as income, age or family status apply. Read the eligibility in the post carefully."],
+            ["Where does the scheme money come?", "For most schemes the money goes directly to the beneficiary's bank account, so keep the account Aadhaar-linked and active."]]
+  },
+  kisan: {
+    hiIntro: "किसानों के लिए सरकारी योजना, फसल बीमा, किसान क्रेडिट कार्ड (KCC), सब्सिडी और कृषि मदद की जानकारी — पात्रता, दस्तावेज़, आवेदन और स्थिति देखने का तरीका। हर पोस्ट में आधिकारिक पोर्टल का link दिया है।",
+    enIntro: "Government schemes, crop insurance, Kisan Credit Card (KCC), subsidies and farming support for farmers — eligibility, documents, how to apply and how to check status. Every post links to the official portal.",
+    hiFaq: [["किसान योजना के लिए आवेदन कहाँ करें?", "हर पोस्ट में योजना के आधिकारिक पोर्टल का link है। कई काम जन सेवा केंद्र (CSC) और कृषि विभाग के कार्यालय से भी होते हैं।"],
+            ["फसल बीमा का दावा कैसे करें?", "फसल नुकसान की सूचना तय समय में बीमा कंपनी या कृषि विभाग को देनी होती है। सही तरीका संबंधित पोस्ट और आधिकारिक पोर्टल पर देखें।"],
+            ["भूमि record सही क्यों ज़रूरी है?", "PM Kisan जैसी योजनाओं में भूमि record और आधार का मिलान होता है। Record गलत हो तो किस्त रुक सकती है, इसलिए पहले उसे ठीक कराएँ।"]],
+    enFaq: [["Where should I apply for a farmer scheme?", "Every post links to the scheme's official portal. Many services are also available at Common Service Centres (CSC) and agriculture department offices."],
+            ["How do I claim crop insurance?", "Crop loss must be reported to the insurer or agriculture department within the fixed time. See the exact process in the related post and on the official portal."],
+            ["Why must land records be correct?", "Schemes like PM Kisan match land records with Aadhaar. Wrong records can stop instalments, so get them corrected first."]]
+  }
+};
+function breadcrumbHtml(items) {
+  return `<nav class="breadcrumb" aria-label="Breadcrumb"><ol>${items.map((it, i) =>
+    `<li>${it.href ? `<a href="${esc(it.href)}">${esc(it.label)}</a>` : `<span aria-current="page">${esc(it.label)}</span>`}</li>`).join('<li class="bc-sep" aria-hidden="true">›</li>')}</ol></nav>`;
+}
+function setPageLd(obj) {
+  let ld = document.getElementById("postLd");
+  if (!ld) { ld = document.createElement("script"); ld.type = "application/ld+json"; ld.id = "postLd"; document.head.appendChild(ld); }
+  ld.textContent = JSON.stringify(obj);
+}
+
 function renderCategory(id) {
   const c = catById(id);
   if (!c) { history.pushState(null,"","/"); route(); return; }
   const posts = allPosts().filter(p => p.category === id);
+  const seo = CAT_SEO[id] || {};
+  const intro = lang === "hi" ? seo.hiIntro : seo.enIntro;
+  const faq = (lang === "hi" ? seo.hiFaq : seo.enFaq) || [];
+  const otherCats = cats().filter(x => x.id !== id);
   $("#app").innerHTML = `
-    <a class="back-link" href="/">${esc(t().back)}</a>
-    <h2 class="section-title">${esc(c.icon + " " + c[lang])}</h2>
+    ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: c[lang] }])}
+    <h1 class="section-title">${esc(c.icon + " " + c[lang])}</h1>
+    ${intro ? `<p class="cat-intro">${esc(intro)}</p>` : ""}
     ${chips(id)}
-    ${grid(posts)}`;
+    ${grid(posts)}
+    ${faq.length ? `<h2 class="section-title">${lang === "hi" ? "अक्सर पूछे जाने वाले सवाल" : "Frequently asked questions"}</h2>
+    <div class="faq-list">${faq.map(f => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>` : ""}
+    <h2 class="section-title">${lang === "hi" ? "दूसरी श्रेणियाँ भी देखें" : "Browse other categories"}</h2>
+    <div class="cat-grid">${otherCats.map(x => `<a class="cat-card" data-cat="${esc(x.id)}" href="/category/${esc(x.id)}">
+        <span class="cat-icon">${esc(x.icon)}</span><strong>${esc(x[lang])}</strong>
+        <small>${esc((lang === "hi" ? x.hiDesc : x.enDesc) || "")}</small>
+        <span class="count">${allPosts().filter(p => p.category === x.id).length} ${esc(t().postsWord)}</span>
+      </a>`).join("")}</div>`;
   bindChips(); bindBookmarks();
   document.title = c[lang] + " — Sarkari Jankari";
   const catUrl = "https://sarkarijaankari.vercel.app/category/" + c.id;
@@ -496,6 +593,27 @@ function renderCategory(id) {
   if (canonC) canonC.setAttribute("href", catUrl);
   const ogC = document.querySelector('meta[property="og:url"]');
   if (ogC) ogC.setAttribute("content", catUrl);
+  const setMetaC = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
+  setMetaC('meta[property="og:title"]', c[lang] + " — Sarkari Jankari");
+  setMetaC('meta[property="og:description"]', (lang === "hi" ? c.hiDesc : c.enDesc) || c[lang]);
+  setMetaC('meta[name="twitter:title"]', c[lang] + " — Sarkari Jankari");
+  setMetaC('meta[name="twitter:description"]', (lang === "hi" ? c.hiDesc : c.enDesc) || c[lang]);
+  setPageLd({
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", name: c[lang], description: intro || c[lang], url: catUrl,
+        inLanguage: lang === "hi" ? "hi" : "en",
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
+        { "@type": "ListItem", position: 2, name: c[lang], item: catUrl }
+      ] },
+      ...(faq.length ? [{ "@type": "FAQPage", mainEntity: faq.map(f => ({
+        "@type": "Question", name: f[0],
+        acceptedAnswer: { "@type": "Answer", text: f[1] } })) }] : [])
+    ]
+  });
+  window.scrollTo(0, 0);
 }
 
 function renderSearch(q) {
@@ -523,10 +641,14 @@ function renderPost(id) {
   if (!p) { history.pushState(null,"","/"); route(); return; }
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
-  const related = allPosts().filter(x => x.category === p.category && x.id !== p.id).slice(0, 6);
+  const myTags = new Set((p.tags || []).map(x => String(x).toLowerCase()));
+  const related = allPosts().filter(x => x.id !== p.id)
+    .map(x => ({ x, score: (x.category === p.category ? 2 : 0) + (x.tags || []).filter(tg => myTags.has(String(tg).toLowerCase())).length * 3 }))
+    .filter(r => r.score > 0).sort((a, b) => b.score - a.score || String(b.x.date).localeCompare(String(a.x.date)))
+    .slice(0, 6).map(r => r.x);
   const url = "https://sarkarijaankari.vercel.app/post/" + p.id;
   $("#app").innerHTML = `
-    <a class="back-link" href="/category/${esc(p.category)}">${esc(t().back)}</a>
+    ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: c ? c[lang] : p.category, href: "/category/" + p.category }, { label: p.title[lang] }])}
     <article class="post-page">
       <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
       <h1>${esc(p.title[lang])}</h1>
@@ -581,6 +703,7 @@ function renderPost(id) {
         <button type="button" class="btn" id="copyBtn">🔗 ${esc(t().copyLink)}</button>
         <button type="button" class="btn" id="printBtn">🖨️ ${esc(t().print)}</button>
       </div>
+      ${(p.tags || []).length ? `<p class="tag-row"><b>${lang === "hi" ? "संबंधित खोज" : "Related searches"}:</b> ${(p.tags || []).slice(0, 8).map(tg => `<a class="tag-chip" href="#/search/${encodeURIComponent(tg)}">${esc(tg)}</a>`).join(" ")}</p>` : ""}
     </article>
     ${related.length ? `<h2 class="section-title">${esc(t().related)}</h2>${grid(related)}` : ""}`;
   bindBookmarks();
@@ -650,7 +773,7 @@ function route() {
   const hashParts = hash.replace(/^#\//, "").split("/");
   const parts = (hash.length > 2 ? hashParts : (cleanRoute || hashParts));
   const oldLd = document.getElementById("postLd");
-  if (oldLd && parts[0] !== "post") oldLd.remove();
+  if (oldLd && parts[0] !== "post" && parts[0] !== "category") oldLd.remove();
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
   else if (parts[0] === "search" && parts[1]) renderSearch(decodeURIComponent(parts.slice(1).join("/")));

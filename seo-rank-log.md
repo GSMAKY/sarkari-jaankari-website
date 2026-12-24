@@ -17,7 +17,7 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check app.js pass, sitemap XML parse pass, duplicate post id nahi.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (app.js, index.html, vercel.json, robots.txt, sitemap.xml, seo-rank-log.md).
 - Upload commit: bc7df6f. Pehla live test: sitemap 820 URL live, robots/canonical sahi, lekin /post/... 404 (cleanUrls ke saath rewrite destination /index.html kaam nahi kiya) — destination "/" karke commit 29d871a, phir clean URL 200.
-- Dusra live test (browser): homepage se click par clean URL + post + back button PASS, lekin direct /post/... kholne par page blank/unstyled — wajah index.html me relative asset path (styles.css, app.js) jo /post/ ke andar dhundhe ja rahe the. Fix: saare asset path absolute (/styles.css, /app.js, /logo.svg), cache 20261224-seo2. Iske baad direct post link dobara verify karna hai.
+- Dusra live test (browser): homepage se click par clean URL + post + back button PASS, lekin direct /post/... kholne par page blank/unstyled — wajah index.html me relative asset path (styles.css, app.js) jo /post/ ke andar dhundhe ja rahe the. Fix: saare asset path absolute (/styles.css, /app.js, /logo.svg), cache 20261224-seo2. Commit 664ff54. Final live verify PASS (24 Dec 08:22 IST): /post/pm-kisan-samman-nidhi seedha khula, sahi title/body/styling/related posts; /category/naukri seedha khula, naukri list dikhi; /, /tools, /sitemap.xml (820 URL), /robots.txt sab 200.
 
 ## Baaki kaam (priority kram me)
 1. ~~Clean URL + sitemap + robots~~ (Run 1) — lekin prerender/static HTML ab bhi nahi hai; Google ko JS render karna padega. Agar index na aaye to static prerender agla bada kadam.
@@ -29,3 +29,16 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 7. Index check har run: site:sarkarijaankari.vercel.app — Run 1 me 0 result.
 8. Fresh trending posts 5-10 (official verify) jab upar ka kaam ho jaye.
 - User ka kaam: Google Search Console me property jodkar sitemap submit karna (https://sarkarijaankari.vercel.app/sitemap.xml) — isse index tez hoga.
+
+## Run 2 — 24 Dec 2026, ~08:23 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result (clean URL/sitemap Run 1 me kuch minute pehle hi live hue, index me samay lagega; Search Console user ko khud setup karna hai).
+- Kiya gaya (priority 2 internal linking + 6 schema ka bacha hissa):
+  1. Har category page (/category/<id>) par keyword-rich intro paragraph (Hindi/English dono), 3 FAQ (details/summary) aur "dusri shreniyan" ke internal link cards.
+  2. Category schema: CollectionPage + BreadcrumbList + FAQPage JSON-LD; category OG/Twitter meta bhi set.
+  3. Visible breadcrumb: post page par Home › Category › Title, category page par Home › Category (schema pehle se tha, ab dikhai bhi deta hai).
+  4. Related posts ab sirf category nahi, shared tags ke score se chune jaate hain (tag match zyada bhaari), taaki sambandhit post upar aaye.
+  5. Post ke neeche tag chips — sambandhit khoj (search) ke internal link.
+  6. Cache version 20261224-seo2 -> 20261224-seo3 (app.js, styles.css, index.html).
+- Test: node --check app.js pass.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (app.js, styles.css, index.html, seo-rank-log.md), phir live verify.
+- Agla kadam: priority 3 — kamzor title/meta/tags wali 25 purani posts keyword-first theek karna; ya priority 5 speed (posts.js 3.78 MB split/lazy). Index ke liye Search Console sabse bada kadam hai (user ka kaam).

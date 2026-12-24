@@ -933,3 +933,19 @@ body.dark .cc-bars{background:rgba(18,32,54,.5)}
   .cc-count{margin-left:4px}
 }
 
+
+/* ---------- Breadcrumb / category intro / FAQ / tags (SEO Run 2) ---------- */
+.breadcrumb{margin:20px 0 4px; font-size:.92rem}
+.breadcrumb ol{list-style:none; display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:0; padding:0}
+.breadcrumb li{display:inline-flex; align-items:center; max-width:100%}
+.breadcrumb a{font-weight:800}
+.breadcrumb span[aria-current]{color:var(--muted); font-weight:700; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:46vw}
+.bc-sep{color:var(--muted); font-weight:900}
+.cat-intro{font-size:1.02rem; line-height:1.75; max-width:880px; margin:4px 0 18px}
+.faq-list{display:grid; gap:12px; max-width:880px}
+.faq-item{background:var(--surface); border:1.5px solid var(--border); border-radius:16px; padding:14px 18px; box-shadow:var(--shadow)}
+.faq-item summary{cursor:pointer; font-weight:900}
+.faq-item p{margin:10px 0 2px; line-height:1.7}
+.tag-row{margin-top:20px; display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+.tag-chip{border:1.5px solid var(--border); background:var(--surface); border-radius:999px; padding:5px 13px; font-weight:700; font-size:.9rem}
+.tag-chip:hover{text-decoration:none; border-color:var(--primary)}
