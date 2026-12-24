@@ -75,3 +75,13 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, duplicate excerpt/seo 0, vercel.json valid, local server par index me tools.js nahi aur tools.js seedha 200.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, vercel.json, seo-rank-log.md), phir live verify.
 - Agla kadam: no-seo bachi 133 posts ka agla 25 batch, ya priority 5 ka bada hissa (posts.js 3.88 MB split/lazy — app.js ka bada refactor, dhyaan se), ya priority 4 freshness (band form wali posts par note). Index ke liye Search Console me sitemap submit sabse bada kadam hai (user ka kaam).
+- Upload commit: 88882ea. Live verify PASS (24 Dec ~19:40 IST): homepage 836+ posts, /post/pm-kisan-samman-nidhi poora khula, /tools par lazy load se 41 tool aaye aur EMI calculator test pass (1,00,000/12%/3 saal = 3,321 EMI), sitemap.xml sahi. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 6 — 24 Dec 2026, ~23:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console me sitemap submit user ko khud karna hai — wahi index tez karega.
+- Posts kul: 836.
+- Kiya gaya (priority 3 ka agla batch): meta.seo.description bina wali agli 25 posts (PM Vishwakarma, PM SVANidhi, Mudra, Atal Pension, Jan Dhan, Ujjwala, Driving Licence, Passport, Aay Praman Patra, DigiLocker, EPFO UAN, PM Surya Ghar, e-Shram, UPSC, SSC MTS, NSP, Ayushman Vay Vandana, PMJJBY, PMSBY, Janm Praman Patra, SSC CHSL, PM Internship, PMEGP, Jan Aushadhi, Jaati Praman Patra) me meta.seo (title/description/keywords) joda — description unique, keyword-first, 120-165 akshar, tathya sirf post ke title/tags/excerpt se. Script: seo-fix-run6.js (local). No-seo posts 133 se 108.
+- Cache version 20261224-seo6 -> 20261224-seo7 (index.html + app.js tools loader).
+- Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, duplicate seo description 0.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
+- Agla kadam: no-seo bachi 108 posts ka agla 25 batch, ya priority 5 speed (posts.js ~3.9 MB split/lazy), ya priority 4 freshness. Index ke liye Search Console me sitemap submit sabse bada kadam hai (user ka kaam).

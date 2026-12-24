@@ -9543,3 +9543,139 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     }
   });
 })();
+
+/* SEO-RUN6-META (24 Dec 2026): agli 25 posts ka meta description. */
+(function () {
+  var M = {
+  "pm-vishwakarma": {
+    "title": "PM Vishwakarma Yojana: karigaron ko prashikshan aur rin madad",
+    "description": "PM Vishwakarma Yojana me 18 paramparik vyavasayon ke karigaron ko 15,000 rupaye toolkit, prashikshan me 500 roz aur 5% byaj par 3 lakh tak rin milta hai.",
+    "keywords": "pm vishwakarma, karigar, yojana, toolkit"
+  },
+  "pm-svanidhi": {
+    "title": "PM SVANidhi: rehdi-patri walon ke liye chhota rin",
+    "description": "PM SVANidhi yojana me rehdi-patri walon ko bina guarantee pehle 15,000, fir 25,000 aur 50,000 tak rin milta hai; samay par bhugtan par 7% byaj subsidy.",
+    "keywords": "pm svanidhi, street vendor, rehdi patri, loan"
+  },
+  "pm-mudra-loan": {
+    "title": "PM Mudra Loan: chhota vyavasay shuru karne ke liye rin",
+    "description": "PM Mudra Loan me chhote vyavasay ke liye bina guarantee 20 lakh tak rin mil sakta hai: Shishu, Kishor, Tarun aur Tarun Plus shreni ki jaankari yahan.",
+    "keywords": "mudra loan, vyavasay, pmmy, finance"
+  },
+  "atal-pension": {
+    "title": "Atal Pension Yojana: budhape ke liye mahina pension",
+    "description": "Atal Pension Yojana me 18 se 40 saal ki umar me judne par 60 saal ke baad har mahine 1,000 se 5,000 rupaye tak nishchit pension milti hai, jaanein.",
+    "keywords": "atal pension, apy, pension, finance"
+  },
+  "jan-dhan-khata": {
+    "title": "Jan Dhan Khata: bina minimum balance ke bank khata",
+    "description": "Jan Dhan Khata bina minimum balance ke bank khata hai: muft RuPay card, 2 lakh durghatna bima aur 10,000 tak overdraft suvidha ki jaankari yahan.",
+    "keywords": "jan dhan, bank khata, pmjdy, finance"
+  },
+  "ujjwala-yojana": {
+    "title": "PM Ujjwala Yojana: mahilaon ko muft LPG connection",
+    "description": "PM Ujjwala Yojana me patra mahila ko bina jama rashi LPG connection, pehla refill aur chulha muft milta hai; refill par 300 subsidy ke niyam jaanein.",
+    "keywords": "ujjwala, lpg, gas connection, mahila"
+  },
+  "driving-licence": {
+    "title": "Driving Licence: learner aur permanent licence kaise banayein",
+    "description": "Driving Licence kaise banayein: pehle learner licence, fir test ke baad permanent licence banta hai; Parivahan portal se aavedan karne ka tarika jaanein.",
+    "keywords": "driving licence, parivahan, learner, dl"
+  },
+  "passport-banayein": {
+    "title": "Passport kaise banayein: aavedan, appointment aur dastavej",
+    "description": "Passport kaise banayein: online form bharna, fees, Passport Seva Kendra par appointment aur zaroori dastavej ki suchi portal par kaise dekhein, jaanein.",
+    "keywords": "passport, passport seva, documents"
+  },
+  "aay-praman-patra-up": {
+    "title": "Aay Praman Patra UP: online aavedan kaise karein",
+    "description": "Aay Praman Patra UP online kaise banwayein: scholarship aur yojanaon ke liye zaroori aay praman patra ka aavedan e-District portal se hota hai.",
+    "keywords": "aay praman patra, income certificate, up, edistrict, up"
+  },
+  "digilocker": {
+    "title": "DigiLocker: sarkari dastavej mobile me surakshit rakhein",
+    "description": "DigiLocker me Aadhaar, driving licence aur marksheet jaise sarkari dastavej mobile me digital roop me surakshit rakhein; DigiLocker istemal jaanein.",
+    "keywords": "digilocker, digital document, aadhaar"
+  },
+  "epfo-uan": {
+    "title": "EPFO UAN: PF khata, balance aur KYC ki jaankari",
+    "description": "EPFO UAN se PF khata, balance aur KYC ki jaankari: naukri karne walon ka PF UAN number se judta hai, EPFO portal par balance kaise check karein.",
+    "keywords": "epfo, uan, pf balance, finance"
+  },
+  "pm-surya-ghar": {
+    "title": "PM Surya Ghar Muft Bijli Yojana: chhat par solar, ₹78,000 tak subsidy",
+    "description": "PM Surya Ghar Muft Bijli Yojana me chhat par solar lagane par 78,000 tak subsidy: 2 kW tak 30,000 prati kW kendra sarkar deti hai, jaankari yahan.",
+    "keywords": "pm surya ghar, solar, muft bijli, rooftop solar, subsidy, bijli bill"
+  },
+  "eshram-card": {
+    "title": "e-Shram Card: mazdooron ke liye muft panjikaran, UAN card kaise banayein",
+    "description": "e-Shram Card mazdooron ke liye muft panjikaran hai: asangathit kshetra ke kaamgar 12 ank ka UAN card paakar kai yojanaon se jud sakte hain, jaanein.",
+    "keywords": "eshram, e-shram card, mazdoor, uan card, shramik, worker"
+  },
+  "upsc-civil-services": {
+    "title": "UPSC Civil Services (IAS/IPS) Pariksha: yogyata, aayu aur prayas",
+    "description": "UPSC Civil Services IAS IPS pariksha ki jaankari: graduation zaroori hai, aam shreni me aayu 21 se 32 saal; yogyata, prayas aur chayan prakriya jaanein.",
+    "keywords": "upsc, ias, ips, civil services, graduate, upcoming"
+  },
+  "ssc-mts-havaldar": {
+    "title": "SSC MTS / Havaldar Bharti: 10th pass ke liye kendra sarkar ki naukri",
+    "description": "SSC MTS Havaldar Bharti 10th pass ke liye kendra sarkar ki naukri hai: Pay Level-1 vetan 18,000 mool vetan se shuru hota hai, yogyata jaanein.",
+    "keywords": "ssc mts, havaldar, 10th pass, bharti, naukri, upcoming"
+  },
+  "national-scholarship-portal": {
+    "title": "National Scholarship Portal (NSP): kendriya chhatravritti ke liye OTR aur aavedan",
+    "description": "National Scholarship Portal NSP par kendriya chhatravritti ke liye pehle OTR number banta hai, fir yojana chun kar aavedan hota hai; prakriya jaanein.",
+    "keywords": "nsp, national scholarship portal, scholarship, otr, chhatravritti, student"
+  },
+  "ayushman-vay-vandana": {
+    "title": "Ayushman Vay Vandana Card: 70 saal se upar sabko ₹5 lakh ka muft ilaaj cover",
+    "description": "Ayushman Vay Vandana Card se 70 saal se upar har nagrik ko aay ki parwah kiye bina saal me 5 lakh tak muft cashless ilaaj cover milta hai, jaanein.",
+    "keywords": "ayushman vay vandana, senior citizen, 70 saal, muft ilaaj, pmjay, buzurg"
+  },
+  "pm-jeevan-jyoti-bima": {
+    "title": "PM Jeevan Jyoti Bima Yojana (PMJJBY): saal ke ₹436 me ₹2 lakh ka jeevan bima",
+    "description": "PM Jeevan Jyoti Bima Yojana PMJJBY me saal ke 436 rupaye me 2 lakh jeevan bima: 18 se 50 saal ke bank khata dharkon ke liye sarkari bima jaanein.",
+    "keywords": "pmjjby, jeevan jyoti bima, life insurance, bima, 436"
+  },
+  "pm-suraksha-bima": {
+    "title": "PM Suraksha Bima Yojana (PMSBY): saal ke ₹20 me ₹2 lakh ka durghatna bima",
+    "description": "PM Suraksha Bima Yojana PMSBY me saal ke 20 rupaye me 2 lakh durghatna bima: 18 se 70 saal ke khata dharkon ke liye aanshik viklangta par 1 lakh.",
+    "keywords": "pmsby, suraksha bima, accident insurance, durghatna bima, 20 rupaye"
+  },
+  "janm-praman-patra": {
+    "title": "Janm Praman Patra (Birth Certificate): 21 din ke andar muft panjikaran kaise karein",
+    "description": "Janm Praman Patra birth certificate 21 din ke andar muft banta hai: bachche ke janm ki soochna samay par dene se panjikaran aasan hota hai, jaanein.",
+    "keywords": "birth certificate, janm praman patra, crs portal, bachcha, panjikaran"
+  },
+  "ssc-chsl": {
+    "title": "SSC CHSL Bharti: 12th pass ke liye LDC, JSA aur Data Entry Operator ke pad",
+    "description": "SSC CHSL Bharti 12th pass ke liye LDC, JSA aur Data Entry Operator pad: kendra sarkar vibhagon me clerk naukri, aayu 18 se 27 saal, jaankari yahan.",
+    "keywords": "ssc chsl, ldc, jsa, data entry operator, 12th pass, clerk, upcoming"
+  },
+  "pm-internship-scheme": {
+    "title": "PM Internship Scheme: badi company me 6–9 mahine internship, ₹9,000 mahina",
+    "description": "PM Internship Scheme me 18 se 25 saal ke yuvaon ko badi company me 6-9 mahine internship, mahina 9,000 aur ek baar 6,000 grant ki jaankari yahan.",
+    "keywords": "pm internship, internship, pmis, yuva, stipend, upcoming"
+  },
+  "pmegp-yojana": {
+    "title": "PMEGP Yojana: naya karobar shuru karne par 15%–35% subsidy wala loan",
+    "description": "PMEGP Yojana me naya karobar shuru karne par bank loan par 15% se 35% tak margin money subsidy mil sakti hai: aam aur vishesh shreni ke niyam jaanein.",
+    "keywords": "pmegp, subsidy, karobar, business loan, kvic, udyog"
+  },
+  "pm-jan-aushadhi": {
+    "title": "Jan Aushadhi Kendra: branded se 50%–90% sasti generic dawai kahan milegi",
+    "description": "Jan Aushadhi Kendra par branded se 50% se 90% sasti generic dawai milti hai: Pradhan Mantri Bhartiya Jan Aushadhi Kendra kahan milega, jaanein.",
+    "keywords": "jan aushadhi, generic dawai, sasti dawai, pmbjp, dawai"
+  },
+  "jaati-praman-patra-up": {
+    "title": "Jaati Praman Patra UP: e-District se online aavedan, dastavej aur shulk",
+    "description": "Jaati Praman Patra UP e-District portal se online banwayein: SC ST OBC caste certificate ke dastavej, 15 rupaye user charge aur samay seema jaanein.",
+    "keywords": "jaati praman patra, caste certificate, up, edistrict, esathi, obc, sc, st"
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (M[p.id] && !(p.meta && p.meta.seo && p.meta.seo.description)) {
+      p.meta = p.meta || {}; p.meta.seo = M[p.id];
+    }
+  });
+})();
