@@ -1460,7 +1460,7 @@ function renderCcMedia(main, posts) {
   const withImage = posts.filter(p => p.meta && p.meta.image);
   main.innerHTML = `<h2>🖼️ ${esc(at("media"))}</h2><p class="notice">${esc(at("mediaNote"))}</p>
     <div class="cc-media-grid">
-      <figure><img src="logo.svg" alt="logo"><figcaption>logo.svg</figcaption></figure>
+      <figure><img src="/logo.svg" alt="logo"><figcaption>logo.svg</figcaption></figure>
       <figure><img src="og-image.png" alt="og image"><figcaption>og-image.png (1200×630)</figcaption></figure>
     </div>
     ${withImage.length ? withImage.map(p => `<div class="cc-row"><div class="cc-row-main"><b>${esc(p.title[lang] || p.id)}</b><small class="muted">${esc(p.meta.image)}</small></div></div>`).join("") : ""}`;

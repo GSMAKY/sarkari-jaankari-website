@@ -16,7 +16,8 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
   7. Cache version: 20261224-extra500seo -> 20261224-seo1.
 - Test: node --check app.js pass, sitemap XML parse pass, duplicate post id nahi.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (app.js, index.html, vercel.json, robots.txt, sitemap.xml, seo-rank-log.md).
-- Live verify: upload ke baad isi file me update hoga.
+- Upload commit: bc7df6f. Pehla live test: sitemap 820 URL live, robots/canonical sahi, lekin /post/... 404 (cleanUrls ke saath rewrite destination /index.html kaam nahi kiya) — destination "/" karke commit 29d871a, phir clean URL 200.
+- Dusra live test (browser): homepage se click par clean URL + post + back button PASS, lekin direct /post/... kholne par page blank/unstyled — wajah index.html me relative asset path (styles.css, app.js) jo /post/ ke andar dhundhe ja rahe the. Fix: saare asset path absolute (/styles.css, /app.js, /logo.svg), cache 20261224-seo2. Iske baad direct post link dobara verify karna hai.
 
 ## Baaki kaam (priority kram me)
 1. ~~Clean URL + sitemap + robots~~ (Run 1) — lekin prerender/static HTML ab bhi nahi hai; Google ko JS render karna padega. Agar index na aaye to static prerender agla bada kadam.
