@@ -52,3 +52,13 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, templated excerpt 0 bacha, excerpt hi <90 wali posts 59 se 35.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, seo-rank-log.md), phir live verify.
 - Agla kadam: priority 3 ka agla batch (excerpt hi <90 wali bachi 35 posts me se 25) ya priority 5 speed (posts.js ~3.88 MB lazy/split, tools.js sirf tools page par). Index ke liye Search Console sabse bada kadam hai (user ka kaam).
+- Upload commit: 0461e57. Live verify PASS (24 Dec ~11:39 IST): /post/rajasthan-maa-chiranjeevi-yojana par naya excerpt "25 lakh tak muft cashless ilaaj..." dikha, purana templated text nahi; homepage (836+ posts) aur sitemap.xml sahi. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 4 — 24 Dec 2026, ~15:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result (clean URL/sitemap aaj subah live hue; Search Console setup user ko khud karna hai — wahi index tez karega).
+- Posts kul: 836. Kamzori mili: exactly 25 finance posts (ITR/TDS/HRA/80C/tax regime/NPS/EPF/EPS/gratuity/DLC/insurance/PMFBY/LIC/PPF/Sukanya/SIP/fraud/bima shikayat/DICGC) ka excerpt 72-87 akshar ka tha aur meta.seo.description sabka ek hi template tha ("...Official website, dastavej aur step-by-step jaankari yahan saral Hindi me.") — duplicate/kamzor meta.
+- Kiya gaya (priority 3, agla batch): unhi 25 posts ka excerpt (hi+en) aur meta.seo.description unique, keyword-first, 120-165 akshar me likha — tathya sirf post ke apne title/tags/purane excerpt se, kuch invent nahi. Script: seo-fix-run4.js (local).
+- Cache version 20261224-seo4 -> 20261224-seo5 (index.html).
+- Test: node --check posts.js pass, 836 posts, 836 unique id, templated seo description 0 bacha, duplicate excerpt/seo 0, excerpt hi <90 wali posts 35 se 10.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, seo-rank-log.md), phir live verify.
+- Agla kadam: excerpt hi <90 wali bachi 10 posts + meta.seo.description bina wali 161 posts ka batch, ya priority 5 speed (posts.js ~3.88 MB lazy/split, tools.js sirf tools page par). Index ke liye Search Console sabse bada kadam hai (user ka kaam).
