@@ -9679,3 +9679,139 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     }
   });
 })();
+
+/* SEO-RUN7-META (25 Dec 2026): agli 25 posts ka meta description. */
+(function () {
+  var M = {
+  "ssc-stenographer": {
+    "title": "SSC Stenographer Bharti: 12th pass, shorthand 80–100 shabd prati minute",
+    "description": "SSC Stenographer Bharti 12th pass ke liye kendra sarkar ki naukri hai: Grade C ke liye shorthand 100 aur Grade D ke liye 80 shabd prati minute chahiye.",
+    "keywords": "ssc stenographer, steno, shorthand, 12th pass, grade c, grade d, upcoming"
+  },
+  "pm-shram-yogi-maandhan": {
+    "title": "PM Shram Yogi Maandhan: mazdooron ko 60 saal ke baad ₹3,000 mahina pension",
+    "description": "PM Shram Yogi Maandhan me asangathit mazdoor ko 60 saal ke baad 3,000 rupaye mahina pension: 18 se 40 saal me judein, mahina yogdan 55 se 200 rupaye.",
+    "keywords": "pm sym, shram yogi, maandhan, pension, mazdoor, worker, 3000 pension"
+  },
+  "stand-up-india-loan": {
+    "title": "Stand-Up India Loan: mahila aur SC/ST ke pehle karobar ke liye ₹10 lakh–₹1 crore",
+    "description": "Stand-Up India Loan me mahila aur SC/ST udyami ko pehle karobar ke liye bank se 10 lakh se 1 crore tak rin mil sakta hai; ye loan hai, subsidy nahi.",
+    "keywords": "stand up india, standupmitra, mahila loan, sc st loan, business loan, women entrepreneur"
+  },
+  "niwas-praman-patra-up": {
+    "title": "Niwas Praman Patra UP (Domicile): e-District se online aavedan, shulk ₹15",
+    "description": "Niwas Praman Patra UP domicile certificate e-District e-Sathi portal se online banta hai: khud aavedan par 15 rupaye shulk, samay seema 20 din, jaanein.",
+    "keywords": "niwas praman patra, domicile certificate, adhivas, up, edistrict, esathi, residence certificate"
+  },
+  "pmkvy-kaushal-vikas": {
+    "title": "PMKVY: muft skill training aur sarkari certificate, 15–45 saal ke liye",
+    "description": "PMKVY Kaushal Vikas Yojana me 15 se 45 saal ke yuvaon ko muft skill training aur sarkari certificate: Skill India Digital Hub par panjikaran jaanein.",
+    "keywords": "pmkvy, kaushal vikas, skill training, muft course, skill india, certificate, rozgar"
+  },
+  "rrb-group-d": {
+    "title": "RRB Group D (Level 1) Bharti: 10th pass ke liye railway ki naukri",
+    "description": "RRB Group D Level 1 Bharti 10th pass ya ITI ke liye railway naukri hai: Track Maintainer, Pointsman pad, shuruaati basic vetan 18,000 rupaye, jaanein.",
+    "keywords": "rrb group d, railway group d, level 1, 10th pass, track maintainer, pointsman, upcoming"
+  },
+  "vb-gram-g-rozgar": {
+    "title": "NREGA ab VB-G RAM G: gaon me 125 din kaam ki guarantee, UP me ₹300 roz",
+    "description": "VB-G RAM G rozgar guarantee me gramin parivar ko saal me 125 din kaam: NREGA ki jagah naya kanoon, UP me majdoori 300 rupaye roz, job card jaankari yahan.",
+    "keywords": "nrega, mgnrega, vb-g ram g, job card, rozgar guarantee, 125 din, majdoori, gram panchayat"
+  },
+  "up-police-constable-2026": {
+    "title": "UP Police Constable Bharti 2026: 2,954 pad, 12th pass, antim tareekh 10 January 2027",
+    "description": "UP Police Constable Bharti 2026 me 2,954 pad, 12th pass: Civil Police 2,060 aur Special Security Force 894 pad, antim tareekh 10 January 2027, jaanein.",
+    "keywords": "up police constable, constable bharti, upprpb, 12th pass naukri, police bharti, form-open, last-date"
+  },
+  "ppf-khata": {
+    "title": "PPF Khata: ₹500 saal se shuru, 7.1% byaaj aur 15 saal ki sarkari bachat",
+    "description": "PPF Khata sarkari bachat yojana hai: saal me 500 se 1,50,000 tak jama, byaaj dar 7.1% aur khata 15 saal me pakta hai, fir 5-5 saal badhaya ja sakta hai.",
+    "keywords": "ppf, public provident fund, bachat, post office, 7.1 percent, tax bachat"
+  },
+  "udyam-registration": {
+    "title": "Udyam Registration: dukaan/karobar ka MSME panjikaran bilkul muft",
+    "description": "Udyam Registration dukaan aur karobar ka MSME panjikaran bilkul muft hai: sirf Aadhaar OTP aur PAN chahiye, koi dastavej upload nahi hota, jaankari yahan.",
+    "keywords": "udyam, msme registration, udyog aadhaar, karobar panjikaran, dukaan, muft registration"
+  },
+  "up-vidhva-pension": {
+    "title": "UP Vidhva Pension: mahila ko ₹1,000 mahina, aavedan sspy-up.gov.in par",
+    "description": "UP Vidhva Pension Nirashrit Mahila Pension me vidhva mahila ko 1,000 rupaye mahina milta hai: aavedan sspy-up.gov.in par, parivar aay seema jaanein.",
+    "keywords": "vidhva pension, nirashrit mahila pension, up pension, mahila pension, sspy, 1000 mahina"
+  },
+  "ibps-po": {
+    "title": "IBPS PO Bharti: bank me Probationary Officer, yogyata, vetan aur fees",
+    "description": "IBPS PO Bharti sarkari bank me Probationary Officer pad ke liye hai: graduation zaroori, aayu 20 se 30 saal, mool vetan 48,480 se shuru, jaankari yahan.",
+    "keywords": "ibps po, bank po, probationary officer, graduate, bank bharti, upcoming"
+  },
+  "sbi-clerk": {
+    "title": "SBI Clerk Bharti: Junior Associate pad, graduation, vetan aur fees",
+    "description": "SBI Clerk Bharti Junior Associate pad ke liye graduation zaroori hai: aayu 20 se 28 saal, shulk 750 rupaye aur SC ST PwBD ke liye muft, jaankari yahan.",
+    "keywords": "sbi clerk, junior associate, bank bharti, graduate, clerk, upcoming"
+  },
+  "rrb-alp": {
+    "title": "RRB ALP Bharti: Assistant Loco Pilot, ITI yogyata, vetan aur fees",
+    "description": "RRB ALP Assistant Loco Pilot Bharti ke liye 10th ke saath ITI ya sambandhit diploma chahiye: Pay Level-2, mool vetan 19,900 rupaye se shuru, jaanein.",
+    "keywords": "rrb alp, assistant loco pilot, railway bharti, iti, loco pilot, upcoming"
+  },
+  "rrb-technician": {
+    "title": "RRB Technician Bharti: Grade I aur Grade III pad, yogyata aur vetan",
+    "description": "RRB Technician Bharti Grade I aur Grade III pad: Grade I ke liye B.Sc. ya engineering, Grade III ke liye 10th ke saath ITI, vetan jaankari yahan.",
+    "keywords": "rrb technician, railway technician, iti bharti, technician grade 3, upcoming"
+  },
+  "delhi-police-constable": {
+    "title": "Delhi Police Constable Bharti (SSC): 12th pass, vetan aur fees",
+    "description": "Delhi Police Constable Bharti SSC se 12th pass ke liye hai: purush ko LMV driving licence bhi chahiye, Pay Level-3 vetan 21,700 se 69,100, jaanein.",
+    "keywords": "delhi police constable, ssc delhi police, 12th pass, police bharti, upcoming"
+  },
+  "agniveer-vayu": {
+    "title": "Agniveer Vayu Bharti: Vayu Sena me 4 saal ki seva, vetan aur yogyata",
+    "description": "Agniveer Vayu Bharti Bharatiya Vayu Sena me 4 saal ki seva hai: 12th me 50% ank chahiye, pehle saal package 30,000 mahina, Seva Nidhi jaankari yahan.",
+    "keywords": "agniveer vayu, air force bharti, agnipath, 12th pass, vayu sena, upcoming"
+  },
+  "ladli-behna-mp": {
+    "title": "Ladli Behna Yojana MP: mahilaon ko ₹1,500 mahina, patra aur sthiti",
+    "description": "Ladli Behna Yojana Madhya Pradesh me patra mahila ko 1,500 rupaye mahina bank khate me milta hai: naya panjikaran abhi band hai, sthiti portal par dekhein.",
+    "keywords": "ladli behna, mp yojana, mahila, 1500 mahina, madhya pradesh"
+  },
+  "maiya-samman-jharkhand": {
+    "title": "Maiya Samman Yojana Jharkhand: mahilaon ko ₹2,500 mahina",
+    "description": "Maiya Samman Yojana Jharkhand me 18 se 50 saal ki patra mahila ko 2,500 rupaye mahina milta hai: naya panjikaran abhi band hai, jaankari yahan dekhein.",
+    "keywords": "maiya samman, jharkhand yojana, mahila, 2500 mahina, mmmsy"
+  },
+  "one-stop-centre-sakhi": {
+    "title": "One Stop Centre (Sakhi): hinsa peedit mahila ko muft madad, helpline 181",
+    "description": "One Stop Centre Sakhi par hinsa peedit mahila ko ilaaj, police, kanooni madad aur asthayi aashray ek jagah muft milta hai; helpline 181, dastavej nahi.",
+    "keywords": "one stop centre, sakhi, mahila helpline 181, mission shakti, mahila suraksha"
+  },
+  "e-nam": {
+    "title": "e-NAM Portal: mandi me fasal ki online boli, muft panjikaran",
+    "description": "e-NAM Portal par kisan apni fasal judi hui mandiyon me pardarshi online boli se bech sakta hai: panjikaran muft, paisa seedha bank khate me aata hai.",
+    "keywords": "e-nam, enam, mandi, fasal bechna, kisan, online mandi"
+  },
+  "agriculture-infrastructure-fund": {
+    "title": "Agriculture Infrastructure Fund: godam/cold storage loan par 3% byaaj chhoot",
+    "description": "Agriculture Infrastructure Fund me godam, cold chain aur pack-house ke bank loan par 2 crore tak 3% saalana byaaj chhoot 7 saal tak milti hai, jaanein.",
+    "keywords": "agriculture infrastructure fund, aif, godam loan, cold storage, kisan loan"
+  },
+  "pm-matsya-sampada": {
+    "title": "PM Matsya Sampada Yojana: machhli palan par 40%-60% tak subsidy",
+    "description": "PM Matsya Sampada Yojana me machhli palan, talab aur biofloc par aam shreni ko 40% aur SC ST mahila ko 60% tak sarkari sahayata mil sakti hai, jaanein.",
+    "keywords": "pm matsya sampada, pmmsy, machhli palan, fisheries subsidy, biofloc"
+  },
+  "abha-health-id": {
+    "title": "ABHA Health ID: 14 ank ka muft swasthya khata, card kaise banayein",
+    "description": "ABHA Health ID 14 ank ka muft swasthya khata hai: report, parchi aur discharge summary ek jagah judte hain; ye bima ya muft ilaaj nahi hai, jaanein.",
+    "keywords": "abha card, abha health id, health id, abdm, swasthya khata"
+  },
+  "apaar-id": {
+    "title": "APAAR ID: chhatron ki 12 ank ki sthayi pehchan, school se banti hai",
+    "description": "APAAR ID chhatron ki 12 ank ki sthayi pehchan hai: marksheet, degree aur praman patra digital roop me judte hain, ye school ke dwara banti hai, jaanein.",
+    "keywords": "apaar id, student id, one nation one student id, school, digilocker"
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (M[p.id] && !(p.meta && p.meta.seo && p.meta.seo.description)) {
+      p.meta = p.meta || {}; p.meta.seo = M[p.id];
+    }
+  });
+})();

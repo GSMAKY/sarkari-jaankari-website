@@ -85,3 +85,13 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, duplicate seo description 0.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
 - Agla kadam: no-seo bachi 108 posts ka agla 25 batch, ya priority 5 speed (posts.js ~3.9 MB split/lazy), ya priority 4 freshness. Index ke liye Search Console me sitemap submit sabse bada kadam hai (user ka kaam).
+- Upload commit: 360212f. Live verify PASS (24 Dec ~23:36 IST): homepage 836+ posts, /post/pm-vishwakarma sahi title ke saath khula, live app.js me seo7 cache version (seo6 kahin nahi). (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 7 — 25 Dec 2026, ~03:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console me sitemap submit user ko khud karna hai — wahi index tez karega.
+- Posts kul: 836.
+- Kiya gaya (priority 3 ka agla batch): meta.seo.description bina wali agli 25 posts (SSC Stenographer, PM Shram Yogi Maandhan, Stand-Up India, Niwas Praman Patra UP, PMKVY, RRB Group D, VB-G RAM G, UP Police Constable 2026, PPF, Udyam Registration, UP Vidhva Pension, IBPS PO, SBI Clerk, RRB ALP, RRB Technician, Delhi Police Constable, Agniveer Vayu, Ladli Behna MP, Maiya Samman Jharkhand, One Stop Centre Sakhi, e-NAM, Agriculture Infrastructure Fund, PM Matsya Sampada, ABHA Health ID, APAAR ID) me meta.seo (title/description/keywords) joda — description unique, keyword-first, 120-165 akshar, tathya sirf post ke title/tags/excerpt se. Script: seo-fix-run7.js (local). No-seo posts 108 se 83.
+- Cache version 20261224-seo7 -> 20261225-seo8 (index.html + app.js tools loader).
+- Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, duplicate seo description 0 (753 unique).
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
+- Agla kadam: no-seo bachi 83 posts ka agla 25 batch, ya priority 5 speed (posts.js ~3.9 MB split/lazy), ya priority 4 freshness. Index ke liye Search Console me sitemap submit sabse bada kadam hai (user ka kaam).
