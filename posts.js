@@ -3656,7 +3656,5718 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     "en": "<p>Mahila E-Haat was launched on 7 March 2016 by the Ministry of Women and Child Development under the Rashtriya Mahila Kosh (RMK). It was a direct online marketing platform for women entrepreneurs, women's self-help groups and women-led organisations to display product photos, descriptions, prices and contact numbers. Buyers contacted sellers directly and payment also went directly to the seller, saving middlemen and commission. Indian women above 18 years, women's SHGs and women-led enterprises could participate. Products were generally displayed for thirty days.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Launched</th><td>7 March 2016</td></tr><tr><th>Institution</th><td>Rashtriya Mahila Kosh, WCD Ministry</td></tr><tr><th>For whom</th><td>Women entrepreneurs, SHGs, women organisations</td></tr><tr><th>Payment</th><td>Buyer directly to seller</td></tr><tr><th>Portal</th><td>mahilaehaat-rmk.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Indian woman above 18 years</li><li>Women's SHG or women-led enterprise</li><li>Product or service must be legal</li><li>Mobile number available for contact</li></ul><h3>Documents needed</h3><ul><li>Identity proof</li><li>SHG/organisation registration where applicable</li><li>Clear product photo and description</li><li>Bank/UPI details for buyer payment</li><li>Undertaking if the portal asks</li></ul><h3>How to apply</h3><ol><li>First confirm whether the official portal opens and new registration is happening</li><li>If active, register and add product photo, price and contact</li><li>Fix price, delivery and payment with the buyer in advance</li><li>Take payment through safe means and keep order records</li><li>If the portal is closed, explore alternatives like GeM, Women Entrepreneurship Platform or state women's markets</li></ol><h3>Please note</h3><p>According to some reports, after the Rashtriya Mahila Kosh was discontinued, the Mahila E-Haat portal is no longer functional and new registrations are not being accepted. Never pay fees or share OTP on any third-party website in its name. Confirm the current status on the official portal and WCD Ministry website before proceeding.</p>"
   }
 },
-  ];
+{
+  "id": "ssc-selection-post-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "SSC Selection Post Bharti: Yogyata, Form aur Chayan Prakriya",
+    "en": "SSC Selection Post Recruitment: Eligibility, Form and Selection"
+  },
+  "excerpt": {
+    "hi": "SSC Selection Post Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand SSC Selection Post Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "ssc selection post bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "ssc selection post bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Staff Selection Commission (SSC)",
+    "url": "https://ssc.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "SSC Selection Post Bharti | Yogyata, Form, Chayan",
+      "description": "SSC Selection Post Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par.",
+      "keywords": "ssc selection post bharti, ssc selection post bharti yogyata, ssc selection post bharti form kaise bhare, sarkari naukri bharti 2026, ssc selection post bharti last date, ssc selection post bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>SSC Selection Post Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Alag-alag kendriya vibhagon ke kai chhote-bade pad ek hi bharti me aate hain, isliye apni yogyata se milta pad chunna sabse zaroori kadam hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Staff Selection Commission (SSC)</td></tr><tr><td>Form ki sthiti</td><td>Phase-XIV/2026 ke form band ho chuke hain; agla notification ssc.gov.in par check karein</td></tr><tr><td>Umar seema</td><td>Post-wise, notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Computer Based Exam, phir post ke hisaab se skill/document jaanch</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://ssc.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Post ke hisaab se 10th, 12th ya graduation.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://ssc.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>SSC Selection Post Recruitment is a strong option for candidates who want a stable future in government service. In this post, many posts from different central departments come in one recruitment, so choosing a post matching your qualification matters most. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Staff Selection Commission (SSC)</td></tr><tr><td>Form status</td><td>Phase-XIV/2026 forms are closed; check ssc.gov.in for the next notice</td></tr><tr><td>Age limit</td><td>Post-wise, notification me check karein</td></tr><tr><td>Selection process</td><td>Computer Based Exam, then skill/document checks as per post</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://ssc.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Class 10, 12 or graduation depending on the post.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://ssc.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "upsc-capf-assistant-commandant",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UPSC CAPF Assistant Commandant: Yogyata aur Form Jaankari",
+    "en": "UPSC CAPF Assistant Commandant: Eligibility and Application"
+  },
+  "excerpt": {
+    "hi": "UPSC CAPF Assistant Commandant Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand UPSC CAPF Assistant Commandant eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "upsc capf assistant commandant bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "upsc capf assistant commandant bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Union Public Service Commission (UPSC)",
+    "url": "https://upsc.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UPSC CAPF Assistant Commandant Bharti | Yogyata, Form, Chayan",
+      "description": "UPSC CAPF Assistant Commandant Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar.",
+      "keywords": "upsc capf assistant commandant bharti, upsc capf assistant commandant bharti yogyata, upsc capf assistant commandant bharti form kaise bhare, sarkari naukri bharti 2026, upsc capf assistant commandant bharti last date, upsc capf assistant commandant bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>UPSC CAPF Assistant Commandant Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me BSF, CRPF, CISF, ITBP aur SSB me Group A officer banne ka ye seedha rasta hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Union Public Service Commission (UPSC)</td></tr><tr><td>Form ki sthiti</td><td>2026 cycle ka written ho chuka hai; 2027 notification UPSC calendar ke hisaab se check karein</td></tr><tr><td>Umar seema</td><td>Aam taur par 20-25 saal, notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Written exam, physical test, interview aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://upsc.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Kisi manyata prapt vishvavidyalaya se graduation.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://upsc.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>UPSC CAPF Assistant Commandant is a strong option for candidates who want a stable future in government service. In this post, this is a direct route to becoming a Group A officer in BSF, CRPF, CISF, ITBP and SSB. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Union Public Service Commission (UPSC)</td></tr><tr><td>Form status</td><td>The 2026 written exam is over; check the UPSC calendar for the 2027 notice</td></tr><tr><td>Age limit</td><td>Aam taur par 20-25 saal, notification me check karein</td></tr><tr><td>Selection process</td><td>Written exam, physical tests, interview and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://upsc.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Graduation from a recognised university.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://upsc.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "uppsc-pcs-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UPPSC PCS Bharti: Yogyata, Prelims-Mains aur Form Guide",
+    "en": "UPPSC PCS Recruitment: Eligibility, Prelims-Mains and Form Guide"
+  },
+  "excerpt": {
+    "hi": "UPPSC PCS Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand UPPSC PCS Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "uppsc pcs bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "uppsc pcs bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+    "url": "https://uppsc.up.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UPPSC PCS Bharti | Yogyata, Form, Chayan",
+      "description": "UPPSC PCS Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par aavedan karein.",
+      "keywords": "uppsc pcs bharti, uppsc pcs bharti yogyata, uppsc pcs bharti form kaise bhare, sarkari naukri bharti 2026, uppsc pcs bharti last date, uppsc pcs bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>UPPSC PCS Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me UP ke prashasanik padon ke liye ye sabse badi pariksha hai, taiyari lambe samay ki maangti hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Uttar Pradesh Public Service Commission (UPPSC)</td></tr><tr><td>Form ki sthiti</td><td>2026 prelims ho chuka hai; agla form notification aane par hi bharein</td></tr><tr><td>Umar seema</td><td>Notification me check karein, aam taur par 21-40 saal</td></tr><tr><td>Chayan prakriya</td><td>Prelims, Mains aur interview</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://uppsc.up.nic.in</td></tr></table><h3>Yogyata</h3><ul><li>Graduation; kuch padon ke liye vishesh yogyata.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://uppsc.up.nic.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>UPPSC PCS Recruitment is a strong option for candidates who want a stable future in government service. In this post, this is the biggest exam for UP administrative posts and needs long preparation. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Uttar Pradesh Public Service Commission (UPPSC)</td></tr><tr><td>Form status</td><td>The 2026 prelims is over; apply only when the next notification comes</td></tr><tr><td>Age limit</td><td>Notification me check karein, aam taur par 21-40 saal</td></tr><tr><td>Selection process</td><td>Prelims, Mains and interview</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://uppsc.up.nic.in</td></tr></table><h3>Eligibility</h3><ul><li>Graduation; special qualification for some posts.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://uppsc.up.nic.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "uppsc-ro-aro-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UPPSC RO ARO Bharti: Samiksha Adhikari Yogyata aur Form",
+    "en": "UPPSC RO ARO Recruitment: Review Officer Eligibility and Form"
+  },
+  "excerpt": {
+    "hi": "UPPSC RO ARO Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand UPPSC RO ARO Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "uppsc ro aro bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "uppsc ro aro bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+    "url": "https://uppsc.up.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UPPSC RO ARO Bharti | Yogyata, Form, Chayan",
+      "description": "UPPSC RO ARO Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par aavedan.",
+      "keywords": "uppsc ro aro bharti, uppsc ro aro bharti yogyata, uppsc ro aro bharti form kaise bhare, sarkari naukri bharti 2026, uppsc ro aro bharti last date, uppsc ro aro bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>UPPSC RO ARO Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Sachivalaya aur aayog jaise daftaroon me kaam karne ka ye achha mauka hota hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Uttar Pradesh Public Service Commission (UPPSC)</td></tr><tr><td>Form ki sthiti</td><td>2026 ke form band ho chuke hain; exam date official site par check karein</td></tr><tr><td>Umar seema</td><td>Notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Prelims, Mains aur kuch padon par typing test</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://uppsc.up.nic.in</td></tr></table><h3>Yogyata</h3><ul><li>Graduation; ARO ke kuch padon par computer/typing bhi.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://uppsc.up.nic.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>UPPSC RO ARO Recruitment is a strong option for candidates who want a stable future in government service. In this post, this is a good chance to work in offices like the Secretariat and the Commission. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Uttar Pradesh Public Service Commission (UPPSC)</td></tr><tr><td>Form status</td><td>2026 forms are closed; check the exam date on the official site</td></tr><tr><td>Age limit</td><td>Notification me check karein</td></tr><tr><td>Selection process</td><td>Prelims, Mains and typing test for some posts</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://uppsc.up.nic.in</td></tr></table><h3>Eligibility</h3><ul><li>Graduation; computer/typing also for some ARO posts.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://uppsc.up.nic.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "upsssc-kanishth-sahayak-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UPSSSC Kanishth Sahayak Bharti: PET, Typing aur Yogyata",
+    "en": "UPSSSC Junior Assistant Recruitment: PET, Typing and Eligibility"
+  },
+  "excerpt": {
+    "hi": "UPSSSC Kanishth Sahayak Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand UPSSSC Junior Assistant Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "upsssc kanishth sahayak bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "upsssc kanishth sahayak bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+    "url": "https://upsssc.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UPSSSC Kanishth Sahayak Bharti | Yogyata, Form, Chayan",
+      "description": "UPSSSC Kanishth Sahayak Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par.",
+      "keywords": "upsssc kanishth sahayak bharti, upsssc kanishth sahayak bharti yogyata, upsssc kanishth sahayak bharti form kaise bhare, sarkari naukri bharti 2026, upsssc kanishth sahayak bharti last date, upsssc kanishth sahayak bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>UPSSSC Kanishth Sahayak Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Clerk cadre ki is bharti me typing ki practice pehle se karna faydemand rehta hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)</td></tr><tr><td>Form ki sthiti</td><td>Naya form abhi khula nahi hai; pehle PET score zaroori hota hai</td></tr><tr><td>Umar seema</td><td>Notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>PET shortlist, main written exam, typing test aur document jaanch</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://upsssc.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>12th pass, CCC certificate aur typing skill.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://upsssc.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>UPSSSC Junior Assistant Recruitment is a strong option for candidates who want a stable future in government service. In this post, practising typing early helps a lot in this clerical cadre recruitment. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)</td></tr><tr><td>Form status</td><td>No new form is open now; a PET score is needed first</td></tr><tr><td>Age limit</td><td>Notification me check karein</td></tr><tr><td>Selection process</td><td>PET shortlisting, main written exam, typing test and document check</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://upsssc.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Class 12 pass, CCC certificate and typing skill.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://upsssc.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "up-home-guard-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Home Guard Bharti: Yogyata, Physical aur Chayan Jaankari",
+    "en": "UP Home Guard Recruitment: Eligibility, Physical and Selection"
+  },
+  "excerpt": {
+    "hi": "UP Home Guard Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand UP Home Guard Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "up home guard bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "up home guard bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "UP Police Recruitment and Promotion Board (UPPRPB)",
+    "url": "https://uppbpb.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Home Guard Bharti | Yogyata, Form, Chayan",
+      "description": "UP Home Guard Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par aavedan.",
+      "keywords": "up home guard bharti, up home guard bharti yogyata, up home guard bharti form kaise bhare, sarkari naukri bharti 2026, up home guard bharti last date, up home guard bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Home Guard Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Apne hi jile me duty ka mauka milta hai, isliye jila niwas praman pehle taiyar rakhein. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>UP Police Recruitment and Promotion Board (UPPRPB)</td></tr><tr><td>Form ki sthiti</td><td>Pichhli badi bharti poori ho chuki hai; naya form notification par hi bharein</td></tr><tr><td>Umar seema</td><td>Notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Written exam, document jaanch, physical standard aur efficiency test</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://uppbpb.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>High School pass, apne jile ka niwasi hona zaroori.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://uppbpb.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>UP Home Guard Recruitment is a strong option for candidates who want a stable future in government service. In this post, duty is in your own district, so keep the domicile certificate ready early. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>UP Police Recruitment and Promotion Board (UPPRPB)</td></tr><tr><td>Form status</td><td>The last big recruitment is complete; apply only on a new notification</td></tr><tr><td>Age limit</td><td>Notification me check karein</td></tr><tr><td>Selection process</td><td>Written exam, document check, physical standard and efficiency test</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://uppbpb.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>High School pass; must be a resident of the home district.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://uppbpb.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "bihar-police-constable-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Bihar Police Constable Bharti: Yogyata, Physical aur Form",
+    "en": "Bihar Police Constable Recruitment: Eligibility, Physical and Form"
+  },
+  "excerpt": {
+    "hi": "Bihar Police Constable Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand Bihar Police Constable Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "bihar police constable bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "bihar police constable bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Central Selection Board of Constable (CSBC), Bihar",
+    "url": "https://csbc.bihar.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Bihar Police Constable Bharti | Yogyata, Form, Chayan",
+      "description": "Bihar Police Constable Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par.",
+      "keywords": "bihar police constable bharti, bihar police constable bharti yogyata, bihar police constable bharti form kaise bhare, sarkari naukri bharti 2026, bihar police constable bharti last date, bihar police constable bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>Bihar Police Constable Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Written ke saath daud aur physical ki taiyari saath-saath karni padti hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Central Selection Board of Constable (CSBC), Bihar</td></tr><tr><td>Form ki sthiti</td><td>Form ki sthiti CSBC site par check karein; band ho to agle vigyapan ka intezaar karein</td></tr><tr><td>Umar seema</td><td>Notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Written exam, physical efficiency test, document jaanch aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://csbc.bihar.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Intermediate (12th) pass.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://csbc.bihar.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>Bihar Police Constable Recruitment is a strong option for candidates who want a stable future in government service. In this post, running and physical preparation must go along with written study. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Central Selection Board of Constable (CSBC), Bihar</td></tr><tr><td>Form status</td><td>Check form status on the CSBC site; if closed, wait for the next advertisement</td></tr><tr><td>Age limit</td><td>Notification me check karein</td></tr><tr><td>Selection process</td><td>Written exam, physical efficiency test, document check and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://csbc.bihar.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Intermediate (Class 12) pass.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://csbc.bihar.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "mp-police-constable-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "mp",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "MP Police Constable Bharti: Yogyata, Physical aur Form Guide",
+    "en": "MP Police Constable Recruitment: Eligibility, Physical and Form"
+  },
+  "excerpt": {
+    "hi": "MP Police Constable Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand MP Police Constable Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "mp police constable bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "mp police constable bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Madhya Pradesh Employees Selection Board (MPESB)",
+    "url": "https://esb.mp.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "MP Police Constable Bharti | Yogyata, Form, Chayan",
+      "description": "MP Police Constable Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par.",
+      "keywords": "mp police constable bharti, mp police constable bharti yogyata, mp police constable bharti form kaise bhare, sarkari naukri bharti 2026, mp police constable bharti last date, mp police constable bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>MP Police Constable Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me MP ke yuvaon ke liye police me jaane ka ye sabse bada mauka hota hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Madhya Pradesh Employees Selection Board (MPESB)</td></tr><tr><td>Form ki sthiti</td><td>2026 ke form band ho chuke hain; exam/result update ESB site par dekhein</td></tr><tr><td>Umar seema</td><td>Notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Computer based written exam, physical test aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://esb.mp.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Post ke hisaab se 10th ya 12th pass.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://esb.mp.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>MP Police Constable Recruitment is a strong option for candidates who want a stable future in government service. In this post, this is the biggest chance for MP youth to join the police. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Madhya Pradesh Employees Selection Board (MPESB)</td></tr><tr><td>Form status</td><td>2026 forms are closed; see exam/result updates on the ESB site</td></tr><tr><td>Age limit</td><td>Notification me check karein</td></tr><tr><td>Selection process</td><td>Computer based written exam, physical test and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://esb.mp.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Class 10 or 12 pass depending on the post.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://esb.mp.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "rajasthan-police-constable-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Rajasthan Police Constable Bharti: CET, Yogyata aur Form",
+    "en": "Rajasthan Police Constable Recruitment: CET, Eligibility and Form"
+  },
+  "excerpt": {
+    "hi": "Rajasthan Police Constable Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand Rajasthan Police Constable Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "rajasthan police constable bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "rajasthan police constable bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Rajasthan Police Headquarters",
+    "url": "https://police.rajasthan.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Rajasthan Police Constable Bharti | Yogyata, Form, Chayan",
+      "description": "Rajasthan Police Constable Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay.",
+      "keywords": "rajasthan police constable bharti, rajasthan police constable bharti yogyata, rajasthan police constable bharti form kaise bhare, sarkari naukri bharti 2026, rajasthan police constable bharti last date, rajasthan police constable bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>Rajasthan Police Constable Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me SSO ID se form bharta hai, isliye SSO account pehle bana kar rakhein. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Rajasthan Police Headquarters</td></tr><tr><td>Form ki sthiti</td><td>Naya vigyapan official site par check karein; CET score pehle zaroori hota hai</td></tr><tr><td>Umar seema</td><td>Notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Written exam, physical test, document jaanch aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://police.rajasthan.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>12th pass aur CET Senior Secondary qualified.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://police.rajasthan.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>Rajasthan Police Constable Recruitment is a strong option for candidates who want a stable future in government service. In this post, the form is filled through SSO ID, so create your SSO account in advance. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Rajasthan Police Headquarters</td></tr><tr><td>Form status</td><td>Check the new advertisement on the official site; a CET score is needed first</td></tr><tr><td>Age limit</td><td>Notification me check karein</td></tr><tr><td>Selection process</td><td>Written exam, physical test, document check and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://police.rajasthan.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Class 12 pass and CET Senior Secondary qualified.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://police.rajasthan.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "rrb-paramedical-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "RRB Paramedical Bharti: Nurse, Pharmacist Yogyata aur Form",
+    "en": "RRB Paramedical Recruitment: Nurse, Pharmacist Eligibility, Form"
+  },
+  "excerpt": {
+    "hi": "RRB Paramedical Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand RRB Paramedical Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "rrb paramedical bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "rrb paramedical bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Railway Recruitment Board (RRB)",
+    "url": "https://www.rrbcdg.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "RRB Paramedical Bharti | Yogyata, Form, Chayan",
+      "description": "RRB Paramedical Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par aavedan.",
+      "keywords": "rrb paramedical bharti, rrb paramedical bharti yogyata, rrb paramedical bharti form kaise bhare, sarkari naukri bharti 2026, rrb paramedical bharti last date, rrb paramedical bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>RRB Paramedical Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Railway hospitalon me kaam karne ka ye sthir aur sammanjanak mauka hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Railway Recruitment Board (RRB)</td></tr><tr><td>Form ki sthiti</td><td>Form ki sthiti RRB site par check karein; CEN notification padhkar hi apply karein</td></tr><tr><td>Umar seema</td><td>Post-wise, notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Computer Based Test, document jaanch aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://www.rrbcdg.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Post ke hisaab se nursing/pharmacy/lab diploma ya degree.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://www.rrbcdg.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>RRB Paramedical Recruitment is a strong option for candidates who want a stable future in government service. In this post, this is a stable and respected chance to work in railway hospitals. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Railway Recruitment Board (RRB)</td></tr><tr><td>Form status</td><td>Check form status on the RRB site; apply only after reading the CEN notice</td></tr><tr><td>Age limit</td><td>Post-wise, notification me check karein</td></tr><tr><td>Selection process</td><td>Computer Based Test, document check and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://www.rrbcdg.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Nursing/pharmacy/lab diploma or degree as per post.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://www.rrbcdg.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "indian-army-tes-entry",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Indian Army TES Entry: 12th PCM ke Baad Officer Kaise Banein",
+    "en": "Indian Army TES Entry: Become an Officer After Class 12 PCM"
+  },
+  "excerpt": {
+    "hi": "Indian Army TES Entry ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand Indian Army TES Entry eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "indian army tes entry",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "indian army tes entri",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Indian Army (Join Indian Army)",
+    "url": "https://joinindianarmy.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Indian Army TES Entry | Yogyata, Form, Chayan",
+      "description": "Indian Army TES Entry ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par aavedan.",
+      "keywords": "indian army tes entry, indian army tes entry yogyata, indian army tes entry form kaise bhare, sarkari naukri bharti 2026, indian army tes entry last date, indian army tes entry selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>Indian Army TES Entry un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Bina alag written exam ke SSB tak pahunchne ka ye khaas rasta hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Indian Army (Join Indian Army)</td></tr><tr><td>Form ki sthiti</td><td>Form course-wise khulta hai; band ho to agle course ka notification dekhein</td></tr><tr><td>Umar seema</td><td>Notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Shortlisting, SSB interview aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://joinindianarmy.nic.in</td></tr></table><h3>Yogyata</h3><ul><li>12th PCM me achhe ank aur JEE Main me upasthiti.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://joinindianarmy.nic.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>Indian Army TES Entry is a strong option for candidates who want a stable future in government service. In this post, this is a special route to reach SSB without a separate written exam. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Indian Army (Join Indian Army)</td></tr><tr><td>Form status</td><td>Forms open course-wise; if closed, watch for the next course notification</td></tr><tr><td>Age limit</td><td>Notification me check karein</td></tr><tr><td>Selection process</td><td>Shortlisting, SSB interview and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://joinindianarmy.nic.in</td></tr></table><h3>Eligibility</h3><ul><li>Good marks in Class 12 PCM and JEE Main appearance.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://joinindianarmy.nic.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "indian-navy-ssc-officer-entry",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Indian Navy SSC Officer Entry: Yogyata aur Aavedan Jaankari",
+    "en": "Indian Navy SSC Officer Entry: Eligibility and Application Info"
+  },
+  "excerpt": {
+    "hi": "Indian Navy SSC Officer Entry ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand Indian Navy SSC Officer Entry eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "indian navy ssc officer entry",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "indian navy ssc officer entri",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Indian Navy (Join Indian Navy)",
+    "url": "https://joinindiannavy.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Indian Navy SSC Officer Entry | Yogyata, Form, Chayan",
+      "description": "Indian Navy SSC Officer Entry ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par.",
+      "keywords": "indian navy ssc officer entry, indian navy ssc officer entry yogyata, indian navy ssc officer entry form kaise bhare, sarkari naukri bharti 2026, indian navy ssc officer entry last date, indian navy ssc officer entry selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>Indian Navy SSC Officer Entry un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Samundar par officer bankar desh seva ka ye alag hi anubhav deta hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Indian Navy (Join Indian Navy)</td></tr><tr><td>Form ki sthiti</td><td>Form course-wise khulta hai; sthiti official site par check karein</td></tr><tr><td>Umar seema</td><td>Branch-wise, notification me check karein</td></tr><tr><td>Chayan prakriya</td><td>Shortlisting, SSB interview aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://joinindiannavy.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Branch ke hisaab se BE/BTech ya PG degree.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://joinindiannavy.gov.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>Indian Navy SSC Officer Entry is a strong option for candidates who want a stable future in government service. In this post, serving as an officer at sea gives a truly different experience. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Indian Navy (Join Indian Navy)</td></tr><tr><td>Form status</td><td>Forms open course-wise; check status on the official site</td></tr><tr><td>Age limit</td><td>Branch-wise, notification me check karein</td></tr><tr><td>Selection process</td><td>Shortlisting, SSB interview and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://joinindiannavy.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>BE/BTech or PG degree depending on the branch.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://joinindiannavy.gov.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "indian-army-ncc-special-entry",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Indian Army NCC Special Entry: C Certificate se Officer Banein",
+    "en": "Indian Army NCC Special Entry: Officer via C Certificate"
+  },
+  "excerpt": {
+    "hi": "Indian Army NCC Special Entry ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand Indian Army NCC Special Entry eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "indian army ncc special entry",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "indian army ncc special entri",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Indian Army (Join Indian Army)",
+    "url": "https://joinindianarmy.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Indian Army NCC Special Entry | Yogyata, Form, Chayan",
+      "description": "Indian Army NCC Special Entry ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par.",
+      "keywords": "indian army ncc special entry, indian army ncc special entry yogyata, indian army ncc special entry form kaise bhare, sarkari naukri bharti 2026, indian army ncc special entry last date, indian army ncc special entry selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>Indian Army NCC Special Entry un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me NCC cadets ke liye bina written exam officer banne ka sunahra mauka hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Indian Army (Join Indian Army)</td></tr><tr><td>Form ki sthiti</td><td>Form course-wise khulta hai; band ho to agla notification dekhein</td></tr><tr><td>Umar seema</td><td>Notification me check karein, aam taur par 19-25 saal</td></tr><tr><td>Chayan prakriya</td><td>Shortlisting, SSB interview aur medical; written exam nahi hota</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://joinindianarmy.nic.in</td></tr></table><h3>Yogyata</h3><ul><li>Graduation aur NCC C certificate me kam se kam B grade.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://joinindianarmy.nic.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>Indian Army NCC Special Entry is a strong option for candidates who want a stable future in government service. In this post, a golden chance for NCC cadets to become officers without a written exam. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Indian Army (Join Indian Army)</td></tr><tr><td>Form status</td><td>Forms open course-wise; if closed, watch for the next notification</td></tr><tr><td>Age limit</td><td>Notification me check karein, aam taur par 19-25 saal</td></tr><tr><td>Selection process</td><td>Shortlisting, SSB interview and medical; no written exam</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://joinindianarmy.nic.in</td></tr></table><h3>Eligibility</h3><ul><li>Graduation and at least B grade in NCC C certificate.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://joinindianarmy.nic.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "territorial-army-officer-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Territorial Army Officer Bharti: Naukri ke Saath Officer Banein",
+    "en": "Territorial Army Officer Recruitment: Officer Alongside Your Job"
+  },
+  "excerpt": {
+    "hi": "Territorial Army Officer Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand Territorial Army Officer Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "territorial army officer bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "territorial army officer bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Indian Army, Territorial Army Directorate",
+    "url": "https://indianarmy.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Territorial Army Officer Bharti | Yogyata, Form, Chayan",
+      "description": "Territorial Army Officer Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par.",
+      "keywords": "territorial army officer bharti, territorial army officer bharti yogyata, territorial army officer bharti form kaise bhare, sarkari naukri bharti 2026, territorial army officer bharti last date, territorial army officer bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>Territorial Army Officer Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Ye part-time commitment hai, full-time career nahi; apni naukri jaari rehti hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Indian Army, Territorial Army Directorate</td></tr><tr><td>Form ki sthiti</td><td>Form band ho chuka hai; agla vigyapan official site par check karein</td></tr><tr><td>Umar seema</td><td>Notification me check karein, aam taur par 18-42 saal</td></tr><tr><td>Chayan prakriya</td><td>Computer Based Test, SSB interview aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://indianarmy.nic.in</td></tr></table><h3>Yogyata</h3><ul><li>Graduation aur gainfully employed hona zaroori.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://indianarmy.nic.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>Territorial Army Officer Recruitment is a strong option for candidates who want a stable future in government service. In this post, this is a part-time commitment, not a full-time career; your job continues. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Indian Army, Territorial Army Directorate</td></tr><tr><td>Form status</td><td>Forms are closed; check the official site for the next advertisement</td></tr><tr><td>Age limit</td><td>Notification me check karein, aam taur par 18-42 saal</td></tr><tr><td>Selection process</td><td>Computer Based Test, SSB interview and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://indianarmy.nic.in</td></tr></table><h3>Eligibility</h3><ul><li>Graduation and gainful employment are required.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://indianarmy.nic.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "coast-guard-assistant-commandant",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Coast Guard Assistant Commandant Bharti: Yogyata aur Form",
+    "en": "Coast Guard Assistant Commandant Recruitment: Eligibility, Form"
+  },
+  "excerpt": {
+    "hi": "Coast Guard Assistant Commandant Bharti ki yogyata, chayan prakriya aur form bharne ka tarika aasan bhasha me samjhein.",
+    "en": "Understand Coast Guard Assistant Commandant Recruitment eligibility, selection process and how to apply in simple words."
+  },
+  "tags": [
+    "coast guard assistant commandant bharti",
+    "sarkari naukri",
+    "bharti 2026",
+    "form kaise bhare",
+    "coast guard assistant commandant bharti form",
+    "yogyata kya hai"
+  ],
+  "official": {
+    "name": "Indian Coast Guard",
+    "url": "https://joinindiancoastguard.cdac.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Coast Guard Assistant Commandant Bharti | Yogyata, Form, Chaya",
+      "description": "Coast Guard Assistant Commandant Bharti ki poori jaankari: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar.",
+      "keywords": "coast guard assistant commandant bharti, coast guard assistant commandant bharti yogyata, coast guard assistant commandant bharti form kaise bhare, sarkari naukri bharti 2026, coast guard assistant commandant bharti last date, coast guard assistant commandant bharti selection process"
+    }
+  },
+  "body": {
+    "hi": "<p>Coast Guard Assistant Commandant Bharti un ummeedwaron ke liye khaas hai jo sarkari naukri me sthir bhavishya banana chahte hain. Is post me Tatiya suraksha me Group A officer banne ka ye badhiya mauka hai. Form bharne se pehle yogyata, umar seema aur chayan ke charan samajh lena galtiyon se bachata hai aur samay bhi bachata hai. Neeche di gayi jaankari aam margdarshan hai; antim aur sahi jaankari hamesha official notification me hi milegi, isliye use dhyaan se padhna zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Bharti karne wali sanstha</td><td>Indian Coast Guard</td></tr><tr><td>Form ki sthiti</td><td>2028 course ke form ki antim tithi official portal par turant check karein</td></tr><tr><td>Umar seema</td><td>Notification me check karein, aam taur par 21-25 saal</td></tr><tr><td>Chayan prakriya</td><td>CGCAT, Preliminary/Final Selection Board aur medical</td></tr><tr><td>Fees aur pad sankhya</td><td>Notification me check karein</td></tr><tr><td>Official website</td><td>https://joinindiancoastguard.cdac.in</td></tr></table><h3>Yogyata</h3><ul><li>Graduation; General Duty ke liye 12th me Maths-Physics.</li><li>Bharatiya nagrikta aur anya shartein notification ke hisaab se.</li><li>Umar seema me chhoot category ke niyamon ke hisaab se milti hai, notification me check karein.</li><li>Sharirik/medical manak jahan lagu hon, wahan pehle se jaanch kar lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur signature scan copy</li><li>10th/12th/graduation ki marksheet aur certificate</li><li>Aadhaar ya anya photo ID</li><li>Category certificate, agar lagu ho</li><li>Niwas praman, jahan maanga gaya ho</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Official website https://joinindiancoastguard.cdac.in kholein aur notification PDF download karein.</li><li>Yogyata aur antim tithi dhyaan se padhein.</li><li>Registration karke form me sahi jaankari bharein.</li><li>Photo, signature aur dastavej sahi size me upload karein.</li><li>Fees online jama karke form submit karein aur print surakshit rakhein.</li></ol><h3>Dhyaan dein</h3><p>Kisi bhi agent ya nakli website ke chakkar me na padein; form sirf official website se bharein. Pad sankhya, fees aur tithi badal sakti hai, isliye aavedan se pehle notification me check karein. Taiyari ke liye pichhle saal ke paper aur syllabus se shuruaat karna sabse surakshit rasta hai.</p>",
+    "en": "<p>Coast Guard Assistant Commandant Recruitment is a strong option for candidates who want a stable future in government service. In this post, a fine chance to become a Group A officer in coastal security. Understanding eligibility, age limit and selection stages before applying saves both mistakes and time. The information below is general guidance; the final and correct details are always in the official notification, so read it carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Recruiting body</td><td>Indian Coast Guard</td></tr><tr><td>Form status</td><td>Check the last date for the 2028 course on the official portal immediately</td></tr><tr><td>Age limit</td><td>Notification me check karein, aam taur par 21-25 saal</td></tr><tr><td>Selection process</td><td>CGCAT, Preliminary/Final Selection Board and medical</td></tr><tr><td>Fee and vacancies</td><td>Check in the notification</td></tr><tr><td>Official website</td><td>https://joinindiancoastguard.cdac.in</td></tr></table><h3>Eligibility</h3><ul><li>Graduation; Maths-Physics in Class 12 for General Duty.</li><li>Indian citizenship and other conditions as per the notification.</li><li>Age relaxation applies as per category rules; check in the notification.</li><li>Where physical or medical standards apply, get yourself checked in advance.</li></ul><h3>Documents needed</h3><ul><li>Scanned photo and signature</li><li>Class 10/12/graduation marksheets and certificates</li><li>Aadhaar or another photo ID</li><li>Category certificate, if applicable</li><li>Domicile certificate, where asked</li></ul><h3>How to apply</h3><ol><li>Open the official website https://joinindiancoastguard.cdac.in and download the notification PDF.</li><li>Read eligibility and the last date carefully.</li><li>Register and fill the form with correct details.</li><li>Upload photo, signature and documents in the prescribed size.</li><li>Pay the fee online, submit the form and keep a printout safe.</li></ol><h3>Caution</h3><p>Do not fall for any agent or fake website; apply only through the official website. Vacancies, fee and dates can change, so check in the notification before applying. Starting preparation from the syllabus and previous year papers is the safest path.</p>"
+  }
+},
+{
+  "id": "up-anganwadi-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Anganwadi Bharti: Karyakatri Sahayika Form Kaise Bharein 2026",
+    "en": "UP Anganwadi Recruitment: How to Apply for Worker and Helper Posts"
+  },
+  "excerpt": {
+    "hi": "UP Anganwadi Bharti jile ke hisaab se nikalti hai. Karyakatri aur Sahayika ke liye yogyata, dastavej aur online form ka sahi tarika yahan samjhein.",
+    "en": "UP Anganwadi recruitment is notified district-wise. Check eligibility, documents and the correct online application process for Worker and Helper posts."
+  },
+  "tags": [
+    "up anganwadi bharti",
+    "anganwadi form kaise bhare",
+    "sarkari naukri up",
+    "anganwadi karyakatri vacancy",
+    "up anganbadi bharti",
+    "mahila sarkari naukri"
+  ],
+  "official": {
+    "name": "Bal Vikas Seva evam Pushtahar Vibhag, Uttar Pradesh (ICDS UP)",
+    "url": "https://upanganwadibharti.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Anganwadi Bharti - Karyakatri Sahayika Form Guide 2026 Guide",
+      "description": "UP Anganwadi Bharti me Karyakatri Sahayika form kaise bharein, yogyata, dastavej aur jila-wise notification ki sahi jaankari yahan padhein. Dhyaan se padhein.",
+      "keywords": "up anganwadi bharti, anganwadi karyakatri form, anganwadi sahayika vacancy, up anganbadi bharti, anganwadi form kaise bhare, mahila sarkari naukri up"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Anganwadi Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. Ye bharti pure rajya me ek saath ek hi date par nahi aati, isliye apne jile ka notice dekhna sabse zaroori kaam hai. Galat jile ya galat kshetra me form bharne se aavedan radd ho sakta hai. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Bal Vikas Seva evam Pushtahar Vibhag (ICDS), Uttar Pradesh</td></tr><tr><td>Pad</td><td>Anganwadi Karyakatri aur Sahayika</td></tr><tr><td>Karyakshetra</td><td>Apne jile ke Anganwadi kendra kshetra me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Aavedika mahila honi chahiye aur aam taur par usi jile/kshetra ki niwasi hona zaroori hota hai, notification me check karein</li><li>Shiksha pad ke hisaab se hoti hai, Karyakatri ke liye aam taur par Intermediate ya usse upar manga jata hai</li><li>Umar seema aur chhoot jila notification ke hisaab se hogi, andaza lagakar form na bharein</li><li>Chayan aam taur par shaikshik merit par hota hai, lekin antim niyam notification me hi dekhein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Bal Vikas Seva evam Pushtahar Vibhag, Uttar Pradesh (ICDS UP) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Kisi agent ko paisa na dein aur form sirf official portal par bharein. Merit list, aapatti aur dastavej jaanch ki date bhi wahi portal aur jila karyalaya se confirm karein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>UP Anganwadi Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. This recruitment does not open for the whole state on one single date, so checking your own district notice is the most important step. Applying for the wrong district or area can lead to rejection. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Bal Vikas Seva evam Pushtahar Vibhag, Uttar Pradesh (ICDS UP)</td></tr><tr><td>Post</td><td>UP Anganwadi Recruitment</td></tr><tr><td>Work area</td><td>Uttar Pradesh</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>Only women candidates can apply and local residence of the district/area is usually required; check the notification</li><li>Education depends on the post; Intermediate or higher is generally asked for the Worker post</li><li>Age limit and relaxation will follow the district notification, so do not apply on guesswork</li><li>Selection is generally based on academic merit, but confirm the final rule in the notification</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Bal Vikas Seva evam Pushtahar Vibhag, Uttar Pradesh (ICDS UP)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Do not pay any agent and apply only on the official portal. Confirm the merit list, objections and document verification dates from the same portal and the district office. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "up-asha-worker-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP ASHA Worker Bharti: Gaon Me ASHA Form Kaise Bharein Guide 2026",
+    "en": "UP ASHA Worker Recruitment: How to Apply in Your Village"
+  },
+  "excerpt": {
+    "hi": "UP ASHA Worker Bharti gaon aur block star par hoti hai. ASHA banne ki yogyata, niwas shart aur CMO karyalaya se form bharne ka tarika jaanein.",
+    "en": "UP ASHA Worker recruitment happens at village and block level. Know the eligibility, residence condition and how to apply through the CMO office."
+  },
+  "tags": [
+    "up asha worker bharti",
+    "asha karyakarta form",
+    "sarkari naukri mahila",
+    "asha bharti kaise bhare",
+    "up aasha bharti",
+    "nhm up vacancy"
+  ],
+  "official": {
+    "name": "National Health Mission, Uttar Pradesh (NHM UP)",
+    "url": "https://nhm.up.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP ASHA Worker Bharti - ASHA Form Kaise Bharein | Sarkari Naukri",
+      "description": "UP ASHA Worker Bharti me gaon ki mahila form kaise bhare, yogyata, niwas shart aur CMO karyalaya ki prakriya ki poori jaankari yahan milegi.",
+      "keywords": "up asha worker bharti, asha karyakarta form, asha bharti kaise bhare, up aasha bharti, nhm up asha vacancy, mahila sarkari naukri"
+    }
+  },
+  "body": {
+    "hi": "<p>UP ASHA Worker Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. ASHA ka kaam gaon me maa-bachche ke swasthya, teekakaran aur sarkari swasthya sevaon ko logon tak pahunchana hota hai. Ye pad aam taur par protsahan rashi par aadharit hota hai, isliye vetan ko lekar galatfahmi na rakhein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>National Health Mission (NHM), Uttar Pradesh / Jila CMO karyalaya</td></tr><tr><td>Pad</td><td>ASHA Karyakarta (Accredited Social Health Activist)</td></tr><tr><td>Karyakshetra</td><td>Apne gaon/ward ke swasthya kshetra me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Aavedika mahila honi chahiye aur aam taur par usi gaon ya ward ki niwasi hona zaroori hota hai</li><li>Shiksha ki shart jila notice ke hisaab se hoti hai, kuch jagah kam se kam padhai manga jata hai</li><li>Umar seema notification me check karein, har jile me ek jaisi nahi ho sakti</li><li>Chayan gram panchayat / sthaniya prakriya se hota hai, likhit pariksha har jagah nahi hoti</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>National Health Mission, Uttar Pradesh (NHM UP) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>ASHA bharti ke naam par paisa mangne walon se bachein. Apne PHC, block karyalaya ya CMO karyalaya se khali pad ki pushti karke hi form jama karein aur raseed sambhal kar rakhein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>UP ASHA Worker Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. An ASHA supports maternal and child health, immunisation and government health services in the village. The role is generally incentive-based, so do not assume a fixed salary without checking the notice. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>National Health Mission, Uttar Pradesh (NHM UP)</td></tr><tr><td>Post</td><td>UP ASHA Worker Recruitment</td></tr><tr><td>Work area</td><td>Uttar Pradesh</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>The candidate should be a woman and usually a resident of the same village or ward</li><li>The education condition depends on the district notice; a minimum schooling level is asked in many places</li><li>Check the age limit in the notification; it may not be identical in every district</li><li>Selection is through the gram panchayat/local process; a written exam is not held everywhere</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of National Health Mission, Uttar Pradesh (NHM UP)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Beware of anyone asking for money in the name of ASHA recruitment. Confirm the vacancy from your PHC, block office or CMO office, submit the form there and keep the receipt safe. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "up-basic-teacher-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Basic Teacher Bharti: Assistant Teacher Form Kaise Bharein 2026",
+    "en": "UP Basic Teacher Recruitment: How to Apply for Assistant Teacher"
+  },
+  "excerpt": {
+    "hi": "UP Basic Teacher Bharti me prathmik vidyalaya ke Assistant Teacher pad ke liye BTC/D.El.Ed, TET aur UPESSC form ki jaankari yahan samjhein.",
+    "en": "UP Basic Teacher recruitment for primary Assistant Teacher posts needs BTC/D.El.Ed and TET. Understand the UPESSC application process here."
+  },
+  "tags": [
+    "up basic teacher bharti",
+    "up assistant teacher vacancy",
+    "sarkari teacher naukri",
+    "up teacher form kaise bhare",
+    "up besic teacher bharti",
+    "btc teacher vacancy up"
+  ],
+  "official": {
+    "name": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+    "url": "https://upessc.up.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Basic Teacher Bharti - Assistant Teacher Form Guide 2026 Guide",
+      "description": "UP Basic Teacher Bharti me Assistant Teacher form kaise bharein, BTC D.El.Ed TET yogyata aur UPESSC notification ki sahi jaankari yahan padhein.",
+      "keywords": "up basic teacher bharti, up assistant teacher vacancy, up teacher form kaise bhare, btc teacher bharti up, upescc teacher vacancy, sarkari teacher naukri"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Basic Teacher Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. Basic teacher bharti me sabse badi galti purani yogyata ke bharose form bhar dena hoti hai. Har vigyapan me maanya prashikshan aur TET ki shart alag se di hoti hai, use line by line padhein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Uttar Pradesh Education Service Selection Commission (UPESSC), Prayagraj</td></tr><tr><td>Pad</td><td>Assistant Teacher (Prathmik / Basic Shiksha)</td></tr><tr><td>Karyakshetra</td><td>Uttar Pradesh ke prathmik vidyalayon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Snaatak degree ke saath BTC, D.El.Ed ya notification me maanya prashikshan yogyata honi chahiye</li><li>UPTET ya CTET Paper-1 pass hona aam taur par zaroori hota hai, notification me check karein</li><li>Umar seema aur aarakshan chhoot vigyapan ke niyamon ke hisaab se milegi</li><li>OTR aur shaikshik record sahi hona chahiye, galat ank bharne par chayan ruk sakta hai</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Uttar Pradesh Education Service Selection Commission (UPESSC) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Form khula hai ya nahi, ye sirf UPESSC ki official website se confirm karein. Social media par chalne wali date aur pad sankhya par bharosa karke fees na bharein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>UP Basic Teacher Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. The biggest mistake in basic teacher recruitment is applying on the basis of old eligibility assumptions. Every advertisement lists recognised training and TET conditions separately, so read them line by line. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Uttar Pradesh Education Service Selection Commission (UPESSC)</td></tr><tr><td>Post</td><td>UP Basic Teacher Recruitment</td></tr><tr><td>Work area</td><td>Uttar Pradesh</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>A bachelor's degree with BTC, D.El.Ed or a training qualification recognised in the notification is required</li><li>Qualifying UPTET or CTET Paper-1 is generally necessary; check the notification</li><li>Age limit and reservation relaxation will follow the advertisement rules</li><li>OTR and academic records must be correct; wrong marks can stop selection</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Uttar Pradesh Education Service Selection Commission (UPESSC)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Confirm whether the form is open only from the official UPESSC website. Do not pay fees trusting dates and vacancy numbers circulating on social media. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "up-tgt-pgt-teacher-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP TGT PGT Teacher Bharti: UPESSC Form Kaise Bharein Guide 2026",
+    "en": "UP TGT PGT Teacher Recruitment: How to Apply on UPESSC"
+  },
+  "excerpt": {
+    "hi": "UP TGT PGT Teacher Bharti aided secondary schools ke liye UPESSC karata hai. Vishay yogyata, B.Ed shart aur OTR form ka tarika yahan jaanein.",
+    "en": "UP TGT PGT teacher recruitment for aided secondary schools is conducted by UPESSC. Know subject eligibility, B.Ed condition and OTR application steps."
+  },
+  "tags": [
+    "up tgt pgt bharti",
+    "upessc teacher vacancy",
+    "sarkari teacher naukri up",
+    "tgt pgt form kaise bhare",
+    "up tgt pgt bharti form",
+    "bed teacher vacancy"
+  ],
+  "official": {
+    "name": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+    "url": "https://upessc.up.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP TGT PGT Teacher Bharti - UPESSC Form Guide | Sarkari Naukri",
+      "description": "UP TGT PGT Teacher Bharti me UPESSC form kaise bharein, vishay yogyata B.Ed shart aur OTR prakriya ki poori sahi jaankari yahan padhein. Dhyaan se padhein.",
+      "keywords": "up tgt pgt bharti, upessc tgt vacancy, up pgt form kaise bhare, tgt pgt teacher naukri, up teacher bharti, bed sarkari naukri up"
+    }
+  },
+  "body": {
+    "hi": "<p>UP TGT PGT Teacher Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. TGT aur PGT dono alag pad hain aur inke vigyapan, pariksha aur merit bhi alag banti hai. Dono ke liye yogya hain to bhi har form ki shart alag se padhkar hi aavedan karein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Uttar Pradesh Education Service Selection Commission (UPESSC), Prayagraj</td></tr><tr><td>Pad</td><td>TGT (Sahayak Adhyapak) aur PGT (Pravakta)</td></tr><tr><td>Karyakshetra</td><td>UP ke ashaskiya sahayta prapt madhyamik vidyalayon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>TGT ke liye sambandhit vishay me snaatak aur B.Ed aam taur par zaroori hota hai</li><li>PGT ke liye sambandhit vishay me par snaatak aur B.Ed ki shart notification me dekhein</li><li>Vishay combination galat chuna to form radd ho sakta hai, vishay talika dhyaan se milayein</li><li>Umar, fees aur chayan prakriya har vigyapan me alag hoti hai, notification me check karein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Uttar Pradesh Education Service Selection Commission (UPESSC) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>OTR me vishay aur ank ek baar lock hone ke baad badalna mushkil hota hai. Submit se pehle preview achhe se check karein aur fees ki raseed surakshit rakhein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>UP TGT PGT Teacher Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. TGT and PGT are separate posts with separate advertisements, exams and merit lists. Even if you are eligible for both, read each form's conditions separately before applying. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Uttar Pradesh Education Service Selection Commission (UPESSC)</td></tr><tr><td>Post</td><td>UP TGT PGT Teacher Recruitment</td></tr><tr><td>Work area</td><td>Uttar Pradesh</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>For TGT, graduation in the relevant subject with B.Ed is generally required</li><li>For PGT, check the postgraduate subject and B.Ed condition in the notification</li><li>A wrong subject combination can get the form rejected, so match the subject table carefully</li><li>Age, fee and selection process differ in each advertisement; check the notification</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Uttar Pradesh Education Service Selection Commission (UPESSC)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Once subject and marks are locked in OTR, changing them is difficult. Check the preview carefully before submitting and keep the fee receipt safe. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "up-lt-grade-teacher-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP LT Grade Teacher Bharti: UPPSC Form Kaise Bharein Guide 2026",
+    "en": "UP LT Grade Teacher Recruitment: How to Apply through UPPSC"
+  },
+  "excerpt": {
+    "hi": "UP LT Grade Teacher Bharti rajkiya madhyamik vidyalayon ke liye UPPSC karata hai. Vishay yogyata, B.Ed aur OTR form ki jaankari yahan milegi.",
+    "en": "UP LT Grade teacher recruitment for government secondary schools is conducted by UPPSC. Get subject eligibility, B.Ed and OTR application details."
+  },
+  "tags": [
+    "up lt grade bharti",
+    "uppsc lt grade teacher",
+    "sarkari teacher naukri",
+    "lt grade form kaise bhare",
+    "up lt gred bharti",
+    "rajkiya teacher vacancy"
+  ],
+  "official": {
+    "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+    "url": "https://uppsc.up.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP LT Grade Teacher Bharti - UPPSC Form Guide | Sarkari Naukri",
+      "description": "UP LT Grade Teacher Bharti me UPPSC form kaise bharein, vishay yogyata B.Ed shart aur OTR prakriya ki sahi jaankari yahan aasan bhasha me padhein.",
+      "keywords": "up lt grade bharti, uppsc lt grade form, lt grade teacher vacancy, up lt gred bharti, rajkiya teacher naukri, sarkari teacher bharti up"
+    }
+  },
+  "body": {
+    "hi": "<p>UP LT Grade Teacher Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. LT Grade aur UPESSC ki TGT bharti ek nahi hai. LT Grade rajkiya vidyalayon ke liye UPPSC se hoti hai, jabki aided schools ki bharti alag aayog karata hai, isliye dono ko milakar na dekhein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Uttar Pradesh Public Service Commission (UPPSC), Prayagraj</td></tr><tr><td>Pad</td><td>Assistant Teacher, LT Grade (Trained Graduate Grade)</td></tr><tr><td>Karyakshetra</td><td>UP ke rajkiya madhyamik vidyalayon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Sambandhit vishay me snaatak degree aur NCTE maanya B.Ed aam taur par zaroori hota hai</li><li>Kuch vishayon me alag vishesh yogyata hoti hai, jaise sharirik shiksha ya kala vishay</li><li>Umar seema aur chhoot vigyapan ki cut-off date ke hisaab se hogi</li><li>Prelims aur Mains ka pattern har cycle me notification se hi confirm karein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Uttar Pradesh Public Service Commission (UPPSC) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>UPPSC OTR profile lock karne se pehle naam, janm tithi aur vishay achhe se jaanch lein. Naya form khula hai ya nahi, ye sirf UPPSC website se confirm karein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>UP LT Grade Teacher Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. LT Grade and UPESSC TGT recruitment are not the same. LT Grade is for government schools through UPPSC, while aided school recruitment is done by a separate commission, so do not mix the two. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Uttar Pradesh Public Service Commission (UPPSC)</td></tr><tr><td>Post</td><td>UP LT Grade Teacher Recruitment</td></tr><tr><td>Work area</td><td>Uttar Pradesh</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>A bachelor's degree in the relevant subject with an NCTE-recognised B.Ed is generally required</li><li>Some subjects have special qualifications, such as physical education or art subjects</li><li>Age limit and relaxation will follow the advertisement cut-off date</li><li>Confirm the prelims and mains pattern only from the notification of that cycle</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Uttar Pradesh Public Service Commission (UPPSC)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Before locking the UPPSC OTR profile, verify name, date of birth and subject carefully. Confirm whether a new form is open only from the UPPSC website. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "dsssb-bharti-delhi",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "delhi",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "DSSSB Bharti Delhi: Teacher Clerk Form Kaise Bharein Guide 2026",
+    "en": "DSSSB Recruitment Delhi: How to Apply for Teacher and Clerk Posts"
+  },
+  "excerpt": {
+    "hi": "DSSSB Bharti Delhi sarkar ke teacher, clerk aur anya padon ke liye hoti hai. Post code, yogyata aur OARS form bharne ka tarika yahan samjhein.",
+    "en": "DSSSB recruitment is for Delhi government teacher, clerk and other posts. Understand post codes, eligibility and the OARS application process."
+  },
+  "tags": [
+    "dsssb bharti delhi",
+    "dsssb form kaise bhare",
+    "delhi sarkari naukri",
+    "dsssb teacher vacancy",
+    "dsssb bharti form",
+    "dsssb clerk vacancy"
+  ],
+  "official": {
+    "name": "Delhi Subordinate Services Selection Board (DSSSB)",
+    "url": "https://dsssb.delhi.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "DSSSB Bharti Delhi - Teacher Clerk Form Guide | Sarkari Naukri",
+      "description": "DSSSB Bharti Delhi me teacher clerk form kaise bharein, post code yogyata aur OARS registration ki poori sahi jaankari yahan aasan bhasha me padhein.",
+      "keywords": "dsssb bharti delhi, dsssb form kaise bhare, dsssb teacher vacancy, delhi sarkari naukri, dsssb clerk bharti, dsssbonline form"
+    }
+  },
+  "body": {
+    "hi": "<p>DSSSB Bharti Delhi un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. DSSSB me sabse zyada galti post code galat chunne se hoti hai. Ek hi naam ke pad alag vibhag me alag yogyata ke saath aate hain, isliye code aur vibhag dono milakar form bharein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Delhi Subordinate Services Selection Board (DSSSB), Delhi</td></tr><tr><td>Pad</td><td>Teacher, Clerk, JE aur anya Delhi sarkar ke pad (post code anusaar)</td></tr><tr><td>Karyakshetra</td><td>Delhi sarkar ke vibhagon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Har pad ka alag post code hota hai aur yogyata usi code ke saamne di hoti hai</li><li>Teacher padon me vishay, B.Ed aur CTET jaisi shartein notification me check karein</li><li>Umar aur aarakshan ka laabh Delhi ke niyamon ke hisaab se hota hai, dhyaan dein</li><li>Ek se zyada post code ke liye aavedan ki shart vigyapan me padhkar hi form bharein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Delhi Subordinate Services Selection Board (DSSSB) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Form sirf DSSSB ke official OARS portal se bharein aur e-dossier ke liye dastavej pehle se taiyaar rakhein. Fees aur last date notification me hi check karein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>DSSSB Recruitment Delhi is an important opportunity for candidates preparing for a government job who want to apply with correct information. The most common mistake in DSSSB is choosing the wrong post code. Posts with the same name in different departments carry different eligibility, so match both code and department before applying. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Delhi Subordinate Services Selection Board (DSSSB)</td></tr><tr><td>Post</td><td>DSSSB Recruitment Delhi</td></tr><tr><td>Work area</td><td>Delhi</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>Every post has a separate post code and eligibility is given against that code</li><li>For teacher posts, check subject, B.Ed and CTET conditions in the notification</li><li>Age and reservation benefits follow Delhi rules, so pay attention</li><li>Read the condition for applying to multiple post codes in the advertisement before applying</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Delhi Subordinate Services Selection Board (DSSSB)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Apply only through the official DSSSB OARS portal and keep documents ready for the e-dossier. Check fee and last date only in the notification. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "kvs-teacher-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "KVS Teacher Bharti: PRT TGT PGT Form Kaise Bharein Guide 2026",
+    "en": "KVS Teacher Recruitment: How to Apply for PRT TGT PGT Posts"
+  },
+  "excerpt": {
+    "hi": "KVS Teacher Bharti Kendriya Vidyalayon me PRT, TGT aur PGT padon ke liye hoti hai. CTET, B.Ed yogyata aur form ka sahi tarika yahan jaanein.",
+    "en": "KVS teacher recruitment is for PRT, TGT and PGT posts in Kendriya Vidyalayas. Know CTET, B.Ed eligibility and the correct application process."
+  },
+  "tags": [
+    "kvs teacher bharti",
+    "kvs prt tgt pgt vacancy",
+    "kendriya vidyalaya naukri",
+    "kvs form kaise bhare",
+    "kvs teacher bharti form",
+    "ctet teacher vacancy"
+  ],
+  "official": {
+    "name": "Kendriya Vidyalaya Sangathan (KVS)",
+    "url": "https://kvs.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "KVS Teacher Bharti - PRT TGT PGT Form Guide | Sarkari Naukri",
+      "description": "KVS Teacher Bharti me PRT TGT PGT form kaise bharein, CTET B.Ed yogyata aur Kendriya Vidyalaya notification ki sahi jaankari yahan padhein. Dhyaan se padhein.",
+      "keywords": "kvs teacher bharti, kvs prt vacancy, kvs tgt pgt form, kendriya vidyalaya teacher naukri, kvs form kaise bhare, ctet sarkari naukri"
+    }
+  },
+  "body": {
+    "hi": "<p>KVS Teacher Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. KVS ki niyamit bharti aur school star ki samvida bharti alag hoti hai. Samvida notice ko sthayi naukri samajhkar form na bharein, notice ka prakar pehle samjhein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Kendriya Vidyalaya Sangathan (KVS), Shiksha Mantralaya</td></tr><tr><td>Pad</td><td>PRT, TGT aur PGT Teacher</td></tr><tr><td>Karyakshetra</td><td>Poore Bharat ke Kendriya Vidyalayon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>PRT ke liye 12th ke saath D.El.Ed/B.El.Ed aur CTET Paper-1 aam taur par manga jata hai</li><li>TGT ke liye vishay me snaatak, B.Ed aur CTET Paper-2 ki shart notification me dekhein</li><li>PGT ke liye vishay me par snaatak aur B.Ed zaroori hota hai, kuch vishayon me chhoot ho sakti hai</li><li>Hindi aur English madhyam me padhane ki kshamata bhi dekhi jati hai, notification padhein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Kendriya Vidyalaya Sangathan (KVS) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Naya niyamit form khula hai ya nahi, ye KVS aur CBSE ki official website se hi confirm karein. Nakli PDF aur paisa mangne wale link se bachein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>KVS Teacher Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. Regular KVS recruitment and school-level contractual engagement are different. Do not treat a contractual notice as a permanent job; first understand the type of notice. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Kendriya Vidyalaya Sangathan (KVS)</td></tr><tr><td>Post</td><td>KVS Teacher Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>For PRT, 12th with D.El.Ed/B.El.Ed and CTET Paper-1 is generally required</li><li>For TGT, check graduation in subject, B.Ed and CTET Paper-2 conditions in the notification</li><li>For PGT, postgraduation in subject with B.Ed is required; some subjects may have exemption</li><li>Ability to teach in Hindi and English medium is also assessed; read the notification</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Kendriya Vidyalaya Sangathan (KVS)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Confirm whether a new regular form is open only from the official KVS and CBSE websites. Beware of fake PDFs and links asking for money. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "nvs-teacher-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "NVS Teacher Bharti: Navodaya TGT PGT Form Kaise Bharein 2026",
+    "en": "NVS Teacher Recruitment: How to Apply for Navodaya TGT PGT"
+  },
+  "excerpt": {
+    "hi": "NVS Teacher Bharti Jawahar Navodaya Vidyalayon me TGT aur PGT padon ke liye hoti hai. Yogyata, CTET shart aur form prakriya yahan samjhein.",
+    "en": "NVS teacher recruitment is for TGT and PGT posts in Jawahar Navodaya Vidyalayas. Understand eligibility, CTET condition and application process."
+  },
+  "tags": [
+    "nvs teacher bharti",
+    "navodaya teacher vacancy",
+    "nvs tgt pgt form",
+    "sarkari teacher naukri",
+    "nvs teacher bharti form",
+    "jawahar navodaya naukri"
+  ],
+  "official": {
+    "name": "Navodaya Vidyalaya Samiti (NVS)",
+    "url": "https://navodaya.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "NVS Teacher Bharti - Navodaya TGT PGT Form Guide | Sarkari Naukri",
+      "description": "NVS Teacher Bharti me Navodaya TGT PGT form kaise bharein, CTET B.Ed yogyata aur notification ki poori sahi jaankari yahan aasan bhasha me padhein.",
+      "keywords": "nvs teacher bharti, navodaya vidyalaya teacher vacancy, nvs tgt pgt form kaise bhare, nvs teacher bharti form, sarkari teacher naukri, ctet vacancy"
+    }
+  },
+  "body": {
+    "hi": "<p>NVS Teacher Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. NVS ki niyamit bharti kabhi KVS ke saath sanyukt notification me bhi aati hai. Form bharte samay sanstha ka vikalp dhyaan se chunein, baad me badlav mushkil hota hai. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Navodaya Vidyalaya Samiti (NVS), Shiksha Mantralaya</td></tr><tr><td>Pad</td><td>TGT aur PGT Teacher</td></tr><tr><td>Karyakshetra</td><td>Poore Bharat ke Jawahar Navodaya Vidyalayon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>TGT ke liye vishay me snaatak, B.Ed aur CTET Paper-2 aam taur par zaroori hota hai</li><li>PGT ke liye vishay me par snaatak aur B.Ed ki shart notification me check karein</li><li>Navodaya aawasiya vidyalaya hai, isliye sthanantaran aur aawasiya zimmedari ke liye taiyaar rahein</li><li>Umar, fees aur pariksha pattern har cycle ke notification se hi confirm karein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Navodaya Vidyalaya Samiti (NVS) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Kshetriya karyalaya ki samvida bharti aur niyamit bharti ko alag samjhein. Form khula hone ki pushti sirf NVS ya CBSE ki official website se karein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>NVS Teacher Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. Regular NVS recruitment sometimes comes in a joint notification with KVS. Choose the organisation option carefully while applying, as changing it later is difficult. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Navodaya Vidyalaya Samiti (NVS)</td></tr><tr><td>Post</td><td>NVS Teacher Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>For TGT, graduation in subject, B.Ed and CTET Paper-2 are generally required</li><li>For PGT, check postgraduation in subject and B.Ed conditions in the notification</li><li>Navodaya is a residential school, so be ready for transfer and residential responsibilities</li><li>Confirm age, fee and exam pattern only from that cycle's notification</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Navodaya Vidyalaya Samiti (NVS)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Treat regional office contractual engagement and regular recruitment separately. Confirm an open form only from the official NVS or CBSE website. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "emrs-teacher-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "EMRS Teacher Bharti: Eklavya Vidyalaya Form Kaise Bharein 2026",
+    "en": "EMRS Teacher Recruitment: How to Apply for Eklavya Schools"
+  },
+  "excerpt": {
+    "hi": "EMRS Teacher Bharti Eklavya Model Residential Schools me TGT PGT padon ke liye NESTS karata hai. ESSE yogyata aur form tarika yahan jaanein.",
+    "en": "EMRS teacher recruitment for TGT and PGT posts in Eklavya Model Residential Schools is conducted by NESTS. Know ESSE eligibility and application steps."
+  },
+  "tags": [
+    "emrs teacher bharti",
+    "eklavya vidyalaya vacancy",
+    "emrs tgt pgt form",
+    "sarkari teacher naukri",
+    "emrs teacher bharti form",
+    "nests esse vacancy"
+  ],
+  "official": {
+    "name": "National Education Society for Tribal Students (NESTS)",
+    "url": "https://nests.tribal.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "EMRS Teacher Bharti - Eklavya School Form Guide | Sarkari Naukri",
+      "description": "EMRS Teacher Bharti me Eklavya vidyalaya TGT PGT form kaise bharein, ESSE yogyata CTET shart aur NESTS notification ki jaankari yahan padhein.",
+      "keywords": "emrs teacher bharti, eklavya model school vacancy, emrs tgt pgt form, nests esse bharti, emrs form kaise bhare, sarkari teacher naukri"
+    }
+  },
+  "body": {
+    "hi": "<p>EMRS Teacher Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. EMRS ki niyamit bharti ESSE pariksha se hoti hai, jabki kuch school sthaniya star par asthayi ya atithi shikshak bhi rakhte hain. Dono notice ko ek samajhne ki galti na karein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>National Education Society for Tribal Students (NESTS), Janjatiya Karya Mantralaya</td></tr><tr><td>Pad</td><td>TGT aur PGT Teacher (ESSE ke dwara)</td></tr><tr><td>Karyakshetra</td><td>Poore Bharat ke Eklavya Model Residential Schools me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>TGT ke liye vishay me snaatak, B.Ed aur CTET Paper-2 aam taur par manga jata hai</li><li>PGT ke liye vishay me par snaatak aur B.Ed ki shart bulletin me check karein</li><li>Aawasiya vidyalaya hone ke karan door-daraz kshetra me posting ke liye taiyaar rahein</li><li>Umar, fees aur pariksha charan ESSE information bulletin se hi confirm karein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>National Education Society for Tribal Students (NESTS) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Naya ESSE form khula hai ya nahi, ye sirf NESTS ki official website se confirm karein. Kisi school ke naam par paisa mangne walon se savdhaan rahein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>EMRS Teacher Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. Regular EMRS recruitment is through the ESSE exam, while some schools also engage temporary or guest teachers locally. Do not mistake the two notices as one. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>National Education Society for Tribal Students (NESTS)</td></tr><tr><td>Post</td><td>EMRS Teacher Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>For TGT, graduation in subject, B.Ed and CTET Paper-2 are generally required</li><li>For PGT, check postgraduation in subject and B.Ed conditions in the bulletin</li><li>Being residential schools, be ready for posting in remote areas</li><li>Confirm age, fee and exam stages only from the ESSE information bulletin</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of National Education Society for Tribal Students (NESTS)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Confirm whether a new ESSE form is open only from the official NESTS website. Be cautious of anyone asking for money in a school's name. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "ibps-specialist-officer-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "IBPS Specialist Officer Bharti: SO Form Kaise Bharein Guide 2026",
+    "en": "IBPS Specialist Officer Recruitment: How to Apply for SO Posts"
+  },
+  "excerpt": {
+    "hi": "IBPS Specialist Officer Bharti sarkari bankon me IT, Law, HR, Marketing jaise vishesh padon ke liye hoti hai. Yogyata aur form tarika jaanein.",
+    "en": "IBPS Specialist Officer recruitment is for specialist posts like IT, Law, HR and Marketing in public sector banks. Know eligibility and application steps."
+  },
+  "tags": [
+    "ibps specialist officer bharti",
+    "ibps so form kaise bhare",
+    "bank sarkari naukri",
+    "ibps so vacancy",
+    "ibps specialist officer form",
+    "it officer bank bharti"
+  ],
+  "official": {
+    "name": "Institute of Banking Personnel Selection (IBPS)",
+    "url": "https://www.ibps.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "IBPS Specialist Officer Bharti - SO Form Guide | Sarkari Naukri",
+      "description": "IBPS Specialist Officer Bharti me SO form kaise bharein, IT Law HR pad ki yogyata aur IBPS notification ki poori sahi jaankari yahan padhein.",
+      "keywords": "ibps specialist officer bharti, ibps so form kaise bhare, ibps so vacancy, bank it officer bharti, sarkari bank naukri, ibps crp spl form"
+    }
+  },
+  "body": {
+    "hi": "<p>IBPS Specialist Officer Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. IBPS SO aam bank PO se alag hai kyunki isme aapki vishesh padhai kaam aati hai. Galat pad chun lene par Mains ka vishay bhi galat ho jayega, isliye pad chunav sochkar karein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Institute of Banking Personnel Selection (IBPS)</td></tr><tr><td>Pad</td><td>Specialist Officer Scale-I (IT, Law, HR, Marketing, Rajbhasha, Krishi aadi)</td></tr><tr><td>Karyakshetra</td><td>Sarkari bankon me poore Bharat me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Har pad ki shiksha alag hai, jaise IT ke liye engineering ya computer kshetra ki degree</li><li>Law Officer ke liye LLB aur sambandhit panjikaran ki shart notification me dekhein</li><li>Umar seema aam taur par yuva ummeedwaron ke liye hoti hai, cut-off date check karein</li><li>Prelims, Mains aur Interview ka pattern pad ke hisaab se hota hai, notification padhein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Institute of Banking Personnel Selection (IBPS) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Form sirf ibps.in par bharein aur photo signature ke niyam pehle padh lein. Pad sankhya aur fees har saal badalti hai, notification me check karein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>IBPS Specialist Officer Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. IBPS SO is different from general bank PO because your specialist education matters here. Choosing the wrong post means the wrong mains subject too, so choose carefully. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Institute of Banking Personnel Selection (IBPS)</td></tr><tr><td>Post</td><td>IBPS Specialist Officer Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>Education differs for each post, such as engineering or computer degree for IT Officer</li><li>For Law Officer, check LLB and enrolment conditions in the notification</li><li>The age limit is generally for young candidates; check the cut-off date</li><li>Prelims, mains and interview pattern depends on the post; read the notification</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Institute of Banking Personnel Selection (IBPS)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Apply only on ibps.in and read photo and signature rules first. Vacancies and fees change every year; check the notification. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "rbi-grade-b-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "RBI Grade B Bharti: Officer Form Kaise Bharein Poori Guide 2026",
+    "en": "RBI Grade B Recruitment: How to Apply for Officer Posts"
+  },
+  "excerpt": {
+    "hi": "RBI Grade B Bharti Reserve Bank me Officer pad ke liye hoti hai. General, DEPR aur DSIM stream ki yogyata aur form tarika yahan samjhein.",
+    "en": "RBI Grade B recruitment is for Officer posts in the Reserve Bank. Understand General, DEPR and DSIM stream eligibility and application process."
+  },
+  "tags": [
+    "rbi grade b bharti",
+    "rbi officer form kaise bhare",
+    "reserve bank naukri",
+    "rbi grade b vacancy",
+    "rbi grade b bharti form",
+    "bank officer sarkari naukri"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI)",
+    "url": "https://www.rbi.org.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "RBI Grade B Bharti - Officer Form Kaise Bharein | Sarkari Naukri",
+      "description": "RBI Grade B Bharti me Officer form kaise bharein, General DEPR DSIM yogyata aur RBI notification ki poori sahi jaankari yahan aasan bhasha me padhein.",
+      "keywords": "rbi grade b bharti, rbi grade b form kaise bhare, reserve bank officer vacancy, rbi grade b bharti form, sarkari bank naukri, rbi officer exam"
+    }
+  },
+  "body": {
+    "hi": "<p>RBI Grade B Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. RBI Grade B desh ki sabse pratishthit bank parikshaon me se ek hai, isliye taiyaari sirf samanya gyaan se nahi hoti. Arthavyavastha, vitt aur lekhan ka abhyaas pehle se shuru karein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Reserve Bank of India (RBI)</td></tr><tr><td>Pad</td><td>Officer in Grade B (General / DEPR / DSIM)</td></tr><tr><td>Karyakshetra</td><td>RBI ke karyalayon me poore Bharat me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>General stream ke liye snaatak me nirdharit ank ki shart notification me check karein</li><li>DEPR ke liye arthashastra aur DSIM ke liye sankhyiki se judi par snaatak yogyata hoti hai</li><li>Umar seema aur prayas sambandhi niyam har vigyapan me dhyaan se padhein</li><li>Phase-I, Phase-II aur Interview ka pattern stream ke hisaab se alag hota hai</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Reserve Bank of India (RBI) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Form sirf RBI ki official website ke opportunities hisse se bharein. Naya vigyapan aaya hai ya nahi, ye wahi se confirm karein, afwah par fees na dein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>RBI Grade B Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. RBI Grade B is among India's most prestigious banking exams, so preparation needs more than general knowledge. Start practising economy, finance and writing early. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Reserve Bank of India (RBI)</td></tr><tr><td>Post</td><td>RBI Grade B Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>For the General stream, check the prescribed marks condition in graduation in the notification</li><li>DEPR needs economics and DSIM needs statistics-related postgraduate qualification</li><li>Read age limit and attempt-related rules carefully in every advertisement</li><li>Phase-I, Phase-II and interview pattern differs by stream</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Reserve Bank of India (RBI)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Apply only through the opportunities section of the official RBI website. Confirm a new advertisement from there only; do not pay fees on rumours. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "sebi-grade-a-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "SEBI Grade A Bharti: Assistant Manager Form Kaise Bharein 2026",
+    "en": "SEBI Grade A Recruitment: How to Apply for Assistant Manager"
+  },
+  "excerpt": {
+    "hi": "SEBI Grade A Bharti me Assistant Manager pad General, Legal, IT jaise stream me aate hain. Yogyata, chayan charan aur form tarika jaanein.",
+    "en": "SEBI Grade A recruitment offers Assistant Manager posts in General, Legal, IT and other streams. Know eligibility, selection stages and application steps."
+  },
+  "tags": [
+    "sebi grade a bharti",
+    "sebi assistant manager vacancy",
+    "sebi form kaise bhare",
+    "sarkari officer naukri",
+    "sebi grade a bharti form",
+    "sebi officer exam"
+  ],
+  "official": {
+    "name": "Securities and Exchange Board of India (SEBI)",
+    "url": "https://www.sebi.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "SEBI Grade A Bharti - Assistant Manager Form Guide 2026 Guide",
+      "description": "SEBI Grade A Bharti me Assistant Manager form kaise bharein, stream-wise yogyata aur SEBI notification ki poori sahi jaankari yahan padhein.",
+      "keywords": "sebi grade a bharti, sebi assistant manager form, sebi officer vacancy, sebi grade a bharti form, sarkari officer naukri, sebi exam taiyaari"
+    }
+  },
+  "body": {
+    "hi": "<p>SEBI Grade A Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. SEBI share bazaar ka niyamak hai, isliye is pariksha me vittiya bazaar ki samajh bahut kaam aati hai. Sirf purane paper ratne ke bajaye bazaar ki buniyadi jaankari bhi banayein. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Securities and Exchange Board of India (SEBI)</td></tr><tr><td>Pad</td><td>Officer Grade A (Assistant Manager)</td></tr><tr><td>Karyakshetra</td><td>SEBI ke karyalayon me, mukhyatah Mumbai aur kshetriya karyalaya</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>General stream ke liye snaatak ke saath par snaatak ya peshevar yogyata ki shart dekhein</li><li>Legal, IT, Research aur Engineering stream ki shiksha alag hoti hai, notification padhein</li><li>Umar seema ki cut-off date vigyapan me di hoti hai, andaza na lagayein</li><li>Phase-I, Phase-II aur Interview ke ank aur pattern stream anusaar hote hain</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Securities and Exchange Board of India (SEBI) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>sankshipt suchna aur vistrit vigyapan me antar samjhein, form tabhi bharein jab official website par link khule. Fees aur date notification me check karein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>SEBI Grade A Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. SEBI regulates the securities market, so understanding financial markets helps greatly in this exam. Build basic market knowledge instead of only memorising old papers. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Securities and Exchange Board of India (SEBI)</td></tr><tr><td>Post</td><td>SEBI Grade A Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>For the General stream, check graduation with postgraduate or professional qualification conditions</li><li>Legal, IT, Research and Engineering streams have different education; read the notification</li><li>The age cut-off date is given in the advertisement; do not guess</li><li>Phase-I, Phase-II and interview marks and pattern are stream-wise</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Securities and Exchange Board of India (SEBI)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Understand the difference between a short notice and the detailed advertisement; apply only when the link opens on the official website. Check fee and dates in the notification. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "nabard-grade-a-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "NABARD Grade A Bharti: Assistant Manager Form Kaise Bharein 2026",
+    "en": "NABARD Grade A Recruitment: How to Apply for Assistant Manager"
+  },
+  "excerpt": {
+    "hi": "NABARD Grade A Bharti me Assistant Manager pad RDBS aur anya stream me aate hain. Krishi, gramin vikas yogyata aur form tarika yahan jaanein.",
+    "en": "NABARD Grade A recruitment offers Assistant Manager posts in RDBS and other streams. Know agriculture and rural development eligibility and application steps."
+  },
+  "tags": [
+    "nabard grade a bharti",
+    "nabard assistant manager vacancy",
+    "nabard form kaise bhare",
+    "sarkari bank naukri",
+    "nabard grade a bharti form",
+    "krishi bank naukri"
+  ],
+  "official": {
+    "name": "National Bank for Agriculture and Rural Development (NABARD)",
+    "url": "https://www.nabard.org"
+  },
+  "meta": {
+    "seo": {
+      "title": "NABARD Grade A Bharti - Assistant Manager Form | Sarkari Naukri",
+      "description": "NABARD Grade A Bharti me Assistant Manager form kaise bharein, RDBS yogyata ank shart aur NABARD notification ki sahi jaankari yahan padhein.",
+      "keywords": "nabard grade a bharti, nabard assistant manager form, nabard officer vacancy, nabard grade a bharti form, sarkari bank naukri, krishi vikas bank bharti"
+    }
+  },
+  "body": {
+    "hi": "<p>NABARD Grade A Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. NABARD ka kaam krishi aur gramin vikas se juda hai, isliye gramin arthavyavastha aur sarkari yojnaon ki samajh is pariksha me seedha fayda deti hai. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>National Bank for Agriculture and Rural Development (NABARD)</td></tr><tr><td>Pad</td><td>Assistant Manager, Grade A (RDBS / Legal / anya stream)</td></tr><tr><td>Karyakshetra</td><td>NABARD ke kshetriya aur mukhyalaya karyalayon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Snaatak ya par snaatak me nirdharit pratishat ank ki shart notification me check karein</li><li>Krishi, gramin vikas, vitt jaise vishayon ko stream ke hisaab se prathmikta milti hai</li><li>Umar seema aur chhoot cut-off date ke hisaab se hogi, vigyapan padhein</li><li>Prelims, Mains aur Interview me varnanatmak paper bhi hota hai, taiyaari usi hisaab se karein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>National Bank for Agriculture and Rural Development (NABARD) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Form sirf nabard.org par diye gaye link se bharein. Stream galat chunne par yogyata milan nahi hoga, isliye vishay talika pehle milayein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>NABARD Grade A Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. NABARD's work is linked to agriculture and rural development, so understanding the rural economy and government schemes directly helps in this exam. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>National Bank for Agriculture and Rural Development (NABARD)</td></tr><tr><td>Post</td><td>NABARD Grade A Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>Check the prescribed percentage condition in graduation or postgraduation in the notification</li><li>Subjects like agriculture, rural development and finance get preference stream-wise</li><li>Age limit and relaxation follow the cut-off date; read the advertisement</li><li>Prelims, mains and interview include a descriptive paper too, so prepare accordingly</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of National Bank for Agriculture and Rural Development (NABARD)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Apply only through the link given on nabard.org. A wrong stream choice will fail eligibility matching, so match the subject table first. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "sidbi-grade-a-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "SIDBI Grade A Bharti: Assistant Manager Form Kaise Bharein 2026",
+    "en": "SIDBI Grade A Recruitment: How to Apply for Assistant Manager"
+  },
+  "excerpt": {
+    "hi": "SIDBI Grade A Bharti me Assistant Manager pad chhote udyogon ke vikas bank me aate hain. Yogyata, stream aur form bharne ka tarika yahan jaanein.",
+    "en": "SIDBI Grade A recruitment offers Assistant Manager posts in the small industries development bank. Know eligibility, streams and application process."
+  },
+  "tags": [
+    "sidbi grade a bharti",
+    "sidbi assistant manager vacancy",
+    "sidbi form kaise bhare",
+    "sarkari bank naukri",
+    "sidbi grade a bharti form",
+    "msme bank naukri"
+  ],
+  "official": {
+    "name": "Small Industries Development Bank of India (SIDBI)",
+    "url": "https://www.sidbi.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "SIDBI Grade A Bharti - Assistant Manager Form | Sarkari Naukri",
+      "description": "SIDBI Grade A Bharti me Assistant Manager form kaise bharein, stream yogyata ank shart aur SIDBI notification ki poori sahi jaankari yahan padhein.",
+      "keywords": "sidbi grade a bharti, sidbi assistant manager form, sidbi officer vacancy, sidbi grade a bharti form, sarkari bank naukri, msme bank bharti"
+    }
+  },
+  "body": {
+    "hi": "<p>SIDBI Grade A Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. SIDBI chhote aur madhyam udyogon ko vitt dene wala bank hai, isliye MSME kshetra, udyamita aur bank vyavastha ki samajh taiyaari me kaam aati hai. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Small Industries Development Bank of India (SIDBI)</td></tr><tr><td>Pad</td><td>Assistant Manager, Grade A</td></tr><tr><td>Karyakshetra</td><td>SIDBI ke karyalayon me poore Bharat me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Snaatak me nirdharit ank aur stream ke hisaab se vishay ki shart notification me dekhein</li><li>General ke alawa vitt, vidhi ya takneeki stream kabhi kabhi aate hain, vigyapan padhein</li><li>Umar seema ki cut-off date har bharti me alag hoti hai, andaza na lagayein</li><li>Online pariksha aur Interview ka pattern notification se hi confirm karein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Small Industries Development Bank of India (SIDBI) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>Form sirf sidbi.in ke career hisse se bharein. Nayi bharti khuli hai ya nahi, ye official website se confirm karke hi fees bharein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>SIDBI Grade A Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. SIDBI finances small and medium enterprises, so understanding the MSME sector, entrepreneurship and banking helps in preparation. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Small Industries Development Bank of India (SIDBI)</td></tr><tr><td>Post</td><td>SIDBI Grade A Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>Check prescribed marks in graduation and subject conditions stream-wise in the notification</li><li>Besides General, finance, legal or technical streams sometimes appear; read the advertisement</li><li>The age cut-off date differs in each recruitment; do not guess</li><li>Confirm the online exam and interview pattern only from the notification</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Small Industries Development Bank of India (SIDBI)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>Apply only through the careers section of sidbi.in. Confirm a new recruitment from the official website before paying any fee. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "irdai-assistant-manager-bharti",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "IRDAI Assistant Manager Bharti: Form Kaise Bharein Guide 2026",
+    "en": "IRDAI Assistant Manager Recruitment: How to Apply"
+  },
+  "excerpt": {
+    "hi": "IRDAI Assistant Manager Bharti beema niyamak me Generalist aur vishesh stream ke padon ke liye hoti hai. Yogyata aur form tarika yahan samjhein.",
+    "en": "IRDAI Assistant Manager recruitment is for Generalist and specialist stream posts in the insurance regulator. Understand eligibility and application steps."
+  },
+  "tags": [
+    "irdai assistant manager bharti",
+    "irdai officer vacancy",
+    "irdai form kaise bhare",
+    "sarkari officer naukri",
+    "irdai assistant manager form",
+    "beema niyamak naukri"
+  ],
+  "official": {
+    "name": "Insurance Regulatory and Development Authority of India (IRDAI)",
+    "url": "https://irdai.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "IRDAI Assistant Manager Bharti - Form Guide | Sarkari Naukri",
+      "description": "IRDAI Assistant Manager Bharti me form kaise bharein, Generalist stream yogyata aur IRDAI notification ki poori sahi jaankari yahan aasan bhasha me padhein.",
+      "keywords": "irdai assistant manager bharti, irdai officer form kaise bhare, irdai vacancy, irdai assistant manager form, sarkari officer naukri, beema kshetra naukri"
+    }
+  },
+  "body": {
+    "hi": "<p>IRDAI Assistant Manager Bharti un ummeedwaron ke liye mahatvapurna avsar hai jo sarkari naukri ki taiyaari kar rahe hain aur sahi jaankari ke saath form bharna chahte hain. IRDAI beema kshetra ka niyamak hai, isliye beema, vitt aur niyaman ki buniyadi samajh is pariksha ki taiyaari ko dusre bank exam se alag banati hai. Yahan yogyata, dastavej aur aavedan ka kram aasan bhasha me diya hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sangathan</td><td>Insurance Regulatory and Development Authority of India (IRDAI)</td></tr><tr><td>Pad</td><td>Assistant Manager (Grade A)</td></tr><tr><td>Karyakshetra</td><td>IRDAI mukhyalaya aur karyalayon me</td></tr><tr><td>Aavedan ka madhyam</td><td>Notification anusaar, official website par check karein</td></tr><tr><td>Pad sankhya, fees aur last date</td><td>Notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Generalist stream ke liye snaatak me nirdharit ank ki shart notification me check karein</li><li>Actuarial, Finance, IT jaise vishesh stream ki shiksha alag hoti hai, vigyapan padhein</li><li>Umar seema aur anubhav ki shart stream ke hisaab se ho sakti hai, dhyaan dein</li><li>Prelims, Mains aur Interview ka pattern har cycle me notification se confirm karein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur degree ki marksheet/praman patra</li><li>Aadhaar card ya sarkari photo pehchan patra</li><li>Jaati/aay/EWS praman patra, agar laagu ho</li><li>Haal ki photo aur hastakshar ki scan copy</li></ul><h3>Kaise karein / Aavedan</h3><ol><li>Insurance Regulatory and Development Authority of India (IRDAI) ki official website par notification dekhein</li><li>Notification me yogyata, umar, fees aur last date padhein</li><li>Registration/OTR me sahi mobile aur email bharein</li><li>Naam, vishay/stream aur ank marksheet se milakar bharein, photo signature upload karein</li><li>Preview check karke submit karein aur print/raseed rakhein</li></ol><h3>Dhyaan dein</h3><p>IRDAI ki bharti har saal nahi aati, isliye purani date dekhkar form bharne ka daava karne walon se bachein. Sirf irdai.gov.in ki suchna par bharosa karein. Antar mile to official notification hi antim maanein.</p>",
+    "en": "<p>IRDAI Assistant Manager Recruitment is an important opportunity for candidates preparing for a government job who want to apply with correct information. IRDAI regulates the insurance sector, so basic understanding of insurance, finance and regulation makes preparation for this exam different from other bank exams. Eligibility, documents and application steps are explained here in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Organisation</td><td>Insurance Regulatory and Development Authority of India (IRDAI)</td></tr><tr><td>Post</td><td>IRDAI Assistant Manager Recruitment</td></tr><tr><td>Work area</td><td>All India</td></tr><tr><td>Mode of application</td><td>As per notification; check official website</td></tr><tr><td>Vacancies, fee and last date</td><td>Check in the notification</td></tr></table><h3>Eligibility</h3><ul><li>For the Generalist stream, check the prescribed marks condition in graduation in the notification</li><li>Specialist streams like Actuarial, Finance and IT have different education; read the advertisement</li><li>Age limit and experience conditions may vary by stream, so pay attention</li><li>Confirm prelims, mains and interview pattern from each cycle's notification</li></ul><h3>Required documents</h3><ul><li>10th, 12th and degree mark sheets/certificates</li><li>Aadhaar card or government photo identity proof</li><li>Caste/income/EWS certificate, if applicable</li><li>Recent photograph and scanned signature</li></ul><h3>How to apply</h3><ol><li>Check the notification on the official website of Insurance Regulatory and Development Authority of India (IRDAI)</li><li>Read eligibility, age, fee and last date in the notification</li><li>Use correct mobile and email in registration/OTR</li><li>Fill name, subject/stream and marks matching mark sheets; upload photo and signature</li><li>Check preview, submit, and keep the print/receipt safe</li></ol><h3>Please note</h3><p>IRDAI recruitment does not come every year, so beware of claims based on old dates. Trust only notices on irdai.gov.in. If anything differs, treat the official notification as final.</p>"
+  }
+},
+{
+  "id": "rashtriya-bal-swasthya-karyakram",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Rashtriya Bal Swasthya Karyakram: Bachcho ki muft jaanch kaise ho",
+    "en": "Rashtriya Bal Swasthya Karyakram: Free Child Health Screening"
+  },
+  "excerpt": {
+    "hi": "RBSK me janm se 18 saal tak ke bachcho ki muft screening, referral aur ilaaj me madad milti hai. School aur anganwadi se labh kaise mile, jaanein.",
+    "en": "RBSK offers free screening, referral and treatment support for children from birth to 18 years through schools and anganwadis."
+  },
+  "tags": [
+    "sarkari yojana",
+    "rashtriya bal swasthya karyakram",
+    "rbsk yojana ka labh kaise mile",
+    "bachcho ki muft jaanch",
+    "bal swasthya yojna",
+    "rbsk card"
+  ],
+  "official": {
+    "name": "National Health Mission",
+    "url": "https://nhm.gov.in/index1.php?lang=1&level=4&sublinkid=355&lid=384"
+  },
+  "meta": {
+    "seo": {
+      "title": "Rashtriya Bal Swasthya Karyakram RBSK Muft Jaanch Guide Sarkari",
+      "description": "Rashtriya Bal Swasthya Karyakram me 0-18 saal bachcho ki muft jaanch aur referral kaise mile, yogyata, dastavej aur official jaankari yahan padhein.",
+      "keywords": "rashtriya bal swasthya karyakram, rbsk yojana, bachcho ki muft jaanch, rbsk screening, bal swasthya karyakram, sarkari yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>Rashtriya Bal Swasthya Karyakram yani RBSK National Health Mission ke tahat chalne wala bachcho ki sehat ka karyakram hai. Iska maksad bimari ya vikriti ko jaldi pakadna hai, taaki samay par ilaaj shuru ho sake aur bachche ki padhai aur vikas par bura asar kam pade. Mobile health team anganwadi, sarkari school aur kuch jagah delivery point par jaakar screening karti hai. Zaroorat padne par bachche ko District Early Intervention Centre yani DEIC ya bade sarkari aspataal bheja jata hai. Isme alag se online form bharna aam taur par nahi padta, team ke visit wale din bachche ka maujood hona sabse zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Rashtriya Bal Swasthya Karyakram (RBSK)</td></tr><tr><th>Vibhag</th><td>Swasthya Mantralaya / National Health Mission</td></tr><tr><th>Labh</th><td>Muft screening, referral aur ilaaj me sahayata</td></tr><tr><th>Umr</th><td>Janm se 18 saal tak</td></tr><tr><th>Aavedan</th><td>Aam taur par alag form nahi, team visit se</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Janm se 18 saal tak ke bachche, khaaskar anganwadi aur sarkari school ke bachche</li><li>Janm se judi vikriti, kami, bimari ya vikas me deri ke lakshan wale bachche</li><li>Referral par DEIC ya sarkari aspataal me aage ki jaanch ke liye bheje gaye bachche</li></ul><h3>Zaroori dastavej</h3><ul><li>Screening ke liye aam taur par koi dastavej zaroori nahi</li><li>Referral ke samay janm praman patra ya Aadhaar, agar uplabdh ho</li><li>School ID ya purani medical report, agar ho to saath rakhein</li></ul><h3>Kaise karein</h3><ol><li>Anganwadi ya school se RBSK team ke visit ki tareekh poochhein</li><li>Us din bachche ko zaroor bhejein aur purani report ho to dein</li><li>Team kuch paaye to referral slip sambhal kar rakhein</li><li>DEIC ya bataye gaye aspataal me samay par jaakar jaanch karayein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, covered conditions aur ilaaj ki suvidha rajya aur aspataal ke hisaab se badal sakti hai. Koi paisa maange to pehle school, DEIC ya official site nhm.gov.in par jaankari check karein. Latest niyam official site par hi pakke maanein.</p>",
+    "en": "<p>Rashtriya Bal Swasthya Karyakram, or RBSK, is a child health programme under the National Health Mission. It aims to identify health conditions early so treatment can begin in time and protect a child's learning and development. Mobile health teams visit anganwadis, government schools and delivery points for screening. When needed, a child is referred to a District Early Intervention Centre or a higher government hospital. Families usually do not fill a separate online form; the child being present on the team's visit day is what matters most.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Rashtriya Bal Swasthya Karyakram (RBSK)</td></tr><tr><th>Department</th><td>Health Ministry / National Health Mission</td></tr><tr><th>Benefit</th><td>Free screening, referral and treatment support</td></tr><tr><th>Age</th><td>Birth to 18 years</td></tr><tr><th>Application</th><td>Usually no separate form; through team visits</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Children from birth to 18 years, especially in anganwadis and government schools</li><li>Children with signs of birth defects, deficiencies, diseases or developmental delays</li><li>Children referred to a DEIC or government hospital for further care</li></ul><h3>Required documents</h3><ul><li>Usually no document is needed for screening</li><li>Birth certificate or Aadhaar at referral, if available</li><li>School ID or old medical reports, if available</li></ul><h3>How to proceed</h3><ol><li>Ask the anganwadi or school for the RBSK team visit date</li><li>Send the child that day and share old reports if any</li><li>Keep the referral slip safely if the team finds a concern</li><li>Visit the DEIC or named hospital on time for follow-up</li></ol><h3>Please note</h3><p>Note that covered conditions and treatment facilities can vary by state and hospital. If anyone asks for money, first check with the school, DEIC or the official site nhm.gov.in. Treat only the official site as final for latest rules. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "ayushman-arogya-mandir",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Ayushman Arogya Mandir: Gaon me muft ilaaj aur jaanch kaise mile",
+    "en": "Ayushman Arogya Mandir: Free Primary Care Near Your Home"
+  },
+  "excerpt": {
+    "hi": "Ayushman Arogya Mandir par muft prathmik ilaaj, jaanch, dawa aur tele-consultation ki suvidha milti hai. Najdeeki kendra kaise khojein, jaanein.",
+    "en": "Ayushman Arogya Mandirs provide free primary care, tests, medicines and tele-consultation. Learn how to find your nearest centre."
+  },
+  "tags": [
+    "sarkari yojana",
+    "ayushman arogya mandir",
+    "arogya mandir ka labh kaise mile",
+    "muft ilaaj kendra",
+    "ayushman arogya mandir yojna",
+    "health wellness centre"
+  ],
+  "official": {
+    "name": "Ayushman Arogya Mandir, MoHFW",
+    "url": "https://aam.mohfw.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Ayushman Arogya Mandir Muft Ilaaj Jaanch Kaise Mile Guide",
+      "description": "Ayushman Arogya Mandir par muft ilaaj, jaanch aur dawa kaise mile, najdeeki kendra khojne ka tarika aur zaroori jaankari yahan aasan bhasha me padhein.",
+      "keywords": "ayushman arogya mandir, muft ilaaj kendra, arogya mandir, health wellness centre, sarkari yojana, najdeeki arogya mandir"
+    }
+  },
+  "body": {
+    "hi": "<p>Ayushman Arogya Mandir pehle Ayushman Bharat Health and Wellness Centre ke naam se jana jata tha. Ye gaon aur mohalle ke paas prathmik sehat seva dene ke liye banaye gaye kendra hain. Yahan bukhar, khansi, BP, sugar jaisi aam jaanch, maa-bachche ki dekhbhal, teekakaran me margdarshan, muft zaroori dawa aur kuch diagnostic seva mil sakti hai. Badi bimari me yahan se bade aspataal referral ya eSanjeevani tele-consultation ki madad milti hai. Ye Ayushman card wali 5 lakh ilaaj yojana se alag hai, isliye dono ko ek na samjhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Ayushman Arogya Mandir (AAM)</td></tr><tr><th>Vibhag</th><td>Swasthya Mantralaya</td></tr><tr><th>Labh</th><td>Muft prathmik ilaaj, jaanch aur dawa</td></tr><tr><th>Kiske liye</th><td>Aas-paas ke sabhi nivasi</td></tr><tr><th>Aavedan</th><td>Seedha kendra par jaakar</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Kendra ke aas-paas rehne wala koi bhi vyakti</li><li>Garbhvati mahila, bachche, buzurg aur BP-sugar ke mareez</li><li>Teekakaran, jaanch ya tele-consultation chahne wale log</li></ul><h3>Zaroori dastavej</h3><ul><li>Aam taur par koi khaas dastavej nahi lagta</li><li>Aadhaar ya purani report ho to saath le jayein</li><li>Ayushman card ho to rakhein, par ye uske bina bhi seva deta hai</li></ul><h3>Kaise karein</h3><ol><li>Official portal aam.mohfw.gov.in ya sthaniya ASHA se najdeeki kendra pata karein</li><li>Kendra ke samay par jaakar apni samasya batayein</li><li>Jaanch aur dawa ke baad di gayi salah ka palan karein</li><li>Referral mile to bataye gaye aspataal me samay par jayein</li></ol><h3>Dhyaan dein</h3><p>Har kendra par har seva ek jaisi nahi hoti, staff aur dawa ki uplabdhata jagah ke hisaab se badalti hai. Emergency me najdeeki bade aspataal ya ambulance seva ka istemal karein. Latest jaankari official site par check karein.</p>",
+    "en": "<p>Ayushman Arogya Mandir was earlier known as the Ayushman Bharat Health and Wellness Centre. These centres bring primary healthcare close to villages and neighbourhoods. They can offer checks for fever, cough, blood pressure and sugar, mother and child care guidance, vaccination support, free essential medicines and some diagnostic services. For serious illness, they help with referral to a bigger hospital or eSanjeevani tele-consultation. This is different from the Ayushman card hospital cover, so do not confuse the two.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Ayushman Arogya Mandir (AAM)</td></tr><tr><th>Department</th><td>Ministry of Health and Family Welfare</td></tr><tr><th>Benefit</th><td>Free primary care, tests and medicines</td></tr><tr><th>For whom</th><td>All nearby residents</td></tr><tr><th>Application</th><td>Walk in to the centre</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Anyone living near the centre</li><li>Pregnant women, children, elderly people and BP or sugar patients</li><li>People needing vaccination, tests or tele-consultation</li></ul><h3>Required documents</h3><ul><li>Usually no special document is required</li><li>Carry Aadhaar or old reports if available</li><li>Keep an Ayushman card if you have one, but care is not limited to it</li></ul><h3>How to proceed</h3><ol><li>Find the nearest centre via aam.mohfw.gov.in or your local ASHA worker</li><li>Visit during centre hours and explain your problem</li><li>Follow the advice after tests and medicines</li><li>If referred, reach the named hospital on time</li></ol><h3>Please note</h3><p>Services are not identical at every centre; staff and medicine availability vary by place. In an emergency, use the nearest big hospital or ambulance service. Check the official site for the latest information. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "pm-swasthya-suraksha-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Swasthya Suraksha Yojana: Naye AIIMS aur ilaaj ka labh jaanein",
+    "en": "PM Swasthya Suraksha Yojana: New AIIMS and Better Treatment"
+  },
+  "excerpt": {
+    "hi": "PMSSY se naye AIIMS bane aur sarkari medical college upgrade hue. Isme vyakti ko form nahi bharna, labh aspataal ilaaj se milta hai.",
+    "en": "PMSSY builds new AIIMS and upgrades government medical colleges. There is no individual form; benefit comes through hospital care."
+  },
+  "tags": [
+    "sarkari yojana",
+    "pm swasthya suraksha yojana",
+    "pmssy yojana ka labh kaise mile",
+    "naye aiims",
+    "swasthya suraksha yojna",
+    "aiims ilaaj"
+  ],
+  "official": {
+    "name": "PMSSY, MoHFW",
+    "url": "https://pmssy.mohfw.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM Swasthya Suraksha Yojana PMSSY AIIMS Labh Jaanein Sarkari",
+      "description": "PM Swasthya Suraksha Yojana se naye AIIMS aur medical college upgrade kaise hue, aam aadmi ko labh kaise mile aur official jaankari yahan padhein.",
+      "keywords": "pm swasthya suraksha yojana, pmssy, naye aiims, sarkari yojana, aiims ilaaj, medical college upgrade"
+    }
+  },
+  "body": {
+    "hi": "<p>PM Swasthya Suraksha Yojana yani PMSSY Swasthya Mantralaya ki yojana hai jiska maksad bade ilaaj ki suvidha har kshetra tak pahunchana aur medical padhai behtar karna hai. Iske tahat naye AIIMS jaise sansthan bane aur purane sarkari medical college upgrade hue, jahan super-speciality block, nayi machine aur zyada seat ki suvidha badhi. Ye koi card ya paisa dene wali yojana nahi hai. Aam aadmi ko iska labh tab milta hai jab woh in AIIMS ya upgrade hue college ke aspataal me ilaaj karata hai, jahan ilaaj aam taur par kam kharch me hota hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>PM Swasthya Suraksha Yojana (PMSSY)</td></tr><tr><th>Vibhag</th><td>Swasthya Mantralaya</td></tr><tr><th>Labh</th><td>Naye AIIMS, college upgrade, sasta bada ilaaj</td></tr><tr><th>Kiske liye</th><td>Mareez aur medical chhatra</td></tr><tr><th>Aavedan</th><td>Vyakti ke liye koi form nahi</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>AIIMS ya sarkari medical college me ilaaj chahne wale mareez</li><li>Medical, nursing aadi padhai me pravesh chahne wale chhatra, pravesh niyam alag hain</li><li>Rajya sarkar sansthan ke prastav bhejti hai, vyakti nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>Ilaaj ke liye Aadhaar aur purani medical report</li><li>Referral slip ho to saath rakhein</li><li>Pravesh ke liye us pariksha ke dastavej alag se lagte hain</li></ul><h3>Kaise karein</h3><ol><li>Apne rajya ke AIIMS ya bade sarkari college ka pata official site se dekhein</li><li>OPD registration ke niyam us aspataal se pehle jaan lein</li><li>Report aur referral ke saath samay par pahunchein</li><li>Doctor ki salah par jaanch aur ilaaj aage badhayein</li></ol><h3>Dhyaan dein</h3><p>PMSSY ke naam par koi card, form ya paisa maangne wala farzi ho sakta hai. AIIMS ki sankhya aur sthiti samay ke saath badalti hai, isliye official site pmssy.mohfw.gov.in par latest jaankari check karein.</p>",
+    "en": "<p>PM Swasthya Suraksha Yojana, or PMSSY, is a Health Ministry scheme to spread advanced treatment across regions and improve medical education. Under it, new AIIMS-like institutions were set up and old government medical colleges upgraded with super-speciality blocks, new equipment and more seats. It is not a card or cash benefit scheme. A common person benefits when treated at these AIIMS or upgraded college hospitals, where care is usually available at lower cost.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>PM Swasthya Suraksha Yojana (PMSSY)</td></tr><tr><th>Department</th><td>Ministry of Health and Family Welfare</td></tr><tr><th>Benefit</th><td>New AIIMS, college upgrades, affordable advanced care</td></tr><tr><th>For whom</th><td>Patients and medical students</td></tr><tr><th>Application</th><td>No individual form</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Patients seeking care at AIIMS or government medical colleges</li><li>Students seeking medical or nursing admission, under separate rules</li><li>State governments propose institutions, not individuals</li></ul><h3>Required documents</h3><ul><li>Aadhaar and old medical reports for treatment</li><li>Referral slip if available</li><li>Admission needs separate exam documents</li></ul><h3>How to proceed</h3><ol><li>Find your state's AIIMS or major government college on official sites</li><li>Check that hospital's OPD registration rules in advance</li><li>Reach on time with reports and referral</li><li>Continue tests and treatment as the doctor advises</li></ol><h3>Please note</h3><p>Anyone asking for money for a PMSSY card or form may be fraudulent. The number and status of AIIMS change over time, so check the official site pmssy.mohfw.gov.in for the latest information. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "national-health-mission",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "National Health Mission: Sarkari ilaaj sevaon ka labh kaise mile",
+    "en": "National Health Mission: How Public Health Services Reach You"
+  },
+  "excerpt": {
+    "hi": "NHM ke tahat ASHA, teekakaran, maa-bachcha seva aur muft jaanch jaisi suvidhayein milti hain. Labh lene ka sahi tarika jaanein.",
+    "en": "Under NHM, services like ASHA support, vaccination, mother-child care and free tests reach people. Learn how to use them."
+  },
+  "tags": [
+    "sarkari yojana",
+    "national health mission",
+    "nhm yojana ka labh kaise mile",
+    "sarkari ilaaj seva",
+    "rashtriya swasthya mission yojna",
+    "asha worker"
+  ],
+  "official": {
+    "name": "National Health Mission",
+    "url": "https://nhm.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "National Health Mission NHM Sarkari Seva Labh Jaanein Sarkari",
+      "description": "National Health Mission se ASHA, teekakaran, maa-bachcha seva aur muft jaanch ka labh kaise mile, yogyata aur official jaankari yahan padhein.",
+      "keywords": "national health mission, nhm, sarkari yojana, asha worker, muft jaanch, maa bachcha seva"
+    }
+  },
+  "body": {
+    "hi": "<p>National Health Mission yani NHM Bharat ki badi sarkari sehat vyavastha hai, jisme gramin aur shahari dono mission shamil hain. Iske tahat ASHA karyakarta, ANM, prathmik swasthya kendra, samudayik swasthya kendra aur jila aspataal ke zariye seva logon tak pahunchti hai. Teekakaran, garbhvati ki jaanch, prasav seva, bachcho ki sehat, TB aur anya bimariyon ke karyakram isi vyavastha se chalte hain. NHM koi ek card wali yojana nahi hai, ye poora system hai. Isliye labh lene ka tarika hai najdeeki sarkari kendra ya ASHA se judna.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>National Health Mission (NHM)</td></tr><tr><th>Vibhag</th><td>Swasthya Mantralaya</td></tr><tr><th>Labh</th><td>Teekakaran, maa-bachcha seva, muft jaanch</td></tr><tr><th>Kiske liye</th><td>Sabhi nagrik, khaaskar garib parivar</td></tr><tr><th>Aavedan</th><td>Najdeeki sarkari kendra / ASHA se</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Garbhvati mahila, navjaat aur bachche</li><li>Teekakaran, parivar niyojan ya bimari jaanch chahne wale log</li><li>Gaon aur shahar ke garib aur door-daraz ke parivar</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar ya pehchan patra, agar ho</li><li>Maa-bachcha suraksha card ya teekakaran card</li><li>Purani report aur dawa ki parchi, agar ho</li></ul><h3>Kaise karein</h3><ol><li>Apne kshetra ki ASHA ya ANM se sampark karein</li><li>Najdeeki Arogya Mandir, PHC ya CHC par jayein</li><li>Jaanch ke baad di gayi dawa aur salah ka palan karein</li><li>Badi samasya me referral par jila aspataal jayein</li></ol><h3>Dhyaan dein</h3><p>NHM ki sevaen rajya ke hisaab se thodi alag ho sakti hain aur bharti ki jaankari bhi rajya NHM site par aati hai. Farzi naukri ya card ke naam par paisa na dein. Official site nhm.gov.in check karein.</p>",
+    "en": "<p>The National Health Mission, or NHM, is India's large public health system covering both rural and urban missions. Services reach people through ASHA workers, ANMs, primary and community health centres and district hospitals. Vaccination, pregnancy check-ups, delivery care, child health, TB and other disease programmes run through this system. NHM is not a single card scheme; it is the whole system. The way to benefit is to connect with your nearest government centre or ASHA worker.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>National Health Mission (NHM)</td></tr><tr><th>Department</th><td>Ministry of Health and Family Welfare</td></tr><tr><th>Benefit</th><td>Vaccination, mother-child care, free tests</td></tr><tr><th>For whom</th><td>All citizens, especially poor families</td></tr><tr><th>Application</th><td>Through nearest government centre or ASHA</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Pregnant women, newborns and children</li><li>People needing vaccination, family planning or disease tests</li><li>Poor and remote families in villages and cities</li></ul><h3>Required documents</h3><ul><li>Aadhaar or identity proof, if available</li><li>Mother-child protection or vaccination card</li><li>Old reports and prescriptions, if any</li></ul><h3>How to proceed</h3><ol><li>Contact your area ASHA or ANM worker</li><li>Visit the nearest Arogya Mandir, PHC or CHC</li><li>Follow medicines and advice after check-up</li><li>For serious problems, go to the district hospital on referral</li></ol><h3>Please note</h3><p>NHM services can differ slightly by state, and recruitment notices also appear on state NHM sites. Do not pay for fake jobs or cards. Check the official site nhm.gov.in. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "pm-atmanirbhar-swasth-bharat",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Atmanirbhar Swasth Bharat: Nayi sehat suvidhaon ka labh jaanein",
+    "en": "PM Atmanirbhar Swasth Bharat: New Health Infrastructure"
+  },
+  "excerpt": {
+    "hi": "Ye yojana ab PM-ABHIM naam se jani jati hai. Isse Arogya Mandir, lab aur critical care block bane. Vyakti ko form nahi bharna padta.",
+    "en": "This scheme is now known as PM-ABHIM. It built Arogya Mandirs, labs and critical care blocks. Individuals do not fill a form."
+  },
+  "tags": [
+    "sarkari yojana",
+    "pm atmanirbhar swasth bharat",
+    "pm abhim yojana ka labh kaise mile",
+    "sehat suvidha",
+    "atmanirbhar swasth bharat yojna",
+    "critical care block"
+  ],
+  "official": {
+    "name": "Ministry of Health and Family Welfare",
+    "url": "https://www.mohfw.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM Atmanirbhar Swasth Bharat PM-ABHIM Labh Jaanein Guide",
+      "description": "PM Atmanirbhar Swasth Bharat ab PM-ABHIM hai. Isse bani sehat suvidhaon ka labh aam aadmi ko kaise mile, official jaankari padhein. Official link hai.",
+      "keywords": "pm atmanirbhar swasth bharat, pm-abhim, sarkari yojana, sehat suvidha, arogya mandir, critical care"
+    }
+  },
+  "body": {
+    "hi": "<p>PM Atmanirbhar Swasth Bharat Yojana ka naam badal kar PM Ayushman Bharat Health Infrastructure Mission yani PM-ABHIM kar diya gaya hai, ye baat saaf samajhna zaroori hai. Iska maksad corona ke baad sehat vyavastha ki kamiyon ko door karna tha. Iske tahat gramin aur shahari Arogya Mandir, block public health unit, jila lab aur critical care block jaisi suvidhayein bani ya majboot hui. Ye paisa ya card dene wali yojana nahi hai. Aam aadmi ko labh in bani hui suvidhaon me jaanch aur ilaaj karane se milta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>PM Atmanirbhar Swasth Bharat / PM-ABHIM</td></tr><tr><th>Vibhag</th><td>Swasthya Mantralaya</td></tr><tr><th>Labh</th><td>Arogya Mandir, lab, critical care suvidha</td></tr><tr><th>Kiske liye</th><td>Sabhi mareez</td></tr><tr><th>Aavedan</th><td>Vyakti ke liye koi form nahi</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Najdeeki Arogya Mandir ya sarkari aspataal me ilaaj chahne wale log</li><li>Jaanch ke liye jila lab ki suvidha chahne wale mareez</li><li>Gambhir haalat me critical care block referral wale mareez</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar ya pehchan patra, agar ho</li><li>Purani report aur referral slip, agar ho</li><li>Ayushman card ho to saath rakhein</li></ul><h3>Kaise karein</h3><ol><li>Najdeeki Arogya Mandir ya PHC par pehle jayein</li><li>Jaanch ke liye batayi gayi lab suvidha ka use karein</li><li>Gambhir haalat me referral par bade aspataal jayein</li><li>Latest suvidha ki jaankari official site se check karein</li></ol><h3>Dhyaan dein</h3><p>Yojana ka naam aur avadhi samay ke saath badal sakti hai, isliye purani khabar par bharosa na karein. Koi vyakti iske naam par form ya paisa maange to savdhaan rahein. Official site mohfw.gov.in par jaankari pakki karein.</p>",
+    "en": "<p>PM Atmanirbhar Swasth Bharat Yojana was renamed PM Ayushman Bharat Health Infrastructure Mission, or PM-ABHIM, and this change should be clear. Its aim was to fill gaps in the health system after COVID. Rural and urban Arogya Mandirs, block public health units, district labs and critical care blocks were built or strengthened under it. It is not a cash or card scheme. People benefit by using these facilities for tests and treatment.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>PM Atmanirbhar Swasth Bharat / PM-ABHIM</td></tr><tr><th>Department</th><td>Ministry of Health and Family Welfare</td></tr><tr><th>Benefit</th><td>Arogya Mandirs, labs, critical care facilities</td></tr><tr><th>For whom</th><td>All patients</td></tr><tr><th>Application</th><td>No individual form</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>People seeking care at a nearby Arogya Mandir or government hospital</li><li>Patients needing district lab testing facilities</li><li>Serious patients referred to critical care blocks</li></ul><h3>Required documents</h3><ul><li>Aadhaar or identity proof, if available</li><li>Old reports and referral slip, if any</li><li>Ayushman card if you have one</li></ul><h3>How to proceed</h3><ol><li>First visit the nearest Arogya Mandir or PHC</li><li>Use the lab facility advised for tests</li><li>In serious condition, go to a bigger hospital on referral</li><li>Check latest facility information on the official site</li></ol><h3>Please note</h3><p>The scheme name and period can change over time, so do not rely on old news. Be careful if anyone asks for a form or money in its name. Confirm information on the official site mohfw.gov.in. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "mukhyamantri-jan-arogya-up",
+  "category": "yojana",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Mukhyamantri Jan Arogya UP: 5 lakh muft ilaaj card kaise bane",
+    "en": "Mukhyamantri Jan Arogya UP: Rs 5 Lakh Free Treatment Card"
+  },
+  "excerpt": {
+    "hi": "UP me patra parivaron ko saal me 5 lakh tak cashless ilaaj milta hai. Naam list me hai ya nahi aur card kaise bane, jaanein.",
+    "en": "Eligible UP families get cashless treatment up to Rs 5 lakh a year. Learn how to check your name and make the card."
+  },
+  "tags": [
+    "sarkari yojana",
+    "mukhyamantri jan arogya up",
+    "jan arogya yojana ka labh kaise mile",
+    "5 lakh muft ilaaj",
+    "mukhyamantri jan arogya yojna",
+    "ayushman card up"
+  ],
+  "official": {
+    "name": "SACHIS, Uttar Pradesh",
+    "url": "https://sachis.up.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Mukhyamantri Jan Arogya UP 5 Lakh Ilaaj Card Jaanein Sarkari",
+      "description": "Mukhyamantri Jan Arogya UP me 5 lakh cashless ilaaj ke liye naam check, card banane ka tarika, yogyata aur dastavej yahan aasan bhasha me padhein.",
+      "keywords": "mukhyamantri jan arogya, up sarkari yojana, 5 lakh muft ilaaj, ayushman card up, jan arogya abhiyan, sachis"
+    }
+  },
+  "body": {
+    "hi": "<p>Mukhyamantri Jan Arogya Abhiyan Uttar Pradesh sarkar ki sehat yojana hai, jo kendra ki Ayushman Bharat PM-JAY se chhoote hue patra parivaron ko jodti hai. Isme parivar ko saal me 5 lakh rupaye tak cashless aspataal ilaaj milta hai, aur card, aspataal aur package PM-JAY jaise hi hote hain. Ye khula aavedan nahi hai, parivar ka naam sarkari list me hona chahiye. Antyodaya ration card wale aur kuch anya patra shreni ke parivar isme shamil kiye gaye hain. Naam hai to Aadhaar e-KYC karke Ayushman card banaya ja sakta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Mukhyamantri Jan Arogya Abhiyan, UP</td></tr><tr><th>Vibhag</th><td>SACHIS, UP Sarkar</td></tr><tr><th>Labh</th><td>Saal me 5 lakh tak cashless ilaaj</td></tr><tr><th>Kiske liye</th><td>List me shamil patra UP parivar</td></tr><tr><th>Aavedan</th><td>Naam check karke e-KYC se card</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Uttar Pradesh ke nivasi patra parivar jinka naam list me ho</li><li>Antyodaya ration card dhari aur sarkar dwara shamil anya shreniyan</li><li>Umr aur parivar ke sadasyon ki sankhya par aam taur par rok nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Ration card</li><li>Mobile number aur parivar ke sadasyon ki jaankari</li></ul><h3>Kaise karein</h3><ol><li>Beneficiary portal ya Ayushman app par naam check karein</li><li>Naam mile to Aadhaar e-KYC karke card banayein ya CSC jayein</li><li>Ilaaj ke samay empanelled aspataal ke Ayushman Mitra desk par jayein</li><li>Card aur Aadhaar dikhakar cashless ilaaj ki prakriya shuru karayein</li></ol><h3>Dhyaan dein</h3><p>OPD ka kharch aam taur par isme shamil nahi hota, labh bharti wale ilaaj par milta hai. Patrata shreniyan badal sakti hain, isliye official site sachis.up.gov.in par latest jaankari check karein. Card ke naam par zyada paisa na dein.</p>",
+    "en": "<p>Mukhyamantri Jan Arogya Abhiyan is an Uttar Pradesh health scheme covering eligible families left out of the central Ayushman Bharat PM-JAY. A family gets cashless hospital treatment up to Rs 5 lakh a year, with the same card, hospitals and packages as PM-JAY. It is not open enrolment; the family must be on the government list. Antyodaya ration card holders and some other eligible categories are included. If your name is listed, complete Aadhaar e-KYC to make the Ayushman card.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Mukhyamantri Jan Arogya Abhiyan, UP</td></tr><tr><th>Department</th><td>SACHIS, Government of UP</td></tr><tr><th>Benefit</th><td>Cashless treatment up to Rs 5 lakh a year</td></tr><tr><th>For whom</th><td>Eligible listed UP families</td></tr><tr><th>Application</th><td>Check name, then e-KYC for card</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Eligible UP resident families whose names are on the list</li><li>Antyodaya ration card holders and other included categories</li><li>Generally no limit on age or family size</li></ul><h3>Required documents</h3><ul><li>Aadhaar card</li><li>Ration card</li><li>Mobile number and family member details</li></ul><h3>How to proceed</h3><ol><li>Check your name on the beneficiary portal or Ayushman app</li><li>If listed, complete Aadhaar e-KYC or visit a CSC for the card</li><li>At treatment time, go to the Ayushman Mitra desk in an empanelled hospital</li><li>Show card and Aadhaar to start cashless treatment</li></ol><h3>Please note</h3><p>OPD expenses are generally not covered; benefit is for hospitalised treatment. Eligibility categories can change, so check the official site sachis.up.gov.in. Do not pay extra money for the card. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "up-asadhya-rog-sahayata",
+  "category": "yojana",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Asadhya Rog Sahayata: Gambhir bimari ilaaj me madad kaise mile",
+    "en": "UP Asadhya Rog Sahayata: Help for Serious Illness Treatment"
+  },
+  "excerpt": {
+    "hi": "UP me gambhir bimari ke ilaaj me sarkari aspataal se sahayata mil sakti hai. Patrata aur sahi tarika official jaankari se jaanein.",
+    "en": "In UP, government hospitals can support treatment of serious illnesses. Learn eligibility and the right process from official sources."
+  },
+  "tags": [
+    "sarkari yojana",
+    "up asadhya rog sahayata",
+    "asadhya rog yojana ka labh kaise mile",
+    "gambhir bimari ilaaj",
+    "asadhya rog yojna up",
+    "cancer ilaaj sahayata"
+  ],
+  "official": {
+    "name": "Directorate General Medical Health, UP",
+    "url": "https://dgmhup.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Asadhya Rog Sahayata Gambhir Bimari Ilaaj Madad Guide",
+      "description": "UP Asadhya Rog Sahayata se gambhir bimari ke ilaaj me madad kaise mile, kise labh, dastavej aur official site se pakki jaankari yahan padhein.",
+      "keywords": "up asadhya rog sahayata, gambhir bimari ilaaj, sarkari yojana up, cancer ilaaj madad, asadhya rog nidhi, muft ilaaj up"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Asadhya Rog Sahayata gambhir aur lambe samay chalne wali bimariyon ke ilaaj me madad se judi vyavastha hai, jo kuch sarkari medical sansthanon me Asadhya Rog Nidhi ke roop me dikhai deti hai. Cancer, dil, gurda aur liver jaisi bimariyon me kharch bahut badh jata hai, isliye patra mareez ko sarkari aspataal me muft ya sahayata wala ilaaj mil sakta hai. Iske niyam sansthan aur shreni ke hisaab se alag ho sakte hain aur rakam ki pakki jaankari yahan invent nahi ki gayi hai. Sahi tarika hai pehle bade sarkari aspataal ke nodal adhikari se patrata pakki karna.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>UP Asadhya Rog Sahayata / Nidhi</td></tr><tr><th>Vibhag</th><td>UP Swasthya Vibhag / sarkari sansthan</td></tr><tr><th>Labh</th><td>Gambhir bimari ilaaj me sahayata</td></tr><tr><th>Kiske liye</th><td>Patra gambhir mareez</td></tr><tr><th>Aavedan</th><td>Sarkari aspataal nodal adhikari se</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Cancer, dil, gurda, liver jaisi gambhir bimari ke mareez</li><li>Sarkari sansthan ke niyam ke hisaab se patra shreni ke log</li><li>Jinke paas Antyodaya card ya anya patra pehchan ho, jahan lagu ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur ration card</li><li>Bimari ki report aur doctor ki parchi</li><li>Parivar ki photo aur aay sambandhi kagaz, agar maanga jaye</li></ul><h3>Kaise karein</h3><ol><li>Najdeeki bade sarkari aspataal ya medical college jayein</li><li>Asadhya Rog ya Ayushman desk par patrata poochhein</li><li>Report aur dastavej jama karke file banwayein</li><li>Manzoori ke baad usi sansthan me ilaaj aage badhayein</li></ol><h3>Dhyaan dein</h3><p>Har aspataal me ek jaisi suvidha pakki nahi hai aur rakam bhi niyam se tay hoti hai. Private aspataal ke kharch ki bharpai ka daava koi kare to pehle official site dgmhup.gov.in aur aspataal se likhit jaankari lein.</p>",
+    "en": "<p>UP Asadhya Rog Sahayata relates to support for serious and long-term illness treatment, seen in some government medical institutions as an Asadhya Rog fund. Diseases like cancer, heart, kidney and liver illness become very costly, so eligible patients may get free or supported treatment in government hospitals. Rules can differ by institution and category, and no fixed amount is invented here. The right way is to first confirm eligibility with the nodal officer of a big government hospital.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>UP Asadhya Rog Sahayata / Fund</td></tr><tr><th>Department</th><td>UP Health Department / government institutions</td></tr><tr><th>Benefit</th><td>Support for serious illness treatment</td></tr><tr><th>For whom</th><td>Eligible serious patients</td></tr><tr><th>Application</th><td>Through government hospital nodal officer</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Patients with serious diseases like cancer, heart, kidney or liver illness</li><li>People in eligible categories as per institution rules</li><li>Those with Antyodaya card or other eligible proof, where applicable</li></ul><h3>Required documents</h3><ul><li>Aadhaar card and ration card</li><li>Disease reports and doctor prescription</li><li>Family photo and income papers, if asked</li></ul><h3>How to proceed</h3><ol><li>Visit the nearest big government hospital or medical college</li><li>Ask eligibility at the Asadhya Rog or Ayushman desk</li><li>Submit reports and documents to open a file</li><li>After approval, continue treatment in that institution</li></ol><h3>Please note</h3><p>Facilities are not guaranteed identical in every hospital and amounts follow rules. If anyone promises private hospital reimbursement, first get written information from the official site dgmhup.gov.in and the hospital. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "pm-jan-vikas-karyakram",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Jan Vikas Karyakram: Kshetra vikas suvidhaon ka labh kaise mile",
+    "en": "PM Jan Vikas Karyakram: Development Facilities in Your Area"
+  },
+  "excerpt": {
+    "hi": "PMJVK se alpsankhyak bahul kshetro me school, aspataal aur skill centre bante hain. Vyakti ko paisa nahi, samudaay ko suvidha milti hai.",
+    "en": "PMJVK builds schools, hospitals and skill centres in minority concentration areas. Benefit is community facility, not cash."
+  },
+  "tags": [
+    "sarkari yojana",
+    "pm jan vikas karyakram",
+    "pmjvk yojana ka labh kaise mile",
+    "kshetra vikas",
+    "jan vikas karyakram yojna",
+    "alpsankhyak vikas"
+  ],
+  "official": {
+    "name": "PMJVK, Ministry of Minority Affairs",
+    "url": "https://pmjvk.minorityaffairs.gov.in/pmjvk-details"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM Jan Vikas Karyakram PMJVK Suvidha Labh Jaanein Guide Sarkari",
+      "description": "PM Jan Vikas Karyakram se school, aspataal aur skill centre kaise bante hain, kise labh mile aur official jaankari yahan aasan bhasha me padhein.",
+      "keywords": "pm jan vikas karyakram, pmjvk, sarkari yojana, alpsankhyak vikas, skill centre, kshetra vikas"
+    }
+  },
+  "body": {
+    "hi": "<p>PM Jan Vikas Karyakram yani PMJVK Alpsankhyak Mamlo ke Mantralaya ki kshetra vikas yojana hai. Iska maksad un ilako me buniyadi suvidha badhana hai jahan alpsankhyak aabadi zyada hai aur school, aspataal ya skill centre ki kami hai. Is paisa se samudaay ke liye bhavan aur suvidha banti hai, kisi vyakti ke khaate me paisa nahi aata. Rajya sarkar prastav bhejti hai aur mantralaya ki samiti project manzoor karti hai. Isliye aam aadmi ko labh bani hui suvidha ka istemal karne se milta hai, jaise bachche ka school ya skill training.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>PM Jan Vikas Karyakram (PMJVK)</td></tr><tr><th>Vibhag</th><td>Alpsankhyak Mamlo ka Mantralaya</td></tr><tr><th>Labh</th><td>School, aspataal, skill centre suvidha</td></tr><tr><th>Kiske liye</th><td>Chune gaye kshetra ke nivasi</td></tr><tr><th>Aavedan</th><td>Vyakti ka form nahi, rajya prastav</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Chune gaye alpsankhyak bahul kshetra ke sabhi nivasi</li><li>School, hostel, sehat ya skill suvidha chahne wale parivar</li><li>Project ke liye rajya aur jila prashasan prastav bhejta hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Vyakti ke liye koi dastavej nahi lagta</li><li>Suvidha istemal par us sansthan ke niyam lagu hote hain</li><li>Project prastav ke kagaz prashasan taiyar karta hai</li></ul><h3>Kaise karein</h3><ol><li>Apne kshetra me bani suvidha ki jaankari jila prashasan se lein</li><li>School ya skill centre me pravesh ke niyam poochhein</li><li>Kshetra me kami ho to panchayat ya nagar nikay se prastav ki baat karein</li><li>Project sthiti official portal par dekhein</li></ol><h3>Dhyaan dein</h3><p>PMJVK ke naam par vyakti ko paisa ya naukri ka vaada farzi ho sakta hai. Yojana ki avadhi aur niyam badal sakte hain, isliye official site pmjvk.minorityaffairs.gov.in par latest jaankari check karein.</p>",
+    "en": "<p>PM Jan Vikas Karyakram, or PMJVK, is an area development scheme of the Ministry of Minority Affairs. It improves basic facilities in areas with high minority population where schools, hospitals or skill centres are lacking. Money builds community facilities; it does not go to an individual's account. State governments send proposals and a ministry committee approves projects. People benefit by using the facilities created, such as a child's school or skill training.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>PM Jan Vikas Karyakram (PMJVK)</td></tr><tr><th>Department</th><td>Ministry of Minority Affairs</td></tr><tr><th>Benefit</th><td>School, hospital, skill centre facilities</td></tr><tr><th>For whom</th><td>Residents of selected areas</td></tr><tr><th>Application</th><td>No individual form; state proposals</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>All residents of selected minority concentration areas</li><li>Families needing school, hostel, health or skill facilities</li><li>State and district administration propose projects</li></ul><h3>Required documents</h3><ul><li>No document needed for individuals</li><li>Using a facility follows that institution's rules</li><li>Administration prepares project proposal papers</li></ul><h3>How to proceed</h3><ol><li>Get information on local facilities from district administration</li><li>Ask admission rules at the school or skill centre</li><li>If your area lacks facilities, raise a proposal through panchayat or municipality</li><li>See project status on the official portal</li></ol><h3>Please note</h3><p>Promises of personal money or jobs in PMJVK's name may be fake. Scheme period and rules can change, so check the official site pmjvk.minorityaffairs.gov.in for latest information. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "pm-adi-adarsh-gram-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Adi Adarsh Gram Yojana: Janjatiya gaon vikas ka labh jaanein",
+    "en": "PM Adi Adarsh Gram Yojana: Tribal Village Development"
+  },
+  "excerpt": {
+    "hi": "PMAAGY se janjatiya gaon me sadak, paani, school jaisi suvidha majboot hui. Avadhi khatm hokar ye DAJGUA me samahit batayi gayi hai.",
+    "en": "PMAAGY strengthened roads, water and schools in tribal villages. Its period ended and it is reported subsumed under DAJGUA."
+  },
+  "tags": [
+    "sarkari yojana",
+    "pm adi adarsh gram yojana",
+    "pmaagy yojana ka labh kaise mile",
+    "janjatiya gaon vikas",
+    "adi adarsh gram yojna",
+    "tribal village"
+  ],
+  "official": {
+    "name": "Ministry of Tribal Affairs",
+    "url": "https://tribal.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM Adi Adarsh Gram Yojana PMAAGY Gaon Labh Jaanein Guide",
+      "description": "PM Adi Adarsh Gram Yojana se janjatiya gaon ko kya labh mila, ab sthiti kya hai aur official jaankari kahan check karein, padhein. Official link hai.",
+      "keywords": "pm adi adarsh gram yojana, pmaagy, sarkari yojana, janjatiya gaon, tribal village development, dajgua"
+    }
+  },
+  "body": {
+    "hi": "<p>PM Adi Adarsh Gram Yojana yani PMAAGY Janjatiya Mamlo ke Mantralaya ki yojana thi, jiska maksad zyada janjatiya aabadi wale gaon ko aadarsh gaon banana tha. Isme sadak, peene ka paani, school, anganwadi, sehat kendra, bijli aur internet jaisi kamiyon ko alag-alag yojanaon ko jodkar door karne ki koshish hui, aur gaon ke liye gap-filling sahayata ka pravdhan tha. Saaf baat ye hai ki iski 2021-22 se 2025-26 wali avadhi khatm ho chuki hai aur mantralaya ke anusaar ye DAJGUA me samahit ki gayi hai. Isliye ab is naam par naya vyaktigat aavedan nahi hota.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>PM Adi Adarsh Gram Yojana (PMAAGY)</td></tr><tr><th>Vibhag</th><td>Janjatiya Mamlo ka Mantralaya</td></tr><tr><th>Labh</th><td>Gaon ki buniyadi suvidha vikas</td></tr><tr><th>Sthiti</th><td>Avadhi khatm, DAJGUA me samahit</td></tr><tr><th>Aavedan</th><td>Vyakti ka form nahi</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Zyada janjatiya aabadi wale chune gaye gaon</li><li>Gaon ke sabhi nivasi bani suvidha ka labh lete hain</li><li>Ab naye kaam DAJGUA aur anya yojanaon se ho sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Vyakti ke liye koi dastavej nahi</li><li>Gaon yojana ke kagaz gram panchayat taiyar karti thi</li><li>Suvidha istemal par sambandhit vibhag ke niyam lagu</li></ul><h3>Kaise karein</h3><ol><li>Apna gaon list me tha ya nahi, jila janjatiya kalyan adhikari se poochhein</li><li>Adhoore kaam ki jaankari gram panchayat se lein</li><li>Naye vikas ke liye DAJGUA aur anya yojana ki jaankari lein</li><li>Official site tribal.gov.in par latest sthiti dekhein</li></ol><h3>Dhyaan dein</h3><p>PMAAGY ke naam par ab paisa ya form ka daava kare to savdhaan rahein, kyunki avadhi khatm batayi gayi hai. Koi bhi nayi ghoshna official site tribal.gov.in par hi pakki maanein.</p>",
+    "en": "<p>PM Adi Adarsh Gram Yojana, or PMAAGY, was a Tribal Affairs Ministry scheme to turn villages with high tribal population into model villages. Gaps in roads, drinking water, schools, anganwadis, health centres, electricity and internet were addressed by converging schemes, with gap-filling support for villages. Clearly, its 2021-22 to 2025-26 period has ended and the ministry says it is subsumed under DAJGUA. So there is no new individual application in this name now.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>PM Adi Adarsh Gram Yojana (PMAAGY)</td></tr><tr><th>Department</th><td>Ministry of Tribal Affairs</td></tr><tr><th>Benefit</th><td>Village basic facility development</td></tr><tr><th>Status</th><td>Period ended, subsumed under DAJGUA</td></tr><tr><th>Application</th><td>No individual form</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Selected villages with high tribal population</li><li>All village residents benefit from facilities created</li><li>New work may now happen under DAJGUA and other schemes</li></ul><h3>Required documents</h3><ul><li>No document for individuals</li><li>Village plan papers were prepared by gram panchayat</li><li>Facility use follows concerned department rules</li></ul><h3>How to proceed</h3><ol><li>Ask the district tribal welfare officer if your village was listed</li><li>Get incomplete work details from gram panchayat</li><li>For new development, ask about DAJGUA and other schemes</li><li>See latest status on official site tribal.gov.in</li></ol><h3>Please note</h3><p>Be careful of money or form claims in PMAAGY's name now, as its period is reported ended. Treat only announcements on the official site tribal.gov.in as confirmed. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "saubhagya-yojana-bijli-connection",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Saubhagya Yojana Bijli Connection: Ab naya connection kaise mile",
+    "en": "Saubhagya Yojana Electricity: How to Get a Connection Now"
+  },
+  "excerpt": {
+    "hi": "Saubhagya yojana band ho chuki hai. Ghar me bijli na ho to ab DISCOM se naya connection lene ka sahi tarika yahan jaanein.",
+    "en": "Saubhagya scheme has closed. If your home has no electricity, learn the right way to get a new DISCOM connection now."
+  },
+  "tags": [
+    "sarkari yojana",
+    "saubhagya yojana bijli connection",
+    "saubhagya yojana ka labh kaise mile",
+    "muft bijli connection",
+    "saubhagya yojna",
+    "naya bijli connection"
+  ],
+  "official": {
+    "name": "Ministry of Power",
+    "url": "https://www.powermin.gov.in/offerings/schemes-and-services/details/distribution-MDO3MTMtQWa"
+  },
+  "meta": {
+    "seo": {
+      "title": "Saubhagya Yojana Bijli Connection Ab Kaise Mile Jaanein Sarkari",
+      "description": "Saubhagya Yojana band hone ke baad naya bijli connection DISCOM se kaise mile, dastavej aur official jaankari yahan aasan bhasha me padhein.",
+      "keywords": "saubhagya yojana, bijli connection, sarkari yojana, muft bijli connection, naya connection, discom"
+    }
+  },
+  "body": {
+    "hi": "<p>Saubhagya Yojana yani Pradhan Mantri Sahaj Bijli Har Ghar Yojana 2017 me shuru hui thi, jiska maksad bina bijli wale gharon tak meter wala connection pahunchana tha. Garib parivaron ko muft aur anya gramin parivaron ko kam shulk par connection ka pravdhan tha. Saaf baat ye hai ki ye yojana apni avadhi poori karke band ho chuki hai, isliye ab is naam par online form bharne ka daava sahi nahi hai. Aaj bhi ghar me bijli na ho to apne rajya ki bijli company yani DISCOM se naya gharelu connection lena hota hai, jahan rajya niyam se shulk tay hota hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Saubhagya Yojana</td></tr><tr><th>Vibhag</th><td>Bijli Mantralaya / DISCOM</td></tr><tr><th>Labh</th><td>Bina bijli gharon ko connection</td></tr><tr><th>Sthiti</th><td>Yojana band, DISCOM se connection</td></tr><tr><th>Aavedan</th><td>Rajya DISCOM portal / karyalaya</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Bina bijli connection wala gharelu upbhokta</li><li>Naya ghar banane wale parivar</li><li>Garib parivar rajya niyam se shulk me chhoot poochh sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar ya pehchan patra</li><li>Pate ka praman, ration card ya makan kagaz</li><li>Mobile number aur photo, jahan maanga jaye</li></ul><h3>Kaise karein</h3><ol><li>Apne kshetra ki DISCOM ka official portal ya karyalaya pata karein</li><li>Naya gharelu connection ke liye aavedan karein</li><li>Dastavej jama karke shulk ki rasid lein</li><li>Survey ke baad meter lagne ki tareekh poochhein</li></ol><h3>Dhyaan dein</h3><p>Saubhagya ke naam par paisa lene wali website farzi ho sakti hai. Shulk aur samay rajya ke hisaab se alag hai. Official jaankari powermin.gov.in aur apni DISCOM site par check karein.</p>",
+    "en": "<p>Saubhagya Yojana, the Pradhan Mantri Sahaj Bijli Har Ghar Yojana, began in 2017 to give metered connections to unelectrified homes. Poor families got free connections and other rural families paid a small charge. Clearly, this scheme has completed its period and closed, so claims of a live online form in its name are not correct. If your home still has no electricity, apply for a new domestic connection through your state electricity company, the DISCOM, where charges follow state rules.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Saubhagya Yojana</td></tr><tr><th>Department</th><td>Ministry of Power / DISCOM</td></tr><tr><th>Benefit</th><td>Connections to unelectrified homes</td></tr><tr><th>Status</th><td>Scheme closed; connection via DISCOM</td></tr><tr><th>Application</th><td>State DISCOM portal or office</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Domestic consumers without an electricity connection</li><li>Families building a new home</li><li>Poor families can ask about fee concession under state rules</li></ul><h3>Required documents</h3><ul><li>Aadhaar or identity proof</li><li>Address proof, ration card or house papers</li><li>Mobile number and photo, where asked</li></ul><h3>How to proceed</h3><ol><li>Find your area DISCOM official portal or office</li><li>Apply for a new domestic connection</li><li>Submit documents and take fee receipt</li><li>After survey, ask the meter installation date</li></ol><h3>Please note</h3><p>Websites taking money in Saubhagya's name may be fake. Charges and timelines differ by state. Check official information on powermin.gov.in and your DISCOM site. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "pm-gram-sadak-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Gram Sadak Yojana: Gaon ki pakki sadak ka labh kaise mile",
+    "en": "PM Gram Sadak Yojana: All-Weather Roads for Villages"
+  },
+  "excerpt": {
+    "hi": "PMGSY se bina sadak wale gaon ko pakki sadak milti hai. Gaon chayan kaise hota hai aur shikayat kahan karein, jaanein.",
+    "en": "PMGSY gives all-weather roads to unconnected villages. Learn how villages are selected and where to complain."
+  },
+  "tags": [
+    "sarkari yojana",
+    "pm gram sadak yojana",
+    "pmgsy yojana ka labh kaise mile",
+    "gaon ki pakki sadak",
+    "gram sadak yojna",
+    "meri sadak app"
+  ],
+  "official": {
+    "name": "PMGSY, Ministry of Rural Development",
+    "url": "https://pmgsy.dord.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM Gram Sadak Yojana PMGSY Gaon Sadak Labh Jaanein Guide",
+      "description": "PM Gram Sadak Yojana se gaon ko pakki sadak kaise milti hai, chayan ke niyam, shikayat ka tarika aur official jaankari yahan padhein. Official link yahan hai.",
+      "keywords": "pm gram sadak yojana, pmgsy, sarkari yojana, gaon ki sadak, pakki sadak, meri sadak"
+    }
+  },
+  "body": {
+    "hi": "<p>PM Gram Sadak Yojana yani PMGSY Gramin Vikas Mantralaya ka karyakram hai, jiska maksad bina pakki sadak wale gaon ko har mausam chalne wali sadak se jodna hai. Sadak banne se school, aspataal, bazaar aur mandi tak pahunch aasan hoti hai aur kisan ki upaj le jana bhi saral hota hai. Isme vyakti ko paisa nahi milta aur koi form nahi bharna padta. Gaon ka chayan aabadi aur bina sadak hone jaise niyamon par sarkari survey se hota hai. Ab PMGSY-IV charan me bache hue patra gaon jodne ka kaam chal raha hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>PM Gram Sadak Yojana (PMGSY)</td></tr><tr><th>Vibhag</th><td>Gramin Vikas Mantralaya</td></tr><tr><th>Labh</th><td>Gaon ko pakki sadak connectivity</td></tr><tr><th>Kiske liye</th><td>Bina sadak wale patra gaon</td></tr><tr><th>Aavedan</th><td>Vyakti ka form nahi, survey se chayan</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Bina pakki sadak wale patra gramin basahat</li><li>Aabadi ke niyam kshetra ke hisaab se alag hote hain</li><li>Pahadi, janjatiya aur vishesh kshetro me kam aabadi par bhi chayan sambhav</li></ul><h3>Zaroori dastavej</h3><ul><li>Vyakti ke liye koi dastavej nahi</li><li>Gaon ki jaankari survey team ikatthi karti hai</li><li>Shikayat ke liye sadak ka naam aur photo upyogi hai</li></ul><h3>Kaise karein</h3><ol><li>Apne gaon ki sthiti gram panchayat ya block karyalaya se poochhein</li><li>Sadak kharab ho to Meri Sadak app par shikayat karein</li><li>Kaam ruka ho to jila gramin sadak vibhag se jaankari lein</li><li>Project sthiti official portal par dekhein</li></ol><h3>Dhyaan dein</h3><p>Sadak ke naam par vyakti se paisa maangna galat hai. Chayan niyam aur charan badal sakte hain, isliye official site pmgsy.dord.gov.in par latest jaankari check karein.</p>",
+    "en": "<p>PM Gram Sadak Yojana, or PMGSY, is a Rural Development Ministry programme to connect unconnected villages with all-weather roads. A road makes school, hospital, market and mandi easier to reach and helps farmers carry produce. Individuals do not get money and fill no form. Villages are selected by government survey based on population and lack of road connection. PMGSY-IV phase is now connecting remaining eligible villages.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>PM Gram Sadak Yojana (PMGSY)</td></tr><tr><th>Department</th><td>Ministry of Rural Development</td></tr><tr><th>Benefit</th><td>All-weather road connectivity to villages</td></tr><tr><th>For whom</th><td>Eligible unconnected villages</td></tr><tr><th>Application</th><td>No individual form; survey selection</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Eligible rural habitations without all-weather roads</li><li>Population rules differ by region</li><li>Hill, tribal and special areas may qualify at lower population</li></ul><h3>Required documents</h3><ul><li>No document for individuals</li><li>Survey team collects village information</li><li>Road name and photo help in complaints</li></ul><h3>How to proceed</h3><ol><li>Ask village status from gram panchayat or block office</li><li>If road is damaged, complain on Meri Sadak app</li><li>If work is stalled, ask district rural roads department</li><li>See project status on the official portal</li></ol><h3>Please note</h3><p>Asking individuals for money for a road is wrong. Selection rules and phases can change, so check the official site pmgsy.dord.gov.in for latest information. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "atal-bhujal-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Atal Bhujal Yojana: Bhujal bachane me gaon ko labh kaise mile",
+    "en": "Atal Bhujal Yojana: Saving Groundwater with Villages"
+  },
+  "excerpt": {
+    "hi": "Atal Bhujal Yojana se chune gaye kshetro me paani bachane ki yojana bani. Pilot avadhi ke baad ab sthiti aur labh jaanein.",
+    "en": "Atal Bhujal Yojana made water-saving plans in selected areas. Learn its status after the pilot period and benefits."
+  },
+  "tags": [
+    "sarkari yojana",
+    "atal bhujal yojana",
+    "atal jal yojana ka labh kaise mile",
+    "bhujal bachao",
+    "atal bhujal yojna",
+    "paani bachao yojana"
+  ],
+  "official": {
+    "name": "Atal Jal, Ministry of Jal Shakti",
+    "url": "https://ataljal.mowr.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Atal Bhujal Yojana Atal Jal Paani Labh Jaanein Guide Sarkari",
+      "description": "Atal Bhujal Yojana se bhujal bachane me gaon ko kya labh mila, pilot avadhi ke baad sthiti aur official jaankari yahan padhein. Official link yahan hai.",
+      "keywords": "atal bhujal yojana, atal jal, sarkari yojana, bhujal bachao, paani yojana, jal shakti"
+    }
+  },
+  "body": {
+    "hi": "<p>Atal Bhujal Yojana yani Atal Jal Jal Shakti Mantralaya ki yojana hai, jiska maksad girte bhujal star ko samudaay ki bhagidari se rokna tha. Ye saat rajyon ke chune gaye paani-sankat wale gram panchayaton me pilot ke roop me chali, jisme UP bhi shamil tha. Gaon me paani ka budget, jal suraksha yojana, drip sinchai, fasal badlav aur recharge ke kaam par zor diya gaya. Saaf baat ye hai ki pilot avadhi 2025 me poori batayi gayi hai, isliye ab is naam par naya vyaktigat aavedan nahi hota. Paani bachane ke kaam anya yojanaon se aage badh sakte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Atal Bhujal Yojana (Atal Jal)</td></tr><tr><th>Vibhag</th><td>Jal Shakti Mantralaya</td></tr><tr><th>Labh</th><td>Bhujal bachav, jal suraksha yojana</td></tr><tr><th>Kshetra</th><td>7 rajyon ke chune gaye gaon</td></tr><tr><th>Sthiti</th><td>Pilot avadhi poori batayi gayi</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Chune gaye paani-sankat wale gram panchayat ke nivasi</li><li>Kisan jo kam paani wali sinchai apnana chahein</li><li>Paani upbhokta samooh aur gram panchayat</li></ul><h3>Zaroori dastavej</h3><ul><li>Vyakti ke liye khaas dastavej nahi</li><li>Khet sambandhi kaam me jameen kagaz lag sakta hai</li><li>Gaon yojana ke kagaz panchayat rakhti hai</li></ul><h3>Kaise karein</h3><ol><li>Apne gaon ki jal suraksha yojana panchayat se poochhein</li><li>Drip ya sprinkler ke liye krishi vibhag se salah lein</li><li>Recharge kaam ke liye block karyalaya se jaankari lein</li><li>Latest sthiti official site par dekhein</li></ol><h3>Dhyaan dein</h3><p>Atal Jal ke naam par subsidy ka vaada koi kare to pehle krishi ya jal vibhag se pakka karein. Pilot ke baad ke niyam badal sakte hain. Official site ataljal.mowr.gov.in check karein.</p>",
+    "en": "<p>Atal Bhujal Yojana, or Atal Jal, is a Jal Shakti Ministry scheme to arrest falling groundwater through community participation. It ran as a pilot in selected water-stressed gram panchayats of seven states, including UP. Villages focused on water budgeting, water security plans, drip irrigation, crop change and recharge work. Clearly, the pilot period is reported completed in 2025, so there is no new individual application in this name now. Water-saving work can continue through other schemes.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Atal Bhujal Yojana (Atal Jal)</td></tr><tr><th>Department</th><td>Ministry of Jal Shakti</td></tr><tr><th>Benefit</th><td>Groundwater saving, water security plans</td></tr><tr><th>Area</th><td>Selected villages in 7 states</td></tr><tr><th>Status</th><td>Pilot period reported completed</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Residents of selected water-stressed gram panchayats</li><li>Farmers wanting water-saving irrigation</li><li>Water user groups and gram panchayats</li></ul><h3>Required documents</h3><ul><li>No special document for individuals</li><li>Land papers may be needed for farm work</li><li>Panchayat keeps village plan papers</li></ul><h3>How to proceed</h3><ol><li>Ask panchayat for your village water security plan</li><li>Take agriculture department advice for drip or sprinkler</li><li>Ask block office about recharge work</li><li>See latest status on the official site</li></ol><h3>Please note</h3><p>If anyone promises subsidy in Atal Jal's name, first confirm with agriculture or water department. Rules after the pilot can change. Check the official site ataljal.mowr.gov.in. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "namami-gange-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Namami Gange Yojana: Ganga safai se gaon-shahar ko labh jaanein",
+    "en": "Namami Gange Yojana: Clean Ganga Benefits for Towns"
+  },
+  "excerpt": {
+    "hi": "Namami Gange se sewerage, ghat aur Ganga safai ke kaam hote hain. Vyakti ko paisa nahi, kshetra ko saaf nadi ka labh milta hai.",
+    "en": "Namami Gange funds sewerage, ghats and Ganga cleaning. Benefit is a cleaner river for the region, not personal cash."
+  },
+  "tags": [
+    "sarkari yojana",
+    "namami gange yojana",
+    "namami gange yojana ka labh kaise mile",
+    "ganga safai",
+    "namami gange yojna",
+    "nmcg"
+  ],
+  "official": {
+    "name": "National Mission for Clean Ganga",
+    "url": "https://nmcg.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Namami Gange Yojana Ganga Safai Labh Jaanein Guide Sarkari",
+      "description": "Namami Gange Yojana se Ganga safai, sewerage aur ghat vikas ka labh kaise mile, kise fayda aur official jaankari yahan padhein. Official link yahan hai.",
+      "keywords": "namami gange yojana, ganga safai, sarkari yojana, nmcg, sewerage plant, ganga gram"
+    }
+  },
+  "body": {
+    "hi": "<p>Namami Gange Yojana Ganga nadi ko saaf aur jeevant rakhne ka bada karyakram hai, jo National Mission for Clean Ganga ke tahat chalta hai. Isme shaharon ke gande paani ko rokne ke liye sewerage aur treatment plant, ghat vikas, nadi kinare safai, ped lagana aur logon ko jagruk karna shamil hai. Ye vyakti ko paisa dene wali yojana nahi hai. Ganga kinare ke gaon-shahar ke logon ko labh saaf paani, behtar ghat aur kam bimari ke roop me milta hai. Project nagar nikay aur rajya agency ke prastav se bante hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Namami Gange Yojana</td></tr><tr><th>Vibhag</th><td>Jal Shakti Mantralaya / NMCG</td></tr><tr><th>Labh</th><td>Ganga safai, sewerage, ghat vikas</td></tr><tr><th>Kiske liye</th><td>Ganga kinare ke gaon-shahar</td></tr><tr><th>Aavedan</th><td>Vyakti ka form nahi</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Ganga aur uski sahayak nadiyon ke kinare ke nivasi</li><li>Nagar nikay aur gram panchayat project prastav bhej sakte hain</li><li>Ganga mitra ke roop me jagrukta me judne wale log</li></ul><h3>Zaroori dastavej</h3><ul><li>Vyakti ke liye koi dastavej nahi</li><li>Project prastav ke kagaz nikay taiyar karta hai</li><li>Shikayat ke liye sthan ki photo upyogi hai</li></ul><h3>Kaise karein</h3><ol><li>Apne shahar ke project ki jaankari nagar nikay se lein</li><li>Ganda paani ya kachra dikhe to sthaniya nikay me shikayat karein</li><li>Ghat aur nadi safai abhiyan me bhag lein</li><li>Project sthiti official site nmcg.nic.in par dekhein</li></ol><h3>Dhyaan dein</h3><p>Namami Gange ke naam par naukri ya paisa ka vaada farzi ho sakta hai. Bharti aur tender ki jaankari sirf official site nmcg.nic.in par hi pakki maanein.</p>",
+    "en": "<p>Namami Gange Yojana is a major programme to keep the Ganga clean and alive, run under the National Mission for Clean Ganga. It includes sewerage and treatment plants to stop city waste water, ghat development, riverfront cleaning, plantation and public awareness. It is not a personal cash scheme. People in Ganga-side villages and towns benefit through cleaner water, better ghats and less disease. Projects are proposed by municipalities and state agencies.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Namami Gange Yojana</td></tr><tr><th>Department</th><td>Ministry of Jal Shakti / NMCG</td></tr><tr><th>Benefit</th><td>Ganga cleaning, sewerage, ghat development</td></tr><tr><th>For whom</th><td>Ganga-side villages and towns</td></tr><tr><th>Application</th><td>No individual form</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Residents along the Ganga and its tributaries</li><li>Municipalities and gram panchayats can propose projects</li><li>People joining awareness as Ganga volunteers</li></ul><h3>Required documents</h3><ul><li>No document for individuals</li><li>Municipality prepares project proposal papers</li><li>Location photo helps in complaints</li></ul><h3>How to proceed</h3><ol><li>Get city project information from municipality</li><li>Complain to local body if waste water or garbage is seen</li><li>Join ghat and river cleaning drives</li><li>See project status on official site nmcg.nic.in</li></ol><h3>Please note</h3><p>Job or money promises in Namami Gange's name may be fake. Treat recruitment and tender information only on the official site nmcg.nic.in as confirmed. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "pm-devine-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM DevINE Yojana: Poorvottar vikas projecton ka labh kaise mile",
+    "en": "PM DevINE Yojana: North East Development Projects"
+  },
+  "excerpt": {
+    "hi": "PM-DevINE se poorvottar rajyon me sadak, sehat aur rozgar project bante hain. Vyakti ko form nahi, kshetra ko suvidha milti hai.",
+    "en": "PM-DevINE funds road, health and livelihood projects in North Eastern states. Benefit is regional facility, not a personal form."
+  },
+  "tags": [
+    "sarkari yojana",
+    "pm devine yojana",
+    "pm devine yojana ka labh kaise mile",
+    "poorvottar vikas",
+    "pm devine yojna",
+    "north east development"
+  ],
+  "official": {
+    "name": "Ministry of Development of North Eastern Region",
+    "url": "https://mdoner.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM DevINE Yojana Poorvottar Vikas Labh Jaanein Guide Sarkari",
+      "description": "PM DevINE Yojana se poorvottar me kaun se project bante hain, kise labh mile aur official jaankari kahan check karein, yahan padhein. Official link yahan hai.",
+      "keywords": "pm devine yojana, poorvottar vikas, sarkari yojana, mdoner, north east development, rozgar project"
+    }
+  },
+  "body": {
+    "hi": "<p>PM DevINE yani Prime Minister Development Initiative for North East Region poorvottar rajyon ke vikas ki yojana hai, jo DoNER Mantralaya chalata hai. Iska maksad sadak, sehat, shiksha aur rozgar jaise kshetro ki kami door karna hai, khaaskar yuvaon aur mahilaon ke liye avsar badhana. Project rajya sarkar aur agency ke prastav se chune jate hain, vyakti seedha aavedan nahi karta. Haal me iske aage ke charan ko lekar nayi ghoshnaen aayi hain, isliye latest avadhi aur rakam official site se hi pakki karein. Aam aadmi ko labh bani suvidha aur rozgar avsar se milta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>PM DevINE Yojana</td></tr><tr><th>Vibhag</th><td>DoNER Mantralaya</td></tr><tr><th>Labh</th><td>Sadak, sehat, rozgar project</td></tr><tr><th>Kshetra</th><td>8 poorvottar rajya</td></tr><tr><th>Aavedan</th><td>Vyakti ka form nahi, rajya prastav</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Poorvottar rajyon ke nivasi, khaaskar yuva aur mahilayein</li><li>Project prastav rajya sarkar aur agency bhejti hai</li><li>Rozgar project me sthaniya samooh jud sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Vyakti ke liye khaas dastavej nahi</li><li>Rozgar project me samooh ke kagaz lag sakte hain</li><li>Project prastav prashasan taiyar karta hai</li></ul><h3>Kaise karein</h3><ol><li>Apne rajya ke project ki jaankari jila prashasan se lein</li><li>Skill ya rozgar avsar ke liye sthaniya vibhag se poochhein</li><li>Kshetra ki kami panchayat ya nikay se uthayein</li><li>Latest ghoshna official site mdoner.gov.in par dekhein</li></ol><h3>Dhyaan dein</h3><p>PM-DevINE ke naam par vyakti ko paisa ya naukri ka vaada farzi ho sakta hai. Naye charan ki shartein badal sakti hain, isliye official site mdoner.gov.in par jaankari pakki karein.</p>",
+    "en": "<p>PM DevINE, the Prime Minister Development Initiative for North East Region, is a development scheme for North Eastern states run by the DoNER Ministry. It fills gaps in roads, health, education and livelihood, especially opportunities for youth and women. Projects are selected from state and agency proposals; individuals do not apply directly. New announcements have come about its next phase, so confirm latest period and amounts only on the official site. People benefit through facilities created and livelihood opportunities.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>PM DevINE Yojana</td></tr><tr><th>Department</th><td>Ministry of DoNER</td></tr><tr><th>Benefit</th><td>Road, health, livelihood projects</td></tr><tr><th>Area</th><td>8 North Eastern states</td></tr><tr><th>Application</th><td>No individual form; state proposals</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Residents of North Eastern states, especially youth and women</li><li>State governments and agencies propose projects</li><li>Local groups can join livelihood projects</li></ul><h3>Required documents</h3><ul><li>No special document for individuals</li><li>Group papers may be needed in livelihood projects</li><li>Administration prepares project proposals</li></ul><h3>How to proceed</h3><ol><li>Get state project information from district administration</li><li>Ask local department about skill or livelihood chances</li><li>Raise area gaps through panchayat or municipality</li><li>See latest announcements on official site mdoner.gov.in</li></ol><h3>Please note</h3><p>Personal money or job promises in PM-DevINE's name may be fake. New phase conditions can change, so confirm information on the official site mdoner.gov.in. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "vibrant-villages-programme",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Vibrant Villages Programme: Seema gaon vikas ka labh kaise mile",
+    "en": "Vibrant Villages Programme: Border Village Development"
+  },
+  "excerpt": {
+    "hi": "Vibrant Villages se seema ke gaon me sadak, bijli, internet aur rozgar suvidha badhti hai. Chayan aur labh ka tarika jaanein.",
+    "en": "Vibrant Villages improves roads, electricity, internet and livelihood in border villages. Learn selection and benefits."
+  },
+  "tags": [
+    "sarkari yojana",
+    "vibrant villages programme",
+    "vibrant villages yojana ka labh kaise mile",
+    "seema gaon vikas",
+    "vibrant village yojna",
+    "border village"
+  ],
+  "official": {
+    "name": "Ministry of Home Affairs",
+    "url": "https://www.mha.gov.in/scheme/vibrant-villages-programme-vvp-i"
+  },
+  "meta": {
+    "seo": {
+      "title": "Vibrant Villages Programme Seema Gaon Labh Jaanein Guide",
+      "description": "Vibrant Villages Programme se seema gaon ko sadak, bijli, internet aur rozgar ka labh kaise mile, official jaankari yahan padhein. Official link yahan hai.",
+      "keywords": "vibrant villages programme, seema gaon vikas, sarkari yojana, border village, vvp, grih mantralaya"
+    }
+  },
+  "body": {
+    "hi": "<p>Vibrant Villages Programme Grih Mantralaya ka karyakram hai, jiska maksad antarrashtriya seema ke paas ke gaon ko rehne layak aur majboot banana hai. Pehle charan me uttari seema ke gaon liye gaye aur dusre charan me anya seema kshetro ke gaon shamil kiye gaye hain, jisme UP ke seema kshetra bhi aate hain. Isme sadak, bijli, mobile-internet, sehat, shiksha, paryatan aur rozgar par kaam hota hai, taaki log gaon chhodkar na jayein. Vyakti ko seedha paisa nahi milta, labh bani suvidha aur avsar se milta hai. Gaon ka chayan sarkar karti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Vibrant Villages Programme</td></tr><tr><th>Vibhag</th><td>Grih Mantralaya</td></tr><tr><th>Labh</th><td>Sadak, bijli, internet, rozgar suvidha</td></tr><tr><th>Kshetra</th><td>Seema ke chune gaye gaon</td></tr><tr><th>Aavedan</th><td>Vyakti ka form nahi, sarkari chayan</td></tr></table><h3>Yogyata / Kise labh</h3><ul><li>Seema ke chune gaye gaon ke nivasi</li><li>Rozgar, paryatan ya skill me judne wale yuva aur mahilayein</li><li>Suvidha ke liye gram panchayat prastav de sakti hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Vyakti ke liye khaas dastavej nahi</li><li>Rozgar samooh ke kagaz lag sakte hain</li><li>Suvidha istemal par vibhag ke niyam lagu</li></ul><h3>Kaise karein</h3><ol><li>Apna gaon chuna gaya hai ya nahi, jila prashasan se poochhein</li><li>Rozgar ya paryatan avsar ke liye block karyalaya se jaankari lein</li><li>Kami ho to gram panchayat se prastav karayein</li><li>Latest jaankari official site mha.gov.in par dekhein</li></ol><h3>Dhyaan dein</h3><p>Seema gaon ke naam par paisa ya naukri ka vaada farzi ho sakta hai. Chune gaye gaon aur project badal sakte hain, isliye official site mha.gov.in par jaankari pakki karein.</p>",
+    "en": "<p>Vibrant Villages Programme is a Home Ministry programme to make villages near international borders liveable and strong. The first phase took northern border villages and the second phase includes other border areas, including UP border regions. Work covers roads, electricity, mobile-internet, health, education, tourism and livelihood so people do not leave villages. Individuals do not get direct cash; benefit comes through facilities and opportunities. Villages are selected by the government.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Vibrant Villages Programme</td></tr><tr><th>Department</th><td>Ministry of Home Affairs</td></tr><tr><th>Benefit</th><td>Road, electricity, internet, livelihood facilities</td></tr><tr><th>Area</th><td>Selected border villages</td></tr><tr><th>Application</th><td>No individual form; government selection</td></tr></table><h3>Eligibility / Who benefits</h3><ul><li>Residents of selected border villages</li><li>Youth and women joining livelihood, tourism or skill work</li><li>Gram panchayat can propose facilities</li></ul><h3>Required documents</h3><ul><li>No special document for individuals</li><li>Livelihood group papers may be needed</li><li>Facility use follows department rules</li></ul><h3>How to proceed</h3><ol><li>Ask district administration if your village is selected</li><li>Get livelihood or tourism information from block office</li><li>If facilities are lacking, propose through gram panchayat</li><li>See latest information on official site mha.gov.in</li></ol><h3>Please note</h3><p>Money or job promises in the name of border villages may be fake. Selected villages and projects can change, so confirm information on the official site mha.gov.in. Families should keep copies of any slip, report or receipt received during the process, and should ask the concerned office in writing if any rule, charge or facility is unclear before paying money to anyone.</p>"
+  }
+},
+{
+  "id": "national-apprenticeship-naps",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "NAPS Apprenticeship 2026: Stipend Ke Saath Training, Apply Karein",
+    "en": "NAPS Apprenticeship 2026: Paid Training, Stipend and How to Apply"
+  },
+  "excerpt": {
+    "hi": "NAPS apprenticeship me company me kaam seekhte hue mahina stipend milta hai. Yogyata, stipend rakam aur online apply ka sahi tarika jaanein.",
+    "en": "Under NAPS apprenticeship you learn on the job and get a monthly stipend. Check eligibility, stipend rates and how to apply online."
+  },
+  "tags": [
+    "naps apprenticeship",
+    "apprenticeship india portal",
+    "iti apprenticeship stipend",
+    "apprenticeship apply online",
+    "naaps yojana",
+    "stipend wali training"
+  ],
+  "official": {
+    "name": "Apprenticeship India, MSDE",
+    "url": "https://www.apprenticeshipindia.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "NAPS Apprenticeship 2026: Stipend, Yogyata, Apply Online",
+      "description": "NAPS apprenticeship me stipend ke saath company training milegi. Yogyata, stipend rakam, dastavej aur apprenticeshipindia.gov.in par apply ka tarika jaanein.",
+      "keywords": "naps apprenticeship, apprenticeship india registration, iti apprenticeship stipend, apprenticeship apply online, pm naps yojana, stipend training scheme"
+    }
+  },
+  "body": {
+    "hi": "<p>NAPS apprenticeship un yuvaon ke liye hai jo padhai ke baad seedha kaam seekhna chahte hain. National Apprenticeship Promotion Scheme ke tahat aap kisi company ya establishment me apprentice bankar asal kaam seekhte hain aur har mahine stipend bhi milta hai. Sarkar stipend ka 25 pratishat, zyada se zyada 1,500 rupaye mahina, seedha aapke bank khate me DBT se deti hai, baaki hissa employer deta hai. September 2025 se minimum stipend yogyata ke hisaab se lagbhag 6,800 se 12,300 rupaye mahina tak hai. Registration bilkul muft hai aur sirf official portal par hota hai, isliye kisi agent ko paisa na dein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>National Apprenticeship Promotion Scheme (NAPS)</td></tr><tr><td>Vibhag</td><td>Kaushal Vikas Mantralaya (MSDE)</td></tr><tr><td>Labh</td><td>Training ke saath mahina stipend</td></tr><tr><td>Sarkari hissa</td><td>25%, zyada se zyada Rs 1,500/mahina DBT</td></tr><tr><td>Apply</td><td>apprenticeshipindia.gov.in par muft</td></tr></table><h3>Yogyata</h3><ul><li>School pass-out, ITI, diploma ya graduate, trade ke hisaab se</li><li>Sarkari stipend sahayata ke liye aam taur par umar 35 saal tak</li><li>Aadhaar e-KYC ke saath portal par candidate registration</li><li>Employer dwara chayan aur apprenticeship contract zaroori</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur Aadhaar se juda mobile number</li><li>Shiksha / ITI / diploma ka praman patra</li><li>Bank khata vivaran DBT ke liye</li><li>Photo aur pehchan patra</li></ul><h3>Kaise karein</h3><ol><li>apprenticeshipindia.gov.in kholein aur Candidate registration chunein</li><li>Mobile, email aur Aadhaar e-KYC se profile poori karein</li><li>Apni yogyata aur sheher ke hisaab se apprenticeship vacancy khojein</li><li>Pasand ki vacancy par apply karein aur employer ke chayan ka intezaar karein</li><li>Chayan ke baad portal par contract sign karein, fir training shuru karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, apprenticeship naukri ki guarantee nahi hai, ye training hai. Stipend rakam aur vacancy employer aur trade par nirbhar karti hai. Koi bhi fees maange to samjhein farzi hai, kyunki registration muft hai. Aavedan se pehle portal par taaza vacancy aur stipend jaankari zaroor check karein.</p>",
+    "en": "<p>NAPS apprenticeship is for young people who want to learn real work after studies. Under the National Apprenticeship Promotion Scheme you join a company or establishment as an apprentice, learn on the job and receive a monthly stipend. The government pays 25 percent of the stipend, up to Rs 1,500 a month, directly to your bank account through DBT, while the employer pays the rest. Since September 2025 the minimum stipend ranges roughly from Rs 6,800 to Rs 12,300 a month depending on qualification. Registration is completely free and happens only on the official portal, so never pay any agent.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>National Apprenticeship Promotion Scheme (NAPS)</td></tr><tr><td>Ministry</td><td>Ministry of Skill Development and Entrepreneurship</td></tr><tr><td>Benefit</td><td>Monthly stipend with on-the-job training</td></tr><tr><td>Government share</td><td>25%, up to Rs 1,500/month via DBT</td></tr><tr><td>Apply</td><td>Free at apprenticeshipindia.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>School pass-out, ITI, diploma or graduate as per trade</li><li>Generally up to 35 years for government stipend support</li><li>Candidate registration with Aadhaar e-KYC on the portal</li><li>Selection by employer and an apprenticeship contract are required</li></ul><h3>Required documents</h3><ul><li>Aadhaar card and Aadhaar-linked mobile number</li><li>Education, ITI or diploma certificate</li><li>Bank account details for DBT</li><li>Photograph and identity proof</li></ul><h3>How to apply</h3><ol><li>Open apprenticeshipindia.gov.in and choose candidate registration</li><li>Complete your profile with mobile, email and Aadhaar e-KYC</li><li>Search apprenticeship vacancies by qualification and city</li><li>Apply for suitable vacancies and wait for employer selection</li><li>Sign the contract on the portal after selection and start training</li></ol><h3>Please note</h3><p>Please note, apprenticeship is training, not a guaranteed job. Stipend and vacancies depend on the employer and trade. If anyone asks for a fee, treat it as fraud because registration is free. Always check the latest vacancies and stipend details on the portal before applying.</p>"
+  }
+},
+{
+  "id": "skill-india-digital-portal",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Skill India Digital Portal: Muft Course, Certificate Aur Naukri",
+    "en": "Skill India Digital Portal: Free Courses, Certificate and Jobs"
+  },
+  "excerpt": {
+    "hi": "Skill India Digital Portal par muft online course, training centre, apprenticeship aur naukri ek hi login se milte hain. Registration ka tarika jaanein.",
+    "en": "On Skill India Digital Portal you get free online courses, training centres, apprenticeships and jobs with one login. Learn how to register."
+  },
+  "tags": [
+    "skill india digital portal",
+    "skill india muft course",
+    "skill india certificate",
+    "skil india login",
+    "online course sarkari",
+    "pmkvy registration"
+  ],
+  "official": {
+    "name": "Skill India Digital Hub, MSDE",
+    "url": "https://www.skillindiadigital.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Skill India Digital Portal: Muft Course Aur Certificate",
+      "description": "Skill India Digital Portal par muft course, PMKVY training, certificate aur naukri ke mauke jaanein. skillindiadigital.gov.in par registration ka tarika.",
+      "keywords": "skill india digital portal, skill india free course, skill india certificate download, pmkvy registration online, sarkari online course, skill india login"
+    }
+  },
+  "body": {
+    "hi": "<p>Skill India Digital Portal Bharat sarkar ka ek hi digital manch hai jahan course, training, apprenticeship, naukri aur certificate sab ek jagah milte hain. Is par PMKVY jaise sarkari karyakramon ke muft course, online seekhne ke vikalp aur paas ke training centre ki jaankari milti hai. Course poora karne aur assessment pass karne par digital certificate milta hai jo DigiLocker me bhi aa sakta hai. Registration muft hai aur mobile number va Aadhaar e-KYC se hota hai. Agar aap naukri ke liye koi hunar seekhna chahte hain, to pehle yahi portal check karein, kisi farzi website par paisa na dein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Portal</td><td>Skill India Digital Hub (SIDH)</td></tr><tr><td>Vibhag</td><td>Kaushal Vikas Mantralaya (MSDE)</td></tr><tr><td>Labh</td><td>Muft course, certificate, naukri, apprenticeship</td></tr><tr><td>Fees</td><td>Registration muft, kai course muft</td></tr><tr><td>Website</td><td>skillindiadigital.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Bharatiya nagrik, aam taur par 14 saal se zyada umar</li><li>Mobile number aur Aadhaar e-KYC zaroori</li><li>Course ke hisaab se alag shiksha yogyata ho sakti hai</li><li>Offline training ke liye centre par upasthiti zaroori</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur juda hua mobile number</li><li>Shiksha sambandhi jaankari</li><li>Bank vivaran, agar kisi yojana me zaroori ho</li><li>Photo</li></ul><h3>Kaise karein</h3><ol><li>skillindiadigital.gov.in kholein ya official app download karein</li><li>Register par mobile number daalkar OTP se verify karein</li><li>Aadhaar e-KYC poora karke profile banayein</li><li>Sector, bhasha aur sheher ke hisaab se course khojein</li><li>Course ki fees, avadhi aur yogyata padhkar Enrol karein</li></ol><h3>Dhyaan dein</h3><p>Har course muft nahi hota, kuch partner course par fees ho sakti hai, isliye enrol se pehle course page dhyaan se padhein. Certificate tabhi milta hai jab training aur assessment poora ho. Naukri ki guarantee koi portal nahi deta, hunar aur mehnat hi kaam aati hai.</p>",
+    "en": "<p>Skill India Digital Portal is the Government of India's single digital platform where courses, training, apprenticeships, jobs and certificates come together. It offers free courses under programmes like PMKVY, online learning options and information about nearby training centres. After completing a course and passing assessment you receive a digital certificate that can also appear in DigiLocker. Registration is free and done with a mobile number and Aadhaar e-KYC. If you want to learn a skill for employment, check this portal first and never pay money on any fake website.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Portal</td><td>Skill India Digital Hub (SIDH)</td></tr><tr><td>Ministry</td><td>Ministry of Skill Development and Entrepreneurship</td></tr><tr><td>Benefit</td><td>Free courses, certificate, jobs, apprenticeship</td></tr><tr><td>Fee</td><td>Free registration, many courses free</td></tr><tr><td>Website</td><td>skillindiadigital.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Indian citizen, generally above 14 years of age</li><li>Mobile number and Aadhaar e-KYC required</li><li>Education eligibility may differ by course</li><li>Attendance at the centre is required for offline training</li></ul><h3>Required documents</h3><ul><li>Aadhaar card and linked mobile number</li><li>Education details</li><li>Bank details if required under a scheme</li><li>Photograph</li></ul><h3>How to apply</h3><ol><li>Open skillindiadigital.gov.in or download the official app</li><li>Enter your mobile number on Register and verify with OTP</li><li>Complete Aadhaar e-KYC and create your profile</li><li>Search courses by sector, language and city</li><li>Read fee, duration and eligibility, then enrol</li></ol><h3>Please note</h3><p>Not every course is free; some partner courses may charge a fee, so read the course page carefully before enrolling. A certificate is issued only after completing training and assessment. No portal guarantees a job; skill and effort matter most.</p>"
+  }
+},
+{
+  "id": "nai-manzil-yojana",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Nai Manzil Yojana: Ab PM VIKAS Me, School Chhode Yuvaon Ke Liye",
+    "en": "Nai Manzil Yojana: Now in PM VIKAS for School Dropout Youth"
+  },
+  "excerpt": {
+    "hi": "Nai Manzil school chhod chuke alpasankhyak yuvaon ko shiksha aur hunar dono deti thi. Ye purani yojana ab PM VIKAS me mil chuki hai, isliye naya aavedan PM VIKAS portal se hi hoga. Sthiti aur sahi tarika jaanein.",
+    "en": "Nai Manzil gave education and skills to minority youth who had left school. This erstwhile scheme has now merged into PM VIKAS, so fresh applications go through the PM VIKAS portal. Check the current status."
+  },
+  "tags": [
+    "nai manzil yojana",
+    "nai manzil pm vikas",
+    "school dropout yojana",
+    "alpasankhyak shiksha yojana",
+    "nai manjil form",
+    "minority education scheme"
+  ],
+  "official": {
+    "name": "PM VIKAS, Ministry of Minority Affairs",
+    "url": "https://pmvikas.minorityaffairs.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Nai Manzil Yojana: Ab PM VIKAS Me, School Chhode Yuvaon Ke L",
+      "description": "Nai Manzil Yojana ab PM VIKAS me shamil hai. Yogyata, dastavej aur pmvikas.minorityaffairs.gov.in par aavedan ka sahi tarika yahan jaanein, farzi form se.",
+      "keywords": "nai manzil yojana, nai manzil pm vikas, school dropout scheme minority, minority education scheme, pm vikas education component"
+    }
+  },
+  "body": {
+    "hi": "<p>Nai Manzil Yojana un alpasankhyak yuvaon ke liye thi jinke paas school chhodne ka praman patra nahi tha ya jinhone beech me padhai chhod di thi. Isme khuli shiksha se kaksha 8, 10 ya 12 poori karne ke saath kaushal training bhi di jaati thi, taaki yuva padhai ke saath rozgaar ke layak bhi bane. Lekin ab sthiti badal chuki hai. Alpasankhyak Karya Mantralaya ne is yojana ko chaar anya purani yojanaon ke saath Pradhan Mantri Virasat Ka Samvardhan, yani PM VIKAS, me mila diya hai. Iska matlab hai ki is naam se alag naya form nahi bhara jata. Jo labh pehle is yojana se milta tha, usi prakar ki training ya sahayata ab PM VIKAS ke sambandhit hisse se, chune gaye training sansthanon ke madhyam se mil sakti hai. Isliye purani website ya kisi agent ke form par bharosa na karein, seedha PM VIKAS portal dekhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Purani yojana</td><td>Nai Manzil Yojana</td></tr><tr><td>Vartaman sthiti</td><td>PM VIKAS me vilay, alag form band</td></tr><tr><td>Vibhag</td><td>Alpasankhyak Karya Mantralaya</td></tr><tr><td>Labharthi</td><td>6 adhisoochit alpasankhyak samudaay</td></tr><tr><td>Aavedan</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Muslim, Christian, Sikh, Buddhist, Jain ya Parsi samudaay se sambandh</li><li>PM VIKAS ke sambandhit hisse ki umar aur shiksha shartein laagu</li><li>Training centre par niyamit upasthiti zaroori</li><li>Ek hi samay me do sarkari training ka labh aam taur par nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Samudaay / jaati praman patra, jahan maanga jaye</li><li>Shiksha praman patra, agar uplabdh ho</li><li>Bank khata vivaran aur photo</li></ul><h3>Kaise karein</h3><ol><li>pmvikas.minorityaffairs.gov.in par jaakar vartaman batch dekhein</li><li>Apne liye sahi hissa chunein, jaise shiksha ya kaushal training</li><li>Portal ya chune gaye training sansthan se registration karein</li><li>Dastavej jama karke chayan suchi ka intezaar karein</li><li>Chayan ke baad niyamit training lein, stipend niyamon ke hisaab se milega</li></ol><h3>Dhyaan dein</h3><p>Is purane naam par koi fees maange ya turant labh ka vaada kare to savdhaan rahein. Seat, stipend aur batch har jile me ek jaise nahi hote. Aavedan se pehle PM VIKAS portal par taaza suchna aur apne jile me centre hai ya nahi, ye zaroor jaanch lein.</p>",
+    "en": "<p>Nai Manzil Yojana was for minority youth who did not have a school leaving certificate or had dropped out midway. It combined open schooling to complete class 8, 10 or 12 with skill training, so that youth became employable along with education. However, the position has now changed. The Ministry of Minority Affairs has merged this scheme, along with four other erstwhile schemes, into Pradhan Mantri Virasat Ka Samvardhan, that is PM VIKAS. This means there is no separate fresh form under this old name. Similar training or support is now available through the relevant PM VIKAS component, delivered by selected training institutions. So do not trust old websites or any agent's form; go directly to the PM VIKAS portal.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Erstwhile scheme</td><td>Nai Manzil Yojana</td></tr><tr><td>Current status</td><td>Merged into PM VIKAS, no separate form</td></tr><tr><td>Ministry</td><td>Ministry of Minority Affairs</td></tr><tr><td>Beneficiaries</td><td>Six notified minority communities</td></tr><tr><td>Apply</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Belonging to Muslim, Christian, Sikh, Buddhist, Jain or Parsi community</li><li>Age and education conditions of the relevant PM VIKAS component apply</li><li>Regular attendance at the training centre is required</li><li>Generally no simultaneous benefit from two government trainings</li></ul><h3>Required documents</h3><ul><li>Aadhaar card and mobile number</li><li>Community certificate where asked</li><li>Education certificate if available</li><li>Bank account details and photograph</li></ul><h3>How to apply</h3><ol><li>Visit pmvikas.minorityaffairs.gov.in and check current batches</li><li>Choose the right component, such as education or skill training</li><li>Register through the portal or a selected training institution</li><li>Submit documents and wait for the selection list</li><li>Attend training regularly after selection; stipend follows rules</li></ol><h3>Please note</h3><p>Be careful if anyone demands a fee or promises instant benefit in this old name. Seats, stipend and batches differ by district. Before applying, check the latest notice on the PM VIKAS portal and whether a centre exists in your district.</p>"
+  }
+},
+{
+  "id": "seekho-aur-kamao-yojana",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Seekho Aur Kamao Yojana: Ab PM VIKAS Me, Muft Skill Training",
+    "en": "Seekho Aur Kamao Yojana: Now in PM VIKAS, Free Skill Training"
+  },
+  "excerpt": {
+    "hi": "Seekho Aur Kamao alpasankhyak yuvaon ko rozgaar wali skill training deti thi. Ye purani yojana ab PM VIKAS me mil chuki hai, isliye naya aavedan PM VIKAS portal se hi hoga. Sthiti aur sahi tarika jaanein.",
+    "en": "Seekho Aur Kamao gave employment-oriented skill training to minority youth. This erstwhile scheme has now merged into PM VIKAS, so fresh applications go through the PM VIKAS portal. Check the current status."
+  },
+  "tags": [
+    "seekho aur kamao yojana",
+    "seekho kamao pm vikas",
+    "alpasankhyak skill training",
+    "minority skill yojana",
+    "sikho aur kamao",
+    "muft training yojana"
+  ],
+  "official": {
+    "name": "PM VIKAS, Ministry of Minority Affairs",
+    "url": "https://pmvikas.minorityaffairs.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Seekho Aur Kamao Yojana: Ab PM VIKAS Me, Muft Skill Training",
+      "description": "Seekho Aur Kamao Yojana ab PM VIKAS me shamil hai. Yogyata, dastavej aur pmvikas.minorityaffairs.gov.in par aavedan ka sahi tarika yahan jaanein, farzi form.",
+      "keywords": "seekho aur kamao yojana, seekho aur kamao pm vikas, minority skill training, free skill training minority, pm vikas skilling"
+    }
+  },
+  "body": {
+    "hi": "<p>Seekho Aur Kamao Yojana alpasankhyak yuvaon ko aadhunik aur paramparik hunar me training dekar naukri ya swarozgaar ke layak banane ke liye thi. Isme bazaar ki maang wale course chune jaate the aur training ke baad placement me bhi madad ka prayas hota tha. Lekin ab sthiti badal chuki hai. Alpasankhyak Karya Mantralaya ne is yojana ko chaar anya purani yojanaon ke saath Pradhan Mantri Virasat Ka Samvardhan, yani PM VIKAS, me mila diya hai. Iska matlab hai ki is naam se alag naya form nahi bhara jata. Jo labh pehle is yojana se milta tha, usi prakar ki training ya sahayata ab PM VIKAS ke sambandhit hisse se, chune gaye training sansthanon ke madhyam se mil sakti hai. Isliye purani website ya kisi agent ke form par bharosa na karein, seedha PM VIKAS portal dekhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Purani yojana</td><td>Seekho Aur Kamao Yojana</td></tr><tr><td>Vartaman sthiti</td><td>PM VIKAS me vilay, alag form band</td></tr><tr><td>Vibhag</td><td>Alpasankhyak Karya Mantralaya</td></tr><tr><td>Labharthi</td><td>6 adhisoochit alpasankhyak samudaay</td></tr><tr><td>Aavedan</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Muslim, Christian, Sikh, Buddhist, Jain ya Parsi samudaay se sambandh</li><li>PM VIKAS ke sambandhit hisse ki umar aur shiksha shartein laagu</li><li>Training centre par niyamit upasthiti zaroori</li><li>Ek hi samay me do sarkari training ka labh aam taur par nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Samudaay / jaati praman patra, jahan maanga jaye</li><li>Shiksha praman patra, agar uplabdh ho</li><li>Bank khata vivaran aur photo</li></ul><h3>Kaise karein</h3><ol><li>pmvikas.minorityaffairs.gov.in par jaakar vartaman batch dekhein</li><li>Apne liye sahi hissa chunein, jaise shiksha ya kaushal training</li><li>Portal ya chune gaye training sansthan se registration karein</li><li>Dastavej jama karke chayan suchi ka intezaar karein</li><li>Chayan ke baad niyamit training lein, stipend niyamon ke hisaab se milega</li></ol><h3>Dhyaan dein</h3><p>Is purane naam par koi fees maange ya turant labh ka vaada kare to savdhaan rahein. Seat, stipend aur batch har jile me ek jaise nahi hote. Aavedan se pehle PM VIKAS portal par taaza suchna aur apne jile me centre hai ya nahi, ye zaroor jaanch lein.</p>",
+    "en": "<p>Seekho Aur Kamao Yojana trained minority youth in modern and traditional skills to make them fit for jobs or self-employment. Courses were chosen according to market demand and placement support was also attempted after training. However, the position has now changed. The Ministry of Minority Affairs has merged this scheme, along with four other erstwhile schemes, into Pradhan Mantri Virasat Ka Samvardhan, that is PM VIKAS. This means there is no separate fresh form under this old name. Similar training or support is now available through the relevant PM VIKAS component, delivered by selected training institutions. So do not trust old websites or any agent's form; go directly to the PM VIKAS portal.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Erstwhile scheme</td><td>Seekho Aur Kamao Yojana</td></tr><tr><td>Current status</td><td>Merged into PM VIKAS, no separate form</td></tr><tr><td>Ministry</td><td>Ministry of Minority Affairs</td></tr><tr><td>Beneficiaries</td><td>Six notified minority communities</td></tr><tr><td>Apply</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Belonging to Muslim, Christian, Sikh, Buddhist, Jain or Parsi community</li><li>Age and education conditions of the relevant PM VIKAS component apply</li><li>Regular attendance at the training centre is required</li><li>Generally no simultaneous benefit from two government trainings</li></ul><h3>Required documents</h3><ul><li>Aadhaar card and mobile number</li><li>Community certificate where asked</li><li>Education certificate if available</li><li>Bank account details and photograph</li></ul><h3>How to apply</h3><ol><li>Visit pmvikas.minorityaffairs.gov.in and check current batches</li><li>Choose the right component, such as education or skill training</li><li>Register through the portal or a selected training institution</li><li>Submit documents and wait for the selection list</li><li>Attend training regularly after selection; stipend follows rules</li></ol><h3>Please note</h3><p>Be careful if anyone demands a fee or promises instant benefit in this old name. Seats, stipend and batches differ by district. Before applying, check the latest notice on the PM VIKAS portal and whether a centre exists in your district.</p>"
+  }
+},
+{
+  "id": "usttad-yojana",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "USTTAD Yojana: Ab PM VIKAS Me, Karigaron Ke Hunar Ke Liye Jaankari",
+    "en": "USTTAD Yojana: Now in PM VIKAS for Traditional Artisans"
+  },
+  "excerpt": {
+    "hi": "USTTAD paramparik kala aur hastshilp ke karigaron ka hunar badhati thi. Ye purani yojana ab PM VIKAS me mil chuki hai, isliye naya aavedan PM VIKAS portal se hi hoga. Sthiti aur sahi tarika jaanein.",
+    "en": "USTTAD upgraded the skills of traditional arts and crafts artisans. This erstwhile scheme has now merged into PM VIKAS, so fresh applications go through the PM VIKAS portal. Check the current status."
+  },
+  "tags": [
+    "usttad yojana",
+    "ustad yojana karigar",
+    "hastshilp training yojana",
+    "paramparik kala yojana",
+    "usttad pm vikas",
+    "artisan skill scheme"
+  ],
+  "official": {
+    "name": "PM VIKAS, Ministry of Minority Affairs",
+    "url": "https://pmvikas.minorityaffairs.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "USTTAD Yojana: Ab PM VIKAS Me, Karigaron Ke Hunar Ke Liye",
+      "description": "USTTAD Yojana ab PM VIKAS me shamil hai. Yogyata, dastavej aur pmvikas.minorityaffairs.gov.in par aavedan ka sahi tarika yahan jaanein, farzi form se bachein.",
+      "keywords": "usttad yojana, usttad pm vikas, artisan training scheme, traditional craft scheme, minority artisan yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>USTTAD Yojana ka poora naam Upgrading the Skills and Training in Traditional Arts Crafts for Development tha. Ye paramparik kala, hastshilp aur bunai jaise kaamon ke ustaad karigaron aur yuvaon ka hunar nikharne, design sudharne aur bazaar se jodne ke liye thi, taaki purani kala se aaj ki kamai ho sake. Lekin ab sthiti badal chuki hai. Alpasankhyak Karya Mantralaya ne is yojana ko chaar anya purani yojanaon ke saath Pradhan Mantri Virasat Ka Samvardhan, yani PM VIKAS, me mila diya hai. Iska matlab hai ki is naam se alag naya form nahi bhara jata. Jo labh pehle is yojana se milta tha, usi prakar ki training ya sahayata ab PM VIKAS ke sambandhit hisse se, chune gaye training sansthanon ke madhyam se mil sakti hai. Isliye purani website ya kisi agent ke form par bharosa na karein, seedha PM VIKAS portal dekhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Purani yojana</td><td>USTTAD Yojana</td></tr><tr><td>Vartaman sthiti</td><td>PM VIKAS me vilay, alag form band</td></tr><tr><td>Vibhag</td><td>Alpasankhyak Karya Mantralaya</td></tr><tr><td>Labharthi</td><td>6 adhisoochit alpasankhyak samudaay</td></tr><tr><td>Aavedan</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Muslim, Christian, Sikh, Buddhist, Jain ya Parsi samudaay se sambandh</li><li>PM VIKAS ke sambandhit hisse ki umar aur shiksha shartein laagu</li><li>Training centre par niyamit upasthiti zaroori</li><li>Ek hi samay me do sarkari training ka labh aam taur par nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Samudaay / jaati praman patra, jahan maanga jaye</li><li>Shiksha praman patra, agar uplabdh ho</li><li>Bank khata vivaran aur photo</li></ul><h3>Kaise karein</h3><ol><li>pmvikas.minorityaffairs.gov.in par jaakar vartaman batch dekhein</li><li>Apne liye sahi hissa chunein, jaise shiksha ya kaushal training</li><li>Portal ya chune gaye training sansthan se registration karein</li><li>Dastavej jama karke chayan suchi ka intezaar karein</li><li>Chayan ke baad niyamit training lein, stipend niyamon ke hisaab se milega</li></ol><h3>Dhyaan dein</h3><p>Is purane naam par koi fees maange ya turant labh ka vaada kare to savdhaan rahein. Seat, stipend aur batch har jile me ek jaise nahi hote. Aavedan se pehle PM VIKAS portal par taaza suchna aur apne jile me centre hai ya nahi, ye zaroor jaanch lein.</p>",
+    "en": "<p>USTTAD stood for Upgrading the Skills and Training in Traditional Arts Crafts for Development. It polished the skills of master artisans and youth in traditional arts, handicrafts and weaving, improved design and linked them to markets, so that heritage craft could earn in today's economy. However, the position has now changed. The Ministry of Minority Affairs has merged this scheme, along with four other erstwhile schemes, into Pradhan Mantri Virasat Ka Samvardhan, that is PM VIKAS. This means there is no separate fresh form under this old name. Similar training or support is now available through the relevant PM VIKAS component, delivered by selected training institutions. So do not trust old websites or any agent's form; go directly to the PM VIKAS portal.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Erstwhile scheme</td><td>USTTAD Yojana</td></tr><tr><td>Current status</td><td>Merged into PM VIKAS, no separate form</td></tr><tr><td>Ministry</td><td>Ministry of Minority Affairs</td></tr><tr><td>Beneficiaries</td><td>Six notified minority communities</td></tr><tr><td>Apply</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Belonging to Muslim, Christian, Sikh, Buddhist, Jain or Parsi community</li><li>Age and education conditions of the relevant PM VIKAS component apply</li><li>Regular attendance at the training centre is required</li><li>Generally no simultaneous benefit from two government trainings</li></ul><h3>Required documents</h3><ul><li>Aadhaar card and mobile number</li><li>Community certificate where asked</li><li>Education certificate if available</li><li>Bank account details and photograph</li></ul><h3>How to apply</h3><ol><li>Visit pmvikas.minorityaffairs.gov.in and check current batches</li><li>Choose the right component, such as education or skill training</li><li>Register through the portal or a selected training institution</li><li>Submit documents and wait for the selection list</li><li>Attend training regularly after selection; stipend follows rules</li></ol><h3>Please note</h3><p>Be careful if anyone demands a fee or promises instant benefit in this old name. Seats, stipend and batches differ by district. Before applying, check the latest notice on the PM VIKAS portal and whether a centre exists in your district.</p>"
+  }
+},
+{
+  "id": "pm-vikas-yojana",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM VIKAS Yojana 2026: Alpasankhyak Yuvaon Ke Liye Muft Training",
+    "en": "PM VIKAS Yojana 2026: Training for Minority Youth and Artisans"
+  },
+  "excerpt": {
+    "hi": "PM VIKAS me alpasankhyak yuvaon, mahilaon aur karigaron ko skill training, shiksha aur stipend sahayata milti hai. Yogyata aur apply ka tarika jaanein.",
+    "en": "PM VIKAS offers skill training, education and stipend support to minority youth, women and artisans. Check eligibility and how to apply."
+  },
+  "tags": [
+    "pm vikas yojana",
+    "pm vikas apply online",
+    "alpasankhyak training yojana",
+    "pm vikas stipend",
+    "pm vikaas form",
+    "minority skill scheme"
+  ],
+  "official": {
+    "name": "PM VIKAS, Ministry of Minority Affairs",
+    "url": "https://pmvikas.minorityaffairs.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM VIKAS Yojana 2026: Yogyata, Stipend, Apply Online",
+      "description": "PM VIKAS Yojana me alpasankhyak yuvaon ko muft skill training aur stipend sahayata milti hai. Yogyata, dastavej aur online aavedan ka tarika yahan jaanein.",
+      "keywords": "pm vikas yojana, pm vikas apply online, pm vikas stipend, minority training scheme, alpasankhyak yojana 2026"
+    }
+  },
+  "body": {
+    "hi": "<p>PM VIKAS Yojana, yani Pradhan Mantri Virasat Ka Samvardhan, Alpasankhyak Karya Mantralaya ki badi yojana hai. Isme paanch purani yojanaen, Seekho Aur Kamao, Nai Manzil, Nai Roshni, USTTAD aur Hamari Dharohar, mila di gayi hain. Iske mukhya hisse hain kaushal training, mahila netritva aur udyamita, aur school chhode yuvaon ke liye shiksha. Training chune gaye sansthanon ke kendron par hoti hai aur niyamon ke hisaab se stipend bhi mil sakta hai. Guidelines January 2025 me manzoor hui aur uske baad bade paimane par namankan shuru hua hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>Pradhan Mantri Virasat Ka Samvardhan (PM VIKAS)</td></tr><tr><td>Vibhag</td><td>Alpasankhyak Karya Mantralaya</td></tr><tr><td>Labh</td><td>Skill training, shiksha, stipend sahayata</td></tr><tr><td>Labharthi</td><td>6 adhisoochit alpasankhyak samudaay</td></tr><tr><td>Portal</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Adhisoochit alpasankhyak samudaay se sambandh</li><li>Hisse ke hisaab se umar seema, aam taur par yuva aur mahilaen</li><li>Training centre par niyamit upasthiti aur assessment</li><li>Aadhaar aur bank khata zaroori</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card, mobile number</li><li>Samudaay praman patra jahan laagu ho</li><li>Shiksha praman patra</li><li>Bank khata vivaran, photo</li></ul><h3>Kaise karein</h3><ol><li>pmvikas.minorityaffairs.gov.in par vartaman batch aur centre dekhein</li><li>Apne liye sahi hissa aur course chunein</li><li>Portal ya training sansthan se registration karein</li><li>Dastavej jama karke chayan ki jaankari lein</li><li>Training poori karein, certificate aur placement sahayata lein</li></ol><h3>Dhyaan dein</h3><p>Seat seemit hoti hain aur har jile me har course nahi chalta. Stipend upasthiti aur niyamon se juda hota hai, isliye bina training gaye stipend ki ummeed na karein. Koi fees maange to mantralaya ke portal par shikayat ki jaankari dekhein.</p>",
+    "en": "<p>PM VIKAS Yojana, that is Pradhan Mantri Virasat Ka Samvardhan, is a major scheme of the Ministry of Minority Affairs. Five erstwhile schemes, Seekho Aur Kamao, Nai Manzil, Nai Roshni, USTTAD and Hamari Dharohar, have been merged into it. Its main components are skill training, women leadership and entrepreneurship, and education for school dropouts. Training happens at centres of selected institutions and stipend may be paid as per rules. Guidelines were approved in January 2025 and large-scale enrolment began thereafter.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>Pradhan Mantri Virasat Ka Samvardhan (PM VIKAS)</td></tr><tr><td>Ministry</td><td>Ministry of Minority Affairs</td></tr><tr><td>Benefit</td><td>Skill training, education, stipend support</td></tr><tr><td>Beneficiaries</td><td>Six notified minority communities</td></tr><tr><td>Portal</td><td>pmvikas.minorityaffairs.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Belonging to a notified minority community</li><li>Age limit as per component, generally youth and women</li><li>Regular attendance and assessment at the training centre</li><li>Aadhaar and bank account required</li></ul><h3>Required documents</h3><ul><li>Aadhaar card, mobile number</li><li>Community certificate where applicable</li><li>Education certificate</li><li>Bank account details, photograph</li></ul><h3>How to apply</h3><ol><li>Check current batches and centres at pmvikas.minorityaffairs.gov.in</li><li>Choose the right component and course for you</li><li>Register through the portal or training institution</li><li>Submit documents and track selection</li><li>Complete training and take certificate and placement support</li></ol><h3>Please note</h3><p>Seats are limited and every course does not run in every district. Stipend is linked to attendance and rules, so do not expect stipend without attending training. If anyone demands a fee, check complaint information on the ministry portal.</p>"
+  }
+},
+{
+  "id": "pm-suraj-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM SURAJ Yojana: Vanchit Vargon Ke Liye Loan Sahayata Portal",
+    "en": "PM SURAJ Yojana: Credit Support Portal for Marginalised Groups"
+  },
+  "excerpt": {
+    "hi": "PM SURAJ portal se SC, OBC, safai karmachari aur vanchit vargon ko vyavasaya ke liye rin sahayata milti hai. Yogyata aur aavedan ka tarika jaanein.",
+    "en": "Through PM SURAJ portal, SC, OBC, sanitation workers and marginalised groups get credit support for business. Check eligibility and application."
+  },
+  "tags": [
+    "pm suraj yojana",
+    "pm suraj portal",
+    "sc obc loan yojana",
+    "pm sooraj loan",
+    "safai karmachari loan",
+    "vyavasaya rin yojana"
+  ],
+  "official": {
+    "name": "PM SURAJ, Dept. of Social Justice and Empowerment",
+    "url": "https://pmsuraj.dosje.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM SURAJ Yojana: Loan Yogyata Aur Aavedan Ka Tarika",
+      "description": "PM SURAJ portal par SC, OBC aur safai karmachari vargon ke liye vyavasaya rin sahayata ki jaankari, yogyata, dastavej aur aavedan ka sahi tarika jaanein.",
+      "keywords": "pm suraj yojana, pm suraj portal registration, sc obc business loan, safai karmachari loan scheme, pm suraj loan apply"
+    }
+  },
+  "body": {
+    "hi": "<p>PM SURAJ Yojana ka poora naam Pradhan Mantri Samajik Utthan Evam Rozgar Adharit Jankalyan hai. Ye Samajik Nyay aur Adhikarita Mantralaya ka rashtriya portal hai, jo March 2024 me shuru hua. Iska maksad Anusuchit Jaati, Pichhde Varg, safai karmachari aur anya vanchit vargon ko swarozgaar aur chhote vyavasaya ke liye rin sahayata ek jagah uplabdh karana hai. Portal ke madhyam se NSFDC, NBCFDC aur NSKFDC jaise nigamon ki yojanaon se jodkar bank ya sansthan se rin dilane me madad hoti hai. Kuch yojanaon me 15 lakh rupaye tak ke rin ka ullekh hai, lekin asal rakam yojana aur pariyojana par nirbhar karti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>PM SURAJ (Samajik Utthan Evam Rozgar Adharit Jankalyan)</td></tr><tr><td>Vibhag</td><td>Samajik Nyay aur Adhikarita Mantralaya</td></tr><tr><td>Labh</td><td>Swarozgaar ke liye rin sahayata</td></tr><tr><td>Labharthi</td><td>SC, OBC, safai karmachari, vanchit varg</td></tr><tr><td>Portal</td><td>pmsuraj.dosje.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>SC, OBC, safai karmachari ya sambandhit vanchit varg se sambandh</li><li>18 saal se zyada umar aur vyavasaya ki yojana</li><li>Aay seema sambandhit nigam ki yojana ke hisaab se</li><li>Pehle se chuka na kiya gaya sarkari rin na ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar, PAN card</li><li>Jaati / varg praman patra</li><li>Aay praman patra</li><li>Pariyojana ka sankshipt vivaran aur bank khata</li></ul><h3>Kaise karein</h3><ol><li>pmsuraj.dosje.gov.in par jaakar registration karein</li><li>Apne varg aur vyavasaya ke hisaab se yojana chunein</li><li>Online form me dastavej aur pariyojana vivaran bharein</li><li>Sambandhit nigam ya bank dwara jaanch ka intezaar karein</li><li>Manzoori ke baad rin ki shartein padhkar hi hastakshar karein</li></ol><h3>Dhyaan dein</h3><p>Ye portal rin ki guarantee nahi deta, antim nirnay bank aur nigam ki jaanch par hota hai. Rin lene se pehle byaaj, kist aur chukauti ki avadhi achhe se samjhein. Kisi dalal ko manzoori ke naam par paisa na dein.</p>",
+    "en": "<p>PM SURAJ Yojana stands for Pradhan Mantri Samajik Utthan Evam Rozgar Adharit Jankalyan. It is a national portal of the Ministry of Social Justice and Empowerment, launched in March 2024. Its aim is to bring credit support for self-employment and small business to Scheduled Castes, Backward Classes, sanitation workers and other marginalised groups at one place. Through the portal, applicants are linked to schemes of corporations like NSFDC, NBCFDC and NSKFDC for loans through banks or institutions. Some schemes mention loans up to Rs 15 lakh, but the actual amount depends on the scheme and project.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>PM SURAJ (Samajik Utthan Evam Rozgar Adharit Jankalyan)</td></tr><tr><td>Ministry</td><td>Ministry of Social Justice and Empowerment</td></tr><tr><td>Benefit</td><td>Credit support for self-employment</td></tr><tr><td>Beneficiaries</td><td>SC, OBC, sanitation workers, marginalised groups</td></tr><tr><td>Portal</td><td>pmsuraj.dosje.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Belonging to SC, OBC, sanitation worker or related marginalised group</li><li>Above 18 years with a business plan</li><li>Income limit as per the concerned corporation scheme</li><li>No unpaid earlier government loan</li></ul><h3>Required documents</h3><ul><li>Aadhaar, PAN card</li><li>Caste or category certificate</li><li>Income certificate</li><li>Brief project details and bank account</li></ul><h3>How to apply</h3><ol><li>Register at pmsuraj.dosje.gov.in</li><li>Choose a scheme by your category and business</li><li>Fill the online form with documents and project details</li><li>Wait for verification by the corporation or bank</li><li>Read loan terms carefully before signing after approval</li></ol><h3>Please note</h3><p>This portal does not guarantee a loan; the final decision rests on bank and corporation verification. Before borrowing, understand interest, instalments and repayment period well. Never pay any middleman in the name of approval.</p>"
+  }
+},
+{
+  "id": "national-career-service-portal",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "National Career Service Portal: Muft Sarkari Naukri Khoj Aur Apply",
+    "en": "National Career Service Portal: Free Job Search and Apply Online"
+  },
+  "excerpt": {
+    "hi": "NCS portal par sarkari aur private naukri, job fair aur career salah bilkul muft milti hai. Jobseeker registration ka aasan tarika jaanein.",
+    "en": "On the NCS portal, government and private jobs, job fairs and career guidance are completely free. Learn easy jobseeker registration steps."
+  },
+  "tags": [
+    "national career service",
+    "ncs portal registration",
+    "ncs naukri apply",
+    "employment exchange online",
+    "ncs gov in login",
+    "muft naukri portal"
+  ],
+  "official": {
+    "name": "National Career Service, Ministry of Labour and Employment",
+    "url": "https://www.ncs.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "NCS Portal Registration: Muft Naukri Khoj Aur Apply Karein",
+      "description": "National Career Service portal ncs.gov.in par muft jobseeker registration, sarkari-private naukri khoj aur job fair ki jaankari ka poora tarika yahan jaanein.",
+      "keywords": "national career service portal, ncs registration online, ncs gov in job apply, employment exchange registration, free job portal government"
+    }
+  },
+  "body": {
+    "hi": "<p>National Career Service Portal, yani NCS, Shram aur Rozgaar Mantralaya ka muft naukri manch hai. Is par sarkari, private, internship aur videsh naukriyon ki suchna, job fair aur career paramarsh ek jagah milta hai. Purane rozgaar karyalaya wali suvidha ab isi portal se online milti hai. Registration DigiLocker aur mobile OTP se hota hai aur bilkul muft hai. Profile me shiksha, hunar aur pasandeeda sheher bharne se aapko sahi naukriyon ke sujhav milte hain. Dhyaan rahe, NCS khud naukri nahi deta, chayan employer ya bharti sanstha ke niyamon se hota hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Portal</td><td>National Career Service (NCS)</td></tr><tr><td>Vibhag</td><td>Shram aur Rozgaar Mantralaya</td></tr><tr><td>Labh</td><td>Naukri khoj, job fair, career salah</td></tr><tr><td>Fees</td><td>Bilkul muft</td></tr><tr><td>Website</td><td>ncs.gov.in, helpline 1514</td></tr></table><h3>Yogyata</h3><ul><li>Naukri khoj raha koi bhi Bharatiya nagrik</li><li>Mobile number, email aur DigiLocker suvidha</li><li>Profile me sahi shiksha aur hunar ki jaankari</li><li>Sarkari pad ke liye us bharti ki alag yogyata laagu</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar se juda mobile number</li><li>Shiksha praman patra DigiLocker me</li><li>Photo aur resume</li><li>Anubhav praman patra, agar ho</li></ul><h3>Kaise karein</h3><ol><li>ncs.gov.in kholein aur Jobseeker Login/Signup chunein</li><li>DigiLocker se sahmati dekar basic jaankari layein</li><li>Mobile aur email OTP se verify karein</li><li>Shiksha, hunar, anubhav aur pasandeeda sheher bharein</li><li>Naukri khojkar apply karein aur job fair ki suchna dekhein</li></ol><h3>Dhyaan dein</h3><p>NCS ki har seva muft hai. Koi registration fees, security deposit ya training fees maange to woh dhokha hai. OTP kisi ke saath saajha na karein aur shanka ho to helpline 1514 par poochhein. Sarkari bharti ka form hamesha sambandhit sanstha ki website se hi bharein.</p>",
+    "en": "<p>National Career Service Portal, that is NCS, is the free job platform of the Ministry of Labour and Employment. It brings government, private, internship and overseas job information, job fairs and career counselling at one place. The old employment exchange facility is now available online through this portal. Registration happens through DigiLocker and mobile OTP and is completely free. Filling education, skills and preferred cities in your profile brings suitable job suggestions. Remember, NCS itself does not appoint anyone; selection follows employer or recruiting body rules.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Portal</td><td>National Career Service (NCS)</td></tr><tr><td>Ministry</td><td>Ministry of Labour and Employment</td></tr><tr><td>Benefit</td><td>Job search, job fairs, career guidance</td></tr><tr><td>Fee</td><td>Completely free</td></tr><tr><td>Website</td><td>ncs.gov.in, helpline 1514</td></tr></table><h3>Eligibility</h3><ul><li>Any Indian citizen seeking a job</li><li>Mobile number, email and DigiLocker facility</li><li>Correct education and skill details in profile</li><li>Separate eligibility applies for government posts</li></ul><h3>Required documents</h3><ul><li>Aadhaar-linked mobile number</li><li>Education certificates in DigiLocker</li><li>Photograph and resume</li><li>Experience certificate if any</li></ul><h3>How to apply</h3><ol><li>Open ncs.gov.in and choose Jobseeker Login/Signup</li><li>Give DigiLocker consent to fetch basic details</li><li>Verify mobile and email with OTP</li><li>Fill education, skills, experience and preferred cities</li><li>Search and apply for jobs and check job fair notices</li></ol><h3>Please note</h3><p>Every NCS service is free. If anyone asks for registration fee, security deposit or training fee, it is fraud. Never share OTP and call helpline 1514 if in doubt. Always fill government recruitment forms only on the concerned body's website.</p>"
+  }
+},
+{
+  "id": "startup-india-registration",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Startup India Registration: DPIIT Recognition Muft Me Kaise Lein",
+    "en": "Startup India Registration: How to Get DPIIT Recognition Free"
+  },
+  "excerpt": {
+    "hi": "Startup India DPIIT recognition se tax aur sarkari khareed me fayde mil sakte hain. Yogyata, dastavej aur NSWS par muft aavedan ka tarika jaanein.",
+    "en": "Startup India DPIIT recognition can bring tax and government procurement benefits. Check eligibility, documents and free application on NSWS."
+  },
+  "tags": [
+    "startup india registration",
+    "dpiit recognition",
+    "startup certificate",
+    "statup india apply",
+    "nsws startup registration",
+    "startup tax benefit"
+  ],
+  "official": {
+    "name": "Startup India, DPIIT",
+    "url": "https://www.startupindia.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Startup India Registration: DPIIT Recognition Ka Tarika",
+      "description": "Startup India DPIIT recognition ke liye yogyata, zaroori dastavej aur nsws.gov.in par muft online aavedan ka poora tarika yahan aasan bhasha me jaanein.",
+      "keywords": "startup india registration, dpiit recognition apply, startup india certificate, nsws startup registration, startup tax exemption"
+    }
+  },
+  "body": {
+    "hi": "<p>Startup India Registration ka matlab hai DPIIT se apni company ko startup ke roop me maanyata dilana. Ye certificate muft milta hai aur isse sarkari khareed, patent fees me chhoot aur kuch sharton par tax labh jaise fayde mil sakte hain, lekin har labh ke liye alag niyam hote hain. Aavedan ab National Single Window System, yani nsws.gov.in, par Registration as a Startup form se hota hai. Sirf dukaan ya proprietorship iske liye kaafi nahi hai, company, LLP, partnership firm ya cooperative society hona chahiye aur kaam me nayaapan ya badhne ki sambhavna dikhni chahiye.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>Startup India, DPIIT Recognition</td></tr><tr><td>Vibhag</td><td>Udyog aur aantarik vyapaar vibhag (DPIIT)</td></tr><tr><td>Fees</td><td>Muft, koi agent niyukt nahi</td></tr><tr><td>Aavedan</td><td>nsws.gov.in par online</td></tr><tr><td>Jaankari</td><td>startupindia.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Private limited, LLP, registered partnership ya cooperative society</li><li>Nigaman ke 10 saal ke andar, deep tech ke liye zyada avadhi</li><li>Turnover nirdharit seema se zyada na ho</li><li>Nayaapan, sudhaar ya badhne wala business model ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Nigaman / registration praman patra</li><li>PAN aur sanstha ka vivaran</li><li>Business ke nayaapan par sankshipt note</li><li>Founder ka mobile, email aur pehchan</li></ul><h3>Kaise karein</h3><ol><li>startupindia.gov.in par yogyata ki jaankari padhein</li><li>nsws.gov.in par investor account banayein</li><li>Add Approvals me Registration as a Startup form chunein</li><li>Vivaran bharkar praman patra aur note upload karein</li><li>Submit karke certificate ki sthiti dashboard par dekhein</li></ol><h3>Dhyaan dein</h3><p>Recognition milna funding ya tax chhoot ki guarantee nahi hai. Tax holiday ke liye alag manzoori lagti hai. Koi vyakti certificate ke naam par badi fees maange to savdhaan rahein, kyunki sarkar ne iske liye koi agent niyukt nahi kiya hai.</p>",
+    "en": "<p>Startup India Registration means getting your company recognised as a startup by DPIIT. This certificate is free and can bring benefits like government procurement access, patent fee rebate and tax benefits under conditions, though each benefit has separate rules. Applications now happen on the National Single Window System, that is nsws.gov.in, through the Registration as a Startup form. A mere shop or proprietorship is not enough; you need a company, LLP, partnership firm or cooperative society, and the work must show innovation or scalability.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>Startup India, DPIIT Recognition</td></tr><tr><td>Department</td><td>Department for Promotion of Industry and Internal Trade</td></tr><tr><td>Fee</td><td>Free, no agent appointed</td></tr><tr><td>Apply</td><td>Online at nsws.gov.in</td></tr><tr><td>Information</td><td>startupindia.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Private limited, LLP, registered partnership or cooperative society</li><li>Within 10 years of incorporation, longer for deep tech</li><li>Turnover not above the prescribed limit</li><li>Innovation, improvement or scalable business model</li></ul><h3>Required documents</h3><ul><li>Incorporation or registration certificate</li><li>PAN and entity details</li><li>Brief note on business innovation</li><li>Founder mobile, email and identity</li></ul><h3>How to apply</h3><ol><li>Read eligibility information on startupindia.gov.in</li><li>Create an investor account on nsws.gov.in</li><li>Choose Registration as a Startup under Add Approvals</li><li>Fill details and upload certificate and note</li><li>Submit and track certificate status on dashboard</li></ol><h3>Please note</h3><p>Recognition is not a guarantee of funding or tax exemption. Tax holiday needs separate approval. Be careful if anyone demands a large fee for the certificate, because the government has appointed no agent for it.</p>"
+  }
+},
+{
+  "id": "cgtmse-credit-guarantee",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "CGTMSE Yojana: Bina Guarantee Sampatti Ke MSME Loan Kaise Mile",
+    "en": "CGTMSE Scheme: Collateral-Free MSME Loan, How It Works"
+  },
+  "excerpt": {
+    "hi": "CGTMSE ke tahat micro aur small business ko bina sampatti girvi rakhe bank loan mil sakta hai. Seema, yogyata aur sahi tarika jaanein.",
+    "en": "Under CGTMSE, micro and small businesses can get bank loans without collateral. Check the limit, eligibility and correct process."
+  },
+  "tags": [
+    "cgtmse yojana",
+    "bina collateral loan",
+    "msme loan guarantee",
+    "cgtmse loan apply",
+    "sijitiemse loan",
+    "collateral free business loan"
+  ],
+  "official": {
+    "name": "CGTMSE, Ministry of MSME and SIDBI",
+    "url": "https://www.cgtmse.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "CGTMSE Yojana: Bina Collateral MSME Loan Ki Jaankari",
+      "description": "CGTMSE credit guarantee se micro-small business ko bina sampatti girvi loan mil sakta hai. Seema, yogyata, fees aur bank se aavedan ka tarika jaanein.",
+      "keywords": "cgtmse scheme, collateral free msme loan, cgtmse loan limit, msme credit guarantee, business loan without collateral"
+    }
+  },
+  "body": {
+    "hi": "<p>CGTMSE Yojana un chhote vyavasayiyon ke liye hai jinke paas loan ke badle girvi rakhne ko sampatti nahi hai. Credit Guarantee Fund Trust for Micro and Small Enterprises bank ko guarantee deta hai, isliye bank bina collateral ya teesre vyakti ki guarantee ke loan de sakta hai. 1 April 2025 se guarantee ki seema 10 crore rupaye tak badha di gayi hai, haalaanki bank ke prakar ke hisaab se seema kam bhi ho sakti hai. Samajhna zaroori hai ki CGTMSE khud loan nahi deta, loan bank deta hai aur wahi guarantee ke liye aavedan karta hai. Loan chukana vyavasayi ki hi zimmedari rehti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>Credit Guarantee Scheme (CGTMSE)</td></tr><tr><td>Sanstha</td><td>MSME Mantralaya aur SIDBI ka trust</td></tr><tr><td>Labh</td><td>Bina collateral bank loan ki sambhavna</td></tr><tr><td>Seema</td><td>Guarantee 10 crore tak, lender par nirbhar</td></tr><tr><td>Aavedan</td><td>Bank / NBFC ke madhyam se</td></tr></table><h3>Yogyata</h3><ul><li>Micro ya small enterprise, manufacturing ya seva kshetra</li><li>Udyam registration hona faydemand aur aksar zaroori</li><li>Bank ki jaanch me vyavasaya aur chukauti kshamata sahi ho</li><li>Krishi, SHG jaise kuch kshetra is dayre se bahar</li></ul><h3>Zaroori dastavej</h3><ul><li>Udyam registration, PAN, Aadhaar</li><li>Vyavasaya ka vivaran aur pariyojana report</li><li>Bank statement aur aay sambandhi kagaz</li><li>Pata praman aur photo</li></ul><h3>Kaise karein</h3><ol><li>Pehle Udyam registration aur vyavasaya ke kagaz taiyaar karein</li><li>Apne bank ya NBFC me CGTMSE cover wala loan maangein</li><li>Bank jaanch ke baad loan manzoor karega</li><li>Bank khud CGTMSE se guarantee cover lega</li><li>Guarantee fees aur byaaj samajhkar loan samjhauta karein</li></ol><h3>Dhyaan dein</h3><p>Guarantee ka matlab muft paisa ya loan maafi nahi hai. Guarantee fees lagti hai aur kist samay par na bharne se credit record kharab hota hai. Loan utna hi lein jitna vyavasaya aaram se chuka sake.</p>",
+    "en": "<p>CGTMSE Scheme is for small businesses that have no property to pledge against a loan. The Credit Guarantee Fund Trust for Micro and Small Enterprises gives a guarantee to the bank, so the bank can lend without collateral or third-party guarantee. From 1 April 2025 the guarantee ceiling has been raised to Rs 10 crore, though the limit may be lower depending on lender type. Understand that CGTMSE itself does not give loans; the bank lends and applies for the guarantee. Repayment remains the borrower's responsibility.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>Credit Guarantee Scheme (CGTMSE)</td></tr><tr><td>Institution</td><td>Trust of Ministry of MSME and SIDBI</td></tr><tr><td>Benefit</td><td>Possibility of collateral-free bank loan</td></tr><tr><td>Limit</td><td>Guarantee up to Rs 10 crore, lender dependent</td></tr><tr><td>Apply</td><td>Through bank or NBFC</td></tr></table><h3>Eligibility</h3><ul><li>Micro or small enterprise in manufacturing or services</li><li>Udyam registration is helpful and often required</li><li>Business and repayment capacity must pass bank appraisal</li><li>Some sectors like agriculture and SHGs are outside scope</li></ul><h3>Required documents</h3><ul><li>Udyam registration, PAN, Aadhaar</li><li>Business details and project report</li><li>Bank statement and income documents</li><li>Address proof and photograph</li></ul><h3>How to apply</h3><ol><li>First prepare Udyam registration and business papers</li><li>Ask your bank or NBFC for a loan with CGTMSE cover</li><li>The bank sanctions the loan after appraisal</li><li>The bank itself obtains guarantee cover from CGTMSE</li><li>Understand guarantee fee and interest before signing</li></ol><h3>Please note</h3><p>Guarantee does not mean free money or loan waiver. A guarantee fee applies and missing instalments damages your credit record. Borrow only as much as the business can comfortably repay.</p>"
+  }
+},
+{
+  "id": "pm-rojgar-protsahan-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Rojgar Protsahan Yojana: Band Hai, Naya Registration Nahi Hota",
+    "en": "PM Rojgar Protsahan Yojana: Closed, No Fresh Registration"
+  },
+  "excerpt": {
+    "hi": "PM Rojgar Protsahan Yojana band ho chuki hai aur isme naya registration nahi hota. Purani shartein aur vartaman vikalp ki sahi jaankari jaanein.",
+    "en": "PM Rojgar Protsahan Yojana has closed and fresh registration is not possible. Check old terms and current alternatives correctly."
+  },
+  "tags": [
+    "pm rojgar protsahan yojana",
+    "pmrpy band yojana",
+    "epfo protsahan yojana",
+    "pm rojgaar protsahan",
+    "employer pf subsidy"
+  ],
+  "official": {
+    "name": "EPFO, Ministry of Labour and Employment",
+    "url": "https://www.epfo.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM Rojgar Protsahan Yojana: Band Hai, Naya Registration Nahi",
+      "description": "PM Rojgar Protsahan Yojana band ho chuki hai, naya registration nahi hota. Purani shartein, band hone ki tareekh aur sahi vartaman jaankari yahan jaanein.",
+      "keywords": "pm rojgar protsahan yojana, pmrpy closed, epfo employer subsidy, pmrpy registration last date, pm rojgar protsahan yojana jaankari"
+    }
+  },
+  "body": {
+    "hi": "<p>PM Rojgar Protsahan Yojana, yani PMRPY, 2016 me shuru hui thi taaki niyokta naye karmachari rakhein. Isme sarkar EPFO ke madhyam se naye karmachari ke liye niyokta ka PF yogdaan, 12 pratishat tak, teen saal tak deti thi. Lekin saaf jaankari ye hai ki is yojana me registration ki antim tareekh 31 March 2019 thi aur labh 31 March 2022 tak mila. Isliye aaj is naam par naya form ya registration nahi hota. Koi website ya agent iske naam par form bharne ko kahe to paisa bilkul na dein, pehle EPFO ki official website dekhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>Pradhan Mantri Rojgar Protsahan Yojana (PMRPY)</td></tr><tr><td>Sthiti</td><td>Band, naya registration nahi</td></tr><tr><td>Registration antim tareekh</td><td>31 March 2019</td></tr><tr><td>Labh avadhi</td><td>31 March 2022 tak</td></tr><tr><td>Sanstha</td><td>EPFO</td></tr></table><h3>Yogyata</h3><ul><li>Purane samay me naya karmachari, vetan seema ke andar</li><li>Niyokta ka EPFO me registered hona zaroori tha</li><li>Labh karmachari ko nahi, niyokta ko milta tha</li><li>Aaj naye aavedan ke liye koi yogyata laagu nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>Purane labharthi ke liye UAN aur PF vivaran</li><li>Niyokta ka EPFO registration vivaran</li><li>Vetan aur niyukti sambandhi record</li><li>Aaj naye form ke liye koi dastavej nahi lagta</li></ul><h3>Kaise karein</h3><ol><li>Pehle EPFO ki official website par vartaman suchna dekhein</li><li>Is naam par koi form ya fees na bharein</li><li>Nayi bharti protsahan yojana ki suchna Shram Mantralaya se lein</li><li>Karmachari apna PF balance EPFO portal par check karein</li><li>Farzi call aaye to OTP aur bank vivaran na dein</li></ol><h3>Dhyaan dein</h3><p>Is band yojana ke naam par labh ka vaada karna dhokha ho sakta hai. Nayi rozgaar protsahan yojanaon ki ghoshna jab hoti hai to PIB aur mantralaya ki website par aati hai, wahi se pushti karein.</p>",
+    "en": "<p>PM Rojgar Protsahan Yojana, that is PMRPY, began in 2016 to encourage employers to hire new workers. The government paid the employer's PF contribution, up to 12 percent, for three years through EPFO. But the clear position is that registration closed on 31 March 2019 and benefits ran till 31 March 2022. So today no fresh form or registration happens in this name. If any website or agent asks you to fill a form in its name, do not pay; first check EPFO's official website.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>Pradhan Mantri Rojgar Protsahan Yojana (PMRPY)</td></tr><tr><td>Status</td><td>Closed, no fresh registration</td></tr><tr><td>Registration last date</td><td>31 March 2019</td></tr><tr><td>Benefit period</td><td>Till 31 March 2022</td></tr><tr><td>Institution</td><td>EPFO</td></tr></table><h3>Eligibility</h3><ul><li>In the old period, new employee within wage limit</li><li>Employer registration with EPFO was required</li><li>Benefit went to employer, not directly to employee</li><li>No eligibility applies for fresh application today</li></ul><h3>Required documents</h3><ul><li>UAN and PF details for old beneficiaries</li><li>Employer's EPFO registration details</li><li>Wage and appointment records</li><li>No documents are needed for a fresh form today</li></ul><h3>How to apply</h3><ol><li>First check current notices on EPFO's official website</li><li>Do not fill any form or fee in this name</li><li>Take information on new hiring incentives from Labour Ministry</li><li>Employees should check PF balance on EPFO portal</li><li>Never share OTP or bank details on fake calls</li></ol><h3>Please note</h3><p>Promising benefit in the name of this closed scheme can be fraud. Announcements of new employment incentive schemes appear on PIB and the ministry website; confirm only from there.</p>"
+  }
+},
+{
+  "id": "atmanirbhar-bharat-rojgar-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Atmanirbhar Bharat Rozgar Yojana: Band Hai, Naya Form Nahi Bharta",
+    "en": "Atmanirbhar Bharat Rozgar Yojana: Closed, No Fresh Form"
+  },
+  "excerpt": {
+    "hi": "Atmanirbhar Bharat Rozgar Yojana me naya registration band hai. Ye kab chali, kise labh mila aur ab kya karein, sahi jaankari jaanein.",
+    "en": "Fresh registration under Atmanirbhar Bharat Rozgar Yojana is closed. Check when it ran, who benefited and what to do now."
+  },
+  "tags": [
+    "atmanirbhar bharat rozgar yojana",
+    "abry yojana band",
+    "epfo rozgar yojana",
+    "aatmanirbhar rojgar yojana",
+    "covid rozgar yojana"
+  ],
+  "official": {
+    "name": "EPFO, Ministry of Labour and Employment",
+    "url": "https://www.epfo.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Atmanirbhar Bharat Rozgar Yojana: Band Hai, Naya Form Nahi B",
+      "description": "Atmanirbhar Bharat Rozgar Yojana me naya registration 31 March 2022 se band hai. Purani shartein aur vartaman sahi jaankari yahan aasan bhasha me jaanein.",
+      "keywords": "atmanirbhar bharat rozgar yojana, abry scheme closed, epfo abry registration, rozgar yojana epfo, atmanirbhar bharat rozgar yojana jaankari"
+    }
+  },
+  "body": {
+    "hi": "<p>Atmanirbhar Bharat Rozgar Yojana, yani ABRY, Corona kaal ke baad rozgaar badhane ke liye 1 October 2020 se shuru hui thi. Isme EPFO ke madhyam se sarkar naye karmachariyon ke PF yogdaan me madad karti thi, sansthan ke aakaar ke hisaab se karmachari aur niyokta dono ka hissa ya keval karmachari ka hissa, do saal tak. Lekin isme naye registration ki antim tareekh 31 March 2022 thi. Uske baad naya form nahi bharta. Isliye aaj koi is yojana me naam jodne ke naam par paisa maange to turant savdhaan ho jayein aur EPFO website par jaanch karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>Atmanirbhar Bharat Rozgar Yojana (ABRY)</td></tr><tr><td>Sthiti</td><td>Band, naya registration nahi</td></tr><tr><td>Shuruaat</td><td>1 October 2020</td></tr><tr><td>Registration antim tareekh</td><td>31 March 2022</td></tr><tr><td>Sanstha</td><td>EPFO</td></tr></table><h3>Yogyata</h3><ul><li>Purane samay me naya karmachari, vetan 15,000 rupaye se kam</li><li>1 October 2020 se pehle EPF khata na hona shart thi</li><li>Niyokta ka EPFO registered hona zaroori tha</li><li>Aaj naye aavedan ki koi yogyata nahi hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Purane record ke liye UAN vivaran</li><li>Niyukti aur vetan ka record</li><li>Niyokta ka EPFO vivaran</li><li>Naye form ke liye koi dastavej nahi chahiye</li></ul><h3>Kaise karein</h3><ol><li>EPFO website par taaza suchna check karein</li><li>Band yojana ke naam par fees na dein</li><li>Nayi bharti yojana ki jaankari PIB se lein</li><li>Apna PF aur UAN vivaran surakshit rakhein</li><li>Naukri ke liye NCS portal jaise muft manch use karein</li></ol><h3>Dhyaan dein</h3><p>Band yojana ka naam lekar naukri ya PF labh ka vaada karne wale aksar dhokhebaaz hote hain. Sarkari suchna hamesha epfo.gov.in, labour.gov.in ya pib.gov.in par hi maanein.</p>",
+    "en": "<p>Atmanirbhar Bharat Rozgar Yojana, that is ABRY, began on 1 October 2020 to restore employment after the Corona period. Through EPFO the government supported PF contribution for new employees, both shares or only the employee share depending on establishment size, for two years. But the last date for fresh registration was 31 March 2022. After that no fresh form is accepted. So if anyone demands money today to add your name under this scheme, be alert and verify on the EPFO website.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>Atmanirbhar Bharat Rozgar Yojana (ABRY)</td></tr><tr><td>Status</td><td>Closed, no fresh registration</td></tr><tr><td>Started</td><td>1 October 2020</td></tr><tr><td>Registration last date</td><td>31 March 2022</td></tr><tr><td>Institution</td><td>EPFO</td></tr></table><h3>Eligibility</h3><ul><li>In the old period, new employee with wage below Rs 15,000</li><li>No EPF account before 1 October 2020 was a condition</li><li>Employer EPFO registration was required</li><li>No eligibility exists for fresh application today</li></ul><h3>Required documents</h3><ul><li>UAN details for old records</li><li>Appointment and wage records</li><li>Employer's EPFO details</li><li>No documents are needed for a fresh form</li></ul><h3>How to apply</h3><ol><li>Check latest notices on the EPFO website</li><li>Do not pay any fee in the name of a closed scheme</li><li>Get new hiring scheme information from PIB</li><li>Keep your PF and UAN details safe</li><li>Use free platforms like NCS portal for jobs</li></ol><h3>Please note</h3><p>People promising jobs or PF benefit using a closed scheme's name are often fraudsters. Trust government information only on epfo.gov.in, labour.gov.in or pib.gov.in.</p>"
+  }
+},
+{
+  "id": "rozgar-mela-sarkari-naukri",
+  "category": "naukri",
+  "column": "jobs",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Rozgar Mela Sarkari Naukri: Appointment Letter Kaise Milta Hai",
+    "en": "Rozgar Mela Government Jobs: How Appointment Letters Are Given"
+  },
+  "excerpt": {
+    "hi": "Rozgar Mela me chune gaye ummeedvaron ko appointment letter milta hai, seedhi bharti nahi hoti. Poori prakriya aur sahi tarika samjhein.",
+    "en": "In Rozgar Mela, selected candidates receive appointment letters; it is not direct recruitment. Understand the full process correctly."
+  },
+  "tags": [
+    "rozgar mela",
+    "sarkari naukri rozgar mela",
+    "appointment letter mela",
+    "rojgar mela 2026",
+    "pm rozgar mela",
+    "sarkari bharti"
+  ],
+  "official": {
+    "name": "Press Information Bureau, Government of India",
+    "url": "https://www.pib.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Rozgar Mela 2026: Sarkari Naukri Aur Appointment Letter",
+      "description": "Rozgar Mela me appointment letter kise milta hai aur sarkari naukri ke liye asal bharti prakriya kya hai, yahan sahi jaankari aasan bhasha me jaanein.",
+      "keywords": "rozgar mela, pm rozgar mela appointment letter, sarkari naukri bharti, rozgar mela 2026, government job mela"
+    }
+  },
+  "body": {
+    "hi": "<p>Rozgar Mela Sarkari Naukri ko lekar sabse badi galatfehmi ye hai ki mele me jaane se seedhi naukri mil jayegi. Asliyat ye hai ki Rozgar Mela me un ummeedvaron ko appointment letter diya jata hai jo pehle hi SSC, RRB, IBPS, UPSC jaise bharti sansthanon ki pariksha aur chayan prakriya se chune ja chuke hote hain. October 2022 se shuru is pahal me September 2026 tak lagbhag 12.75 lakh appointment letter diye ja chuke the. Isliye naukri chahiye to pehle bharti ka vigyapan, pariksha aur chayan hi asal raasta hai, mela uska antim charan hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pahal</td><td>Rashtriya Rozgar Mela</td></tr><tr><td>Shuruaat</td><td>October 2022</td></tr><tr><td>Labh</td><td>Chune gaye ummeedvaron ko appointment letter</td></tr><tr><td>Bharti sanstha</td><td>SSC, RRB, IBPS, UPSC aadi</td></tr><tr><td>Suchna</td><td>pib.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Sambandhit bharti pariksha me chayan hona zaroori</li><li>Pad ke hisaab se shiksha aur umar yogyata</li><li>Dastavej satyapan aur medical jaanch poori ho</li><li>Mele me bulawa sambandhit vibhag se aata hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Chayan suchna aur admit card record</li><li>Shiksha praman patra</li><li>Pehchan patra aur photo</li><li>Vibhag dwara maange gaye anya kagaz</li></ul><h3>Kaise karein</h3><ol><li>SSC, RRB, IBPS aadi ki bharti suchna par nazar rakhein</li><li>Yogyata dekhkar official website se form bharein</li><li>Pariksha aur chayan ke sab charan poore karein</li><li>Dastavej satyapan ke baad vibhag ka bulawa dekhein</li><li>Rozgar Mela ya vibhag se appointment letter lein</li></ol><h3>Dhyaan dein</h3><p>Koi vyakti Rozgar Mela ke naam par naukri dilane ki fees maange to woh dhokha hai. Sarkari bharti me paisa dekar chayan nahi hota. Hamesha bharti sanstha ki official website aur PIB ki suchna par hi bharosa karein.</p>",
+    "en": "<p>The biggest misunderstanding about Rozgar Mela government jobs is that attending the mela gives a direct job. The reality is that appointment letters are given to candidates already selected through examinations and selection processes of bodies like SSC, RRB, IBPS and UPSC. Since this initiative began in October 2022, about 12.75 lakh appointment letters had been issued by September 2026. So for a job, the vacancy notification, examination and selection are the real path; the mela is its final stage.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Initiative</td><td>National Rozgar Mela</td></tr><tr><td>Started</td><td>October 2022</td></tr><tr><td>Benefit</td><td>Appointment letters to selected candidates</td></tr><tr><td>Recruiting bodies</td><td>SSC, RRB, IBPS, UPSC etc.</td></tr><tr><td>Information</td><td>pib.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Selection in the concerned recruitment exam is required</li><li>Education and age eligibility as per post</li><li>Document verification and medical test completed</li><li>Invitation to the mela comes from the concerned department</li></ul><h3>Required documents</h3><ul><li>Selection notice and admit card record</li><li>Education certificates</li><li>Identity proof and photograph</li><li>Other papers asked by the department</li></ul><h3>How to apply</h3><ol><li>Watch recruitment notices of SSC, RRB, IBPS etc.</li><li>Check eligibility and apply on the official website</li><li>Complete all examination and selection stages</li><li>After document verification, watch for department invitation</li><li>Receive appointment letter at Rozgar Mela or department</li></ol><h3>Please note</h3><p>If anyone demands a fee to get a job in the name of Rozgar Mela, it is fraud. Government selection does not happen by paying money. Always trust only the recruiting body's official website and PIB notices.</p>"
+  }
+},
+{
+  "id": "pm-yuva-udyamita-yojana",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PM Yuva Udyamita Yojana: Purani Yojana Band, Vartaman Sthiti Jaanein",
+    "en": "PM Yuva Udyamita Yojana: Old Scheme Closed, Check Current Status"
+  },
+  "excerpt": {
+    "hi": "PM Yuva Udyamita Yojana purani yojana hai aur is naam par naya aavedan nahi hota. Iska itihaas aur aaj ke sahi vikalp jaanein.",
+    "en": "PM Yuva Udyamita Yojana is an old scheme and fresh applications are not accepted in this name. Check its history and today's options."
+  },
+  "tags": [
+    "pm yuva udyamita yojana",
+    "pm yuva yojana",
+    "yuva udyamita",
+    "pm yuva band yojana",
+    "udyamita training"
+  ],
+  "official": {
+    "name": "Ministry of Skill Development and Entrepreneurship",
+    "url": "https://www.msde.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "PM Yuva Udyamita Yojana: Purani Yojana Band, Vartaman Sthiti",
+      "description": "PM Yuva Udyamita Yojana band ho chuki purani yojana hai, naya aavedan nahi hota. Vartaman sthiti aur udyamita ke sahi vikalp yahan jaanein sahi tarike se.",
+      "keywords": "pm yuva udyamita yojana, pm yuva scheme status, entrepreneurship training scheme, yuva udyamita yojana, pm yuva udyamita yojana jaankari"
+    }
+  },
+  "body": {
+    "hi": "<p>PM Yuva Udyamita Yojana, jise PM YUVA bhi kaha gaya, Kaushal Vikas Mantralaya ki udyamita shiksha aur margdarshan wali yojana thi. Ye November 2016 me shuru hui, lekin takneeki aur sanchaalan sambandhi kathinaiyon ke kaaran June 2018 me band kar di gayi. Baad me kuch samay ke liye pilot project ke roop me prayas hua, lekin aaj is naam par aam yuvaon ke liye naya online aavedan uplabdh nahi hai. Isliye is naam par loan, training seat ya fees ka vaada karne walon se savdhaan rahein. Udyamita seekhne ke liye Skill India Digital Portal aur MSME ke vartaman karyakram dekhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>PM Yuva Udyamita Vikas Abhiyan (PM YUVA)</td></tr><tr><td>Sthiti</td><td>Band, naya aavedan nahi</td></tr><tr><td>Shuruaat</td><td>November 2016</td></tr><tr><td>Band</td><td>June 2018, baad me seemit pilot</td></tr><tr><td>Vibhag</td><td>Kaushal Vikas Mantralaya</td></tr></table><h3>Yogyata</h3><ul><li>Purane samay me sambhavit aur ichchhuk udyami yuva</li><li>Udyamita shiksha aur mentoring ka lakshya tha</li><li>Aaj naye aavedan ke liye koi yogyata laagu nahi</li><li>Vartaman karyakramon ki alag shartein hoti hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Purane record ke liye pehchan vivaran</li><li>Aaj is naam par koi dastavej nahi lagta</li><li>Naye karyakram ke liye Aadhaar, PAN rakhein</li><li>Vyavasaya yojana ka sankshipt note taiyaar rakhein</li></ul><h3>Kaise karein</h3><ol><li>MSDE aur Skill India Digital Portal par vartaman course dekhein</li><li>MSME aur Startup India ke chalu karyakram jaanchein</li><li>Band yojana ke naam par fees na dein</li><li>Udyam registration jaise muft kadam pehle poore karein</li><li>Loan ke liye bank se seedha sampark karein</li></ol><h3>Dhyaan dein</h3><p>Purani yojanaon ke naam aaj bhi internet par ghumte hain, isliye tareekh aur sthiti jaanchna zaroori hai. Koi bhi labh lene se pehle sambandhit mantralaya ki official website par vartaman suchna zaroor dekhein.</p>",
+    "en": "<p>PM Yuva Udyamita Yojana, also called PM YUVA, was an entrepreneurship education and mentoring scheme of the Ministry of Skill Development and Entrepreneurship. It began in November 2016 but was terminated in June 2018 due to technical and operational difficulties. Later a pilot project was tried for some time, but today no fresh online application for general youth is available in this name. So be careful of anyone promising loans, training seats or charging fees in this name. For learning entrepreneurship, check Skill India Digital Portal and current MSME programmes.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>PM Yuva Udyamita Vikas Abhiyan (PM YUVA)</td></tr><tr><td>Status</td><td>Closed, no fresh application</td></tr><tr><td>Started</td><td>November 2016</td></tr><tr><td>Closed</td><td>June 2018, later limited pilot</td></tr><tr><td>Ministry</td><td>Ministry of Skill Development and Entrepreneurship</td></tr></table><h3>Eligibility</h3><ul><li>In the old period, potential and aspiring young entrepreneurs</li><li>Aim was entrepreneurship education and mentoring</li><li>No eligibility applies for fresh application today</li><li>Current programmes have separate conditions</li></ul><h3>Required documents</h3><ul><li>Identity details for old records</li><li>No documents are needed in this name today</li><li>Keep Aadhaar and PAN for new programmes</li><li>Keep a brief business plan ready</li></ul><h3>How to apply</h3><ol><li>Check current courses on MSDE and Skill India Digital Portal</li><li>Examine running MSME and Startup India programmes</li><li>Do not pay fees in the name of a closed scheme</li><li>First complete free steps like Udyam registration</li><li>Contact the bank directly for a loan</li></ol><h3>Please note</h3><p>Names of old schemes still circulate on the internet, so checking date and status is essential. Before taking any benefit, always see the current notice on the concerned ministry's official website.</p>"
+  }
+},
+{
+  "id": "credit-linked-capital-subsidy",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Credit Linked Capital Subsidy: CLCSS Band Hai, Naya Aavedan Nahi",
+    "en": "Credit Linked Capital Subsidy: CLCSS Closed, No Fresh Application"
+  },
+  "excerpt": {
+    "hi": "Credit Linked Capital Subsidy Scheme band ho chuki hai aur machine par 15 pratishat subsidy ka naya aavedan nahi hota. Sahi sthiti jaanein.",
+    "en": "Credit Linked Capital Subsidy Scheme has closed and fresh applications for 15 percent machinery subsidy are not accepted. Check status."
+  },
+  "tags": [
+    "credit linked capital subsidy",
+    "clcss yojana",
+    "machine subsidy msme",
+    "capital subsidy band",
+    "clcs tus scheme"
+  ],
+  "official": {
+    "name": "Ministry of MSME",
+    "url": "https://msme.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Credit Linked Capital Subsidy: CLCSS Band Hai, Naya Aavedan ",
+      "description": "Credit Linked Capital Subsidy CLCSS 31 March 2020 ke baad band hai, naya aavedan nahi hota. Purani shartein aur vartaman vikalp yahan jaanein.",
+      "keywords": "credit linked capital subsidy scheme, clcss closed, msme machinery subsidy, capital subsidy scheme status, credit linked capital subsidy jaankari"
+    }
+  },
+  "body": {
+    "hi": "<p>Credit Linked Capital Subsidy Scheme, yani CLCSS, micro aur small udyamon ko nayi machine aur takneek ke liye bank loan par 15 pratishat tak, zyada se zyada 15 lakh rupaye, subsidy deti thi. Lekin iski vaidhata 31 March 2020 ko khatm ho gayi aur MSME vibhag ne spasht kiya ki naye aavedan nahi liye ja rahe. Isliye aaj koi consultant is yojana me subsidy dilane ke naam par fees maange to savdhaan rahein. Machine ke liye sahayata chahiye to rajya ki audyogik neeti, PMEGP jaise chalu karyakram ya vishesh vargon ke liye uplabdh yojanaon ki taaza jaankari jila udyog kendra se lein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana</td><td>Credit Linked Capital Subsidy Scheme (CLCSS)</td></tr><tr><td>Sthiti</td><td>Band, naya aavedan nahi</td></tr><tr><td>Purana labh</td><td>15% tak, zyada se zyada Rs 15 lakh</td></tr><tr><td>Vaidhata khatm</td><td>31 March 2020</td></tr><tr><td>Vibhag</td><td>MSME Mantralaya</td></tr></table><h3>Yogyata</h3><ul><li>Purane samay me micro aur small enterprise</li><li>Manzoor machine ke liye bank loan shart thi</li><li>Aaj naye aavedan ki koi yogyata nahi</li><li>Vishesh vargon ki alag yojanaen ho sakti hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Purane daave ke liye loan aur machine ke kagaz</li><li>Udyam registration vivaran</li><li>Aaj is naam par koi naya dastavej nahi lagta</li><li>Nayi yojana ke liye pariyojana report rakhein</li></ul><h3>Kaise karein</h3><ol><li>msme.gov.in par vartaman yojanaon ki suchi dekhein</li><li>Jila udyog kendra se rajya subsidy ki jaankari lein</li><li>Band yojana ke naam par consultant fees na dein</li><li>Machine khareedne se pehle bank se loan shartein samjhein</li><li>Jo yojana chalu ho usi me aavedan karein</li></ol><h3>Dhyaan dein</h3><p>Subsidy ke lalach me mehngi machine ya bada loan na lein. Pehle ye pakka karein ki yojana chalu hai, aap yogy hain aur subsidy kab milegi. Likhit jaankari official source se hi maanein.</p>",
+    "en": "<p>Credit Linked Capital Subsidy Scheme, that is CLCSS, gave micro and small enterprises subsidy up to 15 percent, maximum Rs 15 lakh, on bank loans for new machinery and technology. But its validity ended on 31 March 2020 and the MSME department clarified that fresh applications are not being accepted. So if any consultant demands a fee today to get subsidy under this scheme, be careful. For machinery support, take latest information from the District Industries Centre about state industrial policy, running programmes like PMEGP, or schemes for special categories.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme</td><td>Credit Linked Capital Subsidy Scheme (CLCSS)</td></tr><tr><td>Status</td><td>Closed, no fresh application</td></tr><tr><td>Old benefit</td><td>Up to 15%, maximum Rs 15 lakh</td></tr><tr><td>Validity ended</td><td>31 March 2020</td></tr><tr><td>Ministry</td><td>Ministry of MSME</td></tr></table><h3>Eligibility</h3><ul><li>In the old period, micro and small enterprises</li><li>Bank loan for approved machinery was a condition</li><li>No eligibility for fresh application today</li><li>Separate schemes may exist for special categories</li></ul><h3>Required documents</h3><ul><li>Loan and machinery papers for old claims</li><li>Udyam registration details</li><li>No fresh documents are needed in this name today</li><li>Keep project report ready for new schemes</li></ul><h3>How to apply</h3><ol><li>See the list of current schemes on msme.gov.in</li><li>Get state subsidy information from District Industries Centre</li><li>Do not pay consultant fees in a closed scheme's name</li><li>Understand loan terms from the bank before buying machinery</li><li>Apply only under a scheme that is actually running</li></ol><h3>Please note</h3><p>Do not buy costly machinery or take a large loan in hope of subsidy. First confirm the scheme is running, you are eligible and when subsidy will come. Trust only written information from official sources.</p>"
+  }
+},
+{
+  "id": "eaadhaar-download-online",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "eAadhaar Download Online Kaise Karein: myAadhaar Se PDF Nikalein",
+    "en": "eAadhaar Download Online: Get Your Aadhaar PDF from myAadhaar"
+  },
+  "excerpt": {
+    "hi": "eAadhaar download online myAadhaar portal se Aadhaar number, EID ya VID aur OTP se hota hai. PDF password, masked Aadhaar aur mobile link na hone par kya karein, yahan jaanein.",
+    "en": "Download eAadhaar online from the myAadhaar portal using Aadhaar number, EID or VID with OTP. Learn the PDF password, masked Aadhaar option and what to do without a linked mobile."
+  },
+  "tags": [
+    "eaadhaar download online",
+    "aadhaar card download kaise karein",
+    "myaadhaar login",
+    "aadhaar pdf password",
+    "masked aadhaar download",
+    "adhar card download"
+  ],
+  "official": {
+    "name": "myAadhaar (UIDAI)",
+    "url": "https://myaadhaar.uidai.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "eAadhaar Download Online Kaise Karein | myAadhaar PDF",
+      "description": "eAadhaar download online myAadhaar se Aadhaar number aur OTP se karein. PDF password, masked Aadhaar aur bina mobile link wale upaay yahan step by step jaanein.",
+      "keywords": "eaadhaar download, aadhaar download online, myaadhaar, aadhaar pdf password, masked aadhaar, uidai download"
+    }
+  },
+  "body": {
+    "hi": "<p>eAadhaar download online karna sabse tez tareeka hai jab Aadhaar card kho jaye, ghar par na ho ya kisi form ke liye turant PDF chahiye. UIDAI ke myAadhaar portal par Aadhaar number, Enrolment ID (EID) ya Virtual ID (VID) me se kisi ek se, registered mobile par aaye OTP ke baad, eAadhaar PDF download ho jata hai. Ye digital copy asli Aadhaar ke barabar maanya hai, isliye print nikaal kar ya phone me rakh kar kaam chal sakta hai. Nakli sites se bachein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>eAadhaar PDF download</td></tr><tr><td>Official portal</td><td>myaadhaar.uidai.gov.in (UIDAI)</td></tr><tr><td>Zaroori</td><td>Aadhaar/EID/VID + registered mobile par OTP</td></tr><tr><td>PDF password</td><td>Naam ke pehle 4 akshar (capital) + janm varsh</td></tr><tr><td>Shulk</td><td>Download ke liye official site par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Aapke paas 12 ank ka Aadhaar number, ya enrolment slip par diya EID, ya VID hona chahiye.</li><li>Aadhaar se linked mobile number aapke paas hona chahiye, kyunki OTP usi par aayega.</li><li>Agar mobile link nahi hai ya band ho gaya hai, to pehle Aadhaar seva kendra par mobile update karana hoga.</li><li>Masked Aadhaar chahiye to download ke samay us vikalp ko chunein, isme pehle 8 ank chhupe rehte hain.</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar number / EID / VID</li><li>Aadhaar se linked mobile phone (OTP ke liye)</li><li>PDF kholne ke liye naam aur janm varsh ki jaankari</li></ul><h3>Kaise karein</h3><ol><li>myaadhaar.uidai.gov.in kholein aur Download Aadhaar vikalp chunein.</li><li>Aadhaar number, EID ya VID me se ek chunein aur number bharein.</li><li>Captcha bharein, chahein to masked Aadhaar tick karein, phir Send OTP dabayein.</li><li>Registered mobile par aaya OTP bharkar Verify and Download karein.</li><li>PDF kholne ke liye naam ke pehle chaar akshar bade aksharon me aur janm ka varsh password me daalein.</li></ol><h3>Dhyaan dein</h3><p>Aadhaar number aur OTP kisi ke saath share na karein, chahe phone par koi khud ko bank ya sarkari adhikari hi kyun na bataye. Download ki gayi PDF ko surakshit jagah rakhein aur jahan poora number dena zaroori na ho, wahan masked Aadhaar dein. Site ka pata hamesha khud type karke kholein, kisi message me aaye link se nahi.</p>",
+    "en": "<p>Downloading eAadhaar online is the fastest option when your Aadhaar card is lost, left at home or needed urgently for a form. On UIDAI's myAadhaar portal you can download the eAadhaar PDF using your Aadhaar number, Enrolment ID (EID) or Virtual ID (VID), after verifying an OTP sent to the registered mobile. This digital copy is valid like the original Aadhaar, so a printout or a copy on your phone works for most purposes. Before downloading, make sure you are on the official site, because look-alike fake websites can steal your Aadhaar number and OTP.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>eAadhaar PDF download</td></tr><tr><td>Official portal</td><td>myaadhaar.uidai.gov.in (UIDAI)</td></tr><tr><td>Required</td><td>Aadhaar/EID/VID + OTP on registered mobile</td></tr><tr><td>PDF password</td><td>First 4 letters of name (capital) + birth year</td></tr><tr><td>Fee</td><td>Check the official site for download charges</td></tr></table><h3>Eligibility</h3><ul><li>You need the 12-digit Aadhaar number, the EID from the enrolment slip, or a VID.</li><li>The mobile number linked with Aadhaar must be with you, because the OTP arrives on it.</li><li>If the mobile is not linked or no longer works, first update it at an Aadhaar seva kendra.</li><li>Choose the masked Aadhaar option while downloading if you want the first 8 digits hidden.</li></ul><h3>Required documents</h3><ul><li>Aadhaar number / EID / VID</li><li>Mobile phone linked with Aadhaar (for OTP)</li><li>Your name and birth year to open the PDF</li></ul><h3>How to apply</h3><ol><li>Open myaadhaar.uidai.gov.in and choose the Download Aadhaar option.</li><li>Select one of Aadhaar number, EID or VID and enter the number.</li><li>Fill the captcha, tick masked Aadhaar if wanted, then press Send OTP.</li><li>Enter the OTP received on the registered mobile and choose Verify and Download.</li><li>Open the PDF with the first four letters of your name in capitals plus your birth year as the password.</li></ol><h3>Please note</h3><p>Never share your Aadhaar number and OTP with anyone, even if a caller claims to be from a bank or a government office. Keep the downloaded PDF in a safe place and use masked Aadhaar wherever the full number is not necessary. Always type the site address yourself instead of opening links received in messages.</p>"
+  }
+},
+{
+  "id": "pan-aadhaar-link-status-check",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "PAN Aadhaar Link Status Check Kaise Karein: Online Dekhein Aasani Se",
+    "en": "PAN Aadhaar Link Status Check: How to Verify Online"
+  },
+  "excerpt": {
+    "hi": "PAN Aadhaar link status check Income Tax portal par bina login kiye hota hai. Link na ho to kya hoga, dobara link kaise karein aur naam mismatch par upaay yahan padhein.",
+    "en": "Check PAN Aadhaar link status on the Income Tax portal without logging in. Learn what happens if they are not linked, how to link again and how to fix a name mismatch."
+  },
+  "tags": [
+    "pan aadhaar link status check",
+    "pan card aadhaar link hai ya nahi",
+    "link aadhaar status",
+    "pan inoperative check",
+    "incometax link aadhaar",
+    "pan adhar link status"
+  ],
+  "official": {
+    "name": "Income Tax e-Filing",
+    "url": "https://www.incometax.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "PAN Aadhaar Link Status Check Kaise Karein Online",
+      "description": "PAN Aadhaar link status check incometax.gov.in par bina login karein. Link na ho to PAN inoperative, dobara link aur naam mismatch ka hal jaanein.",
+      "keywords": "pan aadhaar link status, link aadhaar status check, pan inoperative, incometax.gov.in, pan aadhaar link kaise karein"
+    }
+  },
+  "body": {
+    "hi": "<p>PAN Aadhaar link status check karna isliye zaroori hai kyunki link na hone par PAN inoperative ho sakta hai, jisse bank, ITR aur bade len-den me dikkat aati hai. Kai logon ko yaad nahi rehta ki unhone link kiya tha ya nahi, aur kuchh ke case me naam ya janm tithi ke mismatch ki wajah se link adhura reh gaya hota hai. Income Tax ke e-Filing portal par bina login kiye, sirf PAN aur Aadhaar number daalkar, status turant dekha ja sakta hai. Agar status me link nahi dikhe, to wahi portal se link ki prakriya bhi shuru hoti hai,.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>PAN-Aadhaar link status check</td></tr><tr><td>Official portal</td><td>incometax.gov.in (Income Tax Department)</td></tr><tr><td>Login</td><td>Status dekhne ke liye login zaroori nahi</td></tr><tr><td>Zaroori</td><td>PAN number + Aadhaar number</td></tr><tr><td>Link na ho to</td><td>PAN inoperative ho sakta hai; shulk official site par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Aapke paas apna PAN number aur Aadhaar number dono hone chahiye.</li><li>Dono dastavejon me naam, janm tithi aur ling ki jaankari milti-julti honi chahiye, warna link fail ho sakta hai.</li><li>Jin shreniyon ko link se chhoot mili hai, unke liye niyam official site par padh lein.</li><li>Status check ke liye koi account ya password nahi chahiye.</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN card / PAN number</li><li>Aadhaar number</li><li>Mismatch ho to sudhaar ke liye dono dastavejon ki copy</li></ul><h3>Kaise karein</h3><ol><li>incometax.gov.in kholein aur Quick Links me Link Aadhaar Status chunein.</li><li>PAN number aur Aadhaar number dhyaan se bharein.</li><li>View Link Aadhaar Status dabayein aur screen par aaya sandesh padhein.</li><li>Link na dikhe to Link Aadhaar vikalp se aavedan karein; lagne wala shulk aur prakriya portal par hi dekhein.</li><li>Naam mismatch aaye to pehle PAN ya Aadhaar me galat jaankari sudharwayein, phir dobara link karein.</li></ol><h3>Dhyaan dein</h3><p>Link karane ke naam par kisi agent ko OTP ya paisa na dein; ye kaam sirf official portal par hota hai. Status ka screenshot surakshit rakhein, taaki bank ya daftar me maangne par dikha sakein. Agar PAN inoperative dikhe to ghabrayein nahi, link poora hone ke baad portal par di gayi jaankari ke anusaar sthiti sudharti hai.</p>",
+    "en": "<p>Checking your PAN Aadhaar link status matters because an unlinked PAN can become inoperative, creating problems with banking, ITR filing and large transactions. Many people do not remember whether they linked the two, and in some cases the linking stayed incomplete due to a name or date-of-birth mismatch. On the Income Tax e-Filing portal you can see the status instantly without logging in, using only the PAN and Aadhaar numbers. If the status shows not linked, the linking process also starts from the same portal, so confirming the status first is the right step.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>PAN-Aadhaar link status check</td></tr><tr><td>Official portal</td><td>incometax.gov.in (Income Tax Department)</td></tr><tr><td>Login</td><td>Not needed to view status</td></tr><tr><td>Required</td><td>PAN number + Aadhaar number</td></tr><tr><td>If not linked</td><td>PAN may become inoperative; check fee on official site</td></tr></table><h3>Eligibility</h3><ul><li>You need both your PAN number and Aadhaar number.</li><li>Name, date of birth and gender should broadly match in both documents, otherwise linking can fail.</li><li>Categories exempted from linking should read the rules on the official site.</li><li>No account or password is needed for the status check.</li></ul><h3>Required documents</h3><ul><li>PAN card / PAN number</li><li>Aadhaar number</li><li>Copies of both documents if a correction is needed</li></ul><h3>How to apply</h3><ol><li>Open incometax.gov.in and choose Link Aadhaar Status under Quick Links.</li><li>Carefully enter the PAN number and Aadhaar number.</li><li>Press View Link Aadhaar Status and read the message shown on screen.</li><li>If not linked, apply through the Link Aadhaar option; check the applicable fee and process on the portal itself.</li><li>If a name mismatch appears, first correct the wrong detail in PAN or Aadhaar, then link again.</li></ol><h3>Please note</h3><p>Do not give OTP or money to any agent for linking; this work happens only on the official portal. Keep a screenshot of the status so you can show it if a bank or office asks. If the PAN shows inoperative, do not panic; the position improves after linking is completed, as explained on the portal.</p>"
+  }
+},
+{
+  "id": "e-epic-voter-card-download",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "e-EPIC Voter Card Download Kaise Karein: Voter ID PDF Nikalein",
+    "en": "e-EPIC Voter Card Download: Get Your Voter ID PDF Online"
+  },
+  "excerpt": {
+    "hi": "e-EPIC voter card download voters.eci.gov.in se EPIC number aur registered mobile OTP se hota hai. Voter list me naam, mobile link na ho to kya karein, yahan jaanein.",
+    "en": "Download the e-EPIC voter card from voters.eci.gov.in using your EPIC number and OTP on the registered mobile. Learn about voter list checks and what to do without a linked mobile."
+  },
+  "tags": [
+    "e-epic download",
+    "voter card download online",
+    "voter id pdf download",
+    "epic number se voter card",
+    "voters eci login",
+    "voter card dowload"
+  ],
+  "official": {
+    "name": "Voters' Service Portal (ECI)",
+    "url": "https://voters.eci.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "e-EPIC Voter Card Download Kaise Karein | Voter ID PDF",
+      "description": "e-EPIC voter card download voters.eci.gov.in se EPIC number aur OTP se karein. Voter list me naam, mobile link aur PDF maanyata step by step jaanein.",
+      "keywords": "e-epic download, voter card download, voter id pdf, epic number, voters.eci.gov.in, eci voter card"
+    }
+  },
+  "body": {
+    "hi": "<p>e-EPIC voter card download un logon ke liye badi suvidha hai jinka voter card kho gaya hai, purana ho gaya hai ya naya card abhi ghar nahi pahuncha. Chunav Aayog ke Voters' Service Portal par EPIC number aur voter list se linked mobile par aaye OTP se e-EPIC ki PDF download ho jati hai. Ye digital voter card pehchan ke roop me maanya hai aur phone me rakhkar polling booth ya anya sarkari kaam me dikhaya ja sakta hai. Download se pehle ye bhi pakka kar lein ki aapka naam vartamaan voter list me hai, kyunki sirf card hona hi matdaan ke liye kaafi nahi hota.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>e-EPIC (digital voter card) download</td></tr><tr><td>Official portal</td><td>voters.eci.gov.in (Election Commission of India)</td></tr><tr><td>Zaroori</td><td>EPIC number + registered mobile par OTP</td></tr><tr><td>Maanyata</td><td>Digital copy pehchan ke roop me maanya</td></tr><tr><td>Shulk</td><td>Official site par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Aapka naam voter list me darj hona chahiye aur EPIC number pata hona chahiye.</li><li>Voter record se linked mobile number aapke paas hona chahiye, OTP usi par aayega.</li><li>Mobile link na ho ya badal gaya ho to portal par diye vikalp se pehle mobile update karayein.</li><li>Naam list me na mile to pehle naya voter panjikaran ya sudhaar ka aavedan karein.</li></ul><h3>Zaroori dastavej</h3><ul><li>EPIC (voter card) number</li><li>Registered mobile phone (OTP ke liye)</li><li>Naam khojne ke liye jila, vidhan sabha kshetra ki jaankari</li></ul><h3>Kaise karein</h3><ol><li>voters.eci.gov.in kholein aur login/sign-up karein.</li><li>Download e-EPIC vikalp chunein aur EPIC number bharein.</li><li>Registered mobile par aaya OTP bharkar verify karein.</li><li>e-EPIC PDF download karke phone aur surakshit jagah par rakhein.</li><li>Saath me voter list me apna naam aur polling booth bhi check kar lein.</li></ol><h3>Dhyaan dein</h3><p>Voter card banwane ya download karane ke naam par kisi ko paisa na dein; ye seva official portal par hai. EPIC number aur OTP share na karein. Chunav se pehle voter list me naam dobara check karna sabse zaroori hai, kyunki list me naam na ho to card hone par bhi vote nahi dal payega.</p>",
+    "en": "<p>Downloading the e-EPIC voter card is a big relief if your voter card is lost, worn out or the new card has not reached home yet. On the Election Commission's Voters' Service Portal, the e-EPIC PDF can be downloaded with your EPIC number and an OTP sent to the mobile linked with the voter list. This digital voter card is accepted as identity proof and can be shown from your phone at the polling booth or for other government work. Before downloading, also confirm that your name is in the current voter list, because merely holding a card is not enough to vote.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>e-EPIC (digital voter card) download</td></tr><tr><td>Official portal</td><td>voters.eci.gov.in (Election Commission of India)</td></tr><tr><td>Required</td><td>EPIC number + OTP on registered mobile</td></tr><tr><td>Validity</td><td>Digital copy accepted as identity proof</td></tr><tr><td>Fee</td><td>Check the official site</td></tr></table><h3>Eligibility</h3><ul><li>Your name must be in the voter list and you should know your EPIC number.</li><li>The mobile linked with the voter record must be with you, as the OTP arrives on it.</li><li>If the mobile is not linked or has changed, update it first through the option given on the portal.</li><li>If your name is missing from the list, first apply for new voter registration or correction.</li></ul><h3>Required documents</h3><ul><li>EPIC (voter card) number</li><li>Registered mobile phone (for OTP)</li><li>District and assembly constituency details to search your name</li></ul><h3>How to apply</h3><ol><li>Open voters.eci.gov.in and log in or sign up.</li><li>Choose the Download e-EPIC option and enter the EPIC number.</li><li>Verify with the OTP received on the registered mobile.</li><li>Download the e-EPIC PDF and keep it on your phone and in a safe place.</li><li>Also check your name and polling booth in the voter list.</li></ol><h3>Please note</h3><p>Do not pay anyone to make or download a voter card; this service is on the official portal. Never share your EPIC number and OTP. Checking your name in the voter list before an election is most important, because without it you cannot vote even if you hold a card.</p>"
+  }
+},
+{
+  "id": "driving-licence-renewal-online",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Driving Licence Renewal Online Kaise Karein: Sarathi Se Renew",
+    "en": "Driving Licence Renewal Online: Renew Through Sarathi Portal"
+  },
+  "excerpt": {
+    "hi": "Driving licence renewal online Sarathi portal par DL number aur janm tithi se hota hai. Medical certificate kab chahiye, expiry ke baad kya hoga, yahan step by step jaanein.",
+    "en": "Renew your driving licence online on the Sarathi portal with DL number and date of birth. Learn when a medical certificate is needed and what happens after expiry."
+  },
+  "tags": [
+    "driving licence renewal online",
+    "dl renew kaise karein",
+    "sarathi dl renewal",
+    "licence expiry renew",
+    "driving licence renew fees",
+    "dl renwal online"
+  ],
+  "official": {
+    "name": "Sarathi Parivahan",
+    "url": "https://sarathi.parivahan.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Driving Licence Renewal Online Kaise Karein | Sarathi",
+      "description": "Driving licence renewal online sarathi.parivahan.gov.in par DL number se karein. Medical form, expiry ke baad late fee aur prakriya yahan jaanein.",
+      "keywords": "driving licence renewal, dl renew online, sarathi parivahan, licence renewal fees, dl expiry"
+    }
+  },
+  "body": {
+    "hi": "<p>Driving licence renewal online Sarathi portal se ghar baithe ho jata hai, RTO ke chakkar kaafi kam ho jate hain. Licence ki expiry tareekh nikalne se pehle ya turant baad renewal kara lena chahiye, kyunki expired licence par gaadi chalana jurmana aur beema claim dono me dikkat deta hai. Portal par DL number aur janm tithi daalkar apna record khulta hai, phir renewal seva chunnkar dastavej upload aur shulk online jama hota hai. Umar aur licence ke prakar ke hisaab se medical certificate ki shart lag sakti hai, isliye form bharne se pehle apni shreni ki shartein portal par padh lein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Driving licence renewal</td></tr><tr><td>Official portal</td><td>sarathi.parivahan.gov.in</td></tr><tr><td>Zaroori</td><td>DL number + janm tithi</td></tr><tr><td>Medical</td><td>Umar/transport licence par Form 1A lag sakta hai</td></tr><tr><td>Shulk</td><td>Rajya ke anusaar portal par dikhega</td></tr></table><h3>Yogyata</h3><ul><li>Aapka DL record Sarathi system me hona chahiye; purana haath se bana licence ho to RTO se digitise karana pad sakta hai.</li><li>Renewal expiry se pehle nirdharit samay me ya expiry ke baad grace avadhi me karana behtar hai; der hone par atirikt shulk lag sakta hai.</li><li>Transport licence ya nirdharit umar se upar ke aavedakon ko medical certificate chahiye hota hai.</li><li>Pata badla ho to renewal ke saath address change ki seva bhi chuni ja sakti hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Purana driving licence (DL number)</li><li>Janm tithi ka praman / Aadhaar</li><li>Photo aur hastakshar (portal maange to)</li><li>Medical certificate Form 1A (lagu ho to)</li><li>Pata praman (pata badla ho to)</li></ul><h3>Kaise karein</h3><ol><li>sarathi.parivahan.gov.in kholein aur apna rajya chunein.</li><li>Driving licence sambandhi sevaon me DL renewal vikalp chunein.</li><li>DL number aur janm tithi daalkar apni jaankari verify karein.</li><li>Maange gaye dastavej upload karein aur shulk online jama karein.</li><li>Aavedan number surakshit rakhein aur status portal par dekhte rahein; naya licence DigiLocker/mParivahan me bhi mil sakta hai.</li></ol><h3>Dhyaan dein</h3><p>Expiry ke lambe samay baad renewal karane par niyam sakht ho sakte hain, isliye tareekh yaad rakhkar samay par renew karein. Kisi agent ko DL number aur OTP dekar kaam na karayein; shulk sirf portal ke payment page par dein aur raseed download karke rakhein.</p>",
+    "en": "<p>Driving licence renewal online through the Sarathi portal can be done from home, greatly reducing RTO visits. Renew before the expiry date or soon after, because driving on an expired licence creates trouble with both fines and insurance claims. On the portal, your record opens with the DL number and date of birth; then you choose the renewal service, upload documents and pay the fee online. A medical certificate condition may apply depending on age and licence type, so read the conditions for your category on the portal before filling the form.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Driving licence renewal</td></tr><tr><td>Official portal</td><td>sarathi.parivahan.gov.in</td></tr><tr><td>Required</td><td>DL number + date of birth</td></tr><tr><td>Medical</td><td>Form 1A may apply by age/transport licence</td></tr><tr><td>Fee</td><td>Shown on the portal as per state</td></tr></table><h3>Eligibility</h3><ul><li>Your DL record should exist in the Sarathi system; a very old manual licence may need digitisation at the RTO.</li><li>Renew within the allowed window before expiry or the grace period after it; delay can attract extra fee.</li><li>Transport licence holders or applicants above the specified age need a medical certificate.</li><li>If your address has changed, the address-change service can be chosen along with renewal.</li></ul><h3>Required documents</h3><ul><li>Existing driving licence (DL number)</li><li>Date of birth proof / Aadhaar</li><li>Photo and signature (if the portal asks)</li><li>Medical certificate Form 1A (if applicable)</li><li>Address proof (if address has changed)</li></ul><h3>How to apply</h3><ol><li>Open sarathi.parivahan.gov.in and select your state.</li><li>Choose the DL renewal option under driving licence services.</li><li>Verify your details with DL number and date of birth.</li><li>Upload the required documents and pay the fee online.</li><li>Keep the application number safe and track status on the portal; the renewed licence may also appear in DigiLocker/mParivahan.</li></ol><h3>Please note</h3><p>Rules can become stricter if you renew long after expiry, so remember the date and renew on time. Do not hand your DL number and OTP to an agent; pay the fee only on the portal payment page and keep the receipt downloaded.</p>"
+  }
+},
+{
+  "id": "international-driving-permit",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "International Driving Permit Kaise Banayein: IDP Online Aavedan",
+    "en": "International Driving Permit: How to Apply for IDP Online"
+  },
+  "excerpt": {
+    "hi": "International Driving Permit (IDP) videsh me gaadi chalane ke liye Sarathi portal se banta hai. Yogyata, passport-visa, medical aur validity ki jaankari yahan padhein.",
+    "en": "An International Driving Permit (IDP) for driving abroad is issued through the Sarathi portal. Read eligibility, passport-visa, medical and validity details here."
+  },
+  "tags": [
+    "international driving permit",
+    "idp kaise banayein",
+    "videsh me driving licence",
+    "sarathi idp apply",
+    "international licence india",
+    "idp online apply"
+  ],
+  "official": {
+    "name": "Sarathi Parivahan",
+    "url": "https://sarathi.parivahan.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "International Driving Permit Kaise Banayein | IDP Online",
+      "description": "International Driving Permit Sarathi portal se online banayein. IDP yogyata, passport, visa, medical certificate aur validity ki jaankari yahan jaanein.",
+      "keywords": "international driving permit, idp apply online, sarathi idp, driving abroad licence, idp validity"
+    }
+  },
+  "body": {
+    "hi": "<p>International Driving Permit, jise IDP kehte hain, videsh yatra ke dauraan wahan gaadi chalane ya kiraye par lene ke kaam aata hai. Ye Bharatiya driving licence ka hi antarrashtriya roop hai, isliye bina valid Indian DL ke IDP nahi banta aur videsh me bhi asal DL saath rakhna padta hai. Aavedan Sarathi portal par online hota hai, jisme passport, visa aur medical certificate jaise dastavej lagte hain. Yatra se kaafi pehle aavedan karna samajhdari hai, taaki dastavej jaanch ya RTO bulave me samay mil jaye aur aakhri din ki daud na lage.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>International Driving Permit (IDP)</td></tr><tr><td>Official portal</td><td>sarathi.parivahan.gov.in</td></tr><tr><td>Aadhaar</td><td>Valid Bharatiya driving licence anivarya</td></tr><tr><td>Dastavej</td><td>Passport, visa, medical certificate aadi</td></tr><tr><td>Validity/shulk</td><td>Portal/RTO niyamon ke anusaar dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Aapke paas usi shreni ka valid Bharatiya driving licence hona chahiye jiski gaadi videsh me chalani hai.</li><li>Passport aur yatra sambandhi dastavej, jaise visa ya ticket, maange ja sakte hain.</li><li>Medical fitness certificate (Form 1A) ki shart aam taur par lagti hai.</li><li>IDP sirf un deshon me maanya hota hai jo sambandhit sandhi ke paksh hain; jaane wale desh ke niyam pehle jaanch lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Valid Bharatiya driving licence</li><li>Passport aur visa/ticket ki copy</li><li>Medical certificate Form 1A</li><li>Photo aur pata praman</li></ul><h3>Kaise karein</h3><ol><li>sarathi.parivahan.gov.in par apna rajya chunein.</li><li>Driving licence sevaon me International Driving Permit ka vikalp chunein.</li><li>DL number aur janm tithi se record kholkar aavedan bharein.</li><li>Passport, visa aur medical certificate upload karke shulk online dein.</li><li>Status dekhte rahein; maange jaane par asal dastavej lekar RTO jayein.</li></ol><h3>Dhyaan dein</h3><p>IDP asal licence ka vikalp nahi hai; videsh me dono saath rakhein. Kuchh desh apna alag permit ya anuvaad maangte hain, isliye kiraye ki company aur us desh ke niyam yatra se pehle pakke kar lein. Kisi nakli site se IDP kharidne ka daava jhootha ho sakta hai.</p>",
+    "en": "<p>The International Driving Permit, called IDP, is used to drive or rent a car during a trip abroad. It is the international form of your Indian driving licence, so it cannot be issued without a valid Indian DL, and you must carry the original DL abroad as well. The application is made online on the Sarathi portal with documents such as passport, visa and medical certificate. Applying well before the trip is wise, so there is time for document checks or an RTO visit and no last-day rush.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>International Driving Permit (IDP)</td></tr><tr><td>Official portal</td><td>sarathi.parivahan.gov.in</td></tr><tr><td>Basis</td><td>Valid Indian driving licence is mandatory</td></tr><tr><td>Documents</td><td>Passport, visa, medical certificate etc.</td></tr><tr><td>Validity/fee</td><td>Check as per portal/RTO rules</td></tr></table><h3>Eligibility</h3><ul><li>You must hold a valid Indian driving licence for the vehicle class you will drive abroad.</li><li>Passport and travel documents such as visa or ticket may be asked for.</li><li>A medical fitness certificate (Form 1A) is generally required.</li><li>The IDP is valid only in countries party to the relevant convention; check the destination country's rules first.</li></ul><h3>Required documents</h3><ul><li>Valid Indian driving licence</li><li>Passport and visa/ticket copies</li><li>Medical certificate Form 1A</li><li>Photo and address proof</li></ul><h3>How to apply</h3><ol><li>Select your state on sarathi.parivahan.gov.in.</li><li>Choose the International Driving Permit option under licence services.</li><li>Open your record with DL number and date of birth and fill the application.</li><li>Upload passport, visa and medical certificate and pay the fee online.</li><li>Track the status; visit the RTO with original documents if called.</li></ol><h3>Please note</h3><p>The IDP is not a substitute for the original licence; carry both abroad. Some countries ask for their own permit or a translation, so confirm the rental company's and that country's rules before travelling. Claims of buying an IDP from a fake site can be fraudulent.</p>"
+  }
+},
+{
+  "id": "vahan-fitness-certificate",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Vahan Fitness Certificate Kaise Banayein: Online Aavedan Karein",
+    "en": "Vehicle Fitness Certificate: How to Apply Online on Vahan"
+  },
+  "excerpt": {
+    "hi": "Vahan fitness certificate commercial gaadiyon ke liye Vahan portal se online aavedan hota hai, phir gaadi ki jaanch hoti hai. Yogyata, dastavej aur prakriya yahan jaanein.",
+    "en": "Apply online for a vehicle fitness certificate for commercial vehicles on the Vahan portal, followed by vehicle inspection. Learn eligibility, documents and process here."
+  },
+  "tags": [
+    "vahan fitness certificate",
+    "fitness certificate online",
+    "commercial vehicle fitness",
+    "gaadi fitness kaise banayein",
+    "vahan parivahan fitness",
+    "fitnes certificate"
+  ],
+  "official": {
+    "name": "Vahan Parivahan",
+    "url": "https://vahan.parivahan.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Vahan Fitness Certificate Online Kaise Banayein | Gaadi Fitness",
+      "description": "Vahan fitness certificate ke liye vahan.parivahan.gov.in par online aavedan karein. Gaadi jaanch, dastavej, shulk aur renewal ki jaankari yahan padhein.",
+      "keywords": "fitness certificate online, vahan fitness, commercial vehicle fitness, parivahan fitness certificate, gaadi fitness renewal"
+    }
+  },
+  "body": {
+    "hi": "<p>Vahan fitness certificate ye praman hai ki gaadi sadak par chalne layak surakshit haalat me hai. Khaas taur par commercial aur transport gaadiyon ke liye samay-samay par fitness jaanch anivarya hoti hai, aur bina valid fitness ke gaadi chalane par jurmana, permit aur beema teeno par asar pad sakta hai. Aavedan aur shulk Vahan portal par online hota hai, lekin gaadi ki asal jaanch nirdharit kendra ya RTO par sharirik roop se hoti hai, isliye sirf online form bhar dena kaafi nahi hai. Jaanch se pehle brake, light, tyre, horn aur dhuaan (PUC) jaise bindu theek kara lene se dobara chakkar bach jata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Vehicle fitness certificate / renewal</td></tr><tr><td>Official portal</td><td>vahan.parivahan.gov.in</td></tr><tr><td>Kiske liye</td><td>Mukhya roop se commercial/transport gaadiyan</td></tr><tr><td>Jaanch</td><td>Nirdharit kendra/RTO par gaadi ki sharirik jaanch</td></tr><tr><td>Shulk</td><td>Gaadi shreni ke anusaar portal par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Gaadi ka registration record Vahan system me hona chahiye aur RC jaankari sahi honi chahiye.</li><li>Fitness ki avadhi gaadi ke prakar aur umar ke hisaab se tay hoti hai; apni gaadi ki due tareekh RC/record me dekhein.</li><li>Beema, PUC aur tax sambandhi dues clear hona aam taur par zaroori hota hai.</li><li>Gaadi jaanch ke din upasthit karani hogi; malik ki jagah adhikrit vyakti jaye to dastavej saath rakhein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Registration Certificate (RC)</li><li>Valid beema (insurance) aur PUC certificate</li><li>Tax raseed / dues clear hone ka praman</li><li>Malik ka pehchan patra</li></ul><h3>Kaise karein</h3><ol><li>vahan.parivahan.gov.in par vehicle sambandhi sevaon me fitness vikalp chunein.</li><li>Gaadi ka registration number daalkar record kholein.</li><li>Fitness aavedan bharein aur shulk online jama karein.</li><li>Di gayi tareekh/kendra par gaadi jaanch ke liye le jayein.</li><li>Jaanch pass hone par certificate download karein aur status portal par dekhein.</li></ol><h3>Dhyaan dein</h3><p>Bina jaanch ke fitness certificate dilane ka daava karne walon se savdhaan rahein; ye gair-kanooni hai aur durghatna par beema claim ruk sakta hai. Jaanch me fail hone par batayi gayi khaamiyan theek karke dobara jaanch karayein, aur certificate ki expiry tareekh diary me note kar lein.</p>",
+    "en": "<p>A vehicle fitness certificate proves that the vehicle is in a safe condition to run on the road. Periodic fitness inspection is mandatory especially for commercial and transport vehicles, and driving without valid fitness can affect fines, permit and insurance. The application and fee are online on the Vahan portal, but the actual vehicle inspection happens physically at the designated centre or RTO, so merely filling the online form is not enough. Getting brakes, lights, tyres, horn and smoke (PUC) fixed before inspection saves a repeat visit.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Vehicle fitness certificate / renewal</td></tr><tr><td>Official portal</td><td>vahan.parivahan.gov.in</td></tr><tr><td>For whom</td><td>Mainly commercial/transport vehicles</td></tr><tr><td>Inspection</td><td>Physical vehicle inspection at centre/RTO</td></tr><tr><td>Fee</td><td>Check on portal as per vehicle class</td></tr></table><h3>Eligibility</h3><ul><li>The vehicle's registration record should be in the Vahan system with correct RC details.</li><li>Fitness validity depends on vehicle type and age; check your vehicle's due date in the RC/record.</li><li>Insurance, PUC and tax dues generally need to be clear.</li><li>The vehicle must be presented on inspection day; if an authorised person goes instead of the owner, carry documents.</li></ul><h3>Required documents</h3><ul><li>Registration Certificate (RC)</li><li>Valid insurance and PUC certificate</li><li>Tax receipt / proof of cleared dues</li><li>Owner's identity proof</li></ul><h3>How to apply</h3><ol><li>Choose the fitness option under vehicle services on vahan.parivahan.gov.in.</li><li>Open the record by entering the vehicle registration number.</li><li>Fill the fitness application and pay the fee online.</li><li>Take the vehicle for inspection on the given date/centre.</li><li>After passing inspection, download the certificate and check status on the portal.</li></ol><h3>Please note</h3><p>Beware of anyone promising a fitness certificate without inspection; it is illegal and can block an insurance claim after an accident. If the vehicle fails, fix the pointed defects and get it re-inspected, and note the certificate expiry date in your diary.</p>"
+  }
+},
+{
+  "id": "up-vahan-tax-online",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Vahan Tax Online Kaise Bharein: Road Tax Payment Ghar Baithe",
+    "en": "UP Vehicle Tax Online: How to Pay Road Tax in Uttar Pradesh"
+  },
+  "excerpt": {
+    "hi": "UP vahan tax online Vahan portal par registration number se bhara jata hai. Commercial gaadi ka tax, dues check aur raseed download ki jaankari yahan padhein.",
+    "en": "Pay UP vehicle tax online on the Vahan portal using the registration number. Learn about commercial vehicle tax, checking dues and downloading the receipt here."
+  },
+  "tags": [
+    "up vahan tax online",
+    "up road tax payment",
+    "uttar pradesh vehicle tax",
+    "vahan tax kaise bharein",
+    "up rto tax online",
+    "road tex online up"
+  ],
+  "official": {
+    "name": "UP Transport Department",
+    "url": "https://transport.up.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Vahan Tax Online Kaise Bharein | Road Tax Payment UP",
+      "description": "UP vahan tax online Vahan portal par gaadi number se bharein. Road tax dues check, commercial tax, payment aur raseed download ki poori jaankari yahan jaanein.",
+      "keywords": "up vahan tax, up road tax online, vehicle tax uttar pradesh, vahan pay tax, up transport tax"
+    }
+  },
+  "body": {
+    "hi": "<p>UP vahan tax online bharne se RTO counter ki line aur agent ka kharcha dono bachte hain. Private gaadiyon ka tax aam taur par registration ke samay ek baar lagta hai, jabki commercial aur transport gaadiyon ka tax nirdharit avadhi ke hisaab se baar-baar bharna padta hai. Vahan portal par gaadi ka registration number daalne se dues ki jaankari khulti hai aur online payment ke baad raseed download ho jati hai. Tax samay par na bharne par jurmana badhta rehta hai aur permit, fitness jaise kaam bhi atak sakte hain, isliye due tareekh se pehle payment karna hi samajhdari hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>UP vehicle/road tax online payment</td></tr><tr><td>Official portal</td><td>Vahan (parivahan.gov.in) / UP Transport Department</td></tr><tr><td>Zaroori</td><td>Gaadi registration number, chassis ke ank</td></tr><tr><td>Kiske liye</td><td>Khaas taur par commercial/transport gaadiyan</td></tr><tr><td>Raseed</td><td>Payment ke baad online download</td></tr></table><h3>Yogyata</h3><ul><li>Gaadi UP me registered honi chahiye aur uska record Vahan system me hona chahiye.</li><li>Registration number aur chassis number ke antim ank sahi hone chahiye, warna record nahi khulega.</li><li>Registered mobile par OTP aa sakta hai, isliye purana mobile band ho to pehle RTO se update karayein.</li><li>Tax ki rakam gaadi shreni, avadhi aur dues ke hisaab se portal par hi dikhegi.</li></ul><h3>Zaroori dastavej</h3><ul><li>Gaadi ka registration number (RC)</li><li>Chassis number ke antim ank</li><li>Registered mobile phone</li><li>Online payment ke liye UPI/card/net banking</li></ul><h3>Kaise karein</h3><ol><li>Parivahan/Vahan portal par vehicle sevaon me Pay Tax vikalp chunein.</li><li>Rajya Uttar Pradesh aur apna RTO chunein, phir registration number bharein.</li><li>Chassis ank aur OTP se verify karke dues ki jaankari dekhein.</li><li>Tax avadhi chunein, rakam jaanchkar online payment karein.</li><li>Raseed download karke surakshit rakhein aur gaadi ke kagazon ke saath rakhein.</li></ol><h3>Dhyaan dein</h3><p>Payment sirf official portal par karein; kisi ke bheje link ya QR par tax ke naam se paisa na bhejein. Paisa kat jaye aur raseed na mile to dobara payment karne se pehle portal par transaction status jaanchein aur bank statement ke saath RTO se sampark karein.</p>",
+    "en": "<p>Paying UP vehicle tax online saves both the RTO counter queue and agent charges. Private vehicles usually pay tax once at registration, while commercial and transport vehicles pay repeatedly for fixed periods. On the Vahan portal, entering the registration number opens the dues and after online payment the receipt can be downloaded. Late tax keeps adding penalty and can also block work like permit and fitness, so paying before the due date is the sensible course.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>UP vehicle/road tax online payment</td></tr><tr><td>Official portal</td><td>Vahan (parivahan.gov.in) / UP Transport Department</td></tr><tr><td>Required</td><td>Vehicle registration number, chassis digits</td></tr><tr><td>For whom</td><td>Especially commercial/transport vehicles</td></tr><tr><td>Receipt</td><td>Downloadable online after payment</td></tr></table><h3>Eligibility</h3><ul><li>The vehicle should be registered in UP with its record in the Vahan system.</li><li>Registration number and last chassis digits must be correct, otherwise the record will not open.</li><li>An OTP may come on the registered mobile, so update an old mobile at the RTO first if needed.</li><li>The tax amount is shown on the portal based on vehicle class, period and dues.</li></ul><h3>Required documents</h3><ul><li>Vehicle registration number (RC)</li><li>Last digits of chassis number</li><li>Registered mobile phone</li><li>UPI/card/net banking for online payment</li></ul><h3>How to apply</h3><ol><li>Choose the Pay Tax option under vehicle services on the Parivahan/Vahan portal.</li><li>Select state Uttar Pradesh and your RTO, then enter the registration number.</li><li>Verify with chassis digits and OTP and view the dues.</li><li>Choose the tax period, check the amount and pay online.</li><li>Download the receipt, keep it safe and place it with the vehicle papers.</li></ol><h3>Please note</h3><p>Pay only on the official portal; do not send money to links or QR codes sent by anyone in the name of tax. If money is deducted but no receipt appears, check transaction status on the portal before paying again and contact the RTO with your bank statement.</p>"
+  }
+},
+{
+  "id": "up-property-registry-stamp-duty",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Property Registry Stamp Duty Kitna Lagta Hai: Hisab Jaanein",
+    "en": "UP Property Registry Stamp Duty: How Much Is Charged"
+  },
+  "excerpt": {
+    "hi": "UP property registry me stamp duty aur registration fee IGRSUP portal par calculator se jaanein. Circle rate, mahila chhoot aur registry ki prakriya yahan padhein.",
+    "en": "Check stamp duty and registration fee for UP property registry with the calculator on the IGRSUP portal. Read about circle rate, women's concession and the registry process."
+  },
+  "tags": [
+    "up property registry stamp duty",
+    "registry me kitna kharcha up",
+    "igrsup stamp duty calculator",
+    "jamin registry fees up",
+    "stamp duty uttar pradesh",
+    "regestry stamp duty up"
+  ],
+  "official": {
+    "name": "IGRSUP (Stamp & Registration, UP)",
+    "url": "https://igrsup.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Property Registry Stamp Duty Kitna Lagta Hai | IGRSUP Hisab",
+      "description": "UP property registry stamp duty aur registration fee igrsup.gov.in calculator se jaanein. Circle rate par hisab, mahila chhoot aur registry steps yahan padhein.",
+      "keywords": "up stamp duty, property registry up, igrsup calculator, registration fee up, circle rate stamp duty"
+    }
+  },
+  "body": {
+    "hi": "<p>UP property registry stamp duty ka hisab samajhna registry se pehle sabse zaroori hai, kyunki yahi kharcha sauda pakka karne ke baad achanak bojh ban sakta hai. Stamp duty aur registration fee sampatti ke sauda mulya ya circle rate ke hisaab se bane mulya, dono me jo zyada ho, us par lagti hai. IGRSUP portal par stamp-registration shulk calculator aur mulyankan suchi (circle rate list) dono uplabdh hain, jinse ghar baithe andaza lag jata hai. Mahila khariddar ko niyamon ke anusaar chhoot mil sakti hai, lekin uski seema aur shartein samay-samay par badalti hain, isliye antim hisab portal aur sub-registrar karyalaya se pakka karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Property registry: stamp duty + registration fee</td></tr><tr><td>Official portal</td><td>igrsup.gov.in (Stamp & Registration Dept., UP)</td></tr><tr><td>Hisab ka aadhaar</td><td>Sauda mulya ya circle rate mulya, jo zyada ho</td></tr><tr><td>Calculator</td><td>Portal par stamp-nibandhan shulk calculator</td></tr><tr><td>Chhoot</td><td>Mahila khariddar ko niyamanusaar; portal par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Sampatti UP me sthit honi chahiye aur uska circle rate sambandhit sub-registrar kshetra ki suchi me dekha jayega.</li><li>Bikreta ke paas sampatti ka spasht adhikar aur pichhli registry/khatauni jaise kagaz hone chahiye.</li><li>Khariddar aur bikreta dono ke pehchan patra aur photo registry ke samay lagte hain.</li><li>Kheti ki jameen ho to jameen ke prakar aur upyog sambandhi niyam pehle jaanch lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Sampatti ke kagaz: pichhli registry, khatauni/khasra</li><li>Khariddar-bikreta ke Aadhaar/PAN aur photo</li><li>Gavahon ke pehchan patra</li><li>E-stamp / shulk bhugtan ka praman</li></ul><h3>Kaise karein</h3><ol><li>igrsup.gov.in par mulyankan suchi me apne kshetra ka circle rate dekhein.</li><li>Stamp-nibandhan shulk calculator me mulya bharkar kul kharcha jaanein.</li><li>Dastavej (bainama) taiyaar karke e-stamp aur shulk ka bhugtan karein.</li><li>Sub-registrar karyalaya me appointment ke anusaar dono paksh aur gavaah upasthit hon.</li><li>Registry ke baad dastavej ki copy lein aur phir dakhil-kharij (mutation) zaroor karayein.</li></ol><h3>Dhyaan dein</h3><p>Registry ho jane se khatauni me naam apne aap nahi badalta; dakhil-kharij alag se karana padta hai. Sauda mulya kam dikhakar stamp duty bachane ki koshish par baad me notice aur jurmana aa sakta hai. Kagaz ki jaanch ke liye bharosemand vakil ki salaah lena bade saudo me surakshit rehta hai.</p>",
+    "en": "<p>Understanding UP property registry stamp duty before registration is essential, because this cost can become a sudden burden after the deal is finalised. Stamp duty and registration fee are charged on whichever is higher: the deal value of the property or the value worked out from the circle rate. The IGRSUP portal has both a stamp-registration fee calculator and the valuation list (circle rate list), giving an estimate from home. A woman buyer may get a concession under the rules, but its limit and conditions change from time to time, so confirm the final calculation on the portal and at the sub-registrar office.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Property registry: stamp duty + registration fee</td></tr><tr><td>Official portal</td><td>igrsup.gov.in (Stamp & Registration Dept., UP)</td></tr><tr><td>Basis</td><td>Deal value or circle-rate value, whichever is higher</td></tr><tr><td>Calculator</td><td>Stamp-registration fee calculator on portal</td></tr><tr><td>Concession</td><td>For woman buyers as per rules; check portal</td></tr></table><h3>Eligibility</h3><ul><li>The property must be in UP and its circle rate is seen in the concerned sub-registrar area's list.</li><li>The seller should have clear title and papers such as previous registry/khatauni.</li><li>Identity proof and photos of both buyer and seller are needed at registration.</li><li>For agricultural land, check rules about land type and use beforehand.</li></ul><h3>Required documents</h3><ul><li>Property papers: previous registry, khatauni/khasra</li><li>Buyer-seller Aadhaar/PAN and photos</li><li>Witnesses' identity proof</li><li>E-stamp / fee payment proof</li></ul><h3>How to apply</h3><ol><li>Check your area's circle rate in the valuation list on igrsup.gov.in.</li><li>Enter the value in the stamp-registration fee calculator to know the total cost.</li><li>Prepare the deed and pay e-stamp and fees.</li><li>Both parties and witnesses appear at the sub-registrar office as per appointment.</li><li>Collect the deed copy after registration and then definitely get mutation (dakhil-kharij) done.</li></ol><h3>Please note</h3><p>Registration does not automatically change the name in the khatauni; mutation must be done separately. Showing a lower deal value to save stamp duty can bring notice and penalty later. Taking a trusted lawyer's advice to check papers is safer in large deals.</p>"
+  }
+},
+{
+  "id": "up-circle-rate-jameen",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Circle Rate Jameen Ka Kaise Dekhein: Mulyankan Suchi Online",
+    "en": "UP Circle Rate for Land: How to Check the Valuation List Online"
+  },
+  "excerpt": {
+    "hi": "UP circle rate jameen ka igrsup.gov.in par mulyankan suchi me jila aur sub-registrar karyalaya chunke dekhein. DM rate, registry mulya aur stamp duty se sambandh jaanein.",
+    "en": "Check the UP circle rate for land in the valuation list on igrsup.gov.in by choosing district and sub-registrar office. Learn about DM rate and its link with stamp duty."
+  },
+  "tags": [
+    "up circle rate jameen",
+    "circle rate kaise dekhe up",
+    "mulyankan suchi igrsup",
+    "dm rate jameen up",
+    "jamin ka circle rate",
+    "sarkil rate up"
+  ],
+  "official": {
+    "name": "IGRSUP (Stamp & Registration, UP)",
+    "url": "https://igrsup.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Circle Rate Jameen Ka Kaise Dekhein Online | Mulyankan Suchi",
+      "description": "UP circle rate jameen ka igrsup.gov.in mulyankan suchi me dekhein. Jila, sub-registrar chunke DM rate jaanne aur stamp duty hisab ki jaankari yahan padhein.",
+      "keywords": "up circle rate, mulyankan suchi, dm rate up, igrsup circle rate, jameen circle rate"
+    }
+  },
+  "body": {
+    "hi": "<p>UP circle rate jameen ya makaan ki woh nyuntam sarkari keemat hai jiske aadhaar par registry ka mulya tay hota hai; ise DM rate ya mulyankan suchi bhi kehte hain. Har jile me jiladhikari kshetra, gaon-mohalla, sadak aur jameen ke prakar ke hisaab se rate tay karte hain, isliye ek hi jile me alag-alag jagah ke rate me bada antar ho sakta hai. IGRSUP portal par mulyankan suchi me jila aur sub-registrar karyalaya chunke apne kshetra ki suchi dekhi ja sakti hai. Sauda karne se pehle circle rate jaan lene se stamp duty ka andaza bhi lag jata hai aur bikreta ki maangi keemat ka mulyankan bhi ho jata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Circle rate (mulyankan suchi) dekhna</td></tr><tr><td>Official portal</td><td>igrsup.gov.in</td></tr><tr><td>Rate tay karta hai</td><td>Jiladhikari (DM), jila star par</td></tr><tr><td>Upyog</td><td>Registry mulya aur stamp duty ka aadhaar</td></tr><tr><td>Shulk</td><td>Suchi dekhna portal par uplabdh hai</td></tr></table><h3>Yogyata</h3><ul><li>Aapko sampatti ka jila aur sambandhit sub-registrar karyalaya pata hona chahiye.</li><li>Gaon/mohalla, sadak aur jameen ka prakar (aabadi, krishi aadi) pata ho to sahi rate milega.</li><li>Suchi samay-samay par sanshodhit hoti hai, isliye registry ke samay taaza suchi hi dekhein.</li><li>Kone ki jameen, chaudi sadak ya vishesh sthiti par atirikt mulya ke niyam suchi me diye hote hain.</li></ul><h3>Zaroori dastavej</h3><ul><li>Sampatti ka pata: jila, tehsil, gaon/mohalla</li><li>Jameen ka kshetrafal aur prakar</li><li>Khasra number (ho to)</li></ul><h3>Kaise karein</h3><ol><li>igrsup.gov.in kholein aur mulyankan suchi vikalp chunein.</li><li>Apna jila aur sub-registrar karyalaya chunein, captcha bharein.</li><li>Khuli suchi me apna gaon/mohalla ya sadak khojkar rate note karein.</li><li>Kshetrafal se guna karke sampatti ka sarkari mulya nikalein.</li><li>Phir shulk calculator se stamp duty aur registration fee ka andaza lagayein.</li></ol><h3>Dhyaan dein</h3><p>Circle rate bazaar bhav nahi hota; asal sauda isse upar-neeche ho sakta hai, lekin registry mulya isse kam aam taur par maanya nahi hota. Suchi lambi hoti hai, isliye galat gaon ya galat shreni ka rate padhne se hisab bigad sakta hai; shanka ho to sub-registrar karyalaya se pushti kar lein.</p>",
+    "en": "<p>The UP circle rate is the minimum government value of land or a house on which the registry value is decided; it is also called DM rate or valuation list. In each district the District Magistrate fixes rates by area, village-locality, road and land type, so rates can differ widely within one district. On the IGRSUP portal, the valuation list can be viewed by choosing the district and sub-registrar office. Knowing the circle rate before a deal helps estimate stamp duty and judge the price the seller is asking.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Viewing circle rate (valuation list)</td></tr><tr><td>Official portal</td><td>igrsup.gov.in</td></tr><tr><td>Fixed by</td><td>District Magistrate (DM), at district level</td></tr><tr><td>Use</td><td>Basis of registry value and stamp duty</td></tr><tr><td>Fee</td><td>List viewing is available on the portal</td></tr></table><h3>Eligibility</h3><ul><li>You should know the property's district and concerned sub-registrar office.</li><li>Knowing village/locality, road and land type (residential, agricultural etc.) gives the correct rate.</li><li>The list is revised from time to time, so check the latest list at registration time.</li><li>Rules for extra value on corner plots, wide roads or special locations are given in the list.</li></ul><h3>Required documents</h3><ul><li>Property address: district, tehsil, village/locality</li><li>Land area and type</li><li>Khasra number (if available)</li></ul><h3>How to apply</h3><ol><li>Open igrsup.gov.in and choose the valuation list option.</li><li>Select your district and sub-registrar office and fill the captcha.</li><li>Find your village/locality or road in the list and note the rate.</li><li>Multiply by area to get the government value of the property.</li><li>Then estimate stamp duty and registration fee with the fee calculator.</li></ol><h3>Please note</h3><p>The circle rate is not the market price; the actual deal can be above or below it, but a registry value below it is generally not accepted. The list is long, so reading the wrong village or category rate can spoil the calculation; if in doubt, confirm from the sub-registrar office.</p>"
+  }
+},
+{
+  "id": "up-dakhil-kharij-mutation",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Dakhil Kharij Mutation Kaise Karein: Khatauni Me Naam Chadhayein",
+    "en": "UP Dakhil Kharij Mutation: How to Get Your Name in Khatauni"
+  },
+  "excerpt": {
+    "hi": "UP dakhil kharij mutation registry ya virasat ke baad khatauni me naam chadhane ke liye hota hai. Aavedan, dastavej, tehsil prakriya aur status ki jaankari yahan padhein.",
+    "en": "UP dakhil kharij mutation updates the khatauni after registry or inheritance. Read about application, documents, tehsil process and status checking here."
+  },
+  "tags": [
+    "up dakhil kharij",
+    "mutation kaise karein up",
+    "khatauni me naam chadhana",
+    "dakhil kharij online up",
+    "namantaran up",
+    "dakhil kharij status"
+  ],
+  "official": {
+    "name": "UP Bhulekh (Revenue Department, UP)",
+    "url": "https://upbhulekh.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Dakhil Kharij Mutation Kaise Karein | Khatauni Naam",
+      "description": "UP dakhil kharij mutation registry ke baad khatauni me naam chadhane ke liye karein. Aavedan, dastavej, tehsil sunwai aur status ki jaankari yahan jaanein.",
+      "keywords": "dakhil kharij up, mutation uttar pradesh, khatauni naam chadhana, upbhulekh mutation, namantaran"
+    }
+  },
+  "body": {
+    "hi": "<p>UP dakhil kharij, jise mutation ya namantaran bhi kehte hain, registry, virasat, daan ya bantware ke baad khatauni me naye malik ka naam darj karane ki prakriya hai. Bahut se log registry karakar nishchint ho jate hain, lekin jab tak dakhil-kharij nahi hota, sarkari record me purana malik hi dikhta hai aur aage bechne, loan ya muavze me dikkat aati hai. Aavedan tehsil star par hota hai aur jaankari UP Bhulekh portal par khatauni dekhkar jaanchi ja sakti hai. Samay par aavedan karne se aapatti aur vivaad ki sambhavna kam ho jati hai, isliye registry ke turant baad ye kadam uthana chahiye.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Dakhil-kharij (mutation/namantaran)</td></tr><tr><td>Record portal</td><td>upbhulekh.gov.in (khatauni dekhne ke liye)</td></tr><tr><td>Kab karein</td><td>Registry/virasat ke turant baad</td></tr><tr><td>Kahan</td><td>Sambandhit tehsil / rajswa vibhag</td></tr><tr><td>Shulk</td><td>Niyamanusaar; tehsil/portal par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Sampatti UP me honi chahiye aur uska khata-khasra record Bhulekh me hona chahiye.</li><li>Registry wale case me panjikrit bainama, virasat me mrityu praman patra aur varis sambandhi kagaz lagte hain.</li><li>Aavedan ke baad aapatti ka samay milta hai; vivaad ho to sunwai ke baad nirnay hota hai.</li><li>Naam chadhne ke baad nayi khatauni nikaalkar jaanchna zaroori hai.</li></ul><h3>Zaroori dastavej</h3><ul><li>Registry ki copy / virasat ke kagaz</li><li>Khatauni aur khasra ki jaankari</li><li>Aavedak ka Aadhaar aur photo</li><li>Mrityu praman patra (virasat ke case me)</li></ul><h3>Kaise karein</h3><ol><li>Pehle upbhulekh.gov.in par apni khatauni dekhkar khata-khasra pakka karein.</li><li>Tehsil me dakhil-kharij ka aavedan dastavejon ke saath jama karein (online suvidha ho to portal se karein).</li><li>Aavedan ki raseed/sankhya surakshit rakhein aur sunwai ki tareekh note karein.</li><li>Lekhpal jaanch aur aapatti avadhi ke baad aadesh ka intezaar karein.</li><li>Aadesh ke baad Bhulekh par nayi khatauni me apna naam jaanch lein.</li></ol><h3>Dhyaan dein</h3><p>Dakhil-kharij sirf rajswa record sudhaarta hai, ye malikana haq ka antim praman nahi mana jata; vivaad ho to nyayalaya ka rasta alag hai. Kisi ko bina raseed paisa na dein aur har tareekh par upasthit rahein, kyunki gair-haziri me case latak sakta hai.</p>",
+    "en": "<p>UP dakhil kharij, also called mutation or namantaran, is the process of entering the new owner's name in the khatauni after registry, inheritance, gift or partition. Many people relax after registration, but until mutation is done the government record shows the old owner, causing trouble in future sale, loans or compensation. The application is made at tehsil level and information can be checked through the khatauni on the UP Bhulekh portal. Applying on time reduces chances of objections and disputes, so this step should be taken immediately after registration.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Dakhil-kharij (mutation/namantaran)</td></tr><tr><td>Record portal</td><td>upbhulekh.gov.in (to view khatauni)</td></tr><tr><td>When</td><td>Immediately after registry/inheritance</td></tr><tr><td>Where</td><td>Concerned tehsil / revenue department</td></tr><tr><td>Fee</td><td>As per rules; check at tehsil/portal</td></tr></table><h3>Eligibility</h3><ul><li>The property must be in UP with its khata-khasra record in Bhulekh.</li><li>Registry cases need the registered deed; inheritance needs death certificate and heir-related papers.</li><li>After application, time is given for objections; if there is a dispute, decision follows a hearing.</li><li>After the name is entered, taking out and checking the fresh khatauni is essential.</li></ul><h3>Required documents</h3><ul><li>Registry copy / inheritance papers</li><li>Khatauni and khasra details</li><li>Applicant's Aadhaar and photo</li><li>Death certificate (in inheritance cases)</li></ul><h3>How to apply</h3><ol><li>First confirm khata-khasra by viewing your khatauni on upbhulekh.gov.in.</li><li>Submit the mutation application with documents at the tehsil (or through the portal if online facility exists).</li><li>Keep the application receipt/number safe and note the hearing date.</li><li>Wait for the order after lekhpal enquiry and the objection period.</li><li>After the order, check your name in the fresh khatauni on Bhulekh.</li></ol><h3>Please note</h3><p>Mutation only corrects the revenue record; it is not treated as final proof of ownership, and disputes go through court separately. Do not pay anyone without a receipt and attend every date, because absence can stall the case.</p>"
+  }
+},
+{
+  "id": "up-parivar-register-nakal",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Parivar Register Nakal Kaise Nikalein: Kutumb Register Copy",
+    "en": "UP Parivar Register Copy: How to Get Family Register Nakal"
+  },
+  "excerpt": {
+    "hi": "UP parivar register nakal gram panchayat se milti hai aur kai sarkari kaamon me lagti hai. Aavedan, dastavej, naam judwana-ghatwana aur shulk ki jaankari yahan padhein.",
+    "en": "The UP parivar register copy is issued by the gram panchayat and needed for many government works. Read about application, documents, adding/removing names and fee here."
+  },
+  "tags": [
+    "up parivar register nakal",
+    "kutumb register copy up",
+    "parivar register kaise nikalein",
+    "gram panchayat parivar register",
+    "parivar register me naam",
+    "parivar rejister nakal"
+  ],
+  "official": {
+    "name": "eDistrict UP",
+    "url": "https://edistrict.up.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Parivar Register Nakal Kaise Nikalein | Kutumb Register",
+      "description": "UP parivar register nakal gram panchayat se kaise lein, naam kaise judwayein. Dastavej aur aavedan ki poori jaankari yahan step by step padhein.",
+      "keywords": "parivar register nakal, kutumb register up, parivar register copy, gram panchayat register, edistrict up"
+    }
+  },
+  "body": {
+    "hi": "<p>UP parivar register nakal gaon ke parivaron ka sarkari record hai jo gram panchayat star par rakha jata hai. Isme parivar ke mukhiya samet sabhi sadasyon ke naam, umar aur sambandh darj hote hain, isliye ye nakal aay, jaati, niwas, pension, virasat aur kai yojnaon ke aavedan me maangi jati hai. Nakal ke liye gram panchayat adhikari ya sachiv se sampark karna hota hai, aur kuchh sevaein eDistrict portal ke madhyam se bhi uplabdh hoti hain. Naam galat ho, naya sadasya judna ho ya mrityu ke baad naam hatna ho, to pehle register me sudhaar karana zaroori hai, warna har jagah wahi galti dohraati rahegi.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Parivar (kutumb) register ki nakal</td></tr><tr><td>Kahan se</td><td>Gram panchayat (sachiv/adhikari); kuchh seva eDistrict par</td></tr><tr><td>Official portal</td><td>edistrict.up.gov.in</td></tr><tr><td>Upyog</td><td>Praman patra, pension, yojna, virasat aadi</td></tr><tr><td>Shulk</td><td>Niyamanusaar; panchayat/portal par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Parivar ka naam usi gram panchayat ke register me darj hona chahiye jahan aap rehte hain.</li><li>Naam judwane ke liye janm praman, vivah praman ya sambandh ka saboot maanga ja sakta hai.</li><li>Mrityu ke baad naam hatane ke liye mrityu praman patra lagta hai.</li><li>Shahar kshetra me ye vyavastha alag hoti hai; nagar nikay se jaankari lein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Parivar mukhiya ka Aadhaar / pehchan patra</li><li>Ration card ya purani nakal (ho to)</li><li>Naam judwane/hatane ke saboot (janm/mrityu/vivah praman)</li></ul><h3>Kaise karein</h3><ol><li>Apni gram panchayat ke sachiv/adhikari se parivar register nakal ke liye sampark karein.</li><li>Aavedan ke saath pehchan patra aur zaroori saboot dein.</li><li>Register me darj naam aur umar dhyaan se jaanch lein; galti ho to sudhaar ka aavedan dein.</li><li>Nirdharit shulk dekar hastaksharit nakal praapt karein.</li><li>Nakal ki photo copy aur scan surakshit rakhein taaki baar-baar na nikalwani pade.</li></ol><h3>Dhyaan dein</h3><p>Nakal lete samay har sadasya ka naam, umar aur sambandh Aadhaar se milakar dekhein; chhoti galti aage chalke bade aavedan rukwa sakti hai. Bina hastakshar-mohar wali nakal aam taur par maanya nahi hoti, isliye adhikari ke hastakshar pakke kar lein.</p>",
+    "en": "<p>The UP parivar register copy is the government record of village families maintained at gram panchayat level. It records all members including the family head with age and relation, so this copy is asked for in income, caste, residence, pension, inheritance and many scheme applications. For the copy, contact the gram panchayat officer or secretary, and some services are also available through the eDistrict portal. If a name is wrong, a new member is to be added or a name removed after death, first get the register corrected, otherwise the same mistake repeats everywhere.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Copy of parivar (kutumb) register</td></tr><tr><td>From where</td><td>Gram panchayat (secretary/officer); some services on eDistrict</td></tr><tr><td>Official portal</td><td>edistrict.up.gov.in</td></tr><tr><td>Use</td><td>Certificates, pension, schemes, inheritance etc.</td></tr><tr><td>Fee</td><td>As per rules; check at panchayat/portal</td></tr></table><h3>Eligibility</h3><ul><li>The family must be recorded in the register of the gram panchayat where you live.</li><li>Adding a name may need birth certificate, marriage proof or evidence of relation.</li><li>Removing a name after death needs the death certificate.</li><li>In urban areas the arrangement differs; ask the municipal body.</li></ul><h3>Required documents</h3><ul><li>Family head's Aadhaar / identity proof</li><li>Ration card or old copy (if available)</li><li>Proof for adding/removing names (birth/death/marriage certificate)</li></ul><h3>How to apply</h3><ol><li>Contact your gram panchayat secretary/officer for the parivar register copy.</li><li>Submit the application with identity proof and required evidence.</li><li>Carefully check names and ages in the register; apply for correction if there is an error.</li><li>Pay the prescribed fee and collect the signed copy.</li><li>Keep a photocopy and scan safe so you do not need to get it repeatedly.</li></ol><h3>Please note</h3><p>While taking the copy, match every member's name, age and relation with Aadhaar; a small error can block a big application later. A copy without signature and seal is generally not accepted, so ensure the officer's signature.</p>"
+  }
+},
+{
+  "id": "up-parivar-id-kutumb",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Parivar ID Kutumb Kaise Banayein: Ek Parivar Ek Pehchan Online",
+    "en": "UP Parivar ID Kutumb: How to Create Family ID Online"
+  },
+  "excerpt": {
+    "hi": "UP Parivar ID (Kutumb) Ek Parivar Ek Pehchan ke tahat parivar ki ek pehchan hai. Online panjikaran, ration card se link aur laabh ki jaankari yahan step by step padhein.",
+    "en": "UP Parivar ID (Kutumb) under Ek Parivar Ek Pehchan gives one identity to a family. Read online registration, ration card linking and benefits step by step here."
+  },
+  "tags": [
+    "up parivar id",
+    "kutumb parivar id kaise banayein",
+    "ek parivar ek pehchan",
+    "family id up online",
+    "parivar id registration",
+    "parivar aidi up"
+  ],
+  "official": {
+    "name": "UP Family ID (Kutumb)",
+    "url": "https://familyid.up.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Parivar ID Kutumb Kaise Banayein Online | Ek Parivar Pehchan",
+      "description": "UP Parivar ID Kutumb online banayein: Ek Parivar Ek Pehchan panjikaran, ration card link, sadasya jodna aur laabh ki jaankari step by step jaanein.",
+      "keywords": "up parivar id, family id up, ek parivar ek pehchan, kutumb id, parivar id online"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Parivar ID, jise Kutumb ID bhi kehte hain, Ek Parivar Ek Pehchan vyavastha ke tahat har parivar ko ek pehchan number deti hai. Iska maksad hai ki sarkari yojnaon ka laabh sahi parivar tak pahunche aur baar-baar wahi jaankari alag-alag jagah na deni pade. Jin parivaron ka ration card hai, unka record aam taur par pehle se system me hota hai; bina ration card wale parivar online panjikaran karke apni Parivar ID bana sakte hain. Panjikaran ke samay parivar ke sadasyon ki sahi jaankari dena bahut zaroori hai, kyunki yahi data aage yojnaon me kaam aayega.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Parivar ID (Kutumb) panjikaran</td></tr><tr><td>Vyavastha</td><td>Ek Parivar Ek Pehchan, Uttar Pradesh</td></tr><tr><td>Official portal</td><td>familyid.up.gov.in</td></tr><tr><td>Ration card wale</td><td>Record aam taur par pehle se uplabdh</td></tr><tr><td>Shulk</td><td>Official portal par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Parivar UP ka niwasi hona chahiye aur mukhiya ka Aadhaar uplabdh hona chahiye.</li><li>Ration card ho to uska number ready rakhein; na ho to naye panjikaran ka vikalp chunein.</li><li>Sabhi sadasyon ke naam, umar aur sambandh sahi-sahi bharein.</li><li>Mobile number wahi dein jo hamesha chalu rahe, kyunki OTP aur suchna usi par aayegi.</li></ul><h3>Zaroori dastavej</h3><ul><li>Parivar mukhiya ka Aadhaar</li><li>Ration card number (ho to)</li><li>Sabhi sadasyon ki jaankari (naam, umar, sambandh)</li><li>Chalu mobile number</li></ul><h3>Kaise karein</h3><ol><li>familyid.up.gov.in kholein aur panjikaran/login vikalp chunein.</li><li>Ration card hai to usse apna record khojein; nahi hai to naya panjikaran karein.</li><li>Mukhiya aur sadasyon ki jaankari bharkar OTP se verify karein.</li><li>Jaankari jaanchkar submit karein aur Parivar ID number note kar lein.</li><li>Baad me sadasya judne-ghatne par portal par update zaroor karein.</li></ol><h3>Dhyaan dein</h3><p>Parivar ID banwane ke naam par kisi ko paisa ya OTP na dein; panjikaran official portal par hota hai. Galat sadasya jaankari se yojna ka laabh ruk sakta hai, isliye submit se pehle har naam Aadhaar se mila lein.</p>",
+    "en": "<p>UP Parivar ID, also called Kutumb ID, gives every family one identity number under the Ek Parivar Ek Pehchan system. Its purpose is that benefits of government schemes reach the right family and the same information is not given repeatedly at different places. Families with a ration card usually already have their record in the system; families without a ration card can register online and create their Parivar ID. Giving correct member details at registration is very important, because this data will be used in schemes later.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Parivar ID (Kutumb) registration</td></tr><tr><td>System</td><td>Ek Parivar Ek Pehchan, Uttar Pradesh</td></tr><tr><td>Official portal</td><td>familyid.up.gov.in</td></tr><tr><td>Ration card holders</td><td>Record usually already available</td></tr><tr><td>Fee</td><td>Check the official portal</td></tr></table><h3>Eligibility</h3><ul><li>The family should reside in UP and the head's Aadhaar should be available.</li><li>Keep the ration card number ready if you have one; otherwise choose new registration.</li><li>Fill all members' names, ages and relations correctly.</li><li>Give a mobile number that stays active, as OTP and alerts will come on it.</li></ul><h3>Required documents</h3><ul><li>Family head's Aadhaar</li><li>Ration card number (if available)</li><li>All members' details (name, age, relation)</li><li>Active mobile number</li></ul><h3>How to apply</h3><ol><li>Open familyid.up.gov.in and choose registration/login.</li><li>If you have a ration card, search your record with it; otherwise do new registration.</li><li>Fill head and member details and verify with OTP.</li><li>Check the information, submit, and note the Parivar ID number.</li><li>Update the portal whenever members are added or removed later.</li></ol><h3>Please note</h3><p>Do not give money or OTP to anyone for making Parivar ID; registration happens on the official portal. Wrong member details can block scheme benefits, so match every name with Aadhaar before submitting.</p>"
+  }
+},
+{
+  "id": "up-jansunwai-igrs-shikayat",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Jansunwai IGRS Shikayat Online Kaise Karein: Complaint Darj",
+    "en": "UP Jansunwai IGRS Complaint: How to File Online"
+  },
+  "excerpt": {
+    "hi": "UP Jansunwai IGRS par sarkari vibhag ki shikayat online darj karein aur status dekhein. Sandarbh sankhya, dastavej aur shikayat likhne ka sahi tareeka yahan jaanein.",
+    "en": "File a complaint against a government department online on UP Jansunwai IGRS and track its status. Learn about reference number, documents and writing an effective complaint."
+  },
+  "tags": [
+    "up jansunwai shikayat",
+    "igrs complaint up",
+    "jansunwai online complaint",
+    "shikayat kaise karein up",
+    "jansunwai status check",
+    "jan sunwai shikayat"
+  ],
+  "official": {
+    "name": "Jansunwai (IGRS), UP",
+    "url": "https://jansunwai.up.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Jansunwai IGRS Shikayat Online Kaise Karein | Status Check",
+      "description": "UP Jansunwai IGRS shikayat jansunwai.up.nic.in par online darj karein. Vibhag chunna, sandarbh sankhya, status check aur reminder ki jaankari yahan padhein.",
+      "keywords": "jansunwai up, igrs shikayat, up complaint online, jansunwai status, shikayat darj karein"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Jansunwai, jise IGRS bhi kehte hain, Uttar Pradesh sarkar ki ekikrit shikayat vyavastha hai jahan kisi bhi sarkari vibhag, adhikari ya seva se judi shikayat online darj ki ja sakti hai. Shikayat darj hote hi ek sandarbh sankhya milti hai, jisse aap ghar baithe status dekh sakte hain ki shikayat kis adhikari ke paas hai aur kya karwai hui. Daftar ke chakkar aur kagazi aavedan ke muqable ye tareeka tez aur pardarshi hai. Shikayat saaf shabdon me, sahi vibhag chunke aur saboot ke saath darj karne se samadhan ki sambhavna badh jati hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Sarkari shikayat online darj + status</td></tr><tr><td>Official portal</td><td>jansunwai.up.nic.in (IGRS, UP)</td></tr><tr><td>Milta hai</td><td>Sandarbh (reference) sankhya</td></tr><tr><td>Status</td><td>Portal par sankhya se dekhein</td></tr><tr><td>Shulk</td><td>Official portal par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Shikayat UP ke kisi sarkari vibhag, karyalaya ya seva se sambandhit honi chahiye.</li><li>Apna naam, pata aur chalu mobile number dena hota hai taaki sampark ho sake.</li><li>Nyayalaya me vicharadheen mamlo par yahan seemit karwai hoti hai; aise mamle vakil se samjhein.</li><li>Ek hi shikayat baar-baar darj karne se behtar hai purani par reminder bhejna.</li></ul><h3>Zaroori dastavej</h3><ul><li>Apna naam, pata, mobile number</li><li>Shikayat se jude kagaz/saboot (photo/PDF)</li><li>Sambandhit vibhag aur karyalaya ka naam</li></ul><h3>Kaise karein</h3><ol><li>jansunwai.up.nic.in kholein aur shikayat panjikaran vikalp chunein.</li><li>Apni jaankari bharein aur sahi vibhag/karyalaya chunein.</li><li>Shikayat saaf aur sankshipt likhein: kya hua, kab hua, kya chahte hain.</li><li>Saboot upload karke submit karein aur sandarbh sankhya note kar lein.</li><li>Usi sankhya se status dekhte rahein; der ho to portal se reminder bhejein.</li></ol><h3>Dhyaan dein</h3><p>Shikayat me gaali-galauj ya jhoothe aarop na likhein; tathya aur tareekh ke saath likhi shikayat par karwai tez hoti hai. Samadhan se santusht na hon to portal par feedback dein aur aage ki prakriya wahi padhein. Sandarbh sankhya kisi ke saath bekaar share na karein.</p>",
+    "en": "<p>UP Jansunwai, also called IGRS, is the Uttar Pradesh government's integrated grievance system where a complaint about any government department, officer or service can be filed online. On filing, you get a reference number to track status from home: which officer holds the complaint and what action was taken. Compared with office visits and paper applications, this is faster and transparent. Filing in clear words, choosing the right department and attaching evidence improves the chance of resolution.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Online government complaint + status</td></tr><tr><td>Official portal</td><td>jansunwai.up.nic.in (IGRS, UP)</td></tr><tr><td>You get</td><td>Reference number</td></tr><tr><td>Status</td><td>Check on portal with the number</td></tr><tr><td>Fee</td><td>Check the official portal</td></tr></table><h3>Eligibility</h3><ul><li>The complaint should relate to a UP government department, office or service.</li><li>Your name, address and active mobile number are needed for contact.</li><li>Matters pending in court have limited action here; understand such cases with a lawyer.</li><li>Sending a reminder on the old complaint is better than filing the same one repeatedly.</li></ul><h3>Required documents</h3><ul><li>Your name, address, mobile number</li><li>Papers/evidence related to complaint (photo/PDF)</li><li>Concerned department and office name</li></ul><h3>How to apply</h3><ol><li>Open jansunwai.up.nic.in and choose complaint registration.</li><li>Fill your details and select the correct department/office.</li><li>Write the complaint clearly and briefly: what happened, when, and what you want.</li><li>Upload evidence, submit, and note the reference number.</li><li>Track status with that number; send a reminder through the portal if delayed.</li></ol><h3>Please note</h3><p>Do not write abuse or false allegations in the complaint; complaints written with facts and dates get faster action. If not satisfied with the resolution, give feedback on the portal and read the further process there. Do not share the reference number unnecessarily.</p>"
+  }
+},
+{
+  "id": "up-cm-helpline-1076",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP CM Helpline 1076 Par Shikayat Kaise Karein: Number Jaanein",
+    "en": "UP CM Helpline 1076: How to Register a Complaint"
+  },
+  "excerpt": {
+    "hi": "UP CM Helpline 1076 par phone karke sarkari shikayat darj karayein aur sandarbh sankhya lein. Kab call karein, kya jaankari dein aur status kaise dekhein, yahan jaanein.",
+    "en": "Register a government complaint by calling UP CM Helpline 1076 and get a reference number. Learn when to call, what details to give and how to check status here."
+  },
+  "tags": [
+    "up cm helpline 1076",
+    "1076 number shikayat",
+    "cm helpline up complaint",
+    "mukhya mantri helpline",
+    "1076 par call kaise karein",
+    "cm helpline number up"
+  ],
+  "official": {
+    "name": "Jansunwai / CM Helpline, UP",
+    "url": "https://jansunwai.up.nic.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP CM Helpline 1076 Shikayat Kaise Karein | Number Aur Status",
+      "description": "UP CM Helpline 1076 par call karke shikayat darj karayein. Sandarbh sankhya, status check aur Jansunwai sambandh ki jaankari step by step padhein.",
+      "keywords": "cm helpline 1076, up helpline number, 1076 shikayat, jansunwai helpline, mukhya mantri helpline up"
+    }
+  },
+  "body": {
+    "hi": "<p>UP CM Helpline 1076 un nagrikon ke liye hai jo online shikayat nahi kar pate ya jinhe turant apni baat sarkar tak pahunchani hai. Is number par call karke aap sarkari vibhag, adhikari ya seva se judi shikayat darj kara sakte hain, aur aapko ek sandarbh sankhya di jati hai jisse baad me sthiti jaanchi ja sakti hai. Ye vyavastha Jansunwai (IGRS) se judi hai, isliye phone par darj shikayat bhi usi system me aage badhti hai. Call se pehle apni shikayat ke mukhya bindu, sambandhit karyalaya ka naam aur kagaz ready rakhne se baat saaf aur tez hoti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Phone par sarkari shikayat darj</td></tr><tr><td>Number</td><td>1076 (CM Helpline, Uttar Pradesh)</td></tr><tr><td>Judi vyavastha</td><td>Jansunwai (IGRS) — jansunwai.up.nic.in</td></tr><tr><td>Milta hai</td><td>Sandarbh (reference) sankhya</td></tr><tr><td>Shulk</td><td>Call shulk apne operator ke anusaar dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Shikayat UP sarkar ke vibhag, karyalaya ya seva se sambandhit honi chahiye.</li><li>Apna naam, pata aur chalu mobile number batana hoga.</li><li>Aapatkaaleen sthiti (police, ambulance) ke liye sambandhit aapat number par hi call karein, 1076 shikayat ke liye hai.</li><li>Pehle se darj shikayat ho to uski sandarbh sankhya saath rakhein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Apna naam, pata, mobile number</li><li>Shikayat ke mukhya bindu aur tareekhein</li><li>Sambandhit vibhag/karyalaya ka naam</li><li>Purani sandarbh sankhya (ho to)</li></ul><h3>Kaise karein</h3><ol><li>Apne phone se 1076 dial karein.</li><li>Operator ko apna naam, pata aur mobile number batayein.</li><li>Shikayat saaf shabdon me batayein: vibhag, karyalaya, kya hua aur kab.</li><li>Di gayi sandarbh sankhya likh lein aur SMS aaye to surakshit rakhein.</li><li>Baad me Jansunwai portal ya helpline se usi sankhya par status jaanchein.</li></ol><h3>Dhyaan dein</h3><p>Helpline par shant aur saaf bhasha me baat karein; operator sirf shikayat darj karta hai, nirnay sambandhit vibhag leta hai. Koi vyakti helpline ke naam par paisa ya OTP maange to turant savdhaan ho jayein, sarkari shikayat ke liye aisi maang nahi hoti.</p>",
+    "en": "<p>UP CM Helpline 1076 is for citizens who cannot file a complaint online or need to reach the government quickly. By calling this number you can register a complaint about a government department, officer or service, and you are given a reference number to check the position later. This system is linked with Jansunwai (IGRS), so a phone complaint also moves forward in the same system. Keeping the main points of your complaint, the concerned office name and papers ready before the call makes the conversation clear and quick.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Government complaint registration by phone</td></tr><tr><td>Number</td><td>1076 (CM Helpline, Uttar Pradesh)</td></tr><tr><td>Linked system</td><td>Jansunwai (IGRS) — jansunwai.up.nic.in</td></tr><tr><td>You get</td><td>Reference number</td></tr><tr><td>Charges</td><td>Check call charges as per your operator</td></tr></table><h3>Eligibility</h3><ul><li>The complaint should relate to a UP government department, office or service.</li><li>You will need to give your name, address and active mobile number.</li><li>For emergencies (police, ambulance) call the concerned emergency number; 1076 is for complaints.</li><li>If a complaint is already filed, keep its reference number handy.</li></ul><h3>Required documents</h3><ul><li>Your name, address, mobile number</li><li>Main points and dates of the complaint</li><li>Concerned department/office name</li><li>Old reference number (if any)</li></ul><h3>How to apply</h3><ol><li>Dial 1076 from your phone.</li><li>Tell the operator your name, address and mobile number.</li><li>State the complaint clearly: department, office, what happened and when.</li><li>Write down the reference number given and keep any SMS safe.</li><li>Later check status with that number on the Jansunwai portal or helpline.</li></ol><h3>Please note</h3><p>Speak calmly and clearly on the helpline; the operator only registers the complaint, the concerned department decides. If anyone asks for money or OTP in the helpline's name, be alert at once; no such demand is made for a government complaint.</p>"
+  }
+},
+{
+  "id": "up-edistrict-online-sevayein",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP eDistrict Online Sevayein: Aay Jaati Niwas Praman Patra Banayein",
+    "en": "UP eDistrict Online Services: Income, Caste, Domicile Certificates"
+  },
+  "excerpt": {
+    "hi": "UP eDistrict portal par aay, jaati, niwas praman patra samet kai sevayein online milti hain. Panjikaran, aavedan, status aur praman patra download ki jaankari yahan padhein.",
+    "en": "Many services including income, caste and domicile certificates are available online on the UP eDistrict portal. Read registration, application, status and certificate download details."
+  },
+  "tags": [
+    "up edistrict online",
+    "aay praman patra online up",
+    "jaati praman patra up",
+    "niwas praman patra online",
+    "edistrict status check",
+    "e distric up"
+  ],
+  "official": {
+    "name": "eDistrict UP",
+    "url": "https://edistrict.up.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP eDistrict Online Sevayein | Praman Patra Aavedan",
+      "description": "UP eDistrict online sevayein: aay, jaati, niwas praman patra ke liye edistrict.up.gov.in par aavedan, status check aur download ki poori jaankari yahan jaanein.",
+      "keywords": "edistrict up, aay praman patra online, jaati praman patra up, niwas praman patra, edistrict status"
+    }
+  },
+  "body": {
+    "hi": "<p>UP eDistrict online sevayein nagrikon ko tehsil aur daftar ke chakkar se bachati hain. Is portal par aay praman patra, jaati praman patra, niwas (mool niwas) praman patra samet kai sevayon ke liye ghar baithe ya CSC kendra se aavedan hota hai, status online dikhta hai aur taiyaar praman patra download ho jata hai. Har seva ke dastavej aur samay-seema alag hoti hai, isliye aavedan se pehle us seva ki shartein portal par padh lena chahiye. Sahi jaankari aur saaf scan kiye dastavej dene se aavedan bina aapatti ke aage badhta hai aur baar-baar sudhaar ka chakkar nahi lagta.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Seva</td><td>Praman patra aur jila star ki online sevayein</td></tr><tr><td>Official portal</td><td>edistrict.up.gov.in</td></tr><tr><td>Mukhya sevayein</td><td>Aay, jaati, niwas praman patra aadi</td></tr><tr><td>Status/download</td><td>Portal par aavedan sankhya se</td></tr><tr><td>Shulk</td><td>Seva ke anusaar portal/CSC par dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Aavedak UP ka niwasi hona chahiye aur seva uske jile me uplabdh honi chahiye.</li><li>Portal par panjikaran ke liye chalu mobile number aur pehchan jaankari chahiye.</li><li>Har praman patra ke dastavej alag hain; jaise aay ke liye aay sambandhi, jaati ke liye jaati saboot.</li><li>Dastavej saaf scan/photo me, nirdharit aakar me upload karein.</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar / pehchan patra</li><li>Photo</li><li>Seva anusaar saboot (ration card, parivar register, aay/jaati saboot)</li><li>Chalu mobile number</li></ul><h3>Kaise karein</h3><ol><li>edistrict.up.gov.in par panjikaran karke login karein.</li><li>Chahiye wali seva chunein aur uski shartein padhein.</li><li>Form bharein, dastavej upload karein aur shulk (lagu ho to) online dein.</li><li>Aavedan sankhya note karke status portal par dekhte rahein.</li><li>Praman patra taiyaar hone par download karke print aur scan dono rakhein.</li></ol><h3>Dhyaan dein</h3><p>Aavedan reject ho jaye to kaaran portal par padhkar dastavej poora karke dobara aavedan karein; wahi galti dohrane se samay barbaad hota hai. CSC par aavedan karayein to raseed aur aavedan sankhya zaroor lein, aur apna password kisi ke saath share na karein.</p>",
+    "en": "<p>UP eDistrict online services save citizens from rounds of tehsil and offices. On this portal, applications for income certificate, caste certificate, domicile certificate and many other services can be made from home or a CSC centre, status is visible online and the ready certificate can be downloaded. Documents and time limits differ by service, so read that service's conditions on the portal before applying. Giving correct information and clearly scanned documents moves the application forward without objections and avoids repeated corrections.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Service</td><td>Certificates and district-level online services</td></tr><tr><td>Official portal</td><td>edistrict.up.gov.in</td></tr><tr><td>Main services</td><td>Income, caste, domicile certificates etc.</td></tr><tr><td>Status/download</td><td>On portal with application number</td></tr><tr><td>Fee</td><td>Check on portal/CSC as per service</td></tr></table><h3>Eligibility</h3><ul><li>The applicant should reside in UP and the service should be available in their district.</li><li>Registration on the portal needs an active mobile number and identity details.</li><li>Documents differ by certificate; for example income proof for income, caste proof for caste.</li><li>Upload documents as clear scans/photos within the prescribed size.</li></ul><h3>Required documents</h3><ul><li>Aadhaar / identity proof</li><li>Photo</li><li>Service-wise proof (ration card, parivar register, income/caste proof)</li><li>Active mobile number</li></ul><h3>How to apply</h3><ol><li>Register and log in on edistrict.up.gov.in.</li><li>Choose the needed service and read its conditions.</li><li>Fill the form, upload documents and pay the fee online if applicable.</li><li>Note the application number and keep checking status on the portal.</li><li>When the certificate is ready, download it and keep both print and scan.</li></ol><h3>Please note</h3><p>If an application is rejected, read the reason on the portal, complete the documents and apply again; repeating the same mistake wastes time. If applying through a CSC, always take the receipt and application number, and never share your password with anyone.</p>"
+  }
+},
+{
+  "id": "dormant-bank-account-kyc",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Dormant Bank Account KYC: Band Khata Dobara Chalu Kaise Karein",
+    "en": "Dormant Bank Account KYC: How to Reactivate an Inoperative Account"
+  },
+  "excerpt": {
+    "hi": "2 saal se band pada bank khata dormant hota hai. KYC dekar bina fees khata dobara chalu karne ka sahi tarika jaanein.",
+    "en": "An account unused for over two years becomes inoperative. Learn how to reactivate it free of charge with fresh KYC."
+  },
+  "tags": [
+    "dormant bank account chalu kaise kare",
+    "band khata kyc",
+    "inoperative account activation",
+    "bank account dormant ho gaya",
+    "udgam unclaimed deposit",
+    "dormant acount kyc"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI) - UDGAM",
+    "url": "https://udgam.rbi.org.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Dormant Bank Account KYC: Band Khata Free Chalu Karein",
+      "description": "Dormant ya inoperative bank account ko KYC dekar free me dobara chalu karein. 2 saal aur 10 saal wale RBI niyam, dastavej aur steps yahan jaanein.",
+      "keywords": "dormant bank account, inoperative account kyc, band khata chalu, udgam portal, unclaimed deposit"
+    }
+  },
+  "body": {
+    "hi": "<p>Dormant bank account matlab woh bachat ya chalu khata jisme 2 saal se zyada samay tak graahak ki taraf se koi len-den nahi hua. RBI ke niyam se aisa khata inoperative mana jata hai aur suraksha ke liye bank usse paise nikaalne par rok laga sakta hai. Ghabrane ki baat nahi hai, paisa aapka hi rehta hai. Taaza KYC jama karke khata dobara chalu kiya ja sakta hai, aur iske liye bank activation fees nahi le sakta.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Dormant kab hota hai</th><td>2 saal se zyada koi graahak len-den nahi</td></tr><tr><th>Activation fees</th><td>Koi fees nahi, minimum balance penalty bhi nahi</td></tr><tr><th>Kahan KYC dein</th><td>Bank ki kisi bhi branch me, home branch zaroori nahi</td></tr><tr><th>10 saal baad</th><td>Paisa RBI ke DEA Fund me jata hai, UDGAM par khojein</td></tr></table><h3>Yogyata</h3><ul><li>Khata aapke naam par ho aur aap uske asli malik hon</li><li>Nominee ya kanooni varis bhi sahi dastavejon ke saath daava kar sakta hai</li><li>Video KYC ki suvidha ho to ghar baithe bhi KYC ho sakta hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card ya koi sarkari pehchan patra</li><li>PAN card</li><li>Passbook ya khata number ki jaankari</li><li>Pata badla ho to naye pate ka praman</li><li>Photo, agar bank mange</li></ul><h3>Kaise karein</h3><ol><li>Apne bank ki kisi bhi nazdeeki branch me jayein ya video KYC ka option dekhein</li><li>Khata chalu karne ka form bharein aur KYC dastavej jama karein</li><li>Bank dastavej jaanch karke khata chalu karega, aam taur par 3 kaamkaji din ke andar</li><li>SMS ya email se activation ki pushti milegi, phir chhota len-den karke check karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, dormant khata chalu karne ke naam par koi fees mange to pehle bank se likhit me poochhein. 10 saal se purana bhula hua paisa RBI ke UDGAM portal par muft khoja ja sakta hai, lekin daava hamesha usi bank se hoga jahan khata tha. OTP ya PIN kisi ko na dein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>A dormant bank account is a savings or current account with no customer-initiated transaction for more than two years. Under RBI rules it is classified as inoperative and the bank may restrict withdrawals for safety. Your money remains yours. By submitting fresh KYC you can reactivate the account, and the bank cannot charge an activation fee for this.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>When it becomes dormant</th><td>No customer transaction for over 2 years</td></tr><tr><th>Activation fee</th><td>No fee and no minimum-balance penalty</td></tr><tr><th>Where to give KYC</th><td>Any branch of the bank, home branch not required</td></tr><tr><th>After 10 years</th><td>Money moves to RBI DEA Fund, search on UDGAM</td></tr></table><h3>Eligibility</h3><ul><li>The account must be in your name and you must be its genuine holder</li><li>A nominee or legal heir can also claim with proper documents</li><li>Where video KYC is offered, KYC can be done from home</li></ul><h3>Required documents</h3><ul><li>Aadhaar card or another government identity proof</li><li>PAN card</li><li>Passbook or account number details</li><li>Proof of new address if it has changed</li><li>Photograph, if the bank asks</li></ul><h3>How to apply</h3><ol><li>Visit any nearby branch of your bank or check the video KYC option</li><li>Fill the account activation form and submit KYC documents</li><li>The bank verifies documents and activates the account, usually within three working days</li><li>You will get SMS or email confirmation; then test with a small transaction</li></ol><h3>Please note</h3><p>Note that if anyone demands a fee to reactivate a dormant account, ask the bank in writing first. Money forgotten for over ten years can be searched free on RBI's UDGAM portal, but the claim is always made at the bank where the account was held. Never share your OTP or PIN. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "upi-fraud-complaint-npci",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UPI Fraud Complaint: Paise Kat Jaye To Turant Kya Karein NPCI",
+    "en": "UPI Fraud Complaint: What to Do Immediately and How NPCI Helps"
+  },
+  "excerpt": {
+    "hi": "UPI se dhokhe se paise kat jayein to pehle 1930 par call, bank block aur NPCI complaint ka sahi order jaanein.",
+    "en": "If money is taken through UPI fraud, learn the right order: call 1930, block through your bank and complain to NPCI."
+  },
+  "tags": [
+    "upi fraud complaint kaise kare",
+    "upi se paise kat gaye",
+    "npci complaint online",
+    "upi dhokha shikayat",
+    "galat upi payment wapas",
+    "upi fraud complent"
+  ],
+  "official": {
+    "name": "National Payments Corporation of India (NPCI)",
+    "url": "https://www.npci.org.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UPI Fraud Complaint NPCI: Paise Katne Par Turant Karein",
+      "description": "UPI fraud me paise kat jayein to turant 1930 call, bank se UPI block aur NPCI complaint karein. UTR number ke saath shikayat ke steps yahan padhein.",
+      "keywords": "upi fraud complaint, npci complaint, upi paise kat gaye, 1930 helpline, utr number shikayat"
+    }
+  },
+  "body": {
+    "hi": "<p>UPI fraud complaint me sabse keemti cheez samay hai. Agar dhokhe se, galat link se ya bina aapki marzi ke UPI se paise kat gaye hain to intezaar bilkul na karein. Turant 1930 par call karein, apne bank ko bolkar UPI aur khata surakshit karwayein, phir UPI app aur NPCI par shikayat darj karein. Jitni jaldi report hogi, paise rokne ka mauka utna zyada hoga.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Pehla kadam</th><td>Turant 1930 par call karein</td></tr><tr><th>Bank ko suchna</th><td>UPI block karwayein aur shikayat number lein</td></tr><tr><th>Zaroori number</th><td>12 ankon ka UTR ya transaction ID</td></tr><tr><th>NPCI shikayat</th><td>npci.org.in par UPI Complaint section</td></tr></table><h3>Yogyata</h3><ul><li>Jis ke khate se paise kate hain wahi shikayat kare</li><li>Transaction ki tareekh, rakam aur UTR number pata ho</li><li>Galat number par bheje paise ke liye bhi turant bank ko batayein</li></ul><h3>Zaroori dastavej</h3><ul><li>UPI app me transaction ka screenshot</li><li>Bank SMS ya statement ki copy</li><li>UTR number aur paane wale ki UPI ID</li><li>1930 se mila acknowledgement number</li></ul><h3>Kaise karein</h3><ol><li>Turant 1930 par call karke fraud ki jaankari dein</li><li>Bank ke official number par call karke UPI block karwayein aur likhit shikayat dein</li><li>UPI app me us transaction par dispute ya report karein</li><li>NPCI website par UPI Complaint me transaction ki jaankari bharkar CRN number sambhalein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, paise wapas dilane ke naam par koi PIN, OTP ya screen sharing mange to woh dusra fraud hai. Refund ke liye QR code scan karne ya PIN daalne ki kabhi zaroorat nahi hoti. Bank jawab na de ya jawab se santusht na hon to RBI Ombudsman me bhi ja sakte hain. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>In a UPI fraud complaint, time is the most valuable thing. If money has been taken through a trick, a fake link or without your consent, do not wait at all. Call 1930 immediately, ask your bank to secure UPI and your account, and then register complaints on the UPI app and with NPCI. The faster you report, the better the chance of stopping the money.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>First step</th><td>Call 1930 immediately</td></tr><tr><th>Inform the bank</th><td>Get UPI blocked and take a complaint number</td></tr><tr><th>Key number</th><td>12-digit UTR or transaction ID</td></tr><tr><th>NPCI complaint</th><td>UPI Complaint section on npci.org.in</td></tr></table><h3>Eligibility</h3><ul><li>The person whose account was debited should complain</li><li>Know the transaction date, amount and UTR number</li><li>For money sent to a wrong number too, inform the bank at once</li></ul><h3>Required documents</h3><ul><li>Screenshot of the transaction in the UPI app</li><li>Copy of bank SMS or statement</li><li>UTR number and receiver's UPI ID</li><li>Acknowledgement number received from 1930</li></ul><h3>How to apply</h3><ol><li>Call 1930 at once and report the fraud</li><li>Call the bank on its official number, get UPI blocked and give a written complaint</li><li>Raise a dispute or report on that transaction in the UPI app</li><li>Fill transaction details in UPI Complaint on the NPCI website and save the CRN</li></ol><h3>Please note</h3><p>Note that anyone asking for your PIN, OTP or screen sharing to return money is attempting a second fraud. A refund never needs you to scan a QR code or enter a PIN. If the bank does not reply or you are not satisfied, you can also approach the RBI Ombudsman. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "cyber-crime-complaint-1930",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Cyber Crime Complaint 1930: Online Fraud Ki Shikayat Kaise Karein",
+    "en": "Cyber Crime Complaint 1930: How to Report Online Fraud"
+  },
+  "excerpt": {
+    "hi": "Online fraud me paise gaye to 1930 call aur cybercrime.gov.in par shikayat ka poora tarika, samay seema ke saath.",
+    "en": "If you lost money in online fraud, here is the full process of calling 1930 and complaining on cybercrime.gov.in."
+  },
+  "tags": [
+    "cyber crime complaint kaise kare",
+    "1930 helpline fraud",
+    "online fraud shikayat",
+    "cybercrime gov in complaint",
+    "paise kat gaye shikayat",
+    "cyber crime complent"
+  ],
+  "official": {
+    "name": "National Cyber Crime Reporting Portal",
+    "url": "https://cybercrime.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Cyber Crime Complaint 1930: Online Fraud Shikayat Karein",
+      "description": "Online fraud me paise kat jayein to turant 1930 par call aur cybercrime.gov.in par shikayat karein. Acknowledgement number aur steps yahan jaanein.",
+      "keywords": "cyber crime complaint, 1930 helpline, online fraud report, cybercrime.gov.in, financial fraud shikayat"
+    }
+  },
+  "body": {
+    "hi": "<p>Cyber crime complaint ke liye sarkar ne ek hi rashtriya vyavastha banayi hai. Paise wale fraud ke liye 1930 helpline hai aur sabhi prakar ke cyber apradh ke liye cybercrime.gov.in portal hai. Paise katte hi 1930 par call karne se jaankari bankon tak turant pahunchti hai aur rakam aage badhne se roki ja sakti hai. Isliye pehle ghante me report karna sabse zyada faydemand hota hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Helpline number</th><td>1930, paise wale online fraud ke liye</td></tr><tr><th>Official portal</th><td>cybercrime.gov.in</td></tr><tr><th>Portal par poora karein</th><td>1930 call ke baad 24 ghante ke andar</td></tr><tr><th>Fees</th><td>Shikayat bilkul muft hai</td></tr></table><h3>Yogyata</h3><ul><li>Jis ke saath fraud hua hai woh khud shikayat kare</li><li>Mobile number chalu ho, OTP usi par aayega</li><li>Paise ke alawa hacking, fake profile jaise mamle bhi portal par diye ja sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Transaction ID ya UTR number</li><li>Bank ya wallet ka naam aur kati rakam</li><li>Screenshot, chat aur call ki jaankari</li><li>Sarkari pehchan patra ki copy, agar portal mange</li></ul><h3>Kaise karein</h3><ol><li>Paise gaye hon to turant 1930 par call karein aur acknowledgement number lein</li><li>Bank ko bhi official number par batakar khata surakshit karwayein</li><li>cybercrime.gov.in par register karke 24 ghante me shikayat poori karein</li><li>Saboot upload karke complaint number sambhal kar rakhein aur status dekhte rahein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, portal ki shikayat FIR nahi hoti, woh jaankari rajya police tak pahunchati hai. Badi rakam ya gambhir mamle me najdeeki thane me bhi report karein. Paise wapas dilane ke naam par fees mangne wala hamesha fraud hota hai, sarkari shikayat muft hai. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>The government has created one national system for cyber crime complaints. The 1930 helpline is for financial fraud and the cybercrime.gov.in portal covers all cyber crimes. Calling 1930 as soon as money is taken sends information to banks quickly and the amount can be stopped from moving further. Reporting within the first hour is therefore the most useful.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Helpline number</th><td>1930, for online financial fraud</td></tr><tr><th>Official portal</th><td>cybercrime.gov.in</td></tr><tr><th>Complete on portal</th><td>Within 24 hours of the 1930 call</td></tr><tr><th>Fee</th><td>The complaint is completely free</td></tr></table><h3>Eligibility</h3><ul><li>The victim of the fraud should complain personally</li><li>The mobile number should be active as OTP comes on it</li><li>Besides money fraud, hacking and fake profile cases can also be reported</li></ul><h3>Required documents</h3><ul><li>Transaction ID or UTR number</li><li>Bank or wallet name and amount debited</li><li>Screenshots, chat and call details</li><li>Copy of government ID if the portal asks</li></ul><h3>How to apply</h3><ol><li>If money is lost, call 1930 at once and take the acknowledgement number</li><li>Also inform the bank on its official number and secure the account</li><li>Register on cybercrime.gov.in and complete the complaint within 24 hours</li><li>Upload evidence, save the complaint number and keep checking status</li></ol><h3>Please note</h3><p>Note that a portal complaint is not an FIR; it sends information to the state police. For large amounts or serious cases, also report at the nearest police station. Anyone demanding a fee to return your money is always a fraud, as the government complaint is free. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "rbi-ombudsman-bank-shikayat",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "RBI Ombudsman Bank Shikayat: Bank Na Sune To Kahan Jayein Online",
+    "en": "RBI Ombudsman Bank Complaint: Where to Go If the Bank Ignores You"
+  },
+  "excerpt": {
+    "hi": "Bank shikayat ka jawab na de to RBI Ombudsman me muft shikayat kaise karein, 30 din aur 90 din ka niyam jaanein.",
+    "en": "If the bank does not answer your complaint, learn how to complain free to the RBI Ombudsman and the 30 and 90 day rules."
+  },
+  "tags": [
+    "rbi ombudsman complaint kaise kare",
+    "bank shikayat kahan kare",
+    "cms rbi complaint",
+    "bank jawab nahi de raha",
+    "rbi me shikayat online",
+    "ombudsman complent"
+  ],
+  "official": {
+    "name": "RBI Complaint Management System (CMS)",
+    "url": "https://cms.rbi.org.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "RBI Ombudsman Shikayat: Bank Na Sune To Online Complaint",
+      "description": "Bank 30 din me jawab na de ya jawab galat ho to cms.rbi.org.in par RBI Ombudsman me muft shikayat karein. Samay seema aur steps yahan padhein.",
+      "keywords": "rbi ombudsman, bank complaint online, cms.rbi.org.in, bank shikayat, 14448 helpline"
+    }
+  },
+  "body": {
+    "hi": "<p>RBI Ombudsman bank graahakon ke liye muft shikayat vyavastha hai. Agar bank aapki shikayat ka jawab 30 din me nahi deta, ya jawab se aap santusht nahi hain, to aap Reserve Bank ke Ombudsman ke paas ja sakte hain. Shikayat cms.rbi.org.in portal par online, email se ya daak se bheji ja sakti hai. Iske liye koi fees ya agent ki zaroorat nahi hoti.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Pehle kahan shikayat</th><td>Apne bank ko likhit me shikayat karein</td></tr><tr><th>Bank ko samay</th><td>Jawab ke liye 30 din</td></tr><tr><th>Ombudsman me samay</th><td>30 din khatm ya bank ke jawab ke 90 din ke andar</td></tr><tr><th>Fees aur helpline</th><td>Muft, margdarshan ke liye 14448</td></tr></table><h3>Yogyata</h3><ul><li>Pehle bank ko likhit shikayat di gayi ho</li><li>Bank ka jawab na aaya ho ya jawab se asantusht hon</li><li>Mamla court me chal raha ho to Ombudsman me nahi jayega</li></ul><h3>Zaroori dastavej</h3><ul><li>Bank ko di gayi shikayat ki copy aur number</li><li>Bank ka jawab, agar aaya ho</li><li>Statement ya transaction ka saboot</li><li>Apna mobile number aur email</li></ul><h3>Kaise karein</h3><ol><li>Bank ko email ya likhit shikayat dekar number lein</li><li>30 din tak jawab ka intezaar karein</li><li>cms.rbi.org.in par File a Complaint chunein aur jaankari bharein</li><li>Dastavej upload karke complaint number sambhalein aur status track karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, seedha Ombudsman me jaane se pehle bank ko shikayat dena zaroori hai, warna shikayat wapas ho sakti hai. Tareekh aur rakam bilkul sahi likhein aur jo rahat chahte hain woh saaf shabdon me batayein. 14448 par sirf jaankari milti hai, shikayat portal se hi darj hoti hai. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>The RBI Ombudsman is a free complaint system for bank customers. If the bank does not reply to your complaint within 30 days, or you are not satisfied with its reply, you can approach the Reserve Bank's Ombudsman. The complaint can be filed online on the cms.rbi.org.in portal, by email or by post. No fee or agent is needed for this.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Complain first</th><td>Give a written complaint to your bank</td></tr><tr><th>Time for bank</th><td>30 days to reply</td></tr><tr><th>Time for Ombudsman</th><td>Within 90 days after 30 days end or bank reply</td></tr><tr><th>Fee and helpline</th><td>Free, guidance on 14448</td></tr></table><h3>Eligibility</h3><ul><li>A written complaint must first be given to the bank</li><li>Either no reply came or you are dissatisfied with it</li><li>Matters pending in court cannot go to the Ombudsman</li></ul><h3>Required documents</h3><ul><li>Copy and number of complaint given to the bank</li><li>Bank's reply, if received</li><li>Statement or transaction proof</li><li>Your mobile number and email</li></ul><h3>How to apply</h3><ol><li>Give the bank an email or written complaint and take a number</li><li>Wait 30 days for the reply</li><li>Choose File a Complaint on cms.rbi.org.in and fill details</li><li>Upload documents, save the complaint number and track status</li></ol><h3>Please note</h3><p>Note that complaining to the bank first is necessary before going to the Ombudsman, otherwise the complaint may be returned. Write dates and amounts exactly and state the relief you want in clear words. The 14448 number gives guidance only; the complaint is registered through the portal. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "epf-withdrawal-online-pf-nikasi",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "EPF Withdrawal Online: PF Ka Paisa Nikalne Ka Sahi Tarika Ghar Baithe",
+    "en": "EPF Withdrawal Online: The Right Way to Withdraw PF Money"
+  },
+  "excerpt": {
+    "hi": "UAN portal se Form 19, 31 aur 10C bhar kar PF nikaalne ke steps, KYC shartein aur aam galtiyan jaanein.",
+    "en": "Learn the steps to withdraw PF through Forms 19, 31 and 10C on the UAN portal, KYC conditions and common mistakes."
+  },
+  "tags": [
+    "pf withdrawal online kaise kare",
+    "epf paisa nikalna",
+    "form 19 pf claim",
+    "uan portal pf claim",
+    "pf nikaasi online",
+    "pf withdrawl online"
+  ],
+  "official": {
+    "name": "EPFO Member Portal (UAN)",
+    "url": "https://unifiedportal-mem.epfindia.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "EPF Withdrawal Online: PF Ka Paisa Form 19 Se Nikalein",
+      "description": "EPF withdrawal online UAN portal se karein. Form 19, 31 aur 10C kab bharein, KYC shartein aur claim steps ki poori jaankari yahan padhein. Official portal.",
+      "keywords": "epf withdrawal online, pf claim form 19, uan portal, pf paisa nikalna, epfo claim"
+    }
+  },
+  "body": {
+    "hi": "<p>EPF withdrawal online ab UAN member portal se ghar baithe ho jata hai, daftar jaane ki zaroorat nahi padti. Naukri chhodne ke baad poora PF Form 19 se, naukri ke dauraan zaroorat par advance Form 31 se aur pension hissa Form 10C se manga jata hai. Claim tabhi safal hota hai jab UAN me Aadhaar, PAN aur bank khata sahi aur verified hon.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Poora PF</th><td>Form 19, naukri chhodne ke baad</td></tr><tr><th>Advance</th><td>Form 31, khaas zarooraton ke liye</td></tr><tr><th>Pension hissa</th><td>Form 10C, 10 saal se kam service par</td></tr><tr><th>Portal</th><td>unifiedportal-mem.epfindia.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>UAN activate ho aur mobile number chalu ho</li><li>Aadhaar, PAN aur bank KYC verified hon</li><li>Naukri chhodi ho to date of exit portal par darj ho</li></ul><h3>Zaroori dastavej</h3><ul><li>UAN number aur password</li><li>Aadhaar se juda mobile number OTP ke liye</li><li>Bank khate ke aakhiri 4 ank</li><li>PAN card ki jaankari</li></ul><h3>Kaise karein</h3><ol><li>UAN portal par login karke pehle KYC status check karein</li><li>Online Services me Claim (Form 31, 19, 10C and 10D) chunein</li><li>Bank khata verify karke sahi claim prakar chunein</li><li>Aadhaar OTP se submit karein aur Track Claim Status me sthiti dekhein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, naam ya janm tareekh me antar claim reject karwa sakta hai, isliye pehle profile sudharwayein. PF nikaalne ke naam par fees mangne wali website fraud hoti hai, claim sirf epfindia.gov.in wale official portal ya UMANG app se karein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>EPF withdrawal can now be done online from home through the UAN member portal, without visiting an office. After leaving a job the full PF is claimed through Form 19, an advance during employment through Form 31 and the pension part through Form 10C. A claim succeeds only when Aadhaar, PAN and bank account in the UAN are correct and verified.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Full PF</th><td>Form 19, after leaving the job</td></tr><tr><th>Advance</th><td>Form 31, for specific needs</td></tr><tr><th>Pension part</th><td>Form 10C, if service is under 10 years</td></tr><tr><th>Portal</th><td>unifiedportal-mem.epfindia.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>UAN must be activated and mobile number active</li><li>Aadhaar, PAN and bank KYC must be verified</li><li>If you left the job, date of exit must be recorded</li></ul><h3>Required documents</h3><ul><li>UAN number and password</li><li>Aadhaar-linked mobile number for OTP</li><li>Last four digits of bank account</li><li>PAN card details</li></ul><h3>How to apply</h3><ol><li>Log in to the UAN portal and first check KYC status</li><li>Choose Claim (Form 31, 19, 10C and 10D) in Online Services</li><li>Verify bank account and choose the correct claim type</li><li>Submit with Aadhaar OTP and check Track Claim Status</li></ol><h3>Please note</h3><p>Note that a mismatch in name or date of birth can get the claim rejected, so correct the profile first. Websites demanding fees to withdraw PF are fraud; claim only through the official epfindia.gov.in portal or the UMANG app. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "eps-pension-epfo",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "EPS Pension EPFO: 10 Saal Service Par Pension Kaise Milegi Jaanein",
+    "en": "EPS Pension EPFO: How Pension Works After 10 Years of Service"
+  },
+  "excerpt": {
+    "hi": "EPS pension ke liye 10 saal service aur 58 saal umar ka niyam, formula aur Form 10D se claim ka tarika jaanein.",
+    "en": "Learn the EPS pension rule of 10 years service and age 58, the formula and how to claim through Form 10D."
+  },
+  "tags": [
+    "eps pension kaise milegi",
+    "epfo pension form 10d",
+    "10 saal service pension",
+    "pf pension kitni milegi",
+    "eps pension claim",
+    "eps penson epfo"
+  ],
+  "official": {
+    "name": "Employees' Provident Fund Organisation (EPFO)",
+    "url": "https://www.epfindia.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "EPS Pension EPFO: 10 Saal Service Par Pension Jaanein",
+      "description": "EPS pension 10 saal ki service ke baad 58 saal ki umar par milti hai. Formula, minimum pension aur Form 10D claim ke steps yahan jaanein. Official portal.",
+      "keywords": "eps pension, epfo pension, form 10d, pension formula, 10 saal service"
+    }
+  },
+  "body": {
+    "hi": "<p>EPS pension naukri karne walon ke liye har mahine milne wali pension hai jo EPFO chalata hai. Iske liye kam se kam 10 saal ki pension yogya service chahiye aur poori pension 58 saal ki umar par shuru hoti hai. 50 saal ke baad kam pension pehle bhi li ja sakti hai, lekin katauti jeevan bhar rehti hai, isliye faisla soch kar lein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Service shart</th><td>Kam se kam 10 saal pension yogya service</td></tr><tr><th>Poori pension umar</th><td>58 saal</td></tr><tr><th>Formula</th><td>Pensionable salary x service saal / 70</td></tr><tr><th>Minimum pension</th><td>1,000 rupaye prati mahina</td></tr></table><h3>Yogyata</h3><ul><li>EPS ke sadasya hon aur service 10 saal poori ho</li><li>Alag alag naukriyon ki service UAN se judi ho</li><li>58 saal par poori, 50 ke baad kam pension ka vikalp</li></ul><h3>Zaroori dastavej</h3><ul><li>UAN aur service ki jaankari</li><li>Aadhaar, PAN aur bank KYC</li><li>Parivar ke sadasyon ki jaankari</li><li>Bank khata jisme pension aayegi</li></ul><h3>Kaise karein</h3><ol><li>UAN portal par apni service history check karein</li><li>KYC aur parivar ki jaankari sahi karein</li><li>Online Services me pension claim Form 10D bharein</li><li>PPO number milne ke baad pension bank khate me aayegi</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, 10 saal se kam service par mahine wali pension nahi milti, us sthiti me Form 10C se pension hissa nikala jata hai. Service ke beech ka gap ya transfer na hona pension kam kar sakta hai, isliye naukri badalte samay PF transfer zaroor karwayein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>EPS pension is a monthly pension for employees run by EPFO. It needs at least ten years of pensionable service and the full pension starts at the age of 58. A reduced pension can be taken early after 50, but the cut remains for life, so decide carefully.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Service condition</th><td>At least 10 years pensionable service</td></tr><tr><th>Full pension age</th><td>58 years</td></tr><tr><th>Formula</th><td>Pensionable salary x years of service / 70</td></tr><tr><th>Minimum pension</th><td>Rs 1,000 per month</td></tr></table><h3>Eligibility</h3><ul><li>Must be an EPS member with 10 years service</li><li>Service from different jobs must be linked through UAN</li><li>Full at 58, reduced option after 50</li></ul><h3>Required documents</h3><ul><li>UAN and service details</li><li>Aadhaar, PAN and bank KYC</li><li>Family member details</li><li>Bank account where pension will come</li></ul><h3>How to apply</h3><ol><li>Check your service history on the UAN portal</li><li>Correct KYC and family details</li><li>Fill pension claim Form 10D in Online Services</li><li>After the PPO number is issued, pension comes to the bank account</li></ol><h3>Please note</h3><p>Note that with less than ten years of service there is no monthly pension; in that case the pension part is withdrawn through Form 10C. Gaps in service or not transferring PF can reduce pension, so always transfer PF when changing jobs. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "gratuity-niyam-karmchari",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Gratuity Niyam Karmchari: 5 Saal Baad Kitna Paisa Milega Jaanein",
+    "en": "Gratuity Rules for Employees: How Much After Five Years"
+  },
+  "excerpt": {
+    "hi": "Gratuity ke liye 5 saal service, fixed term par 1 saal, formula aur 20 lakh ki seema ki saaf jaankari padhein.",
+    "en": "Read clear information on gratuity: five years service, one year for fixed term, the formula and Rs 20 lakh limit."
+  },
+  "tags": [
+    "gratuity kitni milegi",
+    "gratuity niyam 5 saal",
+    "gratuity formula",
+    "fixed term gratuity",
+    "gratuity claim kaise kare",
+    "gratuity niyam karmchari"
+  ],
+  "official": {
+    "name": "Ministry of Labour and Employment",
+    "url": "https://labour.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Gratuity Niyam: 5 Saal Service Par Kitna Paisa Milega",
+      "description": "Gratuity 5 saal ki service par milti hai, fixed term karmchari ko 1 saal par. Formula, 20 lakh seema aur claim ka tarika yahan jaanein. Official portal par.",
+      "keywords": "gratuity niyam, gratuity formula, 5 saal service, gratuity claim, labour ministry"
+    }
+  },
+  "body": {
+    "hi": "<p>Gratuity lambe samay tak naukri karne par malik dwara diya jane wala ek musht paisa hai. Aam taur par ek hi malik ke paas 5 saal ki lagatar service poori karne par gratuity milti hai. Fixed term contract wale karmchari ko 1 saal ki service par bhi anupaat me gratuity mil sakti hai. Mrityu ya viklangta ki sthiti me 5 saal ki shart nahi lagti.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Aam shart</th><td>5 saal lagatar service</td></tr><tr><th>Fixed term</th><td>1 saal par anupaat me gratuity</td></tr><tr><th>Formula</th><td>Aakhiri vetan x 15 x saal / 26</td></tr><tr><th>Adhiktam seema</th><td>20 lakh rupaye</td></tr></table><h3>Yogyata</h3><ul><li>10 ya zyada karmchari wale pratishthan me kaam ho</li><li>Resignation, retirement ya naukri khatm hone par daava banta hai</li><li>6 mahine se zyada ka hissa poora saal mana jata hai formula me</li></ul><h3>Zaroori dastavej</h3><ul><li>Niyukti patra aur service ka praman</li><li>Aakhiri vetan slip</li><li>Bank khate ki jaankari</li><li>Nominee ki jaankari, agar ho</li></ul><h3>Kaise karein</h3><ol><li>Apni service ke saal aur aakhiri vetan se rakam ka hisaab lagayein</li><li>Malik ko likhit me gratuity ke liye aavedan dein</li><li>Malik ko aam taur par 30 din ke andar bhugtan karna hota hai</li><li>Bhugtan na mile to shram vibhag ke adhikari ke paas shikayat karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, gratuity malik ki marzi ka bonus nahi hai, yeh kanooni adhikar hai. CTC me gratuity dikhna matlab har mahine paisa milna nahi hota, woh naukri khatm hone par sharton ke saath milta hai. Hisab me antar ho to likhit me spashtikaran mangein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>Gratuity is a lump sum paid by the employer for long service. Normally it is payable after completing five years of continuous service with the same employer. A fixed-term contract employee can get proportionate gratuity even after one year of service. In case of death or disablement, the five-year condition does not apply.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Normal condition</th><td>5 years continuous service</td></tr><tr><th>Fixed term</th><td>Proportionate gratuity after 1 year</td></tr><tr><th>Formula</th><td>Last wages x 15 x years / 26</td></tr><tr><th>Maximum limit</th><td>Rs 20 lakh</td></tr></table><h3>Eligibility</h3><ul><li>Work in an establishment with 10 or more employees</li><li>Claim arises on resignation, retirement or end of job</li><li>Part year over six months counts as a full year in formula</li></ul><h3>Required documents</h3><ul><li>Appointment letter and proof of service</li><li>Last salary slip</li><li>Bank account details</li><li>Nominee details, if any</li></ul><h3>How to apply</h3><ol><li>Calculate the amount from years of service and last wages</li><li>Apply to the employer in writing for gratuity</li><li>The employer normally must pay within 30 days</li><li>If not paid, complain to the labour department authority</li></ol><h3>Please note</h3><p>Note that gratuity is not a bonus at the employer's will; it is a legal right. Gratuity shown in CTC does not mean monthly payment; it is paid when employment ends, subject to conditions. If the calculation differs, ask for clarification in writing. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "esic-esi-card-labh",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "ESIC ESI Card Labh: Ilaaj Aur Cash Benefit Kaise Milega Jaanein",
+    "en": "ESIC ESI Card Benefits: How to Get Treatment and Cash Benefits"
+  },
+  "excerpt": {
+    "hi": "ESI card se muft ilaaj, bimaari aur maternity benefit kaise milta hai, vetan seema aur yogdan ki jaankari jaanein.",
+    "en": "Learn how the ESI card gives free treatment, sickness and maternity benefits, plus wage limit and contribution details."
+  },
+  "tags": [
+    "esi card labh",
+    "esic card kaise banega",
+    "esi ilaaj muft",
+    "esic benefit karmchari",
+    "e pehchan card",
+    "esic card lab"
+  ],
+  "official": {
+    "name": "Employees' State Insurance Corporation (ESIC)",
+    "url": "https://www.esic.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "ESIC ESI Card Labh: Muft Ilaaj Aur Cash Benefit Jaanein",
+      "description": "ESI card se karmchari aur parivar ko muft ilaaj, sickness aur maternity benefit milta hai. Vetan seema, yogdan aur card ke steps yahan padhein.",
+      "keywords": "esic esi card, esi benefit, muft ilaaj karmchari, e-pehchan card, esic registration"
+    }
+  },
+  "body": {
+    "hi": "<p>ESIC ESI card naukri karne walon ke liye samajik suraksha yojana hai. Isme karmchari aur malik dono vetan ka chhota hissa yogdan dete hain aur badle me karmchari tatha parivar ko ESIC aspatal aur dispensary me ilaaj milta hai. Bimaari, maternity, kaam par chot aur viklangta ki sthiti me cash benefit bhi mil sakta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Vetan seema</th><td>21,000 rupaye mahina tak ke karmchari</td></tr><tr><th>Karmchari yogdan</th><td>Vetan ka 0.75 pratishat</td></tr><tr><th>Malik yogdan</th><td>Vetan ka 3.25 pratishat</td></tr><tr><th>Card</th><td>e-Pehchan card, insurance number jeevan bhar</td></tr></table><h3>Yogyata</h3><ul><li>ESI lagu pratishthan me kaam karte hon</li><li>Vetan nirdharit seema ke andar ho</li><li>Malik ne ESIC portal par panjikaran kiya ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Parivar ke sadasyon ki jaankari aur photo</li><li>Bank khate ki jaankari</li><li>Mobile number</li></ul><h3>Kaise karein</h3><ol><li>Naukri join karte samay malik se ESI panjikaran ki pushti lein</li><li>Insurance number aur e-Pehchan card prapt karein</li><li>Ilaaj ke liye najdeeki ESIC dispensary ya aspatal jayein</li><li>Cash benefit ke liye sambandhit karyalaya me aavedan aur praman patra dein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, ESI card sirf card nahi hai, yogdan ka record bhi zaroori hota hai, khaas taur par cash benefit ke liye. Naukri badalne par wahi insurance number aage chalta hai, isliye number sambhal kar rakhein aur parivar ki jaankari samay par update karwayein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>The ESIC ESI card is a social security scheme for employees. Both employee and employer contribute a small part of wages and in return the employee and family get treatment at ESIC hospitals and dispensaries. Cash benefits can also be received in sickness, maternity, injury at work and disablement.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Wage limit</th><td>Employees earning up to Rs 21,000 a month</td></tr><tr><th>Employee contribution</th><td>0.75 percent of wages</td></tr><tr><th>Employer contribution</th><td>3.25 percent of wages</td></tr><tr><th>Card</th><td>e-Pehchan card, insurance number for life</td></tr></table><h3>Eligibility</h3><ul><li>Work in an establishment where ESI applies</li><li>Wages must be within the prescribed limit</li><li>Employer must have registered you on ESIC portal</li></ul><h3>Required documents</h3><ul><li>Aadhaar card</li><li>Family member details and photographs</li><li>Bank account details</li><li>Mobile number</li></ul><h3>How to apply</h3><ol><li>At joining, confirm ESI registration from the employer</li><li>Obtain insurance number and e-Pehchan card</li><li>Go to the nearest ESIC dispensary or hospital for treatment</li><li>For cash benefit, apply at the concerned office with certificates</li></ol><h3>Please note</h3><p>Note that the ESI card alone is not enough; the contribution record also matters, especially for cash benefits. The same insurance number continues when you change jobs, so keep it safe and update family details in time. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "up-bocw-majdoor-panjikaran",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP BOCW Majdoor Panjikaran: Shramik Card Kaise Banayein Online",
+    "en": "UP BOCW Labour Registration: How to Make a Shramik Card Online"
+  },
+  "excerpt": {
+    "hi": "UP ke nirman shramikon ke liye BOCW panjikaran, 18 se 60 umar, 90 din kaam aur 20 rupaye varshik yogdan jaanein.",
+    "en": "For UP construction workers: BOCW registration, age 18 to 60, 90 days work and Rs 20 yearly contribution explained."
+  },
+  "tags": [
+    "up bocw panjikaran",
+    "majdoor card kaise banaye up",
+    "shramik panjiyan up",
+    "nirman shramik card",
+    "upbocw registration",
+    "majdoor panjikaran"
+  ],
+  "official": {
+    "name": "UP Building and Other Construction Workers Welfare Board",
+    "url": "https://upbocw.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP BOCW Majdoor Panjikaran: Shramik Card Online Banayein",
+      "description": "UP BOCW me nirman shramik panjikaran online karein. Umar, 90 din kaam ki shart, dastavej aur varshik yogdan ki jaankari yahan padhein. Official portal par.",
+      "keywords": "up bocw, majdoor panjikaran, shramik card up, nirman shramik, upbocw.in"
+    }
+  },
+  "body": {
+    "hi": "<p>UP BOCW majdoor panjikaran Uttar Pradesh ke nirman shramikon ke liye hai, jaise mistri, beldar, carpenter, painter aur plumber. Board me panjikaran hone par shramik aur parivar board ki kalyan yojanaon ke liye aavedan kar sakte hain. Panjikaran upbocw.in portal se online hota hai aur use chalu rakhne ke liye har saal chhota yogdan dena hota hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Umar seema</th><td>18 se 60 saal</td></tr><tr><th>Kaam ki shart</th><td>Pichhle 12 mahine me kam se kam 90 din nirman kaam</td></tr><tr><th>Varshik yogdan</th><td>20 rupaye prati varsh</td></tr><tr><th>Portal</th><td>upbocw.in</td></tr></table><h3>Yogyata</h3><ul><li>UP me nirman kaam karne wale shramik hon</li><li>Umar 18 se 60 saal ke beech ho</li><li>90 din kaam ka praman ya svaghoshna patra ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Bank passbook ki copy</li><li>90 din kaam ka praman patra ya svaghoshna</li><li>Photo aur chalu mobile number</li><li>Parivar ki jaankari, ration card ho to woh bhi</li></ul><h3>Kaise karein</h3><ol><li>upbocw.in par shramik panjiyan ka vikalp chunein</li><li>Mobile OTP se login karke profile bharein</li><li>Kaam, bank aur parivar ki jaankari ke saath dastavej upload karein</li><li>Shulk aur yogdan jama karke aavedan number sambhalein, approval ke baad card download karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, card sirf panjikaran ka praman hai, har yojana ke liye alag aavedan aur shartein hoti hain. Varshik yogdan samay par na dene se panjikaran ruk sakta hai aur labh band ho sakta hai. Galat ghoshna par card radd ho sakta hai, isliye sahi jaankari hi bharein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>UP BOCW labour registration is for construction workers of Uttar Pradesh such as masons, helpers, carpenters, painters and plumbers. After registration with the board, the worker and family can apply for the board's welfare schemes. Registration is done online on the upbocw.in portal and a small yearly contribution keeps it active.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Age limit</th><td>18 to 60 years</td></tr><tr><th>Work condition</th><td>At least 90 days construction work in last 12 months</td></tr><tr><th>Yearly contribution</th><td>Rs 20 per year</td></tr><tr><th>Portal</th><td>upbocw.in</td></tr></table><h3>Eligibility</h3><ul><li>Must be a construction worker in UP</li><li>Age must be between 18 and 60 years</li><li>Proof or self-declaration of 90 days work required</li></ul><h3>Required documents</h3><ul><li>Aadhaar card</li><li>Copy of bank passbook</li><li>Certificate or self-declaration of 90 days work</li><li>Photograph and active mobile number</li><li>Family details, ration card if available</li></ul><h3>How to apply</h3><ol><li>Choose labour registration on upbocw.in</li><li>Log in with mobile OTP and fill the profile</li><li>Upload documents with work, bank and family details</li><li>Pay fee and contribution, save application number and download card after approval</li></ol><h3>Please note</h3><p>Note that the card is only proof of registration; every scheme has a separate application and conditions. Not paying the yearly contribution in time can stop registration and benefits. A false declaration can cancel the card, so fill only correct information. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "gst-registration-online",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "GST Registration Online: GSTIN Kaise Lein, Limit Aur Dastavej",
+    "en": "GST Registration Online: How to Get GSTIN, Limits and Documents"
+  },
+  "excerpt": {
+    "hi": "GST registration kab zaroori hai, 40 lakh aur 20 lakh ki limit, REG-01 form aur dastavejon ki poori jaankari.",
+    "en": "When GST registration is required, the Rs 40 lakh and Rs 20 lakh limits, REG-01 form and documents explained."
+  },
+  "tags": [
+    "gst registration online kaise kare",
+    "gstin kaise le",
+    "gst limit kitni hai",
+    "gst registration dastavej",
+    "form reg 01",
+    "gst registrason online"
+  ],
+  "official": {
+    "name": "Goods and Services Tax (GST) Portal",
+    "url": "https://www.gst.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "GST Registration Online: GSTIN Lein, Limit Aur Dastavej",
+      "description": "GST registration online gst.gov.in par Form REG-01 se karein. Turnover limit, zaroori dastavej aur Aadhaar authentication ke steps yahan jaanein.",
+      "keywords": "gst registration online, gstin, gst limit, reg-01 form, gst documents"
+    }
+  },
+  "body": {
+    "hi": "<p>GST registration online vyapar ke liye GSTIN number lene ki prakriya hai. Aam taur par sirf samaan bechne par 40 lakh aur seva dene par 20 lakh se zyada salana turnover hone par registration zaroori hota hai, kuch rajyon me limit kam hai. Kuch mamlo me turnover kam hone par bhi registration lena padta hai, isliye pehle apni sthiti jaanch lein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Samaan ki limit</th><td>40 lakh rupaye salana turnover, aam rajyon me</td></tr><tr><th>Seva ki limit</th><td>20 lakh rupaye salana turnover</td></tr><tr><th>Form</th><td>GST REG-01, gst.gov.in par</td></tr><tr><th>Sarkari fees</th><td>Registration ki koi sarkari fees nahi</td></tr></table><h3>Yogyata</h3><ul><li>Turnover nirdharit limit se zyada ho gaya ho</li><li>Dusre rajya me samaan bechna ya online platform par bechna ho to khaas niyam dekhein</li><li>Swaichhik registration bhi liya ja sakta hai, phir return bharna hoga</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN card aur Aadhaar card</li><li>Vyapar ke pate ka praman, kiraya ho to agreement</li><li>Photo aur bank khate ki jaankari</li><li>Firm ya company ho to uske panjikaran dastavej</li></ul><h3>Kaise karein</h3><ol><li>gst.gov.in par Services me Registration, phir New Registration chunein</li><li>Part A me PAN, mobile aur email se TRN banayein</li><li>Part B me vyapar, malik aur pate ki jaankari bharein</li><li>Aadhaar authentication karke submit karein aur ARN number sambhalein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, GSTIN milne ke baad samay par return aur tax bharna zaroori ho jata hai, der par jurmana lag sakta hai. Sirf registration lene ke liye kisi ko badi fees na dein, sarkari portal par yeh muft hai. Pata ya vyapar badle to portal par update karein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>GST registration online is the process of getting a GSTIN number for a business. Generally registration is required when annual turnover exceeds Rs 40 lakh for goods only and Rs 20 lakh for services, with lower limits in some states. In some cases registration is needed even at lower turnover, so check your situation first.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Goods limit</th><td>Rs 40 lakh annual turnover in general states</td></tr><tr><th>Services limit</th><td>Rs 20 lakh annual turnover</td></tr><tr><th>Form</th><td>GST REG-01 on gst.gov.in</td></tr><tr><th>Government fee</th><td>No government fee for registration</td></tr></table><h3>Eligibility</h3><ul><li>Turnover has crossed the prescribed limit</li><li>Check special rules for inter-state or online platform sales</li><li>Voluntary registration is possible, then returns must be filed</li></ul><h3>Required documents</h3><ul><li>PAN card and Aadhaar card</li><li>Proof of business address, rent agreement if rented</li><li>Photograph and bank account details</li><li>Registration documents if firm or company</li></ul><h3>How to apply</h3><ol><li>On gst.gov.in choose Services, Registration, then New Registration</li><li>Create TRN in Part A with PAN, mobile and email</li><li>Fill business, owner and address details in Part B</li><li>Complete Aadhaar authentication, submit and save the ARN</li></ol><h3>Please note</h3><p>Note that after getting GSTIN, filing returns and paying tax on time becomes necessary and delay can attract penalty. Do not pay anyone a large fee just for registration; it is free on the government portal. Update the portal if address or business changes. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "fssai-food-licence-registration",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "FSSAI Food Licence Registration: Khane Ke Vyapar Ka Licence Jaanein",
+    "en": "FSSAI Food Licence Registration: Licence for Food Business"
+  },
+  "excerpt": {
+    "hi": "Hotel, dhaba, kirana ya home kitchen ke liye FSSAI registration aur licence FoSCoS portal se kaise lein jaanein.",
+    "en": "Learn how to get FSSAI registration and licence from FoSCoS portal for hotel, dhaba, grocery or home kitchen."
+  },
+  "tags": [
+    "fssai registration kaise kare",
+    "food licence online",
+    "foscos portal apply",
+    "dhaba licence fssai",
+    "home kitchen fssai",
+    "fssai lisence registration"
+  ],
+  "official": {
+    "name": "FSSAI FoSCoS Portal",
+    "url": "https://foscos.fssai.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "FSSAI Food Licence Registration Online FoSCoS Portal Se",
+      "description": "FSSAI food licence aur basic registration FoSCoS portal se online lein. Category, fees, dastavej aur apply ke steps ki jaankari yahan padhein.",
+      "keywords": "fssai registration, food licence, foscos portal, basic registration, khana vyapar licence"
+    }
+  },
+  "body": {
+    "hi": "<p>FSSAI food licence registration khane peene ka vyapar karne walon ke liye zaroori hai, chahe dhaba ho, kirana dukaan, mithaas ki dukaan ya ghar se tiffin seva. Chhote vyapar ke liye basic registration aur bade turnover par state ya central licence lagta hai. Aavedan FSSAI ke FoSCoS portal par online hota hai aur category turnover ke hisaab se portal batata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Basic registration</th><td>Chhote food vyapar ke liye, Form A</td></tr><tr><th>Licence</th><td>Bade turnover par state ya central licence, Form B</td></tr><tr><th>Basic fees</th><td>100 rupaye prati varsh</td></tr><tr><th>Portal</th><td>foscos.fssai.gov.in</td></tr></table><h3>Yogyata</h3><ul><li>Khana banana, bechna, store karna ya serve karna ho</li><li>Turnover ke hisaab se sahi category chunein</li><li>Dukaan ya kitchen ka pata sahi aur saaf ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Photo aur pehchan patra, Aadhaar ya PAN</li><li>Jagah ka praman, kiraya agreement ya bijli bill</li><li>Bechne wale khadya padarthon ki soochi</li><li>Licence ke liye vyapar ke atirikt dastavej, portal ke anusaar</li></ul><h3>Kaise karein</h3><ol><li>foscos.fssai.gov.in par licence ya registration ke liye apply chunein</li><li>Rajya, vyapar ka prakar aur turnover chunein</li><li>Form A ya Form B bharkar dastavej upload karein</li><li>Fees online jama karke reference number sambhalein aur certificate download karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, FSSAI number dukaan par aur packet par dikhana hota hai jahan niyam lagu ho. Licence milna hi kaafi nahi, safai aur khane ki gunvatta ke niyam bhi palan karne hote hain. Fees sirf portal par dein, beech wale ko zyada paisa na dein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>FSSAI food licence registration is necessary for food businesses, whether a dhaba, grocery shop, sweet shop or home tiffin service. Small businesses need basic registration and larger turnover needs a state or central licence. Application is online on FSSAI's FoSCoS portal and the portal indicates the category based on turnover.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Basic registration</th><td>For small food business, Form A</td></tr><tr><th>Licence</th><td>State or central licence for larger turnover, Form B</td></tr><tr><th>Basic fee</th><td>Rs 100 per year</td></tr><tr><th>Portal</th><td>foscos.fssai.gov.in</td></tr></table><h3>Eligibility</h3><ul><li>Making, selling, storing or serving food</li><li>Choose correct category as per turnover</li><li>Shop or kitchen address must be correct and clean</li></ul><h3>Required documents</h3><ul><li>Photograph and identity proof, Aadhaar or PAN</li><li>Proof of premises, rent agreement or electricity bill</li><li>List of food items to be sold</li><li>Extra business documents for licence as per portal</li></ul><h3>How to apply</h3><ol><li>Choose apply for licence or registration on foscos.fssai.gov.in</li><li>Select state, kind of business and turnover</li><li>Fill Form A or Form B and upload documents</li><li>Pay fee online, save reference number and download certificate</li></ol><h3>Please note</h3><p>Note that the FSSAI number must be displayed at the shop and on packets where rules apply. Getting the licence is not enough; hygiene and food quality rules must also be followed. Pay fees only on the portal and do not pay extra to middlemen. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "up-dukan-panjikaran-shop-act",
+  "category": "documents",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Dukaan Panjikaran Shop Act: Dukaan Registration Kaise Karein",
+    "en": "UP Shop Registration Shop Act: How to Register a Shop"
+  },
+  "excerpt": {
+    "hi": "UP me dukaan aur pratishthan panjikaran kab zaroori hai, Nivesh Mitra aur shram vibhag portal ka tarika jaanein.",
+    "en": "When shop and establishment registration is needed in UP and how to apply through Nivesh Mitra and labour portal."
+  },
+  "tags": [
+    "up dukaan panjikaran",
+    "shop act registration up",
+    "dukaan registration online up",
+    "nivesh mitra shop registration",
+    "up labour shop act",
+    "dukan panjikaran up"
+  ],
+  "official": {
+    "name": "UP Labour Department",
+    "url": "https://uplabour.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Dukaan Panjikaran Shop Act Registration Online Karein",
+      "description": "UP dukaan panjikaran Shop Act ke tahat online karein. Karmchari sankhya ki shart, dastavej aur Nivesh Mitra portal ke steps yahan jaanein. Official portal.",
+      "keywords": "up dukaan panjikaran, shop act up, dukaan registration, nivesh mitra, uplabour"
+    }
+  },
+  "body": {
+    "hi": "<p>UP dukaan panjikaran rajya ke dukaan aur vanijya pratishthan kanoon ke tahat hota hai aur iska kaam shram vibhag dekhta hai. Karmchariyon ki sankhya ke hisaab se registration ya soochna dene ki shart badalti hai, bade pratishthanon ke liye registration anivarya hai. Aavedan online shram vibhag ya Nivesh Mitra single window portal se kiya jata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Vibhag</th><td>UP Shram Vibhag</td></tr><tr><th>Portal</th><td>uplabour.gov.in aur Nivesh Mitra</td></tr><tr><th>Shart</th><td>Karmchari sankhya ke hisaab se category</td></tr><tr><th>Fees</th><td>Portal par category ke hisaab se dikhegi</td></tr></table><h3>Yogyata</h3><ul><li>UP me dukaan, office, hotel ya pratishthan chal raha ho</li><li>Karmchari sankhya sahi gin kar category chunein</li><li>Chhoti dukaan ho to portal par intimation ki shart pehle check karein</li></ul><h3>Zaroori dastavej</h3><ul><li>Malik ka Aadhaar aur PAN</li><li>Dukaan ke pate ka praman, kiraya ho to agreement</li><li>Vyapar ki jaankari aur shuru hone ki tareekh</li><li>Karmchariyon ki sankhya ki jaankari</li></ul><h3>Kaise karein</h3><ol><li>uplabour.gov.in ya Nivesh Mitra portal par login banayein</li><li>Dukaan panjikaran seva chunein aur karmchari sankhya bharein</li><li>Pratishthan aur malik ki jaankari ke saath dastavej upload karein</li><li>Portal par dikhai fees jama karke certificate ya receipt sambhalein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, dukaan panjikaran GST ya nagar nigam trade licence se alag hai, teeno ki zaroorat alag alag ho sakti hai. Fees hamesha portal ki screen par dekh kar hi dein. Karmchari badhne ya pata badalne par jaankari update karwayein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>UP shop registration is done under the state's shops and commercial establishments law and is handled by the labour department. Depending on the number of employees, the requirement of registration or intimation changes, and registration is mandatory for larger establishments. Application is made online through the labour department or the Nivesh Mitra single window portal.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Department</th><td>UP Labour Department</td></tr><tr><th>Portal</th><td>uplabour.gov.in and Nivesh Mitra</td></tr><tr><th>Condition</th><td>Category as per number of employees</td></tr><tr><th>Fee</th><td>Shown on portal as per category</td></tr></table><h3>Eligibility</h3><ul><li>Running a shop, office, hotel or establishment in UP</li><li>Count employees correctly and choose category</li><li>For a small shop, first check intimation condition on portal</li></ul><h3>Required documents</h3><ul><li>Owner's Aadhaar and PAN</li><li>Proof of shop address, rent agreement if rented</li><li>Business details and start date</li><li>Number of employees</li></ul><h3>How to apply</h3><ol><li>Create login on uplabour.gov.in or Nivesh Mitra portal</li><li>Choose shop registration service and fill employee count</li><li>Upload documents with establishment and owner details</li><li>Pay the fee shown on portal and save certificate or receipt</li></ol><h3>Please note</h3><p>Note that shop registration is different from GST and municipal trade licence; all three may be needed separately. Always pay only the fee shown on the portal screen. Update information when employees increase or address changes. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "trade-licence-nagar-nigam",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Trade Licence Nagar Nigam: Dukaan Ka Licence Kaise Banayein Aasani Se",
+    "en": "Trade Licence Municipal Corporation: How to Get a Shop Licence"
+  },
+  "excerpt": {
+    "hi": "Nagar nigam se trade licence lene ka tarika, dastavej, fees aur renewal ki jaankari, sheher ke niyam ke saath.",
+    "en": "How to get a trade licence from the municipal corporation, documents, fees and renewal, as per city rules."
+  },
+  "tags": [
+    "trade licence kaise banaye",
+    "nagar nigam licence dukaan",
+    "municipal trade licence online",
+    "dukaan licence nagar palika",
+    "trade license renewal",
+    "trade lisence nagar nigam"
+  ],
+  "official": {
+    "name": "National Single Window System / Local Nagar Nigam",
+    "url": "https://www.nsws.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Trade Licence Nagar Nigam Se Online Kaise Banayein Jaanein",
+      "description": "Nagar nigam trade licence online banayein. Dastavej, fees, jaanch aur renewal ke steps ki jaankari apne sheher ke niyam ke saath yahan padhein.",
+      "keywords": "trade licence, nagar nigam licence, dukaan licence, municipal licence, trade licence renewal"
+    }
+  },
+  "body": {
+    "hi": "<p>Trade licence nagar nigam, nagar palika ya sthaniya nikay dwara diya jane wala anumati patra hai jisse kisi khaas jagah par vyapar chalaya ja sakta hai. Har sheher ke niyam, fees aur form alag hote hain, isliye aavedan apne sheher ke official portal ya ward karyalaya se hi karein. Khane, hotel ya khatarnak samaan wale vyapar me atirikt NOC bhi lag sakta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Dene wala</th><td>Nagar nigam, nagar palika ya sthaniya nikay</td></tr><tr><th>Fees</th><td>Sheher, vyapar aur jagah ke hisaab se alag</td></tr><tr><th>Renewal</th><td>Aam taur par har saal ya nirdharit avadhi par</td></tr><tr><th>Portal</th><td>Sheher ka official portal ya single window</td></tr></table><h3>Yogyata</h3><ul><li>Vyapar nagar nikay ke kshetra me sthit ho</li><li>Jagah ka upyog us vyapar ke liye anumati yogya ho</li><li>Khaas vyapar ke liye FSSAI ya fire NOC jaise praman pehle lein</li></ul><h3>Zaroori dastavej</h3><ul><li>Malik ka Aadhaar, PAN aur photo</li><li>Dukaan ke pate ka praman, kiraya agreement aur malik ki NOC</li><li>Property tax receipt, agar manga jaye</li><li>Vyapar se sambandhit atirikt licence, jaise FSSAI</li></ul><h3>Kaise karein</h3><ol><li>Apne sheher ke nagar nigam portal par trade licence seva khojein</li><li>Vyapar ka prakar, pata aur kshetrafal bharein</li><li>Dastavej upload karke portal par dikhai fees jama karein</li><li>Jaanch ke baad licence download karke dukaan par lagayein aur samay par renewal karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, pure desh ke liye ek fees ya ek samay seema nahi hai, apne sheher ka portal hi sahi jaankari dega. Licence par likha vyapar aur pata asal vyapar se mel khana chahiye. Bina licence vyapar chalane par jurmana ya bandi ho sakti hai. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>A trade licence is a permission given by the municipal corporation, municipality or local body to run a business at a specific place. Rules, fees and forms differ in every city, so apply only through your city's official portal or ward office. Food, hotel or hazardous goods businesses may also need additional NOCs.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Issued by</th><td>Municipal corporation, municipality or local body</td></tr><tr><th>Fee</th><td>Varies by city, trade and premises size</td></tr><tr><th>Renewal</th><td>Usually yearly or for a fixed period</td></tr><tr><th>Portal</th><td>City official portal or single window</td></tr></table><h3>Eligibility</h3><ul><li>Business must be located in the municipal area</li><li>Premises use must be permitted for that trade</li><li>For special trades, first obtain FSSAI or fire NOC</li></ul><h3>Required documents</h3><ul><li>Owner's Aadhaar, PAN and photograph</li><li>Proof of shop address, rent agreement and owner NOC</li><li>Property tax receipt, if asked</li><li>Trade related extra licence such as FSSAI</li></ul><h3>How to apply</h3><ol><li>Find trade licence service on your city municipal portal</li><li>Fill trade type, address and area</li><li>Upload documents and pay fee shown on portal</li><li>After inspection download licence, display it at shop and renew in time</li></ol><h3>Please note</h3><p>Note that there is no single fee or time limit for the whole country; your city's portal gives the correct information. The trade and address written on the licence must match the actual business. Running a business without licence can lead to penalty or closure. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "bank-locker-niyam-rbi",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Bank Locker Niyam RBI: Locker Suraksha Aur Bank Ki Zimmedari",
+    "en": "Bank Locker Rules RBI: Locker Safety and Bank Responsibility"
+  },
+  "excerpt": {
+    "hi": "Bank locker me chori ya aag se nuksan ho to bank ki zimmedari, nominee niyam aur agreement ki jaankari jaanein.",
+    "en": "If loss occurs in a bank locker due to theft or fire, learn bank responsibility, nominee rules and agreement details."
+  },
+  "tags": [
+    "bank locker niyam rbi",
+    "locker chori bank zimmedari",
+    "bank locker nominee",
+    "locker rent niyam",
+    "safe deposit locker rules",
+    "bank lokar niyam"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI)",
+    "url": "https://www.rbi.org.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Bank Locker Niyam RBI: Chori Par Bank Ki Zimmedari Jaanein",
+      "description": "Bank locker niyam RBI ke anusaar chori ya aag par bank ki zimmedari salana kiraye ki 100 guna tak hai. Nominee aur agreement ke niyam padhein.",
+      "keywords": "bank locker niyam, rbi locker rules, locker nominee, bank zimmedari, safe deposit locker"
+    }
+  },
+  "body": {
+    "hi": "<p>Bank locker niyam RBI ne graahakon ki suraksha ke liye banaye hain. Locker lete samay bank ke saath stamped agreement hota hai aur uski copy graahak ko milti hai. Aag, chori, dakaiti, bhawan girne ya bank karmchari ke fraud se nuksan ho to bank ki zimmedari salana kiraye ke 100 guna tak hoti hai. Prakritik aapda me bank ki zimmedari nahi hoti.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Bank zimmedari</th><td>Salana kiraye ki 100 guna tak, khaas mamlo me</td></tr><tr><th>Agreement</th><td>Stamped agreement, copy graahak ko milegi</td></tr><tr><th>Nominee</th><td>4 tak nominee, kram ke hisaab se</td></tr><tr><th>Kiraya</th><td>Bank aur locker size ke hisaab se alag</td></tr></table><h3>Yogyata</h3><ul><li>Bank me khata aur KYC poora ho</li><li>Locker uplabdhata branch par nirbhar hai</li><li>Nominee ka naam pehle din se darj karwayein</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar aur PAN card</li><li>Photo aur pate ka praman</li><li>Nominee ki jaankari</li><li>Kiraya aur jamanat ke liye bank khata</li></ul><h3>Kaise karein</h3><ol><li>Branch me locker uplabdhata aur kiraya poochhein</li><li>Agreement dhyaan se padhkar hastakshar karein aur copy lein</li><li>Nominee darj karwayein aur mobile number update rakhein</li><li>Locker chalane par SMS alert aata hai ya nahi, yeh check karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, bank locker ke andar kya rakha hai iska record bank ke paas nahi hota aur bank uska beema bhi nahi karta. Keemti samaan ka alag beema karwana samajhdari hai. Kiraya samay par dein aur nominee ki jaankari parivar ko batakar rakhein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>Bank locker rules have been made by RBI for customer safety. While taking a locker, a stamped agreement is signed with the bank and its copy is given to the customer. If loss occurs due to fire, theft, robbery, building collapse or fraud by bank staff, the bank's liability is up to 100 times the annual rent. The bank is not liable in natural calamities.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Bank liability</th><td>Up to 100 times annual rent in specific cases</td></tr><tr><th>Agreement</th><td>Stamped agreement, copy given to customer</td></tr><tr><th>Nominee</th><td>Up to 4 nominees, in order</td></tr><tr><th>Rent</th><td>Varies by bank and locker size</td></tr></table><h3>Eligibility</h3><ul><li>Bank account and KYC must be complete</li><li>Locker availability depends on the branch</li><li>Register nominee name from the first day</li></ul><h3>Required documents</h3><ul><li>Aadhaar and PAN card</li><li>Photograph and address proof</li><li>Nominee details</li><li>Bank account for rent and deposit</li></ul><h3>How to apply</h3><ol><li>Ask locker availability and rent at the branch</li><li>Read agreement carefully, sign and take a copy</li><li>Register nominee and keep mobile number updated</li><li>Check whether SMS alert comes when locker is operated</li></ol><h3>Please note</h3><p>Note that the bank does not keep a record of what is inside the locker and does not insure it. Taking separate insurance for valuables is wise. Pay rent on time and inform family about nominee details. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "bank-account-nomination-niyam",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Bank Account Nomination Niyam: 4 Nominee Tak Kaise Jodein Aasani Se",
+    "en": "Bank Account Nomination Rules: How to Add Up to Four Nominees"
+  },
+  "excerpt": {
+    "hi": "Bank khate me 4 tak nominee, hissa pratishat ya kram wala vikalp aur nominee badalne ka tarika jaanein.",
+    "en": "Learn how to add up to four nominees in a bank account, share percentage or order option and how to change nominee."
+  },
+  "tags": [
+    "bank nomination kaise kare",
+    "nominee jodna bank account",
+    "4 nominee niyam",
+    "nomination form bank",
+    "nominee badalna hai",
+    "bank nominason niyam"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI)",
+    "url": "https://www.rbi.org.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Bank Nomination Niyam: Khate Me 4 Nominee Jodein Aasani Se",
+      "description": "Bank account nomination me ab 4 tak nominee jode ja sakte hain. Hissa pratishat, kram wala vikalp aur form bharne ke steps yahan jaanein. Official portal.",
+      "keywords": "bank nomination, nominee jodna, 4 nominee, nomination form, bank account nominee"
+    }
+  },
+  "body": {
+    "hi": "<p>Bank account nomination niyam khata dhark ki mrityu ke baad parivar ko paisa aasani se dilane ke liye hai. Ab ek khate me 4 tak nominee jode ja sakte hain. Deposit khate me ya to sabko pratishat hisse ke saath ek saath nominee banayein, ya kram ke hisaab se ek ke baad dusra nominee rakhein. Nominee paisa lene wala hota hai, asal malik varis hi hote hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Adhiktam nominee</th><td>4 vyakti tak</td></tr><tr><th>Hissa wala vikalp</th><td>Pratishat jodkar kul 100 pratishat</td></tr><tr><th>Kram wala vikalp</th><td>Pehla na ho to dusra, phir teesra</td></tr><tr><th>Locker me</th><td>Sirf kram wala nomination</td></tr></table><h3>Yogyata</h3><ul><li>Khata dhark khud nomination kare</li><li>Nominee nabalig ho to ek vayask appointee bhi rakhein</li><li>Sanyukt khate me sab khata dharkon ki sahmati chahiye</li></ul><h3>Zaroori dastavej</h3><ul><li>Khata number aur pehchan patra</li><li>Nominee ka naam, pata aur sambandh</li><li>Hissa pratishat ya kram ki jaankari</li><li>Bank ka nomination form</li></ul><h3>Kaise karein</h3><ol><li>Bank branch, net banking ya mobile app me nomination vikalp dekhein</li><li>Nominee ki jaankari aur hissa ya kram chunein</li><li>Form jama karke bank se pushti ya receipt lein</li><li>Parivar me badlav ho to nomination samay par update karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, nomination na ho to parivar ko paisa lene me zyada kagazi kaam aur samay lag sakta hai. Nominee ka naam sahi vartani me likhein aur pratishat ka jod 100 hona chahiye, warna nomination avaidh ho sakta hai. Har khate aur locker me alag nomination check karein. Aavedan se pehle official portal par taaza niyam aur fees ek baar phir check kar lein, kyunki sarkari niyam samay samay par badalte rehte hain aur portal ki jaankari hi antim mani jati hai.</p>",
+    "en": "<p>Bank account nomination rules help the family receive money easily after the account holder's death. Now up to four nominees can be added in one account. In a deposit account, either make all nominees together with percentage shares, or keep nominees in order one after another. The nominee receives the money, while legal heirs remain the real owners.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Maximum nominees</th><td>Up to 4 persons</td></tr><tr><th>Share option</th><td>Percentages must total 100 percent</td></tr><tr><th>Order option</th><td>Second if first is not alive, then third</td></tr><tr><th>In locker</th><td>Only order based nomination</td></tr></table><h3>Eligibility</h3><ul><li>Account holder must make nomination personally</li><li>If nominee is minor, also name an adult appointee</li><li>Joint account needs consent of all holders</li></ul><h3>Required documents</h3><ul><li>Account number and identity proof</li><li>Nominee name, address and relationship</li><li>Share percentage or order details</li><li>Bank nomination form</li></ul><h3>How to apply</h3><ol><li>Check nomination option in bank branch, net banking or mobile app</li><li>Fill nominee details and choose share or order</li><li>Submit form and take confirmation or receipt from bank</li><li>Update nomination in time when family situation changes</li></ol><h3>Please note</h3><p>Note that without nomination, the family may face more paperwork and delay in receiving money. Write nominee name with correct spelling and percentages must total 100, otherwise nomination may become invalid. Check nomination separately in every account and locker. Before applying, check the latest rules and fees once again on the official portal, because government rules change from time to time and the information given on the official portal is treated as final.</p>"
+  }
+},
+{
+  "id": "neet-ug-pariksha",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "NEET UG Pariksha Form Kaise Bharein, Yogyata Aur Poori Jaankari",
+    "en": "NEET UG Exam: How to Apply, Eligibility and Complete Guide"
+  },
+  "excerpt": {
+    "hi": "NEET UG MBBS BDS admission ke liye rashtriya pravesh pariksha hai. Form, yogyata, dastavej aur official website ki jaankari yahan saral bhasha me di gayi hai.",
+    "en": "NEET UG is the national entrance test for MBBS and BDS admission. Check eligibility, documents, application steps and the official NTA website here."
+  },
+  "tags": [
+    "neet ug form kaise bhare",
+    "neet pariksha online form",
+    "mbbs admission neet",
+    "neet ug yogyata",
+    "neet admit card download",
+    "neet ka form",
+    "neet ug syllabus hindi"
+  ],
+  "official": {
+    "name": "National Testing Agency (NTA)",
+    "url": "https://neet.nta.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "NEET UG Form Kaise Bharein | Yogyata, Date, Official Site",
+      "description": "NEET UG pariksha form kaise bharein, yogyata kya hai, kaun se dastavej chahiye aur official NTA website kaun si hai, poori jaankari saral Hindi me padhein.",
+      "keywords": "NEET UG form, NEET UG eligibility, NEET online form, MBBS admission, NTA NEET, NEET admit card"
+    }
+  },
+  "body": {
+    "hi": "<p>NEET UG desh bhar ke medical aur dental colleges me MBBS, BDS aur anya sambandhit courses me admission ke liye hone wali sabse badi pravesh pariksha hai. Ise National Testing Agency yani NTA aayojit karta hai. Har saal lakhon chhatra is pariksha me baithte hain, isliye form bharte samay chhoti si galti bhi bhaari pad sakti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pariksha ka naam</td><td>NEET UG (National Eligibility cum Entrance Test)</td></tr><tr><td>Aayojak</td><td>National Testing Agency (NTA)</td></tr><tr><td>Course</td><td>MBBS, BDS aur sambandhit medical course</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, official website par</td></tr><tr><td>Date aur fees</td><td>Har saal badalti hai, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>12th me Physics, Chemistry aur Biology padha hona chahiye, nyoonatam ank ka niyam notification me dekhein</li><li>Umra aur prayas sambandhi niyam us saal ke information bulletin ke hisaab se honge</li><li>12th me padh rahe chhatra bhi sharton ke saath aavedan kar sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>10th aur 12th ki marksheet</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra, jaise Aadhaar ya anya sarkari ID</li><li>Category praman patra, yadi lagu ho</li><li>Mobile number aur email ID jo chalu ho</li></ul><h3>Kaise karein</h3><ol><li>Official website neet.nta.nic.in par jaakar naya registration karein</li><li>Apni buniyadi jaankari bharkar application number surakshit rakhein</li><li>Yogyata, shreni aur pariksha shahar ke vikalp dhyaan se chunein</li><li>Photo, signature aur mange gaye dastavej upload karein</li><li>Fees online jama karke confirmation page download aur print kar lein</li></ol><h3>Dhyaan dein</h3><p>Form ki antim tithi, fees aur pariksha ki date har saal alag hoti hai, isliye kisi purani khabar par bharosa na karein. Sirf NTA ki official website aur us saal ka information bulletin hi antim satya hai. Apna mobile number aur email wahi dein jo aap roz istemal karte hain, kyunki admit card aur result ki soochna usi par aati hai.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>NEET UG is India's national entrance examination for admission to MBBS, BDS and related medical courses, conducted by the National Testing Agency. Lakhs of students appear every year, so even a small mistake in the form can cause serious problems. This guide explains eligibility, required documents and the correct step-by-step application process in simple language.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Exam name</td><td>NEET UG (National Eligibility cum Entrance Test)</td></tr><tr><td>Conducted by</td><td>National Testing Agency (NTA)</td></tr><tr><td>Course</td><td>MBBS, BDS and related medical courses</td></tr><tr><td>Mode of application</td><td>Online, on the official website</td></tr><tr><td>Dates and fees</td><td>Changes every year, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>Physics, Chemistry and Biology in Class 12, with minimum marks as per the bulletin</li><li>Age and attempt rules follow that year's information bulletin</li><li>Class 12 appearing students may apply subject to conditions</li></ul><h3>Required documents</h3><ul><li>Class 10 and 12 marksheets</li><li>Photo and signature in prescribed size</li><li>Identity proof such as Aadhaar or other government ID</li><li>Category certificate, if applicable</li><li>Active mobile number and email ID</li></ul><h3>How to apply</h3><ol><li>Visit the official website neet.nta.nic.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Dates and fees change every year, so rely only on the official NTA website and that year's information bulletin, not on old news or social media posts.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "jee-main-pariksha",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "JEE Main Pariksha Form Kaise Bharein, Yogyata Aur Jaankari Hindi",
+    "en": "JEE Main Exam: How to Apply, Eligibility and Complete Guide"
+  },
+  "excerpt": {
+    "hi": "JEE Main NIT, IIIT aur GFTI me BTech admission ka pehla kadam hai. Yogyata, dastavej aur online form bharne ka sahi tarika yahan jaanein.",
+    "en": "JEE Main is the gateway to BTech admission in NITs, IIITs and GFTIs. Learn eligibility, documents and how to fill the online form correctly."
+  },
+  "tags": [
+    "jee main form kaise bhare",
+    "jee main online form",
+    "btech admission jee",
+    "jee main yogyata",
+    "jee main admit card",
+    "jee men form",
+    "nit admission kaise mile"
+  ],
+  "official": {
+    "name": "National Testing Agency (NTA)",
+    "url": "https://jeemain.nta.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "JEE Main Form Kaise Bharein | Yogyata, Date, Official Site",
+      "description": "JEE Main pariksha form kaise bharein, yogyata kya hai, kaun se dastavej lagenge aur official NTA website kaun si hai, poori jaankari saral Hindi me padhein.",
+      "keywords": "JEE Main form, JEE Main eligibility, BTech admission, NIT admission, NTA JEE Main, JEE Main admit card"
+    }
+  },
+  "body": {
+    "hi": "<p>JEE Main engineering me jaane wale chhatron ke liye desh ki sabse mahatvapurna pravesh parikshaon me se ek hai. Iske score se NIT, IIIT aur kai sarkari engineering colleges me BTech, BArch aur BPlanning courses me admission milta hai, aur yahi pariksha JEE Advanced ke liye bhi raasta kholti hai. NTA ise aam taur par saal me do satron me aayojit karta hai. Form bharte samay subject, shreni aur pariksha shahar ka chayan soch samajh kar karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pariksha ka naam</td><td>JEE Main (Joint Entrance Examination)</td></tr><tr><td>Aayojak</td><td>National Testing Agency (NTA)</td></tr><tr><td>Course</td><td>BTech, BArch, BPlanning</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, official website par</td></tr><tr><td>Date aur fees</td><td>Har satra me badalti hai, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>12th me Physics aur Mathematics ke saath padhai, paper ke hisaab se subject shart dekhein</li><li>12th pass karne ka saal sambandhi niyam bulletin me spasht diya hota hai</li><li>Umra seema aur prayas ke niyam us saal ke notification se hi maanein</li></ul><h3>Zaroori dastavej</h3><ul><li>10th aur 12th ki marksheet</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra, jaise Aadhaar ya anya sarkari ID</li><li>Category praman patra, yadi lagu ho</li><li>Chalu mobile number aur email ID</li></ul><h3>Kaise karein</h3><ol><li>Official website jeemain.nta.nic.in par registration karein</li><li>Paper, subject aur pariksha shahar ke vikalp dhyaan se chunein</li><li>Photo aur signature upload karke jaankari dobara jaanchein</li><li>Fees online jama karein aur confirmation page surakshit rakhein</li><li>Admit card aane par pariksha kendra aur samay pehle se dekh lein</li></ol><h3>Dhyaan dein</h3><p>Dono satron ki date, fees aur syllabus me badlav ho sakta hai, isliye har baar official notification padhkar hi form bharein. Kisi bhi private website ko fees ya OTP na dein, aavedan sirf NTA ki official website se hi karein.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>JEE Main is one of India's most important engineering entrance examinations. Its score is used for BTech, BArch and BPlanning admission in NITs, IIITs and other government institutes, and it also opens the route to JEE Advanced. NTA generally conducts it in two sessions a year. Choose subjects, category and exam city carefully while applying.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Exam name</td><td>JEE Main (Joint Entrance Examination)</td></tr><tr><td>Conducted by</td><td>National Testing Agency (NTA)</td></tr><tr><td>Course</td><td>BTech, BArch, BPlanning</td></tr><tr><td>Mode of application</td><td>Online, on the official website</td></tr><tr><td>Dates and fees</td><td>Changes each session, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>Class 12 with Physics and Mathematics, subject conditions vary by paper</li><li>Year of passing rules are given in the information bulletin</li><li>Age and attempt rules follow that year's notification</li></ul><h3>Required documents</h3><ul><li>Class 10 and 12 marksheets</li><li>Photo and signature in prescribed size</li><li>Identity proof such as Aadhaar or other government ID</li><li>Category certificate, if applicable</li><li>Active mobile number and email ID</li></ul><h3>How to apply</h3><ol><li>Visit the official website jeemain.nta.nic.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Session dates, fees and syllabus can change, so always read the official notification before applying and pay fees only on the official NTA website.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "cuet-ug-admission",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "CUET UG Admission Form Kaise Bharein, Central University Guide",
+    "en": "CUET UG Admission: How to Apply for Central Universities"
+  },
+  "excerpt": {
+    "hi": "CUET UG se central universities ke UG courses me admission milta hai. Subject chayan, yogyata, dastavej aur form bharne ka tarika yahan samjhein.",
+    "en": "CUET UG is used for undergraduate admission to central universities. Understand subject choice, eligibility, documents and the application process."
+  },
+  "tags": [
+    "cuet ug form kaise bhare",
+    "cuet admission online form",
+    "central university admission",
+    "cuet ug yogyata",
+    "cuet subject kaise chune",
+    "cuet form",
+    "du admission cuet"
+  ],
+  "official": {
+    "name": "National Testing Agency (NTA)",
+    "url": "https://cuet.nta.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "CUET UG Form Kaise Bharein | Admission, Yogyata, Official Site",
+      "description": "CUET UG admission form kaise bharein, subject kaise chunein, yogyata kya hai aur official NTA website kaun si hai, poori jaankari saral Hindi me padhein yahan.",
+      "keywords": "CUET UG form, CUET admission, central university admission, CUET eligibility, CUET subject choice, NTA CUET"
+    }
+  },
+  "body": {
+    "hi": "<p>CUET UG yani Common University Entrance Test ke dwara desh ki central universities aur kai anya vishvavidyalayon ke undergraduate courses me admission hota hai. Pehle har university ki alag pariksha hoti thi, ab ek hi pariksha se kai jagah aavedan ka mauka milta hai. Sabse zaroori baat hai sahi subject ka chayan, kyunki jis course me admission chahiye uske liye university dwara mange gaye subject hi maanya hote hain. Isliye form se pehle apni pasand ki university aur course ki shartein zaroor padhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pariksha ka naam</td><td>CUET UG (Common University Entrance Test)</td></tr><tr><td>Aayojak</td><td>National Testing Agency (NTA)</td></tr><tr><td>Admission</td><td>Central universities ke UG course</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, official website par</td></tr><tr><td>Date aur fees</td><td>Har saal badalti hai, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>12th pass ya 12th me padh rahe chhatra aavedan kar sakte hain</li><li>Course ke hisaab se subject aur nyoonatam ank ki shart university tay karti hai</li><li>Umra seema aam taur par university ke niyam se judi hoti hai</li></ul><h3>Zaroori dastavej</h3><ul><li>10th aur 12th ki marksheet</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra, jaise Aadhaar ya anya sarkari ID</li><li>Category praman patra, yadi lagu ho</li><li>Pasandeeda university aur course ki soochi</li></ul><h3>Kaise karein</h3><ol><li>Pehle apni university aur course ke liye zaroori subject ki jaanch karein</li><li>Official website cuet.nta.nic.in par registration karein</li><li>University, course aur subject ke vikalp dhyaan se bharein</li><li>Photo, signature upload karke fees online jama karein</li><li>Confirmation page download karke surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>Galat subject chun lene par baad me pasandeeda course me admission nahi mil pata, isliye yahi sabse badi galti hoti hai. Date aur fees har saal badalte hain, antim jaankari official notification se hi lein.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>CUET UG, the Common University Entrance Test, is used for undergraduate admission to central universities and many other participating universities. Instead of separate tests, one examination now serves many institutions. The most important step is choosing the right subjects, because each university and course accepts only specific subject combinations. Check your target university's requirements before filling the form.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Exam name</td><td>CUET UG (Common University Entrance Test)</td></tr><tr><td>Conducted by</td><td>National Testing Agency (NTA)</td></tr><tr><td>Admission</td><td>UG courses in central universities</td></tr><tr><td>Mode of application</td><td>Online, on the official website</td></tr><tr><td>Dates and fees</td><td>Changes every year, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>Class 12 pass or appearing students can apply</li><li>Subject and minimum marks conditions are set by each university</li><li>Age rules generally follow university norms</li></ul><h3>Required documents</h3><ul><li>Class 10 and 12 marksheets</li><li>Photo and signature in prescribed size</li><li>Identity proof such as Aadhaar or other government ID</li><li>Category certificate, if applicable</li><li>List of preferred universities and courses</li></ul><h3>How to apply</h3><ol><li>Visit the official website cuet.nta.nic.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Choosing wrong subjects is the most common mistake and can block admission to your preferred course. Dates and fees change yearly, so follow the official notification.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "ignou-admission-online",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "IGNOU Admission Online Form Kaise Bharein, Course Aur Fees Guide",
+    "en": "IGNOU Admission Online: How to Apply, Courses and Fees Guide"
+  },
+  "excerpt": {
+    "hi": "IGNOU se ghar baithe BA, MA, BCom jaise course karein. Online admission, yogyata, dastavej aur form bharne ka poora tarika yahan jaanein.",
+    "en": "Study BA, MA, BCom and other courses from home through IGNOU. Learn online admission, eligibility, documents and how to fill the form."
+  },
+  "tags": [
+    "ignou admission online form",
+    "ignou form kaise bhare",
+    "ignou ba admission",
+    "ignou course fees",
+    "distance education admission",
+    "ignou addmission form",
+    "ghar baithe degree kaise kare"
+  ],
+  "official": {
+    "name": "Indira Gandhi National Open University (IGNOU)",
+    "url": "https://www.ignou.ac.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "IGNOU Admission Online Form | Course, Yogyata, Official Site",
+      "description": "IGNOU admission online form kaise bharein, kaun se course milte hain, yogyata aur dastavej kya chahiye, jaankari official website ke saath Hindi me padhein.",
+      "keywords": "IGNOU admission, IGNOU online form, IGNOU courses, distance education, IGNOU BA MA, IGNOU fees"
+    }
+  },
+  "body": {
+    "hi": "<p>IGNOU yani Indira Gandhi National Open University desh ki sabse badi open university hai, jahan naukri ya ghar ki zimmedari ke saath padhai jaari rakhi ja sakti hai. Yahan BA, BCom, MA, MCom, diploma aur certificate jaise kai course doorasth shiksha ke madhyam se hote hain. Admission aam taur par saal me do satron, January aur July, me khulta hai. Course chunne se pehle uski yogyata, avadhi aur fees official prospectus me zaroor dekhein, kyunki har course ki shartein alag hoti hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Sansthan</td><td>IGNOU (Indira Gandhi National Open University)</td></tr><tr><td>Padhai ka madhyam</td><td>Doorasth shiksha, study centre ke saath</td></tr><tr><td>Course</td><td>UG, PG, diploma, certificate</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, official admission portal par</td></tr><tr><td>Date aur fees</td><td>Satra ke hisaab se, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>UG course ke liye aam taur par 12th pass hona chahiye</li><li>PG course ke liye sambandhit vishay me graduation manga ja sakta hai</li><li>Kuch course me anubhav ya vishesh yogyata ki shart hoti hai</li></ul><h3>Zaroori dastavej</h3><ul><li>10th, 12th aur graduation ki marksheet, course ke hisaab se</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra aur pate ka praman</li><li>Category praman patra, yadi lagu ho</li><li>Chalu mobile number aur email ID</li></ul><h3>Kaise karein</h3><ol><li>Official website ignou.ac.in se admission portal par jaayein</li><li>Naya registration karke apna course aur study centre chunein</li><li>Jaankari bharkar dastavej saaf scan karke upload karein</li><li>Fees online jama karke enrollment number surakshit rakhein</li><li>Admission confirm hone par study material aur assignment ki jaankari dekhein</li></ol><h3>Dhyaan dein</h3><p>Fees aur antim tithi har satra me badal sakti hai, isliye kisi purane screenshot par bharosa na karein. Fees sirf official portal par hi jama karein, kisi vyakti ke khaate me paisa bhejna jokhim bhara hai.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>IGNOU, the Indira Gandhi National Open University, is India's largest open university, letting students continue studies alongside a job or family responsibilities. It offers BA, BCom, MA, MCom, diploma and certificate programmes through distance education. Admission usually opens in January and July sessions. Before choosing a programme, check its eligibility, duration and fees in the official prospectus, as conditions differ by course.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Institution</td><td>IGNOU (Indira Gandhi National Open University)</td></tr><tr><td>Mode of study</td><td>Distance education with study centres</td></tr><tr><td>Course</td><td>UG, PG, diploma, certificate</td></tr><tr><td>Mode of application</td><td>Online, on the official admission portal</td></tr><tr><td>Dates and fees</td><td>As per session, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>UG programmes generally require Class 12 pass</li><li>PG programmes may require graduation in a related subject</li><li>Some programmes require experience or special qualifications</li></ul><h3>Required documents</h3><ul><li>Class 10, 12 and graduation marksheets as per course</li><li>Photo and signature in prescribed size</li><li>Identity and address proof</li><li>Category certificate, if applicable</li><li>Active mobile number and email ID</li></ul><h3>How to apply</h3><ol><li>Visit the official website www.ignou.ac.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Fees and last dates can change each session, so pay only through the official portal and never transfer money to any individual's account.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "central-sector-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Central Sector Scholarship Online Form Kaise Bharein, NSP Guide",
+    "en": "Central Sector Scholarship: How to Apply Online on NSP"
+  },
+  "excerpt": {
+    "hi": "Central Sector Scholarship 12th ke baad college padhai ke liye kendra sarkar ki madad hai. NSP par form, yogyata aur dastavej ki jaankari yahan hai.",
+    "en": "Central Sector Scholarship supports college studies after Class 12. Learn NSP application, eligibility and documents in this simple guide."
+  },
+  "tags": [
+    "central sector scholarship form",
+    "scholarship online form nsp",
+    "12th ke baad scholarship",
+    "central sector yojana",
+    "nsp scholarship kaise bhare",
+    "sentral sector scholarship",
+    "college scholarship form"
+  ],
+  "official": {
+    "name": "National Scholarship Portal (NSP)",
+    "url": "https://scholarships.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Central Sector Scholarship Form | NSP, Yogyata, Official Site",
+      "description": "Central Sector Scholarship online form NSP par kaise bharein, yogyata kya hai, kaun se dastavej chahiye, poori jaankari saral Hindi me yahan padhein aaram se.",
+      "keywords": "Central Sector Scholarship, NSP scholarship form, scholarship after 12th, college scholarship, scholarships.gov.in, CSSS scholarship"
+    }
+  },
+  "body": {
+    "hi": "<p>Central Sector Scheme of Scholarship kendra sarkar ki ek mahatvapurna yojana hai jo 12th ke baad niyamit college ya university me padhne wale medhavi chhatron ko aarthik madad deti hai. Iska aavedan National Scholarship Portal yani NSP par online hota hai. Chayan aam taur par board pariksha ke ankon aur yojana ki sharton ke aadhar par hota hai. Rakam, aay seema aur antim tithi har varsh ke nirdeshon ke hisaab se hoti hai, isliye form bharne se pehle NSP par us saal ki guidelines dhyaan se padhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana ka naam</td><td>Central Sector Scheme of Scholarship</td></tr><tr><td>Aavedan portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Laabharthi</td><td>12th ke baad college padhne wale chhatra</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, scholarships.gov.in par</td></tr><tr><td>Rakam aur date</td><td>Har saal ke nirdesh me check karein</td></tr></table><h3>Yogyata</h3><ul><li>12th board me achhe ank aur niyamit course me admission hona chahiye</li><li>Parivaar ki aay yojana me di gayi seema ke andar ho</li><li>Doosri sarkari scholarship ka laabh sambandhi niyam guidelines me dekhein</li></ul><h3>Zaroori dastavej</h3><ul><li>12th ki marksheet</li><li>College admission ka praman aur fees raseed</li><li>Aay praman patra</li><li>Bank khaata vivaran, chhatra ke naam ka</li><li>Aadhaar aur photo</li></ul><h3>Kaise karein</h3><ol><li>NSP scholarships.gov.in par One Time Registration karein</li><li>Login karke Central Sector Scholarship ka form chunein</li><li>College, course aur bank vivaran sahi sahi bharein</li><li>Dastavej upload karke form submit karein aur print rakhein</li><li>College se samay par verification karwana na bhoolein</li></ol><h3>Dhyaan dein</h3><p>Form submit karna hi kaafi nahi hai, college aur vibhag ka verification samay par hona bhi zaroori hai. Bank khaata chhatra ke apne naam ka aur Aadhaar se juda hona chahiye, varna paisa atak sakta hai.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>The Central Sector Scheme of Scholarship is a Government of India scheme supporting meritorious students studying in regular colleges or universities after Class 12. Applications are submitted online on the National Scholarship Portal. Selection generally depends on board examination marks and scheme conditions. Amount, income limit and last date follow each year's guidelines, so read them carefully on NSP before applying.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme name</td><td>Central Sector Scheme of Scholarship</td></tr><tr><td>Application portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Beneficiaries</td><td>College students after Class 12</td></tr><tr><td>Mode of application</td><td>Online at scholarships.gov.in</td></tr><tr><td>Amount and dates</td><td>Check each year's guidelines</td></tr></table><h3>Eligibility</h3><ul><li>Good Class 12 board marks and admission to a regular course</li><li>Family income within the limit stated in the scheme</li><li>Check rules on combining other government scholarships</li></ul><h3>Required documents</h3><ul><li>Class 12 marksheet</li><li>College admission proof and fee receipt</li><li>Income certificate</li><li>Bank account details in the student's name</li><li>Aadhaar and photo</li></ul><h3>How to apply</h3><ol><li>Visit the official website scholarships.gov.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Submitting the form is not enough; timely institute verification is essential. The bank account should be in the student's name and linked as required.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "pre-matric-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Pre Matric Scholarship Online Form Kaise Bharein, NSP Poori Guide",
+    "en": "Pre Matric Scholarship: How to Apply Online on NSP"
+  },
+  "excerpt": {
+    "hi": "Pre Matric Scholarship class 1 se 10 ke chhatron ke liye hai. NSP par form bharne, yogyata aur dastavej ki saral jaankari yahan di gayi hai.",
+    "en": "Pre Matric Scholarship supports students of Classes 1 to 10. Learn how to apply on NSP, eligibility and required documents here."
+  },
+  "tags": [
+    "pre matric scholarship form",
+    "scholarship online form class 10",
+    "nsp pre matric form",
+    "school scholarship kaise bhare",
+    "pre matric yogyata",
+    "pri matric scholarship",
+    "class 9 10 scholarship"
+  ],
+  "official": {
+    "name": "National Scholarship Portal (NSP)",
+    "url": "https://scholarships.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Pre Matric Scholarship Form | NSP, Yogyata, Official Website",
+      "description": "Pre Matric Scholarship online form NSP par kaise bharein, kaun aavedan kar sakta hai aur kaun se dastavej chahiye, poori jaankari saral Hindi me padhein yahan.",
+      "keywords": "Pre Matric Scholarship, NSP form, school scholarship, class 10 scholarship, scholarships.gov.in, pre matric eligibility"
+    }
+  },
+  "body": {
+    "hi": "<p>Pre Matric Scholarship school me padhne wale chhatron, aam taur par class 1 se 10 tak, ke liye chalayi jaane wali scholarship hai. Iska uddeshya hai ki aarthik tangi ke kaaran kisi bachche ki padhai beech me na ruke. Alag alag shreni aur vibhagon ke liye iske niyam thode alag ho sakte hain, aur aavedan National Scholarship Portal par online hota hai. Abhibhavak form bharte samay bachche ka naam, janm tithi aur bank vivaran school record se milakar hi bharein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana ka naam</td><td>Pre Matric Scholarship</td></tr><tr><td>Aavedan portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Laabharthi</td><td>School ke chhatra, aam taur par class 1-10</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, scholarships.gov.in par</td></tr><tr><td>Rakam aur date</td><td>Shreni aur saal ke nirdesh me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Chhatra maanyata praapt school me niyamit roop se padh raha ho</li><li>Parivaar ki aay aur shreni sambandhi shartein guidelines ke hisaab se hon</li><li>Pichhli class me pass hona aam taur par zaroori hota hai</li></ul><h3>Zaroori dastavej</h3><ul><li>School ka bonafide ya admission praman</li><li>Pichhli class ki marksheet</li><li>Aay aur jaati praman patra, yadi lagu ho</li><li>Bank khaata vivaran</li><li>Aadhaar aur photo</li></ul><h3>Kaise karein</h3><ol><li>NSP scholarships.gov.in par registration karein</li><li>Apni shreni ke hisaab se Pre Matric scheme chunein</li><li>School, class aur bank vivaran dhyaan se bharein</li><li>Dastavej upload karke form submit karein</li><li>School se verification samay par karwayein</li></ol><h3>Dhyaan dein</h3><p>Har rajya aur shreni ki antim tithi alag ho sakti hai, isliye NSP par apni scheme ki date khud check karein. Galat bank vivaran scholarship rukne ki sabse aam wajah hai.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>Pre Matric Scholarship supports school students, generally Classes 1 to 10, so that financial hardship does not stop a child's education. Rules can differ slightly by category and department, and applications are made online on the National Scholarship Portal. Parents should match the child's name, date of birth and bank details with school records while filling the form.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme name</td><td>Pre Matric Scholarship</td></tr><tr><td>Application portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Beneficiaries</td><td>School students, generally Classes 1-10</td></tr><tr><td>Mode of application</td><td>Online at scholarships.gov.in</td></tr><tr><td>Amount and dates</td><td>Check category and yearly guidelines</td></tr></table><h3>Eligibility</h3><ul><li>Student must study regularly in a recognised school</li><li>Income and category conditions follow the guidelines</li><li>Passing the previous class is generally required</li></ul><h3>Required documents</h3><ul><li>School bonafide or admission proof</li><li>Previous class marksheet</li><li>Income and caste certificates, if applicable</li><li>Bank account details</li><li>Aadhaar and photo</li></ul><h3>How to apply</h3><ol><li>Visit the official website scholarships.gov.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Last dates can differ by state and category, so check your scheme's date on NSP. Wrong bank details are the most common reason for delayed payment.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "merit-cum-means-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Merit Cum Means Scholarship Form Kaise Bharein, NSP Guide Hindi",
+    "en": "Merit Cum Means Scholarship: How to Apply Online on NSP"
+  },
+  "excerpt": {
+    "hi": "Merit Cum Means Scholarship takneeki aur vyavsayik course ke chhatron ke liye hai. Yogyata, dastavej aur NSP form ka tarika yahan jaanein.",
+    "en": "Merit Cum Means Scholarship supports students in technical and professional courses. Learn eligibility, documents and the NSP process."
+  },
+  "tags": [
+    "merit cum means scholarship form",
+    "scholarship online form nsp",
+    "professional course scholarship",
+    "merit cum means yogyata",
+    "nsp form kaise bhare",
+    "merit kam means scholarship",
+    "btech scholarship form"
+  ],
+  "official": {
+    "name": "National Scholarship Portal (NSP)",
+    "url": "https://scholarships.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Merit Cum Means Scholarship Form | NSP, Yogyata, Official Site",
+      "description": "Merit Cum Means Scholarship form NSP par kaise bharein, yogyata kya hai, kaun se dastavej lagenge, poori jaankari saral Hindi me yahan padhein aaram se.",
+      "keywords": "Merit Cum Means Scholarship, NSP scholarship, professional course scholarship, scholarships.gov.in, minority scholarship, merit cum means eligibility"
+    }
+  },
+  "body": {
+    "hi": "<p>Merit Cum Means Scholarship un chhatron ke liye hai jo takneeki ya vyavsayik course, jaise engineering, medical, management aadi, me padh rahe hain aur jinke parivaar ki aay seemit hai. Naam se hi spasht hai ki isme yogayata aur aarthik sthiti dono dekhi jaati hai. Aavedan National Scholarship Portal par online hota hai. Kaun si shreni ke chhatra iske paatra hain, aay seema kya hai aur rakam kitni milegi, ye sab us saal ki official guidelines me diya hota hai, form se pehle use zaroor padhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana ka naam</td><td>Merit Cum Means Scholarship</td></tr><tr><td>Aavedan portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Laabharthi</td><td>Takneeki/vyavsayik course ke chhatra</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, scholarships.gov.in par</td></tr><tr><td>Rakam aur date</td><td>Har saal ke nirdesh me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Maanyata praapt sansthan me takneeki ya vyavsayik course me admission ho</li><li>Parivaar ki aay guidelines me di gayi seema ke andar ho</li><li>Pichhli pariksha me nyoonatam ank ki shart poori ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Pichhli class/course ki marksheet</li><li>College admission praman aur fees raseed</li><li>Aay praman patra</li><li>Bank khaata vivaran, chhatra ke naam ka</li><li>Aadhaar, photo aur shreni praman, yadi lagu ho</li></ul><h3>Kaise karein</h3><ol><li>NSP scholarships.gov.in par One Time Registration karein</li><li>Login karke Merit Cum Means scheme ka form kholein</li><li>Course, college aur bank vivaran sahi bharein</li><li>Dastavej upload karke submit karein aur print rakhein</li><li>Sansthan se samay par verification karwayein</li></ol><h3>Dhyaan dein</h3><p>Fees raseed aur aay praman patra me di gayi jaankari form se mel khani chahiye, varna form defective ho sakta hai. Antim tithi aur rakam ke liye sirf NSP ki official jaankari par bharosa karein.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>Merit Cum Means Scholarship is meant for students in technical or professional courses such as engineering, medicine and management whose family income is limited. As the name suggests, both merit and financial need are considered. Applications are submitted online on the National Scholarship Portal. Eligible categories, income limit and amount are given in that year's official guidelines, so read them before applying.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme name</td><td>Merit Cum Means Scholarship</td></tr><tr><td>Application portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Beneficiaries</td><td>Technical/professional course students</td></tr><tr><td>Mode of application</td><td>Online at scholarships.gov.in</td></tr><tr><td>Amount and dates</td><td>Check each year's guidelines</td></tr></table><h3>Eligibility</h3><ul><li>Admission to a technical or professional course in a recognised institute</li><li>Family income within the limit in the guidelines</li><li>Minimum marks condition in the previous examination</li></ul><h3>Required documents</h3><ul><li>Previous class/course marksheet</li><li>College admission proof and fee receipt</li><li>Income certificate</li><li>Bank account details in the student's name</li><li>Aadhaar, photo and category certificate, if applicable</li></ul><h3>How to apply</h3><ol><li>Visit the official website scholarships.gov.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Fee receipt and income certificate details must match the form, otherwise it may be marked defective. Trust only official NSP information for dates and amount.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "aicte-saksham-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "AICTE Saksham Scholarship Form Kaise Bharein, 50000 Rupaye Guide",
+    "en": "AICTE Saksham Scholarship: How to Apply, Eligibility Guide"
+  },
+  "excerpt": {
+    "hi": "AICTE Saksham Scholarship divyang chhatron ko takneeki padhai ke liye saalana 50000 rupaye deti hai. NSP form, yogyata aur dastavej yahan jaanein.",
+    "en": "AICTE Saksham Scholarship gives Rs 50,000 a year to specially-abled students in technical education. Learn NSP application and eligibility."
+  },
+  "tags": [
+    "aicte saksham scholarship form",
+    "scholarship online form nsp",
+    "divyang scholarship form",
+    "saksham scholarship yogyata",
+    "aicte scholarship kaise bhare",
+    "sakcham scholarship",
+    "btech diploma scholarship"
+  ],
+  "official": {
+    "name": "All India Council for Technical Education (AICTE)",
+    "url": "https://www.aicte.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "AICTE Saksham Scholarship Form | Yogyata, NSP, Official Site",
+      "description": "AICTE Saksham Scholarship form NSP par kaise bharein, yogyata kya hai, kitni rakam milti hai aur kaun se dastavej chahiye, poori jaankari Hindi me padhein.",
+      "keywords": "AICTE Saksham Scholarship, Saksham scholarship form, NSP scholarship, divyang scholarship, AICTE scholarship, scholarships.gov.in"
+    }
+  },
+  "body": {
+    "hi": "<p>AICTE Saksham Scholarship vishesh roop se saksham yani divyang chhatron ke liye hai jo AICTE se maanyata praapt sansthan me takneeki degree ya diploma course kar rahe hain. Is yojana me chhatra ko saalana 50000 rupaye ki sahayata milti hai jo fees, kitabon, upkaran aur anya padhai kharch me kaam aati hai. Aavedan National Scholarship Portal par online hota hai. Yogyata, aay seema aur antim tithi har saal AICTE ke notification me di jaati hai, isliye form bharne se pehle use dhyaan se padhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana ka naam</td><td>AICTE Saksham Scholarship</td></tr><tr><td>Sahayata rakam</td><td>Saalana 50000 rupaye (notification me pushti karein)</td></tr><tr><td>Laabharthi</td><td>Divyang chhatra, takneeki degree/diploma</td></tr><tr><td>Aavedan portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Antim tithi</td><td>Har saal ke notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Divyangta 40 pratishat ya usse adhik ho, praman patra ke saath</li><li>AICTE maanyata praapt sansthan ke takneeki course ke pratham varsh me admission ho, lateral entry ki shart guidelines me dekhein</li><li>Parivaar ki saalana aay nirdharit seema ke andar ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Divyangta praman patra</li><li>Admission praman aur fees raseed</li><li>Aay praman patra</li><li>Bank khaata vivaran, chhatra ke naam ka</li><li>Aadhaar, photo aur pichhli marksheet</li></ul><h3>Kaise karein</h3><ol><li>NSP scholarships.gov.in par One Time Registration karein</li><li>AICTE Saksham scheme chunnkar form bharein</li><li>Sansthan, course aur bank vivaran sahi bharein</li><li>Dastavej upload karke submit karein</li><li>College se samay par verification karwayein</li></ol><h3>Dhyaan dein</h3><p>Doosri sarkari scholarship ke saath iska laabh lene sambandhi niyam guidelines me spasht hota hai, use pehle jaanch lein. Rakam aur date me badlav ho sakta hai, antim jaankari AICTE aur NSP se hi lein.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>AICTE Saksham Scholarship is for specially-abled students pursuing a technical degree or diploma in an AICTE-approved institution. It provides Rs 50,000 per year towards fees, books, equipment and other study expenses. Applications are submitted online on the National Scholarship Portal. Eligibility, income limit and last date are given in AICTE's notification each year, so read it carefully before applying.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme name</td><td>AICTE Saksham Scholarship</td></tr><tr><td>Assistance amount</td><td>Rs 50,000 per year (confirm in notification)</td></tr><tr><td>Beneficiaries</td><td>Specially-abled students, technical degree/diploma</td></tr><tr><td>Application portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Last date</td><td>Check each year's notification</td></tr></table><h3>Eligibility</h3><ul><li>Disability of 40 percent or more with a valid certificate</li><li>First-year admission to a technical course in an AICTE-approved institute; check lateral entry rules</li><li>Family annual income within the prescribed limit</li></ul><h3>Required documents</h3><ul><li>Disability certificate</li><li>Admission proof and fee receipt</li><li>Income certificate</li><li>Bank account details in the student's name</li><li>Aadhaar, photo and previous marksheet</li></ul><h3>How to apply</h3><ol><li>Visit the official website www.aicte.gov.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Check the guidelines on combining this with other government scholarships. Amount and dates can change, so confirm on AICTE and NSP.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "aicte-swanath-scholarship",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "AICTE Swanath Scholarship Form Kaise Bharein, 50000 Rupaye Guide",
+    "en": "AICTE Swanath Scholarship: How to Apply, Eligibility Guide"
+  },
+  "excerpt": {
+    "hi": "AICTE Swanath Scholarship anath aur vishesh paristhiti wale chhatron ko saalana 50000 rupaye deti hai. Yogyata, dastavej aur NSP form jaanein.",
+    "en": "AICTE Swanath Scholarship gives Rs 50,000 a year to orphan and specially situated students. Learn eligibility, documents and NSP steps."
+  },
+  "tags": [
+    "aicte swanath scholarship form",
+    "scholarship online form nsp",
+    "anath chhatra scholarship",
+    "swanath scholarship yogyata",
+    "aicte scholarship kaise bhare",
+    "savanath scholarship",
+    "takneeki course scholarship"
+  ],
+  "official": {
+    "name": "All India Council for Technical Education (AICTE)",
+    "url": "https://www.aicte.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "AICTE Swanath Scholarship Form | Yogyata, NSP, Official Website",
+      "description": "AICTE Swanath Scholarship form NSP par kaise bharein, kaun aavedan kar sakta hai, kitni rakam milti hai aur dastavej kya chahiye, jaankari Hindi me padhein.",
+      "keywords": "AICTE Swanath Scholarship, Swanath scholarship form, NSP scholarship, orphan student scholarship, AICTE scholarship, scholarships.gov.in"
+    }
+  },
+  "body": {
+    "hi": "<p>AICTE Swanath Scholarship un chhatron ke liye hai jinhone apne mata-pita ko kho diya hai ya jo vishesh kathin paristhitiyon me takneeki padhai kar rahe hain, jaise Covid kaal me mata ya pita ko khone wale chhatra aur shaheedon ke bachche. Isme saalana 50000 rupaye ki sahayata milti hai. Course AICTE maanyata praapt sansthan ka takneeki degree ya diploma hona chahiye aur aavedan National Scholarship Portal par hota hai. Kaun si shreni is saal shamil hai, ye AICTE notification me spasht diya jata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana ka naam</td><td>AICTE Swanath Scholarship</td></tr><tr><td>Sahayata rakam</td><td>Saalana 50000 rupaye (notification me pushti karein)</td></tr><tr><td>Laabharthi</td><td>Anath/vishesh paristhiti wale takneeki chhatra</td></tr><tr><td>Aavedan portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Antim tithi</td><td>Har saal ke notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Chhatra yojana me di gayi shreni me aata ho, praman ke saath</li><li>AICTE maanyata praapt sansthan ke takneeki degree/diploma me admission ho</li><li>Parivaar ki saalana aay nirdharit seema ke andar ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Shreni sambandhi praman patra, jaise mrityu praman</li><li>Admission praman aur fees raseed</li><li>Aay praman patra</li><li>Bank khaata vivaran, chhatra ke naam ka</li><li>Aadhaar, photo aur pichhli marksheet</li></ul><h3>Kaise karein</h3><ol><li>NSP scholarships.gov.in par One Time Registration karein</li><li>AICTE Swanath scheme chunnkar form bharein</li><li>Sansthan, course aur bank vivaran sahi bharein</li><li>Dastavej upload karke submit karein</li><li>College se samay par verification karwayein</li></ol><h3>Dhyaan dein</h3><p>Saksham aur Swanath dono ki rakam ek jaisi hai lekin laabharthi alag hain, isliye apni shreni ke hisaab se sahi scheme hi chunein. Date aur shartein har saal badal sakti hain, official notification hi antim hai.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>AICTE Swanath Scholarship supports students who have lost their parents or study in especially difficult circumstances, such as those who lost a parent during Covid and children of martyrs. It provides Rs 50,000 per year. The course must be a technical degree or diploma in an AICTE-approved institution, and applications are made on the National Scholarship Portal. Eligible categories are specified in the AICTE notification each year.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme name</td><td>AICTE Swanath Scholarship</td></tr><tr><td>Assistance amount</td><td>Rs 50,000 per year (confirm in notification)</td></tr><tr><td>Beneficiaries</td><td>Orphan/specially situated technical students</td></tr><tr><td>Application portal</td><td>National Scholarship Portal (NSP)</td></tr><tr><td>Last date</td><td>Check each year's notification</td></tr></table><h3>Eligibility</h3><ul><li>Student belongs to a category listed in the scheme, with proof</li><li>Admission to a technical degree or diploma in an AICTE-approved institute</li><li>Family annual income within the prescribed limit</li></ul><h3>Required documents</h3><ul><li>Category proof such as death certificate</li><li>Admission proof and fee receipt</li><li>Income certificate</li><li>Bank account details in the student's name</li><li>Aadhaar, photo and previous marksheet</li></ul><h3>How to apply</h3><ol><li>Visit the official website www.aicte.gov.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Saksham and Swanath pay the same amount but serve different students, so choose the scheme matching your category. Dates and conditions can change yearly.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "ugc-net-pariksha",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UGC NET Pariksha Form Kaise Bharein, Assistant Professor Guide",
+    "en": "UGC NET Exam: How to Apply for Assistant Professor and JRF"
+  },
+  "excerpt": {
+    "hi": "UGC NET se Assistant Professor aur JRF ki yogyata milti hai. Form, yogyata, subject chayan aur dastavej ki poori jaankari yahan saral bhasha me hai.",
+    "en": "UGC NET qualifies candidates for Assistant Professor and JRF. Learn application, eligibility, subject choice and documents in simple words."
+  },
+  "tags": [
+    "ugc net form kaise bhare",
+    "ugc net online form",
+    "assistant professor kaise bane",
+    "ugc net yogyata",
+    "jrf scholarship form",
+    "yujisi net form",
+    "net pariksha ki taiyari"
+  ],
+  "official": {
+    "name": "National Testing Agency (NTA)",
+    "url": "https://ugcnet.nta.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UGC NET Form Kaise Bharein | Yogyata, JRF, Official Website",
+      "description": "UGC NET pariksha form kaise bharein, yogyata kya hai, JRF aur Assistant Professor me kya antar hai, poori jaankari saral Hindi me yahan padhein aaram se.",
+      "keywords": "UGC NET form, UGC NET eligibility, Assistant Professor, JRF, NTA UGC NET, NET exam"
+    }
+  },
+  "body": {
+    "hi": "<p>UGC NET desh bhar ke vishvavidyalayon aur colleges me Assistant Professor banne ki yogyata aur Junior Research Fellowship yani JRF ke liye hone wali rashtriya pariksha hai. Ise NTA aayojit karta hai aur ye aam taur par saal me do baar hoti hai. Pariksha me do paper hote hain, pehla samanya yogyata ka aur doosra aapke vishay ka. Subject wahi chunein jisme aapne post graduation kiya hai, kyunki galat subject ka form aage chalkar radd ho sakta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pariksha ka naam</td><td>UGC NET</td></tr><tr><td>Aayojak</td><td>National Testing Agency (NTA)</td></tr><tr><td>Uddeshya</td><td>Assistant Professor yogyata aur JRF</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, official website par</td></tr><tr><td>Date aur fees</td><td>Har satra me badalti hai, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Sambandhit vishay me post graduation, nyoonatam ank ki shart bulletin me dekhein</li><li>PG ke antim varsh ke chhatra sharton ke saath aavedan kar sakte hain</li><li>JRF ke liye umra seema alag hoti hai, Assistant Professor ke liye aam taur par umra seema nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>PG ki marksheet ya degree</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra, jaise Aadhaar ya anya sarkari ID</li><li>Category praman patra, yadi lagu ho</li><li>Chalu mobile number aur email ID</li></ul><h3>Kaise karein</h3><ol><li>Official website ugcnet.nta.nic.in par registration karein</li><li>Subject aur pariksha shahar ke vikalp dhyaan se chunein</li><li>Photo, signature upload karke jaankari jaanchein</li><li>Fees online jama karke confirmation page rakhein</li><li>Admit card aane par kendra aur samay pehle dekhein</li></ol><h3>Dhyaan dein</h3><p>JRF aur Assistant Professor dono ke liye ek hi pariksha hoti hai, cut-off ke hisaab se yogyata tay hoti hai. Date, fees aur syllabus ke liye sirf official notification par bharosa karein.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>UGC NET is the national examination for Assistant Professor eligibility and Junior Research Fellowship in universities and colleges across India. Conducted by NTA, it is generally held twice a year with two papers: general aptitude and your subject. Choose the subject of your postgraduate degree, as a wrong subject choice can lead to cancellation later.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Exam name</td><td>UGC NET</td></tr><tr><td>Conducted by</td><td>National Testing Agency (NTA)</td></tr><tr><td>Purpose</td><td>Assistant Professor eligibility and JRF</td></tr><tr><td>Mode of application</td><td>Online, on the official website</td></tr><tr><td>Dates and fees</td><td>Changes each session, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>Post graduation in the relevant subject with minimum marks as per bulletin</li><li>Final-year PG students may apply subject to conditions</li><li>JRF has an age limit; Assistant Professor generally has none</li></ul><h3>Required documents</h3><ul><li>PG marksheet or degree</li><li>Photo and signature in prescribed size</li><li>Identity proof such as Aadhaar or other government ID</li><li>Category certificate, if applicable</li><li>Active mobile number and email ID</li></ul><h3>How to apply</h3><ol><li>Visit the official website ugcnet.nta.nic.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>One examination serves both JRF and Assistant Professor, decided by cut-off. Rely only on the official notification for dates, fees and syllabus.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "csir-net-pariksha",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "CSIR NET Pariksha Form Kaise Bharein, JRF Aur Lectureship Guide",
+    "en": "CSIR NET Exam: How to Apply for JRF and Lectureship"
+  },
+  "excerpt": {
+    "hi": "CSIR NET vigyaan vishayon me JRF aur Assistant Professor yogyata ke liye hai. Form, yogyata, subject aur dastavej ki jaankari yahan jaanein.",
+    "en": "CSIR NET is for JRF and Assistant Professor eligibility in science subjects. Learn application, eligibility, subjects and documents."
+  },
+  "tags": [
+    "csir net form kaise bhare",
+    "csir net online form",
+    "science jrf scholarship",
+    "csir net yogyata",
+    "lectureship pariksha",
+    "siesaiar net form",
+    "research fellowship kaise mile"
+  ],
+  "official": {
+    "name": "National Testing Agency (NTA)",
+    "url": "https://csirnet.nta.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "CSIR NET Form Kaise Bharein | Yogyata, JRF, Official Website",
+      "description": "CSIR NET pariksha form kaise bharein, yogyata kya hai, kaun se subject hote hain aur official website kaun si hai, poori jaankari saral Hindi me padhein.",
+      "keywords": "CSIR NET form, CSIR NET eligibility, JRF science, CSIR UGC NET, NTA CSIR NET, research fellowship"
+    }
+  },
+  "body": {
+    "hi": "<p>Joint CSIR-UGC NET vigyaan ke chhatron ke liye mahatvapurna pariksha hai. Isse Junior Research Fellowship milti hai jiske dwara shodh ka kaam aage badhaya ja sakta hai, saath hi Assistant Professor ki yogyata bhi milti hai. Pariksha NTA aayojit karta hai aur isme Chemical Sciences, Life Sciences, Physical Sciences jaise vigyaan vishay shamil hote hain. Apna subject apni PG padhai se milakar hi chunein aur syllabus official website se download karke taiyari shuru karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pariksha ka naam</td><td>Joint CSIR-UGC NET</td></tr><tr><td>Aayojak</td><td>National Testing Agency (NTA)</td></tr><tr><td>Uddeshya</td><td>JRF aur Assistant Professor yogyata (vigyaan)</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, official website par</td></tr><tr><td>Date aur fees</td><td>Har satra me badalti hai, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Vigyaan vishay me MSc ya samkaksh yogyata, nyoonatam ank bulletin me dekhein</li><li>PG antim varsh ke chhatra sharton ke saath aavedan kar sakte hain</li><li>JRF ke liye umra seema hoti hai, shreni ke hisaab se chhoot mil sakti hai</li></ul><h3>Zaroori dastavej</h3><ul><li>PG ki marksheet ya degree</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra, jaise Aadhaar ya anya sarkari ID</li><li>Category praman patra, yadi lagu ho</li><li>Chalu mobile number aur email ID</li></ul><h3>Kaise karein</h3><ol><li>Official website csirnet.nta.nic.in par registration karein</li><li>Subject aur pariksha shahar dhyaan se chunein</li><li>Photo, signature upload karke jaankari jaanchein</li><li>Fees online jama karke confirmation page rakhein</li><li>Syllabus aur purane paper official site se lein</li></ol><h3>Dhyaan dein</h3><p>JRF ki fellowship rakam aur shartein samay samay par badalti hain, isliye purani jaankari par nirnay na lein. Date aur fees ke liye official notification hi antim satya hai.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>The Joint CSIR-UGC NET is an important examination for science students. It awards Junior Research Fellowship for research work and also gives Assistant Professor eligibility. Conducted by NTA, it covers science subjects such as Chemical Sciences, Life Sciences and Physical Sciences. Choose the subject matching your postgraduate studies and download the syllabus from the official website to begin preparation.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Exam name</td><td>Joint CSIR-UGC NET</td></tr><tr><td>Conducted by</td><td>National Testing Agency (NTA)</td></tr><tr><td>Purpose</td><td>JRF and Assistant Professor eligibility (science)</td></tr><tr><td>Mode of application</td><td>Online, on the official website</td></tr><tr><td>Dates and fees</td><td>Changes each session, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>MSc or equivalent in a science subject with minimum marks as per bulletin</li><li>Final-year PG students may apply subject to conditions</li><li>JRF has an age limit with category relaxations</li></ul><h3>Required documents</h3><ul><li>PG marksheet or degree</li><li>Photo and signature in prescribed size</li><li>Identity proof such as Aadhaar or other government ID</li><li>Category certificate, if applicable</li><li>Active mobile number and email ID</li></ul><h3>How to apply</h3><ol><li>Visit the official website csirnet.nta.nic.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Fellowship amount and conditions change from time to time, so do not decide on old information. The official notification is final for dates and fees.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "gate-pariksha",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "GATE Pariksha Form Kaise Bharein, MTech Admission Poori Guide",
+    "en": "GATE Exam: How to Apply for MTech Admission, Full Guide"
+  },
+  "excerpt": {
+    "hi": "GATE score se IIT NIT me MTech admission aur PSU naukri ka mauka milta hai. Yogyata, dastavej aur online form ka tarika yahan samjhein.",
+    "en": "GATE score opens MTech admission in IITs and NITs and PSU job opportunities. Understand eligibility, documents and the online application."
+  },
+  "tags": [
+    "gate pariksha form kaise bhare",
+    "gate online form",
+    "mtech admission gate",
+    "gate yogyata",
+    "psu naukri gate score",
+    "get pariksha form",
+    "gate score card download"
+  ],
+  "official": {
+    "name": "Indian Institute of Technology (GATE aayojak sansthan)",
+    "url": "https://gate2027.iitm.ac.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "GATE Form Kaise Bharein | MTech Admission, Yogyata, Official Site",
+      "description": "GATE pariksha form kaise bharein, yogyata kya hai, MTech aur PSU me score kaise kaam aata hai, poori jaankari saral Hindi me yahan padhein aaram se.",
+      "keywords": "GATE form, GATE eligibility, MTech admission, PSU jobs GATE, GATE score card, IIT MTech"
+    }
+  },
+  "body": {
+    "hi": "<p>GATE yani Graduate Aptitude Test in Engineering engineering aur vigyaan ke chhatron ke liye desh ki pramukh pariksha hai. Iske score se IIT, NIT aur anya bade sansthanon me MTech admission milta hai aur kai sarkari companiyan yani PSU isi score se bharti bhi karti hain. Har saal koi ek IIT ya IISc iska aayojan karta hai, isliye official website ka pata saal ke hisaab se badal jata hai. Form bharte samay apna paper code aur pariksha shahar bahut dhyaan se chunein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pariksha ka naam</td><td>GATE (Graduate Aptitude Test in Engineering)</td></tr><tr><td>Aayojak</td><td>Har saal ek IIT/IISc (saal ke hisaab se)</td></tr><tr><td>Uddeshya</td><td>MTech admission, PSU bharti, fellowship</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, GOAPS portal par</td></tr><tr><td>Date aur fees</td><td>Har saal badalti hai, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Engineering, technology, architecture ya vigyaan me graduation ya antim varsh</li><li>Paper ke hisaab se vishay yogyata brochure me dekhein</li><li>Umra seema aam taur par nahi hoti, shartein brochure se maanein</li></ul><h3>Zaroori dastavej</h3><ul><li>Graduation ki marksheet ya degree</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra, jaise Aadhaar ya anya sarkari ID</li><li>Category praman patra, yadi lagu ho</li><li>Chalu mobile number aur email ID</li></ul><h3>Kaise karein</h3><ol><li>Us saal ki official GATE website par GOAPS registration karein</li><li>Paper code aur pariksha shahar dhyaan se chunein</li><li>Dastavej upload karke jaankari dobara jaanchein</li><li>Fees online jama karke enrollment ID surakshit rakhein</li><li>Admit card aur score card samay par download karein</li></ol><h3>Dhyaan dein</h3><p>Purane saal ki website par form bharne ki koshish na karein, pehle ye pushti karein ki is saal aayojak sansthan kaun sa hai. Score card ki vaidhata aur PSU bharti ki shartein har jagah alag hoti hain.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>GATE, the Graduate Aptitude Test in Engineering, is a leading examination for engineering and science students. Its score is used for MTech admission in IITs, NITs and other institutes, and many public sector companies recruit through it. A different IIT or IISc organises it each year, so the official website address changes annually. Choose your paper code and exam city very carefully while applying.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Exam name</td><td>GATE (Graduate Aptitude Test in Engineering)</td></tr><tr><td>Conducted by</td><td>One IIT/IISc each year</td></tr><tr><td>Purpose</td><td>MTech admission, PSU recruitment, fellowship</td></tr><tr><td>Mode of application</td><td>Online on the GOAPS portal</td></tr><tr><td>Dates and fees</td><td>Changes every year, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>Graduation or final year in engineering, technology, architecture or science</li><li>Subject eligibility by paper is given in the brochure</li><li>Generally no age limit; follow brochure conditions</li></ul><h3>Required documents</h3><ul><li>Graduation marksheet or degree</li><li>Photo and signature in prescribed size</li><li>Identity proof such as Aadhaar or other government ID</li><li>Category certificate, if applicable</li><li>Active mobile number and email ID</li></ul><h3>How to apply</h3><ol><li>Visit the official website gate2027.iitm.ac.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Do not apply on a previous year's website; first confirm this year's organising institute. Score validity and PSU conditions vary by organisation.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "iit-jam-pariksha",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "IIT JAM Pariksha Form Kaise Bharein, MSc Admission Poori Guide",
+    "en": "IIT JAM Exam: How to Apply for MSc Admission in IITs"
+  },
+  "excerpt": {
+    "hi": "IIT JAM se IIT me MSc admission milta hai. Yogyata, subject, dastavej aur online form bharne ka sahi tarika yahan saral bhasha me jaanein.",
+    "en": "IIT JAM is the route to MSc admission in IITs. Learn eligibility, subjects, documents and how to fill the online form correctly."
+  },
+  "tags": [
+    "iit jam form kaise bhare",
+    "iit jam online form",
+    "msc admission iit",
+    "iit jam yogyata",
+    "jam pariksha subject",
+    "aiit jam form",
+    "bsc ke baad msc kaise kare"
+  ],
+  "official": {
+    "name": "Indian Institute of Technology (JAM aayojak sansthan)",
+    "url": "https://jam2026.iitb.ac.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "IIT JAM Form Kaise Bharein | MSc Admission, Yogyata, Official Site",
+      "description": "IIT JAM pariksha form kaise bharein, yogyata kya hai, kaun se subject hote hain aur official website kaun si hai, poori jaankari saral Hindi me padhein.",
+      "keywords": "IIT JAM form, IIT JAM eligibility, MSc admission IIT, JAM subjects, JOAPS, BSc after MSc"
+    }
+  },
+  "body": {
+    "hi": "<p>IIT JAM yani Joint Admission Test for Masters vigyaan ke chhatron ke liye IITs me MSc aur sambandhit course me admission ka raasta hai. BSc ke baad achhe sansthan se MSc karne ki chah rakhne walon ke liye ye pariksha bahut mahatvapurna hai. Isme Mathematics, Physics, Chemistry, Biotechnology jaise vishay hote hain. Har saal aayojak IIT badal sakta hai, isliye official website ki pushti karke hi form bharein aur subject apni BSc padhai se milakar chunein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pariksha ka naam</td><td>IIT JAM (Joint Admission Test for Masters)</td></tr><tr><td>Aayojak</td><td>Har saal ek IIT (saal ke hisaab se)</td></tr><tr><td>Uddeshya</td><td>IIT me MSc aur sambandhit course admission</td></tr><tr><td>Aavedan ka madhyam</td><td>Online, JOAPS portal par</td></tr><tr><td>Date aur fees</td><td>Har saal badalti hai, official notification me check karein</td></tr></table><h3>Yogyata</h3><ul><li>Sambandhit vishay me BSc ya samkaksh degree, nyoonatam ank brochure me dekhein</li><li>BSc antim varsh ke chhatra sharton ke saath aavedan kar sakte hain</li><li>Course ke hisaab se vishay shartein alag hoti hain</li></ul><h3>Zaroori dastavej</h3><ul><li>BSc ki marksheet ya degree</li><li>Photo aur signature, nirdharit size me</li><li>Pahchan patra, jaise Aadhaar ya anya sarkari ID</li><li>Category praman patra, yadi lagu ho</li><li>Chalu mobile number aur email ID</li></ul><h3>Kaise karein</h3><ol><li>Us saal ki official JAM website par JOAPS registration karein</li><li>Subject paper aur pariksha shahar dhyaan se chunein</li><li>Dastavej upload karke jaankari jaanchein</li><li>Fees online jama karke enrollment ID rakhein</li><li>Result ke baad admission form samay par bharein</li></ol><h3>Dhyaan dein</h3><p>Pariksha pass karna hi kaafi nahi, uske baad admission ke liye alag se aavedan aur seat aavantan ki prakriya hoti hai. Date aur fees ke liye official brochure hi antim satya hai.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>IIT JAM, the Joint Admission Test for Masters, is the route to MSc and related programmes in the IITs for science students. It is very important for those wanting an MSc from a reputed institute after BSc. Subjects include Mathematics, Physics, Chemistry and Biotechnology. The organising IIT can change each year, so confirm the official website before applying and choose the subject matching your BSc studies.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Exam name</td><td>IIT JAM (Joint Admission Test for Masters)</td></tr><tr><td>Conducted by</td><td>One IIT each year</td></tr><tr><td>Purpose</td><td>MSc and related admission in IITs</td></tr><tr><td>Mode of application</td><td>Online on the JOAPS portal</td></tr><tr><td>Dates and fees</td><td>Changes every year, check the official notification</td></tr></table><h3>Eligibility</h3><ul><li>BSc or equivalent in the relevant subject with minimum marks as per brochure</li><li>Final-year BSc students may apply subject to conditions</li><li>Subject requirements differ by programme</li></ul><h3>Required documents</h3><ul><li>BSc marksheet or degree</li><li>Photo and signature in prescribed size</li><li>Identity proof such as Aadhaar or other government ID</li><li>Category certificate, if applicable</li><li>Active mobile number and email ID</li></ul><h3>How to apply</h3><ol><li>Visit the official website jam2026.iitb.ac.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Qualifying is not enough; a separate admission application and seat allocation follow. The official brochure is final for dates and fees.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "diksha-pm-evidya",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "DIKSHA PM eVidya Free Padhai Kaise Karein, School Chhatra Guide",
+    "en": "DIKSHA and PM eVidya: Free Study for School Students Guide"
+  },
+  "excerpt": {
+    "hi": "DIKSHA aur PM eVidya par school ki muft padhai, video lesson aur pathya pustak milti hai. App aur website istemal ka tarika yahan jaanein.",
+    "en": "DIKSHA and PM eVidya offer free school study material, video lessons and textbooks. Learn how to use the app and website here."
+  },
+  "tags": [
+    "diksha app kaise chalaye",
+    "pm evidya free padhai",
+    "school ki muft padhai online",
+    "diksha portal login",
+    "ncert video lesson free",
+    "diksha aip download",
+    "class 1 se 12 padhai free"
+  ],
+  "official": {
+    "name": "Ministry of Education, Government of India",
+    "url": "https://diksha.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "DIKSHA PM eVidya Free Padhai | App, Website, Official Jaankari",
+      "description": "DIKSHA aur PM eVidya par muft padhai kaise karein, video lesson aur kitab kahan milegi, app kaise chalaye, poori jaankari saral Hindi me yahan padhein.",
+      "keywords": "DIKSHA app, PM eVidya, free online study, school video lessons, diksha.gov.in, NCERT free books"
+    }
+  },
+  "body": {
+    "hi": "<p>DIKSHA kendra sarkar ka rashtriya digital platform hai jahan school ke chhatron aur shikshakon ke liye muft padhai samagri milti hai. PM eVidya ke tahat TV channel, radio aur online madhyam se bhi padhai ghar tak pahunchayi jaati hai. Pathya pustak par chhapa QR code scan karke usi paath ka video, prashn aur abhyaas turant khul jata hai. Gaon aur chhote shahron ke chhatron ke liye ye suvidha khaas taur par upyogi hai kyunki mehngi coaching ke bina bhi achhi samagri mil jaati hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Platform ka naam</td><td>DIKSHA aur PM eVidya</td></tr><tr><td>Vibhag</td><td>Shiksha Mantralaya, Bharat Sarkar</td></tr><tr><td>Laabharthi</td><td>School chhatra aur shikshak</td></tr><tr><td>Madhyam</td><td>Website, mobile app, TV aur radio</td></tr><tr><td>Fees</td><td>Paddhai samagri muft, official site par jaanchein</td></tr></table><h3>Yogyata</h3><ul><li>Class 1 se 12 tak ke chhatra apni class aur board ke hisaab se samagri le sakte hain</li><li>Shikshak prashikshan aur padhane ki samagri bhi uplabdh hai</li><li>Kai bhashaon me samagri milti hai, apni bhasha chunein</li></ul><h3>Zaroori dastavej</h3><ul><li>Mobile phone ya computer, internet ke saath</li><li>Apni class, board aur vishay ki jaankari</li><li>Pathya pustak ka QR code, yadi uplabdh ho</li><li>Login ke liye mobile number ya email, yadi chahein</li></ul><h3>Kaise karein</h3><ol><li>Official website diksha.gov.in kholein ya app download karein</li><li>Apni class, board, bhasha aur vishay chunein</li><li>Paath chunnkar video dekhein aur prashn hal karein</li><li>Kitab ke QR code ko app se scan karke seedha paath kholein</li><li>Pasandeeda samagri download karke offline bhi padhein</li></ol><h3>Dhyaan dein</h3><p>Sirf official website aur official app hi istemal karein, milte julte naam wale nakli app se bachein. Samagri aur channel samay ke saath badal sakte hain, taza jaankari official site par dekhein.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>DIKSHA is the Government of India's national digital platform offering free learning material for school students and teachers. Under PM eVidya, education also reaches homes through TV channels, radio and online media. Scanning the QR code printed in a textbook opens the video, questions and practice for that lesson instantly. It is especially useful for students in villages and small towns who get quality material without expensive coaching.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Platform name</td><td>DIKSHA aur PM eVidya</td></tr><tr><td>Department</td><td>Ministry of Education, Government of India</td></tr><tr><td>Beneficiaries</td><td>School students and teachers</td></tr><tr><td>Medium</td><td>Website, mobile app, TV and radio</td></tr><tr><td>Fees</td><td>Study material free, check official site</td></tr></table><h3>Eligibility</h3><ul><li>Class 1 to 12 students can access material by class and board</li><li>Teacher training and teaching resources are also available</li><li>Material is available in many languages</li></ul><h3>Required documents</h3><ul><li>Mobile phone or computer with internet</li><li>Your class, board and subject details</li><li>Textbook QR code, if available</li><li>Mobile number or email for login, if desired</li></ul><h3>How to apply</h3><ol><li>Visit the official website diksha.gov.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Use only the official website and app and avoid look-alike fake apps. Content and channels can change, so check the official site for updates.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "swayam-online-course",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "SWAYAM Online Course Free Kaise Karein, Certificate Poori Guide",
+    "en": "SWAYAM Online Courses: How to Learn Free and Get Certificate"
+  },
+  "excerpt": {
+    "hi": "SWAYAM par IIT aur university ke muft online course karein. Registration, course chayan aur certificate pariksha ki jaankari yahan jaanein.",
+    "en": "Learn free online courses from IITs and universities on SWAYAM. Understand registration, course choice and the certificate examination."
+  },
+  "tags": [
+    "swayam course kaise kare",
+    "free online course certificate",
+    "swayam registration kaise kare",
+    "iit free course online",
+    "swayam portal login",
+    "sawayam course form",
+    "ghar baithe course free"
+  ],
+  "official": {
+    "name": "Ministry of Education, Government of India",
+    "url": "https://swayam.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "SWAYAM Free Online Course | Registration, Certificate, Official",
+      "description": "SWAYAM par muft online course kaise karein, registration kaise hoga, certificate kaise milega, jaankari official website ke saath Hindi me padhein.",
+      "keywords": "SWAYAM courses, free online course, SWAYAM registration, IIT free courses, online certificate, swayam.gov.in"
+    }
+  },
+  "body": {
+    "hi": "<p>SWAYAM Shiksha Mantralaya ka online shiksha platform hai jahan IIT, university aur bade sansthanon ke shikshak muft course padhate hain. School se lekar post graduation tak ke vishay yahan milte hain, jaise computer, vigyaan, prabandhan aur manaviki. Course padhna aam taur par muft hota hai, jabki certificate ke liye pariksha dene par nirdharit fees lag sakti hai. Naukri ki taiyari, college padhai ke saath nayi skill seekhne ya pratiyogi pariksha ki neev majboot karne ke liye ye behtareen sadhan hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Platform ka naam</td><td>SWAYAM</td></tr><tr><td>Vibhag</td><td>Shiksha Mantralaya, Bharat Sarkar</td></tr><tr><td>Course</td><td>School se PG tak, kai vishay</td></tr><tr><td>Madhyam</td><td>Online, website aur app</td></tr><tr><td>Fees</td><td>Padhna muft, certificate pariksha fees course ke hisaab se</td></tr></table><h3>Yogyata</h3><ul><li>Chhatra, shikshak aur naukri pesha, koi bhi course kar sakta hai</li><li>Kuch course ke liye buniyadi yogyata mangi ja sakti hai</li><li>Credit transfer ke niyam apne college se pehle pooch lein</li></ul><h3>Zaroori dastavej</h3><ul><li>Mobile number aur email ID</li><li>Photo aur pahchan patra, certificate pariksha ke liye</li><li>Pichhli yogyata ka praman, yadi course mange</li><li>Internet ke saath mobile ya computer</li></ul><h3>Kaise karein</h3><ol><li>Official website swayam.gov.in par registration karein</li><li>Apne vishay aur star ke hisaab se course chunein</li><li>Video, pathya samagri aur assignment samay par poore karein</li><li>Certificate chahiye to pariksha ke liye aavedan aur fees bharein</li><li>Pariksha dekar certificate download karein</li></ol><h3>Dhyaan dein</h3><p>Har course ki antim tithi aur pariksha fees alag hoti hai, course page par di gayi jaankari hi maanein. Certificate ka upyog naukri ya college me hoga ya nahi, ye pehle sambandhit sansthan se pushti kar lein.</p><p>Submit se pehle preview me har jaankari dhyaan se jaanchein aur antim tithi se kuch din pehle hi prakriya poori kar lein, taaki website ki bheed se kaam na ruke.</p>",
+    "en": "<p>SWAYAM is the Ministry of Education's online learning platform where teachers from IITs, universities and leading institutes offer free courses. Subjects range from school to postgraduate level, including computer science, science, management and humanities. Learning is generally free, while the certificate examination may carry a prescribed fee. It is excellent for job preparation, learning new skills alongside college, or strengthening foundations for competitive exams.</p><h3>Key information</h3><table class=\"info-table\"><tr><td>Platform name</td><td>SWAYAM</td></tr><tr><td>Department</td><td>Ministry of Education, Government of India</td></tr><tr><td>Course</td><td>School to PG, many subjects</td></tr><tr><td>Medium</td><td>Online, website and app</td></tr><tr><td>Fees</td><td>Learning free, certificate exam fee as per course</td></tr></table><h3>Eligibility</h3><ul><li>Students, teachers and working professionals can join</li><li>Some courses may require basic qualifications</li><li>Ask your college about credit transfer rules first</li></ul><h3>Required documents</h3><ul><li>Mobile number and email ID</li><li>Photo and ID proof for certificate exam</li><li>Previous qualification proof, if the course requires</li><li>Mobile or computer with internet</li></ul><h3>How to apply</h3><ol><li>Visit the official website swayam.gov.in and register</li><li>Fill your details carefully and choose options thoughtfully</li><li>Upload documents in the prescribed format and size</li><li>Pay fees online if applicable and save the confirmation</li><li>Track admit card, verification or result updates on the official site</li></ol><h3>Please note</h3><p>Deadlines and exam fees differ by course, so follow the course page. Confirm with the concerned institution whether the certificate will be accepted.</p><p>Before applying, keep all documents ready in one place and check that name, date of birth and other details match across documents. Read every line in the preview before submitting, as correction opportunities are not always available. Completing the process a few days before the deadline is safest, so website rush or technical issues do not stop your work.</p>"
+  }
+},
+{
+  "id": "post-office-savings-account",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Post Office Savings Account: 500 Rupaye Me Khata, Byaj Aur Niyam",
+    "en": "Post Office Savings Account: Open With Rs 500, Interest and Rules"
+  },
+  "excerpt": {
+    "hi": "Post Office Savings Account 500 rupaye se khulta hai, byaj dar sarkar har timahi tay karti hai. Minimum balance, dastavej aur khata kholne ka tarika jaanein.",
+    "en": "Post Office Savings Account opens with Rs 500 and interest is set quarterly by the government. Know minimum balance, documents and how to open."
+  },
+  "tags": [
+    "post office savings account",
+    "dak ghar bachat khata",
+    "post office khata kaise khole",
+    "india post savings account byaj",
+    "post office account minimum balance",
+    "post ofice savings acount"
+  ],
+  "official": {
+    "name": "India Post",
+    "url": "https://www.indiapost.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Post Office Savings Account: Byaj, Balance, Khata Kaise Khole",
+      "description": "Post Office Savings Account 500 rupaye se kholein. Byaj dar, minimum balance, zaroori dastavej aur India Post me khata kholne ka poora tarika yahan jaanein.",
+      "keywords": "post office savings account, dak ghar khata, india post byaj dar, savings account minimum balance, post office khata"
+    }
+  },
+  "body": {
+    "hi": "<p>Post Office Savings Account un logon ke liye upyogi hai jo bank se door gaon ya kasbe me rehte hain aur surakshit bachat khata chahte hain. Ye khata India Post ke dakghar me khulta hai aur iski byaj dar Bharat Sarkar chhoti bachat yojanaon ke saath har timahi tay karti hai, isliye khata kholne se pehle vartaman dar dakghar ya India Post ki official website par zaroor jaanch lein. Isme jama ki koi adhiktam seema aam taur par nahi hoti aur cheque, ATM aur digital suvidha khate ke prakar par nirbhar karti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Khata kholne ki rakam</td><td>Aam taur par 500 rupaye</td></tr><tr><td>Byaj dar</td><td>Sarkar dwara timahi tay, official site par jaanchein</td></tr><tr><td>Adhiktam jama</td><td>Aam taur par koi seema nahi</td></tr><tr><td>Khata kahan khule</td><td>Najdeeki dakghar (India Post)</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Bharatiya vayask vyakti apne naam par khata khol sakta hai</li><li>Sanyukt khata bhi niyamon ke anusar khul sakta hai</li><li>Nabalig ke liye abhibhavak ke madhyam se niyam lagu hote hain</li><li>Ek vyakti ke liye ek hi bachat khata ka niyam dhyaan rakhein</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur PAN card (ya Form 60 jahan lagu ho)</li><li>Pata praman</li><li>Passport size photo</li><li>Khata kholne ka form aur KYC form</li></ul><h3>Kaise karein</h3><ol><li>Najdeeki dakghar jaayein aur bachat khata form lein</li><li>Form me naam, pata, nominee aur mobile number sahi bharein</li><li>KYC dastavej ki copy aur photo jama karein</li><li>Pehli jama rakam dekar passbook lein</li><li>Passbook me naam, khata number aur nominee jaanch lein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein ki minimum balance se kam rakam rehne par byaj ya khata maintenance se jude niyam lagu ho sakte hain. Byaj par tax niyam aapki aay par nirbhar karte hain, isliye byaj ko tax-free na samjhein. Koi bhi vyakti khata kholne ke badle alag se paisa maange to dakghar ke adhikari se shikayat karein aur apna OTP ya passbook kisi ko na dein.</p>",
+    "en": "<p>Post Office Savings Account is useful for people in villages and small towns who want a safe savings account through India Post. The interest rate is set by the Government of India every quarter along with other small savings schemes, so always check the current rate at the post office or on the official India Post website before opening. There is generally no maximum deposit limit, and cheque, ATM and digital facilities depend on the type of account and local availability.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Opening amount</td><td>Generally Rs 500</td></tr><tr><td>Interest rate</td><td>Set quarterly by government; check official site</td></tr><tr><td>Maximum deposit</td><td>Generally no limit</td></tr><tr><td>Where to open</td><td>Nearest post office (India Post)</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>An adult Indian resident can open an account</li><li>Joint account may be allowed as per rules</li><li>For minors, guardian rules apply</li><li>Remember the one savings account per person rule</li></ul><h3>Required documents</h3><ul><li>Aadhaar card and PAN card (or Form 60 where applicable)</li><li>Address proof</li><li>Passport size photograph</li><li>Account opening and KYC forms</li></ul><h3>How to do it</h3><ol><li>Visit the nearest post office and take the savings account form</li><li>Fill name, address, nominee and mobile number correctly</li><li>Submit KYC copies and photograph</li><li>Deposit the opening amount and collect the passbook</li><li>Verify name, account number and nominee in the passbook</li></ol><h3>Please note</h3><p>Maintaining less than the minimum balance can affect interest and account maintenance under the rules. Tax on interest depends on your income, so do not assume it is tax-free. Never share your OTP or passbook, and complain to the post office if anyone demands extra money for opening the account.</p>"
+  }
+},
+{
+  "id": "sovereign-gold-bond-sthiti",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Sovereign Gold Bond Band Hai? Naya SGB Issue Aur Purane Bond Ka Kya",
+    "en": "Sovereign Gold Bond Closed? New Issue Status and Old Bonds"
+  },
+  "excerpt": {
+    "hi": "Sovereign Gold Bond ka naya issue February 2024 ke baad nahi aaya hai. Purane SGB ka byaj, redemption aur bazaar se kharidne ka jokhim jaanein.",
+    "en": "No new Sovereign Gold Bond issue has come after February 2024. Know interest, redemption of old SGBs and risks of buying from the market."
+  },
+  "tags": [
+    "sovereign gold bond band",
+    "sgb naya issue kab aayega",
+    "sovereign gold bond redemption",
+    "sgb byaj dar",
+    "gold bond kaise kharide",
+    "soverign gold bond"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI)",
+    "url": "https://www.rbi.org.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Sovereign Gold Bond Band? SGB Sthiti, Redemption, Byaj | Jaankari",
+      "description": "Sovereign Gold Bond ka naya issue band jaisi sthiti me hai. Purane SGB ka byaj, 5 saal baad redemption, tax aur bazaar kharid ka jokhim jaanein.",
+      "keywords": "sovereign gold bond, sgb band, sgb redemption, gold bond byaj, rbi gold bond"
+    }
+  },
+  "body": {
+    "hi": "<p>Sovereign Gold Bond yani SGB Bharat Sarkar ki taraf se RBI dwara jaari sona aadharit bond tha, jisme gram ke hisab se nivesh aur saalana byaj milta tha. Saaf sthiti ye hai ki February 2024 ke baad koi naya SGB tranche jaari nahi hua hai aur sarkar ne naye issue na laane ki baat kahi hai, isliye aaj koi vyakti aapko naya SGB allotment dilane ka vaada kare to savdhaan rahein. Purane bond khatm nahi hue hain, unka byaj aur maturity par bhugtan unki sharton ke anusar jaari rahega.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Naya issue</td><td>Feb 2024 ke baad nahi aaya</td></tr><tr><td>Purane bond</td><td>Sharton ke anusar byaj aur redemption jaari</td></tr><tr><td>Byaj</td><td>Jaari sharton ke anusar, aam taur par 2.5% saalana</td></tr><tr><td>Awadhi</td><td>Aam taur par 8 saal, 5 saal baad samay se pehle redemption vikalp</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Purane dharak apna bond maturity tak rakh sakte hain</li><li>Bazaar (exchange) se purana bond kharidna sambhav ho sakta hai</li><li>Bazaar kharid me keemat, liquidity aur tax niyam alag ho sakte hain</li><li>Naya allotment ke naam par paisa dena jokhim bhara hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Demat khata vivaran (yadi bond demat me hai)</li><li>Bond certificate ya holding statement</li><li>PAN aur bank khata vivaran redemption ke liye</li><li>Naam ya bank badlav ho to sambandhit praman</li></ul><h3>Kaise karein</h3><ol><li>Apne bond ki series aur maturity date jaanchein</li><li>RBI ki official jaankari me redemption date dekhein</li><li>Samay se pehle redemption chahiye to bank ya broker se aavedan karein</li><li>Bazaar se kharidne se pehle keemat aur sona bhav ka antar samjhein</li><li>Tax sthiti ke liye vartaman niyam official srot se jaanchein</li></ol><h3>Dhyaan dein</h3><p>Sone ki keemat girne par bond ka bazaar mulya bhi gir sakta hai, isliye return ki koi guarantee nahi hai. Bazaar se kharida bond aksar sone ke bhav se kam ya zyada par mil sakta hai aur bechne me samay lag sakta hai. Tax labh kharid ke tareeke aur rakhne ki avadhi par nirbhar karta hai, isliye purani jaankari ke bharose faisla na lein aur RBI ki official website zaroor dekhein.</p>",
+    "en": "<p>Sovereign Gold Bond or SGB was a gold-linked government bond issued by RBI on behalf of the Government of India, with investment in grams and annual interest. The clear status is that no new SGB tranche has been issued after February 2024 and the government has indicated it will not bring new issues, so be careful if anyone promises a fresh SGB allotment today. Existing bonds remain valid and interest and maturity payment will continue as per their terms.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>New issue</td><td>None after February 2024</td></tr><tr><td>Old bonds</td><td>Interest and redemption continue as per terms</td></tr><tr><td>Interest</td><td>As per issue terms, generally 2.5% per year</td></tr><tr><td>Tenure</td><td>Generally 8 years, premature redemption option after 5 years</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Existing holders can hold till maturity</li><li>Buying an old bond from the exchange may be possible</li><li>Market purchase has different price, liquidity and tax aspects</li><li>Paying for a promised new allotment is risky</li></ul><h3>Required documents</h3><ul><li>Demat account details if held in demat</li><li>Bond certificate or holding statement</li><li>PAN and bank details for redemption</li><li>Proof for name or bank change if needed</li></ul><h3>How to do it</h3><ol><li>Check your bond series and maturity date</li><li>See redemption dates in official RBI information</li><li>Apply through bank or broker for premature redemption if needed</li><li>Understand price difference from gold before market purchase</li><li>Check current tax rules from official sources</li></ol><h3>Please note</h3><p>If gold prices fall, the market value of the bond can also fall, so there is no return guarantee. A market-bought bond may trade below or above gold value and selling may take time. Tax benefit depends on how you bought and how long you held it, so do not decide on old information and always check the RBI website.</p>"
+  }
+},
+{
+  "id": "nps-vatsalya-bachcho-ke-liye",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "NPS Vatsalya Bachcho Ke Liye: 250 Rupaye Se Khata, Niyam Jaanein",
+    "en": "NPS Vatsalya for Children: Account From Rs 250, Rules Explained"
+  },
+  "excerpt": {
+    "hi": "NPS Vatsalya 18 saal se kam umar ke bachcho ke liye hai. 250 rupaye minimum yogdan, dastavej, nikaasi aur bazaar jokhim ki jaankari jaanein.",
+    "en": "NPS Vatsalya is for children below 18 years. Know Rs 250 minimum contribution, documents, withdrawal and market risk."
+  },
+  "tags": [
+    "nps vatsalya yojana",
+    "bachcho ke liye nps",
+    "nps vatsalya khata kaise khole",
+    "nps vatsalya 250 rupaye",
+    "pfrda nps vatsalya",
+    "nps vatsalyaa"
+  ],
+  "official": {
+    "name": "PFRDA",
+    "url": "https://pfrda.org.in/schemes/national-pension-system/nps-vatsalya"
+  },
+  "meta": {
+    "seo": {
+      "title": "NPS Vatsalya: Bachcho Ka Khata, 250 Rupaye, Niyam | Jaankari",
+      "description": "NPS Vatsalya me 18 saal se kam bachche ka khata 250 rupaye se khulta hai. Yogyata, dastavej, nikaasi, tax aur bazaar jokhim yahan jaanein. Jaanein.",
+      "keywords": "nps vatsalya, bachcho ke liye pension, pfrda yojana, nps khata bachcha, nps vatsalya niyam"
+    }
+  },
+  "body": {
+    "hi": "<p>NPS Vatsalya nabalig bachcho ke lambi avadhi ke bachat ke liye PFRDA dwara niyantrit yojana hai. Khata bachche ke naam par khulta hai aur mata-pita ya kanooni abhibhavak 18 saal ki umar tak use chalate hain. PFRDA ke anusar minimum yogdan khata kholne par 250 rupaye aur har vitt varsh me 250 rupaye hai, adhiktam seema nahi hai. Paisa pension fund ke madhyam se bazaar se jude sadhanon me lagta hai, isliye ye bank jama jaisa nishchit return wala khata nahi hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Umar</td><td>18 saal se kam</td></tr><tr><td>Minimum yogdan</td><td>250 rupaye kholne par aur har saal</td></tr><tr><td>Adhiktam</td><td>Koi seema nahi</td></tr><tr><td>Niyantrak</td><td>PFRDA</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Bharatiya nagrik nabalig, yogya NRI/OCI bachche bhi shamil ho sakte hain</li><li>Khata mata-pita ya kanooni abhibhavak kholte hain</li><li>Bachcha hi ekmatra labharthi hota hai</li><li>18 saal par nayi KYC aur aage ke vikalp niyamon se milte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Bachche ki janm tithi ka praman, jaise janm praman patra ya passport</li><li>Abhibhavak ka KYC dastavej</li><li>Abhibhavak ka PAN ya Form 60 jahan lagu ho</li><li>Bank khata aur mobile number vivaran</li></ul><h3>Kaise karein</h3><ol><li>eNPS platform ya registered Point of Presence (bank aadi) chunein</li><li>Bachche aur abhibhavak ka vivaran sahi bharein</li><li>KYC aur janm tithi praman jama karein</li><li>Pension fund aur nivesh vikalp samajh kar chunein</li><li>Pehla yogdan karke PRAN vivaran surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>NPS Vatsalya bazaar se juda hai, isliye return ki guarantee nahi hai aur kuch samay ke liye mulya kam bhi ho sakta hai. Aanshik nikaasi seemit sharton aur samay ke baad hi milti hai, isliye roz ke kharch ya jaldi zaroorat ke paise isme na daalein. Tax labh vartaman kanoon aur chuni gayi tax vyavastha par nirbhar hai, PFRDA ki official website par taaza niyam jaanch lein.</p>",
+    "en": "<p>NPS Vatsalya is a PFRDA-regulated long-term savings scheme for minor children. The account is opened in the child's name and operated by a parent or legal guardian till age 18. As per PFRDA, minimum contribution is Rs 250 at opening and Rs 250 in each financial year, with no maximum limit. Money is invested through pension funds in market-linked instruments, so this is not a fixed-return bank deposit.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Age</td><td>Below 18 years</td></tr><tr><td>Minimum contribution</td><td>Rs 250 at opening and every year</td></tr><tr><td>Maximum</td><td>No limit</td></tr><tr><td>Regulator</td><td>PFRDA</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Indian minor citizens, eligible NRI/OCI children may be included</li><li>Parent or legal guardian opens the account</li><li>Child is the sole beneficiary</li><li>Fresh KYC and further options apply at 18 as per rules</li></ul><h3>Required documents</h3><ul><li>Child date of birth proof such as birth certificate or passport</li><li>Guardian KYC document</li><li>Guardian PAN or Form 60 where applicable</li><li>Bank account and mobile details</li></ul><h3>How to do it</h3><ol><li>Choose eNPS platform or a registered Point of Presence</li><li>Fill child and guardian details correctly</li><li>Submit KYC and date of birth proof</li><li>Choose pension fund and investment option after understanding</li><li>Make first contribution and keep PRAN details safe</li></ol><h3>Please note</h3><p>NPS Vatsalya is market-linked, so returns are not guaranteed and value can fall for some periods. Partial withdrawal is allowed only under limited conditions and after specified time, so do not put money needed soon into it. Tax benefit depends on current law and chosen tax regime; check latest rules on the PFRDA website.</p>"
+  }
+},
+{
+  "id": "form-15g-15h-tds",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Form 15G 15H TDS Rokne Ke Liye: Kaun Bhare, Kaise Bharein Jaanein",
+    "en": "Form 15G and 15H to Stop TDS: Who Can File and How"
+  },
+  "excerpt": {
+    "hi": "Form 15G aur 15H se byaj par TDS ruk sakta hai yadi shartein poori hon. Umr, aay seema, galat ghoshna ka jokhim aur bharne ka tarika jaanein.",
+    "en": "Form 15G and 15H can stop TDS on interest if conditions are met. Know age, income condition, risk of wrong declaration and filing method."
+  },
+  "tags": [
+    "form 15g kaise bhare",
+    "form 15h senior citizen",
+    "tds rokne ke liye form",
+    "15g 15h antar",
+    "bank me 15g form",
+    "form 15 g"
+  ],
+  "official": {
+    "name": "Income Tax Department",
+    "url": "https://www.incometax.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Form 15G 15H: TDS Kaise Rokein, Kaun Bhar Sakta Hai | Jaankari",
+      "description": "Form 15G aur 15H bharne se byaj par TDS kab rukta hai, kaun bhar sakta hai aur galat ghoshna par kya hoga, poori jaankari yahan jaanein. Jaanein.",
+      "keywords": "form 15g, form 15h, tds rokna, income tax form, byaj par tds"
+    }
+  },
+  "body": {
+    "hi": "<p>Form 15G aur Form 15H ek ghoshna hai ki aapki kul aay par tax nahi banta, isliye bank ya sanstha byaj aadi par TDS na kaate. Form 15G aam taur par 60 saal se kam umar ke vyakti aur Form 15H 60 saal ya usse zyada umar ke varishth nagrik ke liye hota hai. Ye form har vitt varsh me dena pad sakta hai aur har bank ya sanstha ke liye alag dena hota hai. Sirf TDS rokne ke liye galat ghoshna karna kanooni jokhim la sakta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Form 15G</td><td>Aam taur par 60 saal se kam</td></tr><tr><td>Form 15H</td><td>60 saal ya zyada ke varishth nagrik</td></tr><tr><td>Kaam</td><td>Shart poori ho to TDS na katne ki ghoshna</td></tr><tr><td>Samay</td><td>Har vitt varsh, byaj jama hone se pehle behtar</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Aapki anumaanit kul aay tax yogya seema se zyada na ho</li><li>Pichhle saal ki sthiti aur vartaman aay dono dhyaan me rakhein</li><li>PAN sahi aur bank record me darj ho</li><li>Company ya firm ke liye ye form aam taur par nahi hota</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN card</li><li>Bank khata ya jama (FD) vivaran</li><li>Aay ka anumaan, pichhla ITR yadi bhara ho</li><li>Bank dwara manga gaya hastakshar ya online ghoshna</li></ul><h3>Kaise karein</h3><ol><li>Apni saal bhar ki kul aay ka anumaan lagayein</li><li>Tax banta hai ya nahi, vartaman slab se jaanchein</li><li>Bank branch ya net banking me 15G/15H bharein</li><li>Sahi PAN, vitt varsh aur aay vivaran dein</li><li>Raseed ya acknowledgement surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>Form bharne se tax khatm nahi hota, sirf TDS rukta hai. Yadi baad me tax banta hai to ITR bhar kar tax jama karna hoga. Galat ghoshna par jurmana aur karyawahi ho sakti hai. Tax slab aur seema badal sakti hai, isliye rakam ka pakka daava na karke Income Tax Department ki official website ya tax salaahkar se vartaman niyam jaanch lein.</p>",
+    "en": "<p>Form 15G and Form 15H are declarations that tax is not payable on your total income, so the bank or institution should not deduct TDS on interest. Form 15G is generally for individuals below 60 years and Form 15H for senior citizens aged 60 or above. It may need to be given every financial year and separately to each bank or institution. A false declaration only to stop TDS can create legal risk.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Form 15G</td><td>Generally below 60 years</td></tr><tr><td>Form 15H</td><td>Senior citizens aged 60 or above</td></tr><tr><td>Purpose</td><td>Declaration for no TDS if conditions met</td></tr><tr><td>Timing</td><td>Every financial year, preferably before interest credit</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Estimated total income should not exceed taxable limit</li><li>Consider previous and current year income</li><li>PAN should be correct in bank records</li><li>Generally not for companies or firms</li></ul><h3>Required documents</h3><ul><li>PAN card</li><li>Bank account or deposit details</li><li>Income estimate and previous ITR if filed</li><li>Signature or online declaration as asked by bank</li></ul><h3>How to do it</h3><ol><li>Estimate your total annual income</li><li>Check whether tax is payable under current slabs</li><li>Fill 15G/15H at branch or through net banking</li><li>Give correct PAN, financial year and income details</li><li>Keep acknowledgement safely</li></ol><h3>Please note</h3><p>Filing the form does not remove tax liability, it only stops TDS. If tax later becomes payable, you must file ITR and pay it. False declaration can attract penalty and action. Slabs and limits can change, so check current rules on the Income Tax Department website or with a tax adviser instead of relying on fixed figures.</p>"
+  }
+},
+{
+  "id": "digital-signature-certificate-dsc",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Digital Signature Certificate DSC: Kaise Banwayein, Kahan Kaam Aata",
+    "en": "Digital Signature Certificate DSC: How to Get and Where It Is Used"
+  },
+  "excerpt": {
+    "hi": "Digital Signature Certificate (DSC) ITR, tender, company aur sarkari portal par kaam aata hai. Class, dastavej, validity aur savdhani jaanein.",
+    "en": "Digital Signature Certificate (DSC) is used for ITR, tenders, company and government portals. Know class, documents, validity and precautions."
+  },
+  "tags": [
+    "digital signature certificate",
+    "dsc kaise banwaye",
+    "dsc class 3",
+    "digital signature online",
+    "dsc token price",
+    "digital signatur certificate"
+  ],
+  "official": {
+    "name": "Controller of Certifying Authorities (CCA)",
+    "url": "https://cca.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Digital Signature Certificate DSC: Banwayein, Upyog, Validity",
+      "description": "DSC kya hai, Class 3 DSC kahan lagta hai, kaun se dastavej chahiye aur token suraksha ki savdhani, poori jaankari yahan padhein. Official jaankari ke saath.",
+      "keywords": "digital signature certificate, dsc, class 3 dsc, dsc token, cca india"
+    }
+  },
+  "body": {
+    "hi": "<p>Digital Signature Certificate yani DSC aapke hastakshar ka surakshit electronic roop hai, jo aam taur par USB token me milta hai. Iska upyog company ROC filing, GST, Income Tax, e-tender, bhoomi record aur kai sarkari portal par pehchan aur dastavej par sign karne me hota hai. DSC sirf CCA dwara adhikrit Certifying Authority ya uske adhikrit kendra se hi banwayein, kyunki nakli ya galat naam wala DSC portal par kaam nahi karega aur jokhim bhi la sakta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>DSC kya hai</td><td>Electronic hastakshar ka praman patra</td></tr><tr><td>Aam prakar</td><td>Class 3 vyakti ya sangathan ke liye</td></tr><tr><td>Validity</td><td>Chune gaye samay ke anusar, aam taur par 1 se 3 saal</td></tr><tr><td>Adhikrit srot</td><td>CCA licensed Certifying Authority</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Vyakti, nirdeshak, partner ya adhikrit hastaksharkarta</li><li>Tender ya sarkari portal par sign karne wale</li><li>Company ya firm ke naam par DSC niyamon se banta hai</li><li>Naam PAN se mel khana chahiye</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN card aur Aadhaar ya pata praman</li><li>Photo aur mobile number, email</li><li>Sangathan ke liye registration praman yadi lagu ho</li><li>Video verification ke liye camera wala phone ya computer</li></ul><h3>Kaise karein</h3><ol><li>CCA licensed authority ya adhikrit kendra chunein</li><li>Vyakti ya sangathan, Class aur validity chunein</li><li>Form bhar kar dastavej upload karein</li><li>Video ya OTP verification poora karein</li><li>Token milne par PIN badlein aur surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>DSC token aur uska PIN kisi ko na dein, kyunki isse aapke naam par kanooni sign ho sakta hai. Token kho jaye ya PIN leak ho to turant authority se DSC radd karwayein. Sasta dekh kar anjaan website se DSC na lein, pehle CCA ki official website par licensed authority ki jaanch karein aur validity khatm hone se pehle renewal ka dhyaan rakhein.</p>",
+    "en": "<p>Digital Signature Certificate or DSC is a secure electronic form of your signature, usually provided in a USB token. It is used for company ROC filing, GST, Income Tax, e-tenders, land records and many government portals. Get DSC only from a CCA-licensed Certifying Authority or its authorised centre, because a fake or wrong-name DSC will not work on portals and can create risk.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>What is DSC</td><td>Certificate for electronic signature</td></tr><tr><td>Common type</td><td>Class 3 for individual or organisation</td></tr><tr><td>Validity</td><td>As chosen, generally 1 to 3 years</td></tr><tr><td>Authorised source</td><td>CCA licensed Certifying Authority</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Individual, director, partner or authorised signatory</li><li>Persons signing on tender or government portals</li><li>Organisation DSC as per rules</li><li>Name should match PAN</li></ul><h3>Required documents</h3><ul><li>PAN card and Aadhaar or address proof</li><li>Photograph, mobile number and email</li><li>Organisation registration proof if applicable</li><li>Phone or computer with camera for video verification</li></ul><h3>How to do it</h3><ol><li>Choose a CCA licensed authority or authorised centre</li><li>Select individual or organisation, class and validity</li><li>Fill form and upload documents</li><li>Complete video or OTP verification</li><li>Change PIN after receiving token and keep it safe</li></ol><h3>Please note</h3><p>Never share the DSC token or PIN, as it can legally sign in your name. If the token is lost or PIN is leaked, get the DSC revoked immediately through the authority. Do not buy cheap DSC from unknown websites; first verify the licensed authority on the CCA website and renew before expiry.</p>"
+  }
+},
+{
+  "id": "advance-tax-kaise-bharein",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Advance Tax Kaise Bharein: Kist, Tarikh Aur Challan Ki Jaankari",
+    "en": "How to Pay Advance Tax: Instalments, Dates and Challan Guide"
+  },
+  "excerpt": {
+    "hi": "Advance Tax unhe bharna pad sakta hai jinki TDS ke baad bhi tax dena banta hai. Kist ki tarikh, challan aur byaj se bachne ka tarika jaanein.",
+    "en": "Advance Tax may be payable if tax remains due after TDS. Know instalment dates, challan process and how to avoid interest."
+  },
+  "tags": [
+    "advance tax kaise bhare",
+    "advance tax kist tarikh",
+    "advance tax challan online",
+    "income tax advance payment",
+    "advance tax kis ko bharna hai",
+    "advace tax"
+  ],
+  "official": {
+    "name": "Income Tax Department",
+    "url": "https://www.incometax.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Advance Tax: Kaise Bharein, Kist Tarikh, Challan Online | Jaankari",
+      "description": "Advance tax kab aur kaise bharein, kist ki aam tarikhein, e-Pay Tax challan ke kadam aur der par byaj ki jaankari yahan jaanein. Official jaankari ke saath.",
+      "keywords": "advance tax, advance tax challan, income tax kist, e pay tax, advance tax tarikh"
+    }
+  },
+  "body": {
+    "hi": "<p>Advance Tax ka matlab hai saal khatm hone se pehle anumaanit aay par kiston me tax jama karna. Yadi salary se TDS katne ke baad bhi kiraya, byaj, vyapaar, capital gain ya anya aay par tax banta hai to advance tax bharna pad sakta hai. Varishth nagrikon aur kuch vishesh aay ke liye alag niyam ho sakte hain. Sahi rakam ka anumaan lagana zaroori hai, kyunki kam jama par byaj lag sakta hai aur zyada jama refund ke roop me ITR ke baad milta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Kise bharna hai</td><td>TDS ke baad tax dena bache to</td></tr><tr><td>Kahan bharein</td><td>Income Tax e-Pay Tax suvidha</td></tr><tr><td>Kist</td><td>Vitt varsh me nirdharit tarikhon par</td></tr><tr><td>Der par</td><td>Niyamon ke anusar byaj lag sakta hai</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Vyapaari, professional aur kiraya ya byaj aay wale</li><li>Capital gain par tax banne wale</li><li>Salary ke alawa badi aay wale karmchari</li><li>Varishth nagrik ke liye shartein alag jaanchein</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN card</li><li>Aay aur TDS ka anumaan</li><li>Bank khata, net banking ya UPI suvidha</li><li>Pichhla ITR aur Form 26AS/AIS jaankari</li></ul><h3>Kaise karein</h3><ol><li>Saal ki kul anumaanit aay jodein</li><li>Katauti aur TDS ghata kar tax ka anumaan lagayein</li><li>Income Tax portal par e-Pay Tax chunein</li><li>Sahi assessment year aur minor head chunein</li><li>Bhugtan karke challan aur BSR vivaran surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>Kist ki tarikh aur pratishat niyam badal sakte hain, isliye har saal official portal par jaanch lein. Galat assessment year ya PAN par challan bharne se credit milne me pareshani hoti hai. Advance tax bharne ke baad bhi ITR bharna zaroori hai, challan ko ITR me sahi dikhayein aur raseed sambhal kar rakhein.</p>",
+    "en": "<p>Advance Tax means paying tax in instalments during the year on estimated income. If tax remains payable on rent, interest, business, capital gains or other income after TDS, advance tax may be required. Special rules may apply to senior citizens and certain incomes. Estimating correctly is important because short payment can attract interest and excess payment is refunded after ITR.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Who should pay</td><td>If tax remains after TDS</td></tr><tr><td>Where to pay</td><td>Income Tax e-Pay Tax facility</td></tr><tr><td>Instalments</td><td>On prescribed dates in financial year</td></tr><tr><td>Delay</td><td>Interest may apply as per rules</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Business persons, professionals and those with rent or interest income</li><li>Persons with taxable capital gains</li><li>Employees with large non-salary income</li><li>Senior citizens should check separate conditions</li></ul><h3>Required documents</h3><ul><li>PAN card</li><li>Estimate of income and TDS</li><li>Bank account, net banking or UPI facility</li><li>Previous ITR and Form 26AS/AIS details</li></ul><h3>How to do it</h3><ol><li>Add estimated total annual income</li><li>Estimate tax after deductions and TDS</li><li>Choose e-Pay Tax on Income Tax portal</li><li>Select correct assessment year and minor head</li><li>Pay and keep challan and BSR details safely</li></ol><h3>Please note</h3><p>Instalment dates and percentage rules can change, so check the official portal every year. Wrong assessment year or PAN can cause credit problems. Filing ITR is still necessary after advance tax; show the challan correctly in ITR and preserve the receipt.</p>"
+  }
+},
+{
+  "id": "home-loan-tax-labh",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Home Loan Tax Labh: Byaj Aur Mool Par Katauti Ke Niyam Jaanein",
+    "en": "Home Loan Tax Benefits: Deduction Rules on Interest and Principal"
+  },
+  "excerpt": {
+    "hi": "Home loan ke byaj aur mool bhugtan par tax labh sharton ke saath mil sakta hai. Purani-nayi vyavastha, dastavej aur savdhani jaanein.",
+    "en": "Tax benefits on home loan interest and principal are subject to conditions. Know old and new regime, documents and precautions."
+  },
+  "tags": [
+    "home loan tax labh",
+    "home loan byaj katauti",
+    "80c home loan",
+    "24b home loan interest",
+    "ghar loan tax benefit",
+    "home lone tax"
+  ],
+  "official": {
+    "name": "Income Tax Department",
+    "url": "https://www.incometax.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Home Loan Tax Benefit: Byaj, Mool, 80C Aur 24(b) Niyam | Jaankari",
+      "description": "Home loan par tax labh kab milta hai, byaj aur mool ki katauti, purani-nayi tax vyavastha aur zaroori praman patra yahan jaanein. Official jaankari ke saath.",
+      "keywords": "home loan tax benefit, home loan interest deduction, section 80c, section 24b, ghar loan tax"
+    }
+  },
+  "body": {
+    "hi": "<p>Home loan par tax labh do hisso me samjha jata hai, mool bhugtan aur byaj bhugtan. Mool bhugtan par katauti aam taur par purani tax vyavastha me Section 80C ki kul seema ke andar aati hai, jabki byaj par katauti Section 24(b) ke tahat ghar ke upyog aur sharton par nirbhar karti hai. Nayi tax vyavastha me kai katautiyan nahi milti, isliye loan lete samay sirf tax labh dekh kar bada loan lena samajhdari nahi hai. Seema aur shartein badal sakti hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Mool bhugtan</td><td>Purani vyavastha me 80C seema ke andar sambhav</td></tr><tr><td>Byaj bhugtan</td><td>24(b) sharton ke anusar</td></tr><tr><td>Nayi vyavastha</td><td>Kai katautiyan uplabdh nahi</td></tr><tr><td>Praman</td><td>Bank ka byaj praman patra zaroori</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Ghar ke malik aur loan ke sah-avedak shartein poori karein</li><li>Ghar khud rehne ya kiraye par dene se niyam badal sakte hain</li><li>Nirmanadhin ghar par labh ka samay alag hota hai</li><li>Sanyukt loan me har vyakti ka hissa spasht ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Bank se loan byaj praman patra</li><li>Ghar ke kagaz aur registry copy</li><li>Loan khata vivaran</li><li>PAN aur ITR ke liye bhugtan praman</li></ul><h3>Kaise karein</h3><ol><li>Bank se saal ka mool aur byaj praman patra lein</li><li>Purani aur nayi vyavastha me tax ki tulna karein</li><li>ITR me sahi section me rakam bharein</li><li>Sanyukt loan ho to apne hisse ki hi katauti lein</li><li>Kagaz bhavishya ke liye surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>Tax labh ke chakkar me apni aay se zyada EMI wala loan na lein, byaj ka kul bojh tax bachat se kahin zyada ho sakta hai. Galat katauti par notice aa sakta hai. Rakam ki seema pakki maanne se pehle Income Tax Department ki official website par vartaman niyam jaanchein ya tax salaahkar se salaah lein.</p>",
+    "en": "<p>Home loan tax benefit has two parts, principal repayment and interest payment. Principal deduction generally falls within the overall Section 80C limit under the old tax regime, while interest deduction under Section 24(b) depends on use of the house and conditions. Many deductions are not available in the new regime, so taking a large loan only for tax benefit is not wise. Limits and conditions can change.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Principal</td><td>Possible within 80C limit in old regime</td></tr><tr><td>Interest</td><td>As per Section 24(b) conditions</td></tr><tr><td>New regime</td><td>Many deductions not available</td></tr><tr><td>Proof</td><td>Bank interest certificate is essential</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>House owner and co-borrower must meet conditions</li><li>Self-occupied or rented house rules can differ</li><li>Under-construction house timing differs</li><li>Share in joint loan should be clear</li></ul><h3>Required documents</h3><ul><li>Loan interest certificate from bank</li><li>House papers and registry copy</li><li>Loan account statement</li><li>Payment proof for PAN and ITR</li></ul><h3>How to do it</h3><ol><li>Take annual principal and interest certificate from bank</li><li>Compare tax under old and new regimes</li><li>Enter amount in correct section in ITR</li><li>Claim only your share in joint loan</li><li>Keep papers safely for future</li></ol><h3>Please note</h3><p>Do not take an EMI beyond your income only for tax benefit; total interest burden can be far higher than tax saving. Wrong deduction can invite notice. Check current rules on the Income Tax Department website or consult a tax adviser before assuming limits.</p>"
+  }
+},
+{
+  "id": "health-insurance-80d-labh",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Health Insurance 80D Labh: Premium Par Tax Katauti Kaise Milegi",
+    "en": "Health Insurance 80D Benefit: How to Claim Premium Deduction"
+  },
+  "excerpt": {
+    "hi": "Health insurance premium par Section 80D katauti purani vyavastha me sharton ke saath mil sakti hai. Parivar, mata-pita aur bhugtan ke niyam jaanein.",
+    "en": "Section 80D deduction on health insurance premium may be available under old regime with conditions. Know family, parents and payment rules."
+  },
+  "tags": [
+    "health insurance 80d",
+    "80d katauti",
+    "mediclaim premium tax labh",
+    "health insurance tax benefit",
+    "80d senior citizen",
+    "helth insurance 80d"
+  ],
+  "official": {
+    "name": "Income Tax Department",
+    "url": "https://www.incometax.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Section 80D: Health Insurance Premium Par Tax Katauti | Jaankari",
+      "description": "Health insurance premium par 80D katauti kisey, kitni sharton ke saath aur kis bhugtan tareeke par milti hai, poori jaankari yahan jaanein. Jaanein.",
+      "keywords": "section 80d, health insurance tax, mediclaim katauti, 80d premium, tax benefit health"
+    }
+  },
+  "body": {
+    "hi": "<p>Health insurance ka sabse bada labh ilaaj ke samay aarthik suraksha hai, tax katauti uske baad aati hai. Section 80D ke tahat apne, jeevan saathi, aashrit bachcho aur mata-pita ke health insurance premium par katauti purani tax vyavastha me sharton aur seema ke saath mil sakti hai. Varishth nagrik mata-pita ke liye seema alag ho sakti hai. Nayi tax vyavastha me ye katauti aam taur par uplabdh nahi hoti, isliye policy lete samay cover, hospital network aur claim niyam pehle dekhein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Section</td><td>80D</td></tr><tr><td>Kiske premium par</td><td>Swyam, parivar aur mata-pita sharton se</td></tr><tr><td>Bhugtan</td><td>Cash premium par katauti me samasya ho sakti hai</td></tr><tr><td>Vyavastha</td><td>Aam taur par purani tax vyavastha</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Premium aapke dwara bhara gaya ho</li><li>Policy IRDAI niyantrit beema company ki ho</li><li>Mata-pita ke liye alag seema ki shart jaanchein</li><li>Preventive health check-up par bhi seemit niyam ho sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Policy copy aur premium raseed</li><li>Bank ya card bhugtan praman</li><li>Parivar ke sadasyon ka vivaran</li><li>ITR ke liye saal bhar ke premium ka record</li></ul><h3>Kaise karein</h3><ol><li>Zaroorat ke anusar cover aur hospital network chunein</li><li>Premium bank, card ya online madhyam se bharein</li><li>Raseed me naam aur rakam jaanch lein</li><li>ITR me 80D ke tahat sahi rakam bharein</li><li>Policy renewal date yaad rakhein</li></ol><h3>Dhyaan dein</h3><p>Sirf tax bachane ke liye bina samjhe policy na lein, kam cover ilaaj ke samay kaam nahi aayega. Pehle se maujood beemari, waiting period aur room rent seema dhyaan se padhein. Katauti ki seema badal sakti hai, isliye pakki rakam ke liye Income Tax Department ki official website par vartaman niyam jaanch lein.</p>",
+    "en": "<p>The biggest benefit of health insurance is financial protection during treatment; tax deduction comes after that. Under Section 80D, premium for self, spouse, dependent children and parents may be deductible under the old tax regime subject to conditions and limits. Limit for senior citizen parents may differ. This deduction is generally not available in the new regime, so check cover, hospital network and claim rules first.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Section</td><td>80D</td></tr><tr><td>Whose premium</td><td>Self, family and parents with conditions</td></tr><tr><td>Payment</td><td>Cash premium may create deduction issue</td></tr><tr><td>Regime</td><td>Generally old tax regime</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Premium should be paid by you</li><li>Policy should be from IRDAI-regulated insurer</li><li>Check separate limit condition for parents</li><li>Limited rules may apply to preventive health check-up</li></ul><h3>Required documents</h3><ul><li>Policy copy and premium receipt</li><li>Bank or card payment proof</li><li>Family member details</li><li>Annual premium record for ITR</li></ul><h3>How to do it</h3><ol><li>Choose cover and hospital network as per need</li><li>Pay premium through bank, card or online mode</li><li>Verify name and amount in receipt</li><li>Enter correct amount under 80D in ITR</li><li>Remember policy renewal date</li></ol><h3>Please note</h3><p>Do not buy a policy only to save tax without understanding it; low cover will not help during treatment. Read pre-existing disease, waiting period and room rent limits carefully. Deduction limits can change, so check current rules on the Income Tax Department website. Always verify the latest rules on the official website before taking any final decision.</p>"
+  }
+},
+{
+  "id": "term-insurance-kaise-chunein",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Term Insurance Kaise Chunein: Cover, Claim Aur Savdhani Jaanein",
+    "en": "How to Choose Term Insurance: Cover, Claim and Precautions"
+  },
+  "excerpt": {
+    "hi": "Term insurance parivar ki aay suraksha ke liye hai, nivesh nahi. Kitna cover, kitni avadhi, sahi jaankari aur claim ke niyam jaanein.",
+    "en": "Term insurance protects family income, it is not an investment. Know how much cover, tenure, correct disclosure and claim rules."
+  },
+  "tags": [
+    "term insurance kaise chune",
+    "term plan cover kitna",
+    "term insurance claim",
+    "life insurance term plan",
+    "term insurance premium",
+    "term insurence"
+  ],
+  "official": {
+    "name": "IRDAI",
+    "url": "https://irdai.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Term Insurance: Cover Kitna Lein, Claim Aur Savdhani | Jaankari",
+      "description": "Term insurance chunte samay cover, avadhi, premium, beemari ki sahi jaankari aur claim settlement me dhyaan dene wali baatein jaanein. Jaanein.",
+      "keywords": "term insurance, term plan, life cover, irdai, term insurance claim"
+    }
+  },
+  "body": {
+    "hi": "<p>Term insurance shudh jeevan suraksha hai, isme policy avadhi ke dauran mrityu hone par parivar ko bima rakam milti hai, avadhi poori hone par aam taur par paisa wapas nahi milta. Isi liye kam premium me bada cover mil sakta hai. Cover tay karte samay parivar ke saalana kharch, karz, bachcho ki padhai aur maujooda sampatti ka hisab lagayein. Return ya paisa wapas wale plan ko term insurance se milakar na dekhein, dono ka maksad alag hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Maksad</td><td>Parivar ki aay suraksha</td></tr><tr><td>Return</td><td>Shudh term plan me aam taur par nahi</td></tr><tr><td>Cover</td><td>Kharch, karz aur lakshya ke anusar</td></tr><tr><td>Niyantrak</td><td>IRDAI</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Aay kamane wale vyakti ke liye sabse zyada upyogi</li><li>Aashrit parivar ya karz ho to zaroorat badhti hai</li><li>Swasthya aur aadat ki sahi jaankari deni hogi</li><li>Umr badhne par premium aam taur par badhta hai</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN, Aadhaar aur pata praman</li><li>Aay ka praman, jaise ITR ya salary slip</li><li>Bank khata vivaran</li><li>Nominee ka vivaran</li></ul><h3>Kaise karein</h3><ol><li>Parivar ke kharch aur karz se cover ka anumaan lagayein</li><li>Avadhi naukri ya aay ke saalon ke anusar chunein</li><li>2-3 IRDAI niyantrit company ke plan tulna karein</li><li>Beemari, tambaku aur aay ki sahi jaankari bharein</li><li>Policy milne par vivaran jaanch kar nominee ko batayein</li></ol><h3>Dhyaan dein</h3><p>Galat ya chhupai gayi jaankari claim radd hone ka sabse bada karan ban sakti hai. Sirf sabse sasta premium na dekhein, claim prakriya aur shartein padhein. Koi agent guarantee return ka vaada kare to savdhaan rahein, term insurance nivesh nahi hai. Shikayat ke liye IRDAI ke official madhyam ka upyog karein.</p>",
+    "en": "<p>Term insurance is pure life protection; if death occurs during policy term, family receives sum assured, and generally no money is returned on survival. That is why large cover is available at lower premium. While deciding cover, calculate family annual expenses, loans, children's education and existing assets. Do not compare return-of-premium plans directly with pure term insurance; their purposes differ.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Purpose</td><td>Family income protection</td></tr><tr><td>Return</td><td>Generally none in pure term plan</td></tr><tr><td>Cover</td><td>Based on expenses, loans and goals</td></tr><tr><td>Regulator</td><td>IRDAI</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Most useful for earning person</li><li>Need rises with dependents or loans</li><li>Correct health and habit disclosure is required</li><li>Premium generally rises with age</li></ul><h3>Required documents</h3><ul><li>PAN, Aadhaar and address proof</li><li>Income proof such as ITR or salary slip</li><li>Bank account details</li><li>Nominee details</li></ul><h3>How to do it</h3><ol><li>Estimate cover from family expenses and loans</li><li>Choose term as per earning years</li><li>Compare plans of 2-3 IRDAI-regulated insurers</li><li>Disclose disease, tobacco and income correctly</li><li>Verify policy details and inform nominee</li></ol><h3>Please note</h3><p>Wrong or hidden information can be the biggest reason for claim rejection. Do not look only at cheapest premium; read claim process and conditions. Be careful if an agent promises guaranteed return, term insurance is not an investment. Use official IRDAI channels for complaints. Always verify the latest rules on the official website before taking any final decision.</p>"
+  }
+},
+{
+  "id": "mutual-fund-sip-savdhani",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Mutual Fund SIP Savdhani: Return Guarantee Nahi, Jokhim Samjhein",
+    "en": "Mutual Fund SIP Caution: No Return Guarantee, Understand Risk"
+  },
+  "excerpt": {
+    "hi": "Mutual fund SIP bazaar se juda hai aur return ki guarantee nahi hoti. Riskometer, kharch, lakshya aur galat vaadon se bachne ka tarika jaanein.",
+    "en": "Mutual fund SIP is market-linked and returns are not guaranteed. Know riskometer, expenses, goals and how to avoid false promises."
+  },
+  "tags": [
+    "mutual fund sip",
+    "sip me nivesh savdhani",
+    "mutual fund jokhim",
+    "sip return guarantee",
+    "sebi mutual fund",
+    "mutual fund sip kaise kare"
+  ],
+  "official": {
+    "name": "SEBI",
+    "url": "https://www.sebi.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Mutual Fund SIP: Jokhim, Kharch, Lakshya Aur Savdhani | Jaankari",
+      "description": "Mutual fund SIP shuru karne se pehle riskometer, expense ratio, lakshya, avadhi aur return guarantee ke jhoothe vaadon ko samjhein. Official jaankari ke saath.",
+      "keywords": "mutual fund sip, sip jokhim, sebi, riskometer, mutual fund nivesh"
+    }
+  },
+  "body": {
+    "hi": "<p>Mutual fund SIP har mahine nishchit rakam nivesh karne ka tarika hai, ye koi alag yojana ya guarantee wala khata nahi hai. Paisa share, bond ya anya sadhanon me lagta hai, isliye bazaar girne par mulya kam ho sakta hai aur kuch samay ke liye nuksan dikh sakta hai. SIP lambi avadhi aur spasht lakshya ke liye zyada upyogi ho sakti hai, lekin jaldi zaroorat ke paise, karz lekar nivesh ya dost ke kehne par fund chunna jokhim bhara hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>SIP kya hai</td><td>Niyamit nivesh ka tarika</td></tr><tr><td>Return</td><td>Bazaar se juda, guarantee nahi</td></tr><tr><td>Jokhim</td><td>Fund ke prakar par nirbhar</td></tr><tr><td>Niyantrak</td><td>SEBI</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Lambi avadhi ka lakshya rakhne wale</li><li>Bazaar ke utaar-chadhaav ko samajhne wale</li><li>Pehle aapatkaaleen bachat rakhne wale</li><li>KYC poora karne wale niveshak</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN card aur Aadhaar KYC</li><li>Bank khata vivaran</li><li>Nominee vivaran</li><li>Mobile number aur email</li></ul><h3>Kaise karein</h3><ol><li>Pehle lakshya aur samay tay karein</li><li>Fund ka riskometer aur kharch (expense ratio) padhein</li><li>Pichhla return hi na dekhein, fund ka maksad samjhein</li><li>Chhoti rakam se shuru karke niyamit rahein</li><li>Saal me ek baar lakshya ke anusar jaanch karein</li></ol><h3>Dhyaan dein</h3><p>Koi bhi vyakti nishchit return, dugna paisa ya nuksan na hone ki guarantee de to use jhootha vaada samjhein. Social media tip par paisa na lagayein aur apna login OTP kisi ko na dein. Tax niyam fund ke prakar aur rakhne ki avadhi par nirbhar karte hain, SEBI ki official website par niveshak jaankari zaroor padhein.</p>",
+    "en": "<p>Mutual fund SIP is a method of investing a fixed amount regularly; it is not a separate scheme or guaranteed account. Money is invested in shares, bonds or other instruments, so value can fall when markets fall and losses may appear for some time. SIP can be useful for long-term goals, but investing money needed soon, borrowing to invest, or choosing a fund only on a friend's advice is risky.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>What is SIP</td><td>Regular investment method</td></tr><tr><td>Return</td><td>Market-linked, not guaranteed</td></tr><tr><td>Risk</td><td>Depends on fund type</td></tr><tr><td>Regulator</td><td>SEBI</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Those with long-term goals</li><li>Those who understand market ups and downs</li><li>Those who first keep emergency savings</li><li>Investors completing KYC</li></ul><h3>Required documents</h3><ul><li>PAN card and Aadhaar KYC</li><li>Bank account details</li><li>Nominee details</li><li>Mobile number and email</li></ul><h3>How to do it</h3><ol><li>First decide goal and time period</li><li>Read fund riskometer and expense ratio</li><li>Do not see past return alone, understand fund objective</li><li>Start small and stay regular</li><li>Review once a year against goal</li></ol><h3>Please note</h3><p>If anyone guarantees fixed return, double money or no loss, treat it as a false promise. Do not invest on social media tips and never share login OTP. Tax rules depend on fund type and holding period; read investor information on the SEBI website. Always verify the latest rules on the official website before taking any final decision.</p>"
+  }
+},
+{
+  "id": "chit-fund-savdhani",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Chit Fund Savdhani: Kanooni Chit Aur Thagi Yojana Me Antar Jaanein",
+    "en": "Chit Fund Caution: Difference Between Legal Chit and Fraud Scheme"
+  },
+  "excerpt": {
+    "hi": "Chit fund me paisa lagane se pehle registration, samjhota aur jokhim jaanchein. Dugna return ke vaade wali thagi yojana se kaise bachein jaanein.",
+    "en": "Before joining a chit fund, check registration, agreement and risk. Know how to avoid fraud schemes promising double returns."
+  },
+  "tags": [
+    "chit fund savdhani",
+    "chit fund kya hai",
+    "chit fund thagi",
+    "registered chit fund",
+    "chit fund niyam",
+    "chit fand"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI)",
+    "url": "https://www.rbi.org.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Chit Fund: Kanooni Chit, Thagi Se Bachav, Jokhim | Jaankari",
+      "description": "Chit fund me paisa lagane se pehle registration, likhit samjhota, kist aur dugna return ke vaade ka jokhim yahan samjhein. Official jaankari ke saath.",
+      "keywords": "chit fund, chit fund thagi, rbi savdhani, registered chit, nivesh thagi"
+    }
+  },
+  "body": {
+    "hi": "<p>Chit fund ek samooh bachat vyavastha hai jisme sadasya niyamit kist jama karte hain aur baari-baari ya boli ke dwara ek sadasya ko rakam milti hai. Kanooni chit company ko rajya ke sambandhit adhikari ke paas registered hona chahiye aur samjhota likhit me hona chahiye. Iske vipreet, bina registration ke dugna return, jaldi ameer banne ya naye sadasya laane par inaam dene wali yojana thagi ho sakti hai. Chit fund bank jama nahi hai aur isme jokhim rehta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Vyavastha</td><td>Samooh bachat aur baari se bhugtan</td></tr><tr><td>Registration</td><td>Rajya adhikari ke paas jaanchein</td></tr><tr><td>Return</td><td>Guarantee nahi, sharton par nirbhar</td></tr><tr><td>Jokhim</td><td>Sadasya ya ayojak bhugtan na kare to nuksan</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Sirf registered aur pehchan wali company par vichaar karein</li><li>Likhit samjhota padh sakne wale sadasya</li><li>Kist samay par dene ki kshamata rakhne wale</li><li>Jaldi paisa chahiye ho to ye upyukt nahi ho sakta</li></ul><h3>Zaroori dastavej</h3><ul><li>Company registration praman ki copy</li><li>Likhit chit samjhota</li><li>Har kist ki raseed</li><li>Apna pehchan aur bank vivaran</li></ul><h3>Kaise karein</h3><ol><li>Company ka registration official srot se jaanchein</li><li>Kist, kul avadhi, katauti aur jurmana padhein</li><li>Boli aur bhugtan ke niyam likhit me lein</li><li>Har bhugtan bank madhyam se karke raseed lein</li><li>Shanka ho to paisa rok kar adhikari se poochhein</li></ol><h3>Dhyaan dein</h3><p>Cash me bina raseed paisa dena sabse bada jokhim hai. Ayojak bhaag jaye ya sadasya kist band kar dein to paisa phas sakta hai aur vaapsi ki guarantee nahi hoti. RBI aur rajya sarkar samay-samay par anaadhikrit jama yojanaon se savdhaan karti hai, isliye lalach bhare vaade par bharosa na karein aur shikayat ke liye sthaniya prashasan ya police se sampark karein.</p>",
+    "en": "<p>A chit fund is a group savings system where members pay regular instalments and one member receives the amount by turn or auction. A legal chit company should be registered with the concerned state authority and agreement should be in writing. In contrast, unregistered schemes promising double return, quick riches or rewards for bringing new members can be fraud. Chit fund is not a bank deposit and carries risk.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>System</td><td>Group savings and turn-wise payment</td></tr><tr><td>Registration</td><td>Check with state authority</td></tr><tr><td>Return</td><td>Not guaranteed, depends on terms</td></tr><tr><td>Risk</td><td>Loss if member or organiser defaults</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Consider only registered and known companies</li><li>Members who can read written agreement</li><li>Those able to pay instalments on time</li><li>May not suit urgent money needs</li></ul><h3>Required documents</h3><ul><li>Copy of company registration proof</li><li>Written chit agreement</li><li>Receipt for every instalment</li><li>Your identity and bank details</li></ul><h3>How to do it</h3><ol><li>Verify company registration from official source</li><li>Read instalment, tenure, deductions and penalty</li><li>Take auction and payment rules in writing</li><li>Pay through bank and take receipt</li><li>If doubtful, stop payment and ask authority</li></ol><h3>Please note</h3><p>Paying cash without receipt is the biggest risk. If organiser disappears or members stop instalments, money can get stuck with no refund guarantee. RBI and state governments warn against unauthorised deposit schemes, so do not trust greedy promises and contact local administration or police for complaints.</p>"
+  }
+},
+{
+  "id": "sahara-refund-portal-crcs",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Sahara Refund Portal CRCS: Asli Website Par Claim Kaise Karein",
+    "en": "Sahara Refund Portal CRCS: How to Claim on Official Website"
+  },
+  "excerpt": {
+    "hi": "Sahara refund ke liye sirf mocrefund.crcs.gov.in official portal ka upyog karein. Yogyata, dastavej, resubmission aur thagi se bachav jaanein.",
+    "en": "Use only mocrefund.crcs.gov.in official portal for Sahara refund. Know eligibility, documents, resubmission and fraud protection."
+  },
+  "tags": [
+    "sahara refund portal",
+    "crcs sahara refund",
+    "mocrefund crcs",
+    "sahara paisa wapas kaise mile",
+    "sahara refund claim status",
+    "sahara refund portel"
+  ],
+  "official": {
+    "name": "CRCS, Ministry of Cooperation",
+    "url": "https://mocrefund.crcs.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Sahara Refund Portal CRCS: Claim, Resubmit, Status | Jaankari",
+      "description": "Sahara refund claim official CRCS portal par kaise karein, kaun si society yogya hai, dastavej aur resubmission ka tarika jaanein. Official jaankari ke saath.",
+      "keywords": "sahara refund, crcs portal, mocrefund, sahara claim, sahara resubmission"
+    }
+  },
+  "body": {
+    "hi": "<p>Sahara ki chaar multi-state cooperative society ke asal jamakartao ke refund ke liye Bharat Sarkar ka CRCS-Sahara Refund Portal hai, jiska official pata mocrefund.crcs.gov.in hai. Galti sudharne ke liye alag resubmission portal mocresubmit.crcs.gov.in hai. Inke alawa koi website, agent ya vyakti paisa lekar refund jaldi dilane ka vaada kare to use thagi samjhein. Claim ki jaanch society record, Aadhaar aur bank vivaran ke mel par hoti hai, isliye sahi jaankari dena sabse zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Official portal</td><td>mocrefund.crcs.gov.in</td></tr><tr><td>Resubmission</td><td>mocresubmit.crcs.gov.in</td></tr><tr><td>Yogya society</td><td>Sahara ki 4 nirdharit cooperative society</td></tr><tr><td>Shulk</td><td>Official claim ke liye agent ko paisa na dein</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Nirdharit chaar society ke asal jamakarta</li><li>Jinki jama paripakva hokar bhugtan baki ho</li><li>Aadhaar se juda mobile number ho</li><li>Aadhaar seeded bank khata ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Jama praman patra ya passbook</li><li>Sadasyata number aur khata vivaran</li><li>PAN, vishesh roop se bade claim par</li><li>Aadhaar se juda mobile aur bank vivaran</li></ul><h3>Kaise karein</h3><ol><li>Official portal mocrefund.crcs.gov.in kholein</li><li>Depositor registration me Aadhaar ke antim ank aur mobile dein</li><li>OTP se login karke society aur jama vivaran bharein</li><li>Dastavej upload karke claim jama karein</li><li>Claim number surakshit rakhein, galti par resubmission portal dekhein</li></ol><h3>Dhyaan dein</h3><p>OTP, bank PIN ya Aadhaar ki poori jaankari kisi agent ko na dein. Refund ki rakam aur samay jaanch par nirbhar karta hai, isliye kisi ke kehne par nishchit tarikh ka bharosa na karein. Portal par dikhne wali taaza soochna aur helpdesk jaankari hi maanein, social media ke link se claim na karein.</p>",
+    "en": "<p>For genuine depositors of four Sahara multi-state cooperative societies, the Government of India has the CRCS-Sahara Refund Portal at mocrefund.crcs.gov.in. For correcting errors, there is a separate resubmission portal at mocresubmit.crcs.gov.in. Any other website, agent or person promising faster refund for money should be treated as fraud. Claims are verified against society records, Aadhaar and bank details, so correct information is essential.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Official portal</td><td>mocrefund.crcs.gov.in</td></tr><tr><td>Resubmission</td><td>mocresubmit.crcs.gov.in</td></tr><tr><td>Eligible societies</td><td>Four specified Sahara cooperative societies</td></tr><tr><td>Fee</td><td>Do not pay any agent for official claim</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Genuine depositors of the four specified societies</li><li>Deposits matured and payment pending</li><li>Aadhaar-linked mobile number</li><li>Aadhaar-seeded bank account</li></ul><h3>Required documents</h3><ul><li>Deposit certificate or passbook</li><li>Membership number and account details</li><li>PAN, especially for larger claims</li><li>Aadhaar-linked mobile and bank details</li></ul><h3>How to do it</h3><ol><li>Open official portal mocrefund.crcs.gov.in</li><li>Register with last Aadhaar digits and mobile</li><li>Login with OTP and fill society and deposit details</li><li>Upload documents and submit claim</li><li>Keep claim number safe; use resubmission portal for errors</li></ol><h3>Please note</h3><p>Never share OTP, bank PIN or full Aadhaar details with any agent. Refund amount and timing depend on verification, so do not trust fixed dates promised by anyone. Follow only latest notices and helpdesk information on the portal, not social media links. Always verify the latest rules on the official website before taking any final decision.</p>"
+  }
+},
+{
+  "id": "digital-gold-savdhani",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Digital Gold Savdhani: Kharidne Se Pehle Jokhim Aur Niyam Jaanein",
+    "en": "Digital Gold Caution: Know Risks and Rules Before Buying"
+  },
+  "excerpt": {
+    "hi": "Digital gold par SEBI jaisa seedha niyaman nahi hai. GST, spread, storage, bechne ki keemat aur surakshit vikalp samajh kar faisla lein.",
+    "en": "Digital gold does not have direct SEBI-like regulation. Understand GST, spread, storage, selling price and safer alternatives before deciding."
+  },
+  "tags": [
+    "digital gold kya hai",
+    "digital gold savdhani",
+    "online sona kharidna",
+    "digital gold gst",
+    "digital gold jokhim",
+    "digitel gold"
+  ],
+  "official": {
+    "name": "SEBI",
+    "url": "https://www.sebi.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Digital Gold: Jokhim, GST, Spread, Bechne Ki Keemat | Jaankari",
+      "description": "Digital gold kharidne se pehle niyaman, GST, kharid-bech antar, storage shulk aur SEBI niyantrit vikalp ki jaankari jaanein. Official jaankari ke saath.",
+      "keywords": "digital gold, online sona, digital gold jokhim, sebi gold, sona nivesh"
+    }
+  },
+  "body": {
+    "hi": "<p>Digital gold app ya website par chhoti rakam se sona kharidne ki suvidha hai, jisme company aapke naam par sona surakshit rakhne ka daava karti hai. Sabse badi savdhani ye hai ki digital gold par share ya mutual fund jaisa SEBI ka seedha niyaman nahi hai, isliye company band hone ya vivaad par suraksha seemit ho sakti hai. Kharid par GST, kharid aur bech keemat ka antar (spread) aur lambe samay par storage shulk aapke laabh ko kam kar sakte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Niyaman</td><td>SEBI jaisa seedha niyaman nahi</td></tr><tr><td>Laagat</td><td>GST, spread aur sambhav storage shulk</td></tr><tr><td>Keemat</td><td>Sone ke bhav ke saath badalti hai</td></tr><tr><td>Vikalp</td><td>SEBI niyantrit gold fund aadi par vichaar</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Chhoti rakam se sona jama karne wale savdhaan rahein</li><li>Jaldi bechne par nuksan sahne ki taiyari ho</li><li>Company ki shartein padh sakne wale</li><li>Badi rakam ke liye niyantrit vikalp pehle dekhein</li></ul><h3>Zaroori dastavej</h3><ul><li>PAN aur KYC vivaran yadi manga jaye</li><li>Bank ya UPI bhugtan praman</li><li>Kharid raseed aur sona gram vivaran</li><li>Company ki shartein aur storage jaankari</li></ul><h3>Kaise karein</h3><ol><li>Company aur sona rakhne wale ki jaankari padhein</li><li>Kharid keemat, GST aur bech keemat ek saath dekhein</li><li>Storage avadhi aur shulk jaanchein</li><li>Chhoti rakam se bech kar prakriya parakhein</li><li>Raseed aur gram vivaran surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>Sone ki keemat girne par digital gold ka mulya bhi girega, return ki guarantee nahi hai. Sirf app par chamakta bhav dekh kar badi rakam na lagayein. SEBI niveshakon ko anaadhikrit sona yojanaon se savdhaan karta hai, isliye bade nivesh se pehle SEBI niyantrit sadhanon aur unke jokhim ki tulna zaroor karein.</p>",
+    "en": "<p>Digital gold lets you buy small amounts of gold through an app or website, where the company claims to store gold in your name. The biggest caution is that digital gold does not have direct SEBI regulation like shares or mutual funds, so protection may be limited if the company closes or a dispute arises. GST on purchase, buy-sell price difference (spread) and possible storage charges can reduce your gain.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Regulation</td><td>No direct SEBI-like regulation</td></tr><tr><td>Costs</td><td>GST, spread and possible storage fee</td></tr><tr><td>Price</td><td>Moves with gold price</td></tr><tr><td>Alternatives</td><td>Consider SEBI-regulated gold funds etc.</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Small buyers should remain cautious</li><li>Be ready for loss on quick sale</li><li>Read company terms carefully</li><li>For large amounts, check regulated options first</li></ul><h3>Required documents</h3><ul><li>PAN and KYC details if asked</li><li>Bank or UPI payment proof</li><li>Purchase receipt and gold gram details</li><li>Company terms and storage information</li></ul><h3>How to do it</h3><ol><li>Read company and gold custodian information</li><li>Check buy price, GST and sell price together</li><li>Verify storage period and charges</li><li>Test selling process with small amount</li><li>Keep receipt and gram details safely</li></ol><h3>Please note</h3><p>If gold price falls, digital gold value will also fall; returns are not guaranteed. Do not invest a large amount only seeing attractive app prices. SEBI warns investors about unauthorised gold schemes, so compare regulated instruments and their risks before large investment.</p>"
+  }
+},
+{
+  "id": "loan-foreclosure-charges-niyam",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Loan Foreclosure Charges Niyam: Floating Rate Par RBI Ka Niyam",
+    "en": "Loan Foreclosure Charges Rules: RBI Rule on Floating Rate Loans"
+  },
+  "excerpt": {
+    "hi": "Floating rate loan samay se pehle band karne par charges ke RBI niyam jaanein. Fixed rate, sanction letter aur shikayat ka tarika samjhein.",
+    "en": "Know RBI rules on charges for closing floating rate loans early. Understand fixed rate, sanction letter and complaint process."
+  },
+  "tags": [
+    "loan foreclosure charges",
+    "loan band karne ka charge",
+    "rbi foreclosure niyam",
+    "prepayment charges loan",
+    "home loan foreclosure",
+    "loan forclosure charges"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI)",
+    "url": "https://www.rbi.org.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Loan Foreclosure Charges: RBI Niyam, Floating Rate | Jaankari",
+      "description": "Loan samay se pehle band karne par foreclosure charge kab lag sakta hai, floating aur fixed rate me antar aur RBI shikayat jaanein. Official jaankari ke saath.",
+      "keywords": "foreclosure charges, loan prepayment, rbi niyam, floating rate loan, loan band karna"
+    }
+  },
+  "body": {
+    "hi": "<p>Loan foreclosure ka matlab hai avadhi poori hone se pehle poora baki loan chuka kar khata band karna. RBI ke niyamon ke anusar vyakti ko gair-vyavsayik maksad ke liye diye gaye floating rate loan par pre-payment ya foreclosure charge nahi lagaya ja sakta, chahe bhugtan aanshik ho ya poora. Fixed rate loan par bank ya NBFC apni ghoshit neeti ke anusar charge le sakti hai, lekin charge sanction letter, samjhote aur Key Facts Statement me pehle se spasht hona chahiye.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Floating rate, vyakti, gair-vyavsayik</td><td>Foreclosure charge nahi</td></tr><tr><td>Fixed rate</td><td>Ghoshit neeti ke anusar sambhav</td></tr><tr><td>Jaankari kahan mile</td><td>Sanction letter, samjhota, Key Facts Statement</td></tr><tr><td>Shikayat</td><td>Pehle lender, phir RBI Ombudsman</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Home, car, personal ya shiksha loan lene wale vyakti</li><li>Floating rate hai ya fixed, ye jaanchna zaroori</li><li>Vyavsayik loan par niyam alag ho sakte hain</li><li>Loan sanction ki tarikh bhi mahatvapurna hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Sanction letter aur loan samjhota</li><li>Key Facts Statement yadi mila ho</li><li>Loan khata vivaran aur baki rakam</li><li>Foreclosure rakam ka likhit vivaran</li></ul><h3>Kaise karein</h3><ol><li>Bank se foreclosure rakam ka likhit breakup maangein</li><li>Rate floating hai ya fixed, samjhote me jaanchein</li><li>Charge laga ho to uska aadhar likhit me poochhein</li><li>Galat charge par bank me likhit shikayat karein</li><li>Samadhan na mile to RBI Ombudsman me shikayat karein</li></ol><h3>Dhyaan dein</h3><p>Sirf charge bachane ke liye naya loan lekar purana band karne se pehle kul byaj, processing shulk aur avadhi ka hisab lagayein. Loan band hone par No Dues Certificate aur dastavej vaapsi zaroor lein, aur credit report me khata band dikh raha hai ya nahi baad me jaanch lein. Niyam ki taaza sthiti RBI ki official website par dekhein.</p>",
+    "en": "<p>Loan foreclosure means repaying the entire outstanding loan and closing the account before tenure ends. As per RBI rules, no pre-payment or foreclosure charge can be levied on floating rate loans given to individuals for non-business purposes, whether payment is part or full. On fixed rate loans, bank or NBFC may charge as per declared policy, but the charge must be clearly disclosed in sanction letter, agreement and Key Facts Statement.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>Floating rate, individual, non-business</td><td>No foreclosure charge</td></tr><tr><td>Fixed rate</td><td>Possible as per declared policy</td></tr><tr><td>Where to check</td><td>Sanction letter, agreement, Key Facts Statement</td></tr><tr><td>Complaint</td><td>First lender, then RBI Ombudsman</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Individuals with home, car, personal or education loans</li><li>Must check floating or fixed rate</li><li>Business loan rules may differ</li><li>Loan sanction date is also important</li></ul><h3>Required documents</h3><ul><li>Sanction letter and loan agreement</li><li>Key Facts Statement if given</li><li>Loan statement and outstanding amount</li><li>Written foreclosure amount breakup</li></ul><h3>How to do it</h3><ol><li>Ask bank for written foreclosure breakup</li><li>Check floating or fixed rate in agreement</li><li>Ask written basis if charge is applied</li><li>Complain in writing to bank for wrong charge</li><li>If unresolved, complain to RBI Ombudsman</li></ol><h3>Please note</h3><p>Before taking a new loan to close old one only to save charges, calculate total interest, processing fee and tenure. After closure, take No Dues Certificate and return of documents, and later check credit report shows account closed. See latest rules on RBI website.</p>"
+  }
+},
+{
+  "id": "credit-card-shikayat-band-karna",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Credit Card Shikayat Aur Band Karna: Galat Charge Par Kya Karein",
+    "en": "Credit Card Complaint and Closure: What to Do on Wrong Charges"
+  },
+  "excerpt": {
+    "hi": "Credit card galat charge, bina bataye shulk ya band na hone par shikayat ka sahi tarika jaanein. RBI Ombudsman aur saboot surakshit rakhna seekhein.",
+    "en": "Know correct complaint process for wrong credit card charges, hidden fees or closure refusal. Learn RBI Ombudsman and keeping proof."
+  },
+  "tags": [
+    "credit card shikayat",
+    "credit card band kaise kare",
+    "galat charge credit card",
+    "rbi ombudsman credit card",
+    "credit card annual fee shikayat",
+    "credit card band karna"
+  ],
+  "official": {
+    "name": "Reserve Bank of India (RBI)",
+    "url": "https://cms.rbi.org.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "Credit Card Shikayat: Galat Charge, Band Karna, RBI | Jaankari",
+      "description": "Credit card par galat charge ya band na karne ki shikayat bank aur RBI Ombudsman me kaise karein, saboot aur samay seema jaanein. Official jaankari ke saath.",
+      "keywords": "credit card shikayat, credit card band, rbi ombudsman, galat charge, credit card fee"
+    }
+  },
+  "body": {
+    "hi": "<p>Credit card par galat charge, bina sahmati bima ya seva shulk, annual fee vivaad aur card band na karna aam shikayatein hain. Sabse pehle card jaari karne wale bank ko likhit shikayat karke shikayat number lein, sirf phone par baat karke na chhodein. Card band karne se pehle poora baki bhugtan, reward point aur auto-debit band karna zaroori hai. Bank samay par samadhan na de to RBI ke Integrated Ombudsman me online shikayat ki ja sakti hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Pehla kadam</td><td>Bank ko likhit shikayat, number lein</td></tr><tr><td>Card band</td><td>Baki bhugtan ke baad likhit aavedan</td></tr><tr><td>Aage shikayat</td><td>RBI Ombudsman, cms.rbi.org.in</td></tr><tr><td>Saboot</td><td>Statement, email, shikayat number rakhein</td></tr></table><h3>Yogyata / Kiske liye</h3><ul><li>Galat ya bina bataye charge dekhne wale card dharak</li><li>Card band karne ka aavedan dene wale</li><li>Annual fee ya seva shulk par vivaad wale</li><li>Bank se samadhan na paane wale graahak</li></ul><h3>Zaroori dastavej</h3><ul><li>Credit card statement jisme charge dikhe</li><li>Bank ko di gayi shikayat ki copy aur number</li><li>Card band karne ke aavedan ka praman</li><li>Bhugtan raseed aur email record</li></ul><h3>Kaise karein</h3><ol><li>Statement me charge ki tarikh aur rakam chinhit karein</li><li>Bank ko email ya portal se likhit shikayat karein</li><li>Shikayat number aur samay seema note karein</li><li>Card band karna ho to baki chuka kar likhit aavedan dein</li><li>Samadhan na mile to RBI Ombudsman me shikayat karein</li></ol><h3>Dhyaan dein</h3><p>Card band karne ke baad bhi agla statement zaroor jaanchein, chhota baki shulk byaj aur credit score bigaad sakta hai. Shikayat ke naam par koi OTP, PIN ya CVV maange to turant mana karein, bank ye kabhi nahi maangta. Band card ka likhit praman lein aur credit report me sthiti baad me jaanch lein.</p>",
+    "en": "<p>Wrong charges, insurance or service fees without consent, annual fee disputes and refusal to close card are common credit card complaints. First give written complaint to the issuing bank and take complaint number; do not rely only on phone calls. Before closing, clear full dues, reward points and auto-debits. If bank does not resolve in time, complaint can be filed online with RBI Integrated Ombudsman.</p><h3>Main information</h3><table class=\"info-table\"><tr><td>First step</td><td>Written complaint to bank, take number</td></tr><tr><td>Card closure</td><td>Written request after clearing dues</td></tr><tr><td>Further complaint</td><td>RBI Ombudsman, cms.rbi.org.in</td></tr><tr><td>Proof</td><td>Keep statement, email, complaint number</td></tr></table><h3>Eligibility / Who it is for</h3><ul><li>Cardholders seeing wrong or undisclosed charges</li><li>Those applying for card closure</li><li>Annual fee or service charge disputes</li><li>Customers not getting resolution from bank</li></ul><h3>Required documents</h3><ul><li>Credit card statement showing charge</li><li>Copy and number of bank complaint</li><li>Proof of closure request</li><li>Payment receipts and email records</li></ul><h3>How to do it</h3><ol><li>Mark charge date and amount in statement</li><li>Complain in writing through email or portal</li><li>Note complaint number and timeline</li><li>To close, clear dues and give written request</li><li>If unresolved, complain to RBI Ombudsman</li></ol><h3>Please note</h3><p>Even after closure, check the next statement; a small pending fee can add interest and hurt credit score. If anyone asks OTP, PIN or CVV for complaint, refuse immediately; bank never asks these. Take written closure proof and later check credit report status.</p>"
+  }
+},
+{
+  "id": "rashtriya-gokul-mission",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Rashtriya Gokul Mission: Desi Gay-Bhains Sudhar, AI Seva Kaise Mile",
+    "en": "Rashtriya Gokul Mission: Indigenous Cattle Improvement and AI Services"
+  },
+  "excerpt": {
+    "hi": "Rashtriya Gokul Mission: desi gay-bhains ki nasl sudhar, kritrim garbhadhan (AI), sex-sorted semen aur IVF jaisi takneek se doodh utpadan badhana. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Rashtriya Gokul Mission: improving indigenous cattle and buffalo breeds and raising milk output through artificial insemination, sex-sorted semen and IVF. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "rashtriya gokul mission",
+    "desi gay nasl sudhar",
+    "pashu ai seva kaise mile",
+    "doodh badhane ki yojana",
+    "gokul mishan yojana"
+  ],
+  "official": {
+    "name": "Department of Animal Husbandry and Dairying (DAHD)",
+    "url": "https://www.dahd.gov.in/offerings/schemes-and-services/details/rashtriya-gokul-mission-rgm-updated-gTOxAjMtQWa"
+  },
+  "meta": {
+    "seo": {
+      "title": "Rashtriya Gokul Mission: Desi Gay-Bhains Sudhar, AI Seva",
+      "description": "Rashtriya Gokul Mission: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "rashtriya gokul mission, desi gay nasl sudhar, pashu ai seva kaise mile, doodh badhane ki yojana, gokul mishan yojana"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Rashtriya Gokul Mission</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat desi gay-bhains ki nasl sudhar, kritrim garbhadhan (AI), sex-sorted semen aur IVF jaisi takneek se doodh utpadan badhana. Mission December 2014 se chal raha hai aur desi naslon ke sanrakshan par zor deta hai. Kuch ghatkon me sahayata ka pattern alag hai, isliye rakam ka daava kiye bina sthaniya kendra se vartaman niyam poochhein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Rashtriya Gokul Mission</td></tr><tr><td>Laabh</td><td>desi gay-bhains ki nasl sudhar, kritrim garbhadhan (AI), sex-sorted semen aur IVF jaisi takneek se doodh utpadan badhana</td></tr><tr><td>Kiske liye</td><td>gay-bhains palne wale kisan, khaas taur par chhote aur seemant pashupalak</td></tr><tr><td>Kahan sampark karein</td><td>rajya pashupalan vibhag, jila pashu chikitsa adhikari ya najdeeki AI kendra</td></tr><tr><td>Adhikrit srot</td><td>Department of Animal Husbandry and Dairying (DAHD)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: gay-bhains palne wale kisan, khaas taur par chhote aur seemant pashupalak.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Rajya pashupalan vibhag, jila pashu chikitsa adhikari ya najdeeki ai kendra par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Rashtriya Gokul Mission</strong> is an important government facility for farmers. It provides improving indigenous cattle and buffalo breeds and raising milk output through artificial insemination, sex-sorted semen and IVF. The mission has run since December 2014 and focuses on conserving indigenous breeds. Assistance patterns differ by component, so confirm current rules locally instead of relying on quoted amounts.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Rashtriya Gokul Mission</td></tr><tr><td>Benefit</td><td>improving indigenous cattle and buffalo breeds and raising milk output through artificial insemination, sex-sorted semen and IVF</td></tr><tr><td>Who it is for</td><td>cattle and buffalo rearers, especially small and marginal livestock farmers</td></tr><tr><td>Where to apply/contact</td><td>the state animal husbandry department, district veterinary officer or nearest AI centre</td></tr><tr><td>Official source</td><td>Department of Animal Husbandry and Dairying (DAHD)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: cattle and buffalo rearers, especially small and marginal livestock farmers.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact the state animal husbandry department, district veterinary officer or nearest AI centre and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "national-livestock-mission",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "National Livestock Mission: Bakri-Murgi-Pashu Business Par Subsidy",
+    "en": "National Livestock Mission: Subsidy for Goat, Poultry and Livestock Business"
+  },
+  "excerpt": {
+    "hi": "National Livestock Mission: bakri, bhed, murgi, suar aadi ke breed vikas aur chaara vikas ke liye udyamita sahayata. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "National Livestock Mission: entrepreneurship support for goat, sheep, poultry and pig breed development and fodder. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "national livestock mission",
+    "bakri palan subsidy",
+    "murgi farm yojana",
+    "pashupalan business loan",
+    "nlm subsidy kaise mile"
+  ],
+  "official": {
+    "name": "Department of Animal Husbandry and Dairying (DAHD)",
+    "url": "https://www.dahd.gov.in/offerings"
+  },
+  "meta": {
+    "seo": {
+      "title": "National Livestock Mission: Bakri-Murgi-Pashu Business Par",
+      "description": "National Livestock Mission: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "national livestock mission, bakri palan subsidy, murgi farm yojana, pashupalan business loan, nlm subsidy kaise mile"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>National Livestock Mission</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat bakri, bhed, murgi, suar aadi ke breed vikas aur chaara vikas ke liye udyamita sahayata; adhikrit jaankari ke anusaar kuch pariyojnaon me 50% tak capital subsidy, seema pariyojna ke hisaab se. NLM ke teen up-mission hain: breed vikas, chaara vikas, aur navachar-prasar. Pariyojna report aur bank ki shartein subsidy se pehle tay hoti hain, isliye pehle lagat ka sahi hisaab banayein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>National Livestock Mission</td></tr><tr><td>Laabh</td><td>bakri, bhed, murgi, suar aadi ke breed vikas aur chaara vikas ke liye udyamita sahayata</td></tr><tr><td>Kiske liye</td><td>vyaktigat kisan, SHG, FPO, JLG aur sahkari samiti</td></tr><tr><td>Kahan sampark karein</td><td>DAHD ke NLM udyamita portal aur rajya pashupalan vibhag ke madhyam se online aavedan</td></tr><tr><td>Adhikrit srot</td><td>Department of Animal Husbandry and Dairying (DAHD)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: vyaktigat kisan, SHG, FPO, JLG aur sahkari samiti.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Dahd ke nlm udyamita portal aur rajya pashupalan vibhag ke madhyam se online aavedan par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>National Livestock Mission</strong> is an important government facility for farmers. It provides entrepreneurship support for goat, sheep, poultry and pig breed development and fodder; official sources state up to 50% capital subsidy for some projects, with ceilings by project type. NLM has three sub-missions: breed development, feed and fodder, and innovation-extension. Project reports and bank terms are settled before subsidy, so prepare a realistic cost estimate first.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>National Livestock Mission</td></tr><tr><td>Benefit</td><td>entrepreneurship support for goat, sheep, poultry and pig breed development and fodder</td></tr><tr><td>Who it is for</td><td>individual farmers, SHGs, FPOs, JLGs and cooperative organisations</td></tr><tr><td>Where to apply/contact</td><td>online through the DAHD NLM entrepreneurship portal and the state animal husbandry department</td></tr><tr><td>Official source</td><td>Department of Animal Husbandry and Dairying (DAHD)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: individual farmers, SHGs, FPOs, JLGs and cooperative organisations.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact online through the DAHD NLM entrepreneurship portal and the state animal husbandry department and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "pashu-kisan-credit-card",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Pashu Kisan Credit Card: Dairy-Bakri Ke Liye Sasta Karz Kaise Lein",
+    "en": "Pashu Kisan Credit Card: Low-Cost Credit for Dairy and Goat Rearing"
+  },
+  "excerpt": {
+    "hi": "Pashu Kisan Credit Card: pashupalan ke roz-marra kharch — chaara, dawa, majdoori — ke liye KCC ke tahat karyasheel poonji karz. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Pashu Kisan Credit Card: working-capital credit under KCC for daily livestock costs such as feed, medicine and labour. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "pashu kisan credit card",
+    "dairy loan kaise mile",
+    "bakri palan karz",
+    "kcc pashupalan",
+    "pashu kisan kredit card"
+  ],
+  "official": {
+    "name": "Department of Animal Husbandry and Dairying (DAHD)",
+    "url": "https://www.dahd.gov.in/offerings"
+  },
+  "meta": {
+    "seo": {
+      "title": "Pashu Kisan Credit Card: Dairy-Bakri Ke Liye Sasta Karz",
+      "description": "Pashu Kisan Credit Card: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "pashu kisan credit card, dairy loan kaise mile, bakri palan karz, kcc pashupalan, pashu kisan kredit card"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Pashu Kisan Credit Card</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat pashupalan ke roz-marra kharch — chaara, dawa, majdoori — ke liye KCC ke tahat karyasheel poonji karz; samay par bhugtan par byaj me rahat ke niyam bank se confirm karein. Ye alag yojana portal nahi, KCC ki pashupalan khidki hai. Seema pashuon ki sankhya aur scale of finance se tay hoti hai; pashu khareed ya shed ke liye aam taur par alag term loan lagta hai.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Pashu Kisan Credit Card</td></tr><tr><td>Laabh</td><td>pashupalan ke roz-marra kharch — chaara, dawa, majdoori — ke liye KCC ke tahat karyasheel poonji karz</td></tr><tr><td>Kiske liye</td><td>dairy, bakri, bhed, murgi aur suar palne wale kisan, bina zameen wale pashupalak bhi bank niyamon ke anusaar</td></tr><tr><td>Kahan sampark karein</td><td>apni bank shakha, sahkari bank ya PACS; koi alag sarkari portal par paisa nahi bharna hai</td></tr><tr><td>Adhikrit srot</td><td>Department of Animal Husbandry and Dairying (DAHD)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: dairy, bakri, bhed, murgi aur suar palne wale kisan, bina zameen wale pashupalak bhi bank niyamon ke anusaar.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Apni bank shakha, sahkari bank ya pacs; koi alag sarkari portal par paisa nahi bharna hai par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Pashu Kisan Credit Card</strong> is an important government facility for farmers. It provides working-capital credit under KCC for daily livestock costs such as feed, medicine and labour; confirm interest-relief rules for timely repayment with your bank. This is the livestock window of KCC, not a separate scheme portal. The limit follows animal numbers and scale of finance; buying animals or building sheds usually needs a separate term loan.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Pashu Kisan Credit Card</td></tr><tr><td>Benefit</td><td>working-capital credit under KCC for daily livestock costs such as feed, medicine and labour</td></tr><tr><td>Who it is for</td><td>dairy, goat, sheep, poultry and pig rearers, including landless rearers as per bank norms</td></tr><tr><td>Where to apply/contact</td><td>your bank branch, cooperative bank or PACS; do not pay money on any separate portal</td></tr><tr><td>Official source</td><td>Department of Animal Husbandry and Dairying (DAHD)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: dairy, goat, sheep, poultry and pig rearers, including landless rearers as per bank norms.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact your bank branch, cooperative bank or PACS; do not pay money on any separate portal and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "midh-bagwani-mission",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "MIDH Bagwani Mission: Aam-Kela-Polyhouse Par Subsidy Kaise Milegi",
+    "en": "MIDH Horticulture Mission: Subsidy for Orchards, Banana and Polyhouses"
+  },
+  "excerpt": {
+    "hi": "MIDH Bagwani Mission: phal bagh, sabzi, phool, masale, polyhouse aur katai-baad suvidhaon ke liye sahayata. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "MIDH Bagwani Mission: assistance for fruit orchards, vegetables, flowers, spices, polyhouses and post-harvest facilities. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "midh yojana",
+    "bagwani subsidy",
+    "polyhouse subsidy kaise mile",
+    "aam bagh yojana",
+    "midh bagwani mishan"
+  ],
+  "official": {
+    "name": "Mission for Integrated Development of Horticulture (MIDH)",
+    "url": "https://midh.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "MIDH Bagwani Mission: Aam-Kela-Polyhouse Par Subsidy Kaise",
+      "description": "MIDH Bagwani Mission: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "midh yojana, bagwani subsidy, polyhouse subsidy kaise mile, aam bagh yojana, midh bagwani mishan"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>MIDH Bagwani Mission</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat phal bagh, sabzi, phool, masale, polyhouse aur katai-baad suvidhaon ke liye sahayata; pratishat fasal aur rajya ke hisaab se badalta hai. MIDH 2014-15 se chal raha kendra-prayojit mission hai jisme NHM, HMNEH, NBM, NHB aadi up-yojnayein hain. Koi ek kendriya aavedan portal sabke liye nahi hai, isliye apne jile ka target pehle poochhein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>MIDH Bagwani Mission</td></tr><tr><td>Laabh</td><td>phal bagh, sabzi, phool, masale, polyhouse aur katai-baad suvidhaon ke liye sahayata</td></tr><tr><td>Kiske liye</td><td>bagwani karne wale kisan, FPO aur nursery/polyhouse udyami</td></tr><tr><td>Kahan sampark karein</td><td>rajya bagwani mission ya jila bagwani adhikari; kuch rajyon me apna online portal hai</td></tr><tr><td>Adhikrit srot</td><td>Mission for Integrated Development of Horticulture (MIDH)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: bagwani karne wale kisan, FPO aur nursery/polyhouse udyami.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Rajya bagwani mission ya jila bagwani adhikari; kuch rajyon me apna online portal hai par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>MIDH Bagwani Mission</strong> is an important government facility for farmers. It provides assistance for fruit orchards, vegetables, flowers, spices, polyhouses and post-harvest facilities; percentages vary by crop and state. MIDH is a centrally sponsored mission since 2014-15 with sub-schemes such as NHM, HMNEH, NBM and NHB. There is no single central application portal for all, so ask about your district target first.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>MIDH Bagwani Mission</td></tr><tr><td>Benefit</td><td>assistance for fruit orchards, vegetables, flowers, spices, polyhouses and post-harvest facilities</td></tr><tr><td>Who it is for</td><td>horticulture farmers, FPOs and nursery or polyhouse entrepreneurs</td></tr><tr><td>Where to apply/contact</td><td>the state horticulture mission or district horticulture officer; some states run their own portal</td></tr><tr><td>Official source</td><td>Mission for Integrated Development of Horticulture (MIDH)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: horticulture farmers, FPOs and nursery or polyhouse entrepreneurs.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact the state horticulture mission or district horticulture officer; some states run their own portal and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "national-bamboo-mission",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "National Bamboo Mission: Bans Ki Kheti Se Aay, Paudha Aur Subsidy",
+    "en": "National Bamboo Mission: Bamboo Farming Income, Planting Material and Subsidy"
+  },
+  "excerpt": {
+    "hi": "National Bamboo Mission: gair-van aur niji zameen par bans ropai, nursery aur prashikshan ke liye sahayata. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "National Bamboo Mission: support for bamboo plantation on non-forest and private land, nurseries and training. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "national bamboo mission",
+    "bans ki kheti",
+    "bamboo subsidy",
+    "bans paudha kahan mile",
+    "bamboo mishan yojana"
+  ],
+  "official": {
+    "name": "National Bamboo Mission under MIDH",
+    "url": "https://midh.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "National Bamboo Mission: Bans Ki Kheti Se Aay, Paudha Aur",
+      "description": "National Bamboo Mission: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "national bamboo mission, bans ki kheti, bamboo subsidy, bans paudha kahan mile, bamboo mishan yojana"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>National Bamboo Mission</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat gair-van aur niji zameen par bans ropai, nursery aur prashikshan ke liye sahayata; rakam rajya aur ghatak ke hisaab se. NBM ab MIDH ki up-yojana hai aur sabhi rajyon me lagu hai. Bans bechne se pehle sthaniya khareedar aur katai ke niyam jaan lein, kyunki bazaar har jile me ek jaisa nahi hota.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>National Bamboo Mission</td></tr><tr><td>Laabh</td><td>gair-van aur niji zameen par bans ropai, nursery aur prashikshan ke liye sahayata</td></tr><tr><td>Kiske liye</td><td>bans ugane wale kisan, FPO, SHG aur nursery chalane wale</td></tr><tr><td>Kahan sampark karein</td><td>rajya bans mission ya jila bagwani adhikari ke madhyam se</td></tr><tr><td>Adhikrit srot</td><td>National Bamboo Mission under MIDH</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: bans ugane wale kisan, FPO, SHG aur nursery chalane wale.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Rajya bans mission ya jila bagwani adhikari ke madhyam se par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>National Bamboo Mission</strong> is an important government facility for farmers. It provides support for bamboo plantation on non-forest and private land, nurseries and training; amounts vary by state and component. NBM is now a sub-scheme of MIDH covering all states. Before planting, check local buyers and harvesting rules, because markets differ by district.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>National Bamboo Mission</td></tr><tr><td>Benefit</td><td>support for bamboo plantation on non-forest and private land, nurseries and training</td></tr><tr><td>Who it is for</td><td>bamboo-growing farmers, FPOs, SHGs and nursery operators</td></tr><tr><td>Where to apply/contact</td><td>through the state bamboo mission or district horticulture officer</td></tr><tr><td>Official source</td><td>National Bamboo Mission under MIDH</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: bamboo-growing farmers, FPOs, SHGs and nursery operators.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact through the state bamboo mission or district horticulture officer and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "pm-kisan-drone-subsidy",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Kisan Drone Subsidy: Spray Drone Kharidne Par Kitni Sahayata Milegi",
+    "en": "Kisan Drone Subsidy: How Much Assistance for Buying a Spray Drone"
+  },
+  "excerpt": {
+    "hi": "Kisan Drone Subsidy: SMAM ke tahat drone khareed par sahayata — adhikrit jaankari ke anusaar chhote/seemant, SC/ST, mahila aur poorvottar kisanon ko 50% tak (adhiktam Rs 5 lakh) aur anya kisanon ko 40% tak (adhiktam Rs 4 lakh). Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Kisan Drone Subsidy: assistance for drone purchase under SMAM — official information states up to 50% (maximum Rs 5 lakh) for small/marginal, SC/ST, women and North-Eastern farmers and up to 40% (maximum Rs 4 lakh) for other farmers. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "kisan drone subsidy",
+    "drone kharidne ki yojana",
+    "spray drone price subsidy",
+    "smam drone yojana",
+    "kisan dron subsidy"
+  ],
+  "official": {
+    "name": "Department of Agriculture and Farmers Welfare",
+    "url": "https://agrimachinery.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Kisan Drone Subsidy: Spray Drone Kharidne Par Kitni",
+      "description": "Kisan Drone Subsidy: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "kisan drone subsidy, drone kharidne ki yojana, spray drone price subsidy, smam drone yojana, kisan dron subsidy"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Kisan Drone Subsidy</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat SMAM ke tahat drone khareed par sahayata — adhikrit jaankari ke anusaar chhote/seemant, SC/ST, mahila aur poorvottar kisanon ko 50% tak (adhiktam Rs 5 lakh) aur anya kisanon ko 40% tak (adhiktam Rs 4 lakh). Drone udane ke liye remote pilot praman-patra aur keval drone ke liye anumodit dawa ka chhidkaav zaroori hai. Model empanelled list me hai ya nahi, khareed se pehle portal par jaanch lein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Kisan Drone Subsidy</td></tr><tr><td>Laabh</td><td>SMAM ke tahat drone khareed par sahayata — adhikrit jaankari ke anusaar chhote/seemant, SC/ST, mahila aur poorvottar kisanon ko 50% tak (adhiktam Rs 5 lakh) aur anya kisanon ko 40% tak (adhiktam Rs 4 lakh)</td></tr><tr><td>Kiske liye</td><td>vyaktigat kisan, FPO aur custom hiring centre chalane wale</td></tr><tr><td>Kahan sampark karein</td><td>rajya krishi vibhag aur agrimachinery portal par panjikaran ke baad</td></tr><tr><td>Adhikrit srot</td><td>Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: vyaktigat kisan, FPO aur custom hiring centre chalane wale.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Rajya krishi vibhag aur agrimachinery portal par panjikaran ke baad par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Kisan Drone Subsidy</strong> is an important government facility for farmers. It provides assistance for drone purchase under SMAM — official information states up to 50% (maximum Rs 5 lakh) for small/marginal, SC/ST, women and North-Eastern farmers and up to 40% (maximum Rs 4 lakh) for other farmers. Flying needs a remote pilot certificate and only pesticides approved for drone use may be sprayed. Check the empanelled model list on the portal before buying.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Kisan Drone Subsidy</td></tr><tr><td>Benefit</td><td>assistance for drone purchase under SMAM — official information states up to 50% (maximum Rs 5 lakh) for small/marginal, SC/ST, women and North-Eastern farmers and up to 40% (maximum Rs 4 lakh) for other farmers</td></tr><tr><td>Who it is for</td><td>individual farmers, FPOs and custom hiring centre operators</td></tr><tr><td>Where to apply/contact</td><td>after registration with the state agriculture department and on the agrimachinery portal</td></tr><tr><td>Official source</td><td>Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: individual farmers, FPOs and custom hiring centre operators.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact after registration with the state agriculture department and on the agrimachinery portal and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "namo-drone-didi-yojana",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Namo Drone Didi Yojana: Mahila SHG Ko Drone, 80% Sahayata Kaise Mile",
+    "en": "Namo Drone Didi Yojana: Drones for Women SHGs with 80% Assistance"
+  },
+  "excerpt": {
+    "hi": "Namo Drone Didi Yojana: chayanit mahila swayam sahayata samoohon ko drone package par 80% kendriya sahayata, adhiktam Rs 8 lakh, saath me 15 din ka pilot prashikshan. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Namo Drone Didi Yojana: 80% central assistance up to Rs 8 lakh on a drone package for selected women self-help groups, with 15 days of pilot training. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "namo drone didi",
+    "mahila shg drone yojana",
+    "drone didi kaise bane",
+    "mahilaon ke liye drone subsidy",
+    "namo dron didi"
+  ],
+  "official": {
+    "name": "Department of Agriculture and Farmers Welfare",
+    "url": "https://agriwelfare.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Namo Drone Didi Yojana: Mahila SHG Ko Drone, 80% Sahayata",
+      "description": "Namo Drone Didi Yojana: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "namo drone didi, mahila shg drone yojana, drone didi kaise bane, mahilaon ke liye drone subsidy, namo dron didi"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Namo Drone Didi Yojana</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat chayanit mahila swayam sahayata samoohon ko drone package par 80% kendriya sahayata, adhiktam Rs 8 lakh, saath me 15 din ka pilot prashikshan. Ye yojana 2023-24 se 2025-26 ke liye Rs 1261 crore parivyaay ke saath manzoor hui thi. Naya chayan chalu hai ya nahi, ye apne block mission unit se confirm karke hi kagaz taiyaar karein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Namo Drone Didi Yojana</td></tr><tr><td>Laabh</td><td>chayanit mahila swayam sahayata samoohon ko drone package par 80% kendriya sahayata, adhiktam Rs 8 lakh, saath me 15 din ka pilot prashikshan</td></tr><tr><td>Kiske liye</td><td>DAY-NRLM se jude mahila SHG aur unke cluster level federation</td></tr><tr><td>Kahan sampark karein</td><td>SHG/CLF aur Rajya Grameen Aajivika Mission ke madhyam se chayan; vyaktigat online form nahi hai</td></tr><tr><td>Adhikrit srot</td><td>Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: DAY-NRLM se jude mahila SHG aur unke cluster level federation.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Shg/clf aur rajya grameen aajivika mission ke madhyam se chayan; vyaktigat online form nahi hai par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Namo Drone Didi Yojana</strong> is an important government facility for farmers. It provides 80% central assistance up to Rs 8 lakh on a drone package for selected women self-help groups, with 15 days of pilot training. The scheme was approved for 2023-24 to 2025-26 with an outlay of Rs 1,261 crore. Confirm with your block mission unit whether a new selection round is open before preparing papers.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Namo Drone Didi Yojana</td></tr><tr><td>Benefit</td><td>80% central assistance up to Rs 8 lakh on a drone package for selected women self-help groups, with 15 days of pilot training</td></tr><tr><td>Who it is for</td><td>women SHGs under DAY-NRLM and their cluster level federations</td></tr><tr><td>Where to apply/contact</td><td>selection through the SHG/CLF and State Rural Livelihoods Mission; there is no individual online form</td></tr><tr><td>Official source</td><td>Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: women SHGs under DAY-NRLM and their cluster level federations.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact selection through the SHG/CLF and State Rural Livelihoods Mission; there is no individual online form and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "custom-hiring-centre-krishi-yantra",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Custom Hiring Centre: Tractor-Yantra Kiraye Ka Kendra Kholein, Subsidy",
+    "en": "Custom Hiring Centre: Open a Farm Machinery Rental Centre with Subsidy"
+  },
+  "excerpt": {
+    "hi": "Custom Hiring Centre: krishi yantra kiraye par dene ke kendra ke liye pariyojna lagat par sahayata. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Custom Hiring Centre: assistance on project cost for a farm machinery rental centre. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "custom hiring centre",
+    "krishi yantra kiraya kendra",
+    "tractor subsidy kendra",
+    "chc yojana kaise khole",
+    "custom hiring sentar"
+  ],
+  "official": {
+    "name": "DBT in Agricultural Mechanization Portal",
+    "url": "https://agrimachinery.nic.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Custom Hiring Centre: Tractor-Yantra Kiraye Ka Kendra",
+      "description": "Custom Hiring Centre: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "custom hiring centre, krishi yantra kiraya kendra, tractor subsidy kendra, chc yojana kaise khole, custom hiring sentar"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Custom Hiring Centre</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat krishi yantra kiraye par dene ke kendra ke liye pariyojna lagat par sahayata; pratishat aur seema rajya/guideline ke hisaab se, official portal par confirm karein. CHC ka fayda tabhi hai jab aas-paas kiraye ki maang pakki ho. Machine khareedne se pehle pariyojna report, bank loan aur empanelled model ki list tay kar lein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Custom Hiring Centre</td></tr><tr><td>Laabh</td><td>krishi yantra kiraye par dene ke kendra ke liye pariyojna lagat par sahayata</td></tr><tr><td>Kiske liye</td><td>grameen udyami, FPO, sahkari samiti, SHG aur panchayat</td></tr><tr><td>Kahan sampark karein</td><td>agrimachinery portal par panjikaran aur jila krishi adhikari ke madhyam se</td></tr><tr><td>Adhikrit srot</td><td>DBT in Agricultural Mechanization Portal</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: grameen udyami, FPO, sahkari samiti, SHG aur panchayat.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Agrimachinery portal par panjikaran aur jila krishi adhikari ke madhyam se par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Custom Hiring Centre</strong> is an important government facility for farmers. It provides assistance on project cost for a farm machinery rental centre; percentage and ceiling depend on state and current guidelines, confirm on the official portal. A CHC pays off only where rental demand nearby is real. Settle the project report, bank loan and empanelled model list before buying machines.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Custom Hiring Centre</td></tr><tr><td>Benefit</td><td>assistance on project cost for a farm machinery rental centre</td></tr><tr><td>Who it is for</td><td>rural entrepreneurs, FPOs, cooperative societies, SHGs and panchayats</td></tr><tr><td>Where to apply/contact</td><td>registration on the agrimachinery portal and through the district agriculture officer</td></tr><tr><td>Official source</td><td>DBT in Agricultural Mechanization Portal</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: rural entrepreneurs, FPOs, cooperative societies, SHGs and panchayats.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact registration on the agrimachinery portal and through the district agriculture officer and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "krishi-vigyan-kendra-kvk",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Krishi Vigyan Kendra (KVK): Free Prashikshan Aur Salah Kahan Mile",
+    "en": "Krishi Vigyan Kendra (KVK): Free Training, Seed and Farm Advice Near You"
+  },
+  "excerpt": {
+    "hi": "Krishi Vigyan Kendra KVK: nayi takneek ka pradarshan, kisan prashikshan, beej/paudha jaankari aur fasal-pashu samasya par vaigyanik salah. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Krishi Vigyan Kendra KVK: demonstration of new technology, farmer training, seed and planting-material information and scientific advice on crop and livestock problems. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "krishi vigyan kendra",
+    "kvk training",
+    "kisan prashikshan free",
+    "fasal salah kahan mile",
+    "krishi vigyan kendar"
+  ],
+  "official": {
+    "name": "Indian Council of Agricultural Research (ICAR)",
+    "url": "https://kvk.icar.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Krishi Vigyan Kendra (KVK): Free Prashikshan Aur Salah",
+      "description": "Krishi Vigyan Kendra KVK: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "krishi vigyan kendra, kvk training, kisan prashikshan free, fasal salah kahan mile, krishi vigyan kendar"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Krishi Vigyan Kendra KVK</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat nayi takneek ka pradarshan, kisan prashikshan, beej/paudha jaankari aur fasal-pashu samasya par vaigyanik salah. Desh me 731 KVK bataye gaye hain. Jaate samay fasal ki photo, mitti report ya beemar paudhe ka namuna le jayein taaki salah sahi mile.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Krishi Vigyan Kendra KVK</td></tr><tr><td>Laabh</td><td>nayi takneek ka pradarshan, kisan prashikshan, beej/paudha jaankari aur fasal-pashu samasya par vaigyanik salah</td></tr><tr><td>Kiske liye</td><td>sabhi kisan, mahila kisan, grameen yuva aur prasar karyakarta</td></tr><tr><td>Kahan sampark karein</td><td>apne jile ke KVK me seedha jaakar ya ICAR KVK portal par jila chun kar</td></tr><tr><td>Adhikrit srot</td><td>Indian Council of Agricultural Research (ICAR)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: sabhi kisan, mahila kisan, grameen yuva aur prasar karyakarta.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Apne jile ke kvk me seedha jaakar ya icar kvk portal par jila chun kar par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Krishi Vigyan Kendra KVK</strong> is an important government facility for farmers. It provides demonstration of new technology, farmer training, seed and planting-material information and scientific advice on crop and livestock problems. 731 KVKs are reported across the country. Carry crop photos, a soil report or a diseased plant sample so the advice is accurate.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Krishi Vigyan Kendra KVK</td></tr><tr><td>Benefit</td><td>demonstration of new technology, farmer training, seed and planting-material information and scientific advice on crop and livestock problems</td></tr><tr><td>Who it is for</td><td>all farmers, women farmers, rural youth and extension workers</td></tr><tr><td>Where to apply/contact</td><td>by visiting your district KVK or selecting your district on the ICAR KVK portal</td></tr><tr><td>Official source</td><td>Indian Council of Agricultural Research (ICAR)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: all farmers, women farmers, rural youth and extension workers.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact by visiting your district KVK or selecting your district on the ICAR KVK portal and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "kisan-call-centre-helpline",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Kisan Call Centre 1800-180-1551: Free Fasal Salah, Samay Aur Bhasha",
+    "en": "Kisan Call Centre 1800-180-1551: Free Crop Advice, Timings and Languages"
+  },
+  "excerpt": {
+    "hi": "Kisan Call Centre Helpline: toll-free number 1800-180-1551 par apni bhasha me fasal, pashu, mausam aur yojana sambandhi salah, subah 6 se raat 10 baje tak, saaton din. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Kisan Call Centre Helpline: advice on crops, livestock, weather and schemes in your language on toll-free 1800-180-1551, 6 AM to 10 PM, all seven days. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "kisan call centre number",
+    "1800 180 1551",
+    "fasal salah helpline",
+    "kisan helpline free",
+    "kisan col centre"
+  ],
+  "official": {
+    "name": "Department of Agriculture and Farmers Welfare",
+    "url": "https://agriwelfare.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Kisan Call Centre 1800-180-1551: Free Fasal Salah, Samay",
+      "description": "Kisan Call Centre Helpline: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "kisan call centre number, 1800 180 1551, fasal salah helpline, kisan helpline free, kisan col centre"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Kisan Call Centre Helpline</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat toll-free number 1800-180-1551 par apni bhasha me fasal, pashu, mausam aur yojana sambandhi salah, subah 6 se raat 10 baje tak, saaton din. Call se pehle fasal ka naam, buaai ki tareekh aur lakshan note kar lein. OTP, PIN ya paisa maangne wala call Kisan Call Centre ka nahi hota — turant kaat dein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Kisan Call Centre Helpline</td></tr><tr><td>Laabh</td><td>toll-free number 1800-180-1551 par apni bhasha me fasal, pashu, mausam aur yojana sambandhi salah, subah 6 se raat 10 baje tak, saaton din</td></tr><tr><td>Kiske liye</td><td>sabhi kisan aur pashupalak, kisi bhi mobile ya landline se</td></tr><tr><td>Kahan sampark karein</td><td>seedha 1800-180-1551 dial karke; jatil sawal visheshagya ko joda jata hai</td></tr><tr><td>Adhikrit srot</td><td>Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: sabhi kisan aur pashupalak, kisi bhi mobile ya landline se.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Seedha 1800-180-1551 dial karke; jatil sawal visheshagya ko joda jata hai par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Kisan Call Centre Helpline</strong> is an important government facility for farmers. It provides advice on crops, livestock, weather and schemes in your language on toll-free 1800-180-1551, 6 AM to 10 PM, all seven days. Note the crop name, sowing date and symptoms before calling. A caller asking for OTP, PIN or money is not the Kisan Call Centre — disconnect at once.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Kisan Call Centre Helpline</td></tr><tr><td>Benefit</td><td>advice on crops, livestock, weather and schemes in your language on toll-free 1800-180-1551, 6 AM to 10 PM, all seven days</td></tr><tr><td>Who it is for</td><td>all farmers and livestock rearers, from any mobile or landline</td></tr><tr><td>Where to apply/contact</td><td>by dialling 1800-180-1551; complex queries are connected to specialists</td></tr><tr><td>Official source</td><td>Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: all farmers and livestock rearers, from any mobile or landline.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact by dialling 1800-180-1551; complex queries are connected to specialists and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "mkisan-portal",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "mKisan Portal: SMS Par Mausam, Mandi Bhav Aur Salah Kaise Paayein",
+    "en": "mKisan Portal: Weather, Mandi Prices and Crop Advice by SMS"
+  },
+  "excerpt": {
+    "hi": "mKisan Portal: panjikrit kisanon ko SMS/voice se mausam chetaavni, mandi bhav, fasal salah aur yojana sandesh apni bhasha aur jile ke hisaab se. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "mKisan Portal: weather alerts, mandi prices, crop advisories and scheme messages by SMS/voice to registered farmers, by language and district. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "mkisan portal",
+    "kisan sms seva",
+    "mandi bhav sms",
+    "mausam sms kisan",
+    "emkisan portal"
+  ],
+  "official": {
+    "name": "mKisan Portal, Department of Agriculture and Farmers Welfare",
+    "url": "https://mkisan.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "mKisan Portal: SMS Par Mausam, Mandi Bhav Aur Salah Kaise",
+      "description": "mKisan Portal: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "mkisan portal, kisan sms seva, mandi bhav sms, mausam sms kisan, emkisan portal"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>mKisan Portal</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat panjikrit kisanon ko SMS/voice se mausam chetaavni, mandi bhav, fasal salah aur yojana sandesh apni bhasha aur jile ke hisaab se. mKisan par kendra/rajya vibhag, KVK, krishi vishvavidyalaya aur mausam vibhag ke adhikrit adhikari sandesh bhejte hain. Mobile number badle to panjikaran update karayein varna SMS ruk jayega.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>mKisan Portal</td></tr><tr><td>Laabh</td><td>panjikrit kisanon ko SMS/voice se mausam chetaavni, mandi bhav, fasal salah aur yojana sandesh apni bhasha aur jile ke hisaab se</td></tr><tr><td>Kiske liye</td><td>mobile rakhne wale sabhi kisan</td></tr><tr><td>Kahan sampark karein</td><td>mkisan.gov.in par panjikaran ya Kisan Call Centre 1800-180-1551 par call karke</td></tr><tr><td>Adhikrit srot</td><td>mKisan Portal, Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: mobile rakhne wale sabhi kisan.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Mkisan.gov.in par panjikaran ya kisan call centre 1800-180-1551 par call karke par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>mKisan Portal</strong> is an important government facility for farmers. It provides weather alerts, mandi prices, crop advisories and scheme messages by SMS/voice to registered farmers, by language and district. Authorised officers of central/state departments, KVKs, agricultural universities and IMD send mKisan messages. Update registration when your mobile number changes or SMS will stop.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>mKisan Portal</td></tr><tr><td>Benefit</td><td>weather alerts, mandi prices, crop advisories and scheme messages by SMS/voice to registered farmers, by language and district</td></tr><tr><td>Who it is for</td><td>all farmers with a mobile phone</td></tr><tr><td>Where to apply/contact</td><td>registration on mkisan.gov.in or by calling Kisan Call Centre 1800-180-1551</td></tr><tr><td>Official source</td><td>mKisan Portal, Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: all farmers with a mobile phone.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact registration on mkisan.gov.in or by calling Kisan Call Centre 1800-180-1551 and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "kisan-pehchan-patra-farmer-id",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Kisan Pehchan Patra (Farmer ID): AgriStack Par ID Kaise Banayein",
+    "en": "Farmer ID (Kisan Pehchan Patra): How to Create Your AgriStack ID"
+  },
+  "excerpt": {
+    "hi": "Kisan Pehchan Patra Farmer ID: Aadhaar aur zameen record se judi ek vishesh kisan pehchan, jisse yojanaon me baar-baar kagaz dene ki zaroorat kam hoti hai. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Kisan Pehchan Patra Farmer ID: a unique farmer identity linked to Aadhaar and land records, reducing repeated paperwork across schemes. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "kisan pehchan patra",
+    "farmer id kaise banaye",
+    "agristack farmer registry",
+    "kisan id card online",
+    "farmer aidi"
+  ],
+  "official": {
+    "name": "AgriStack, Department of Agriculture and Farmers Welfare",
+    "url": "https://agristack.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Kisan Pehchan Patra (Farmer ID): AgriStack Par ID Kaise",
+      "description": "Kisan Pehchan Patra Farmer ID: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhe",
+      "keywords": "kisan pehchan patra, farmer id kaise banaye, agristack farmer registry, kisan id card online, farmer aidi"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Kisan Pehchan Patra Farmer ID</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat Aadhaar aur zameen record se judi ek vishesh kisan pehchan, jisse yojanaon me baar-baar kagaz dene ki zaroorat kam hoti hai. Naam ki vartani Aadhaar aur khatauni me ek jaisi honi chahiye, varna land jodne me dikkat aati hai. Keval .gov.in wala rajya portal kholein, forward kiye link par OTP na dein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Kisan Pehchan Patra Farmer ID</td></tr><tr><td>Laabh</td><td>Aadhaar aur zameen record se judi ek vishesh kisan pehchan, jisse yojanaon me baar-baar kagaz dene ki zaroorat kam hoti hai</td></tr><tr><td>Kiske liye</td><td>zameen record me naam wale kisan; rajya ke hisaab se niyam alag ho sakte hain</td></tr><tr><td>Kahan sampark karein</td><td>apne rajya ke AgriStack farmer registry portal ya CSC kendra se</td></tr><tr><td>Adhikrit srot</td><td>AgriStack, Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: zameen record me naam wale kisan; rajya ke hisaab se niyam alag ho sakte hain.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Apne rajya ke agristack farmer registry portal ya csc kendra se par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Kisan Pehchan Patra Farmer ID</strong> is an important government facility for farmers. It provides a unique farmer identity linked to Aadhaar and land records, reducing repeated paperwork across schemes. Name spelling must match between Aadhaar and land records, otherwise linking land fails. Open only your state .gov.in portal and never share OTP on forwarded links.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Kisan Pehchan Patra Farmer ID</td></tr><tr><td>Benefit</td><td>a unique farmer identity linked to Aadhaar and land records, reducing repeated paperwork across schemes</td></tr><tr><td>Who it is for</td><td>farmers whose names are in land records; rules may differ by state</td></tr><tr><td>Where to apply/contact</td><td>through your state AgriStack farmer registry portal or a CSC centre</td></tr><tr><td>Official source</td><td>AgriStack, Department of Agriculture and Farmers Welfare</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: farmers whose names are in land records; rules may differ by state.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact through your state AgriStack farmer registry portal or a CSC centre and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "up-ganna-bhugtan-society",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Ganna Bhugtan Online: Parchi, Calendar Aur Paisa Dekhein",
+    "en": "UP Sugarcane Payment: Check Society-Mill Payment, Slip and Calendar"
+  },
+  "excerpt": {
+    "hi": "UP Ganna Bhugtan: caneup portal aur e-Ganna app par parchi, calendar, taul aur bhugtan ki sthiti ghar baithe dekhna. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "UP Ganna Bhugtan: checking slip, calendar, weighing and payment status from home on the caneup portal and e-Ganna app. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "up ganna bhugtan",
+    "ganna parchi kaise dekhe",
+    "caneup payment status",
+    "ganna society paisa",
+    "ganna bhugtan sthiti"
+  ],
+  "official": {
+    "name": "Uttar Pradesh Sugarcane Department (Cane UP)",
+    "url": "https://caneup.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Ganna Bhugtan Online: Parchi, Calendar Aur Paisa",
+      "description": "UP Ganna Bhugtan: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "up ganna bhugtan, ganna parchi kaise dekhe, caneup payment status, ganna society paisa, ganna bhugtan sthiti"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>UP Ganna Bhugtan</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat caneup portal aur e-Ganna app par parchi, calendar, taul aur bhugtan ki sthiti ghar baithe dekhna. Kisan code aapki parchi/survey raseed par hota hai. Parchi ya bhugtan me gadbad ho to pehle society/supervisor, fir toll-free 1800-121-3203 par shikayat darj karayein aur number note karein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>UP Ganna Bhugtan</td></tr><tr><td>Laabh</td><td>caneup portal aur e-Ganna app par parchi, calendar, taul aur bhugtan ki sthiti ghar baithe dekhna</td></tr><tr><td>Kiske liye</td><td>Uttar Pradesh ke ganna kisan jo society/mill se jude hain</td></tr><tr><td>Kahan sampark karein</td><td>caneup.in enquiry par jila, society aur kisan code daalkar, ya e-Ganna app se</td></tr><tr><td>Adhikrit srot</td><td>Uttar Pradesh Sugarcane Department (Cane UP)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: Uttar Pradesh ke ganna kisan jo society/mill se jude hain.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Caneup.in enquiry par jila, society aur kisan code daalkar, ya e-ganna app se par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>UP Ganna Bhugtan</strong> is an important government facility for farmers. It provides checking slip, calendar, weighing and payment status from home on the caneup portal and e-Ganna app. Your farmer code is printed on the slip or survey receipt. For slip or payment errors, first approach the society/supervisor, then complain on toll-free 1800-121-3203 and note the number.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>UP Ganna Bhugtan</td></tr><tr><td>Benefit</td><td>checking slip, calendar, weighing and payment status from home on the caneup portal and e-Ganna app</td></tr><tr><td>Who it is for</td><td>Uttar Pradesh sugarcane farmers linked to a society or mill</td></tr><tr><td>Where to apply/contact</td><td>on caneup.in enquiry with district, society and farmer code, or via the e-Ganna app</td></tr><tr><td>Official source</td><td>Uttar Pradesh Sugarcane Department (Cane UP)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: Uttar Pradesh sugarcane farmers linked to a society or mill.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact on caneup.in enquiry with district, society and farmer code, or via the e-Ganna app and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "national-food-security-mission",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "National Food Security Mission: Dhan-Gehun-Dal Beej Aur Demo Sahayata",
+    "en": "National Food Security Mission: Seed and Demonstration Support for Staple Crops"
+  },
+  "excerpt": {
+    "hi": "National Food Security Mission: dhan, gehun, dal, mota anaaj aur poshak anaaj ke liye beej, cluster pradarshan aur poshak tatva sahayata. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "National Food Security Mission: seed, cluster demonstrations and nutrient support for rice, wheat, pulses, coarse and nutri-cereals. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "national food security mission",
+    "nfsm beej yojana",
+    "dal beej subsidy",
+    "gehun dhan yojana",
+    "food security mishan"
+  ],
+  "official": {
+    "name": "National Food Security Mission (NFSM)",
+    "url": "https://www.nfsm.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "National Food Security Mission: Dhan-Gehun-Dal Beej Aur",
+      "description": "National Food Security Mission: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padh",
+      "keywords": "national food security mission, nfsm beej yojana, dal beej subsidy, gehun dhan yojana, food security mishan"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>National Food Security Mission</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat dhan, gehun, dal, mota anaaj aur poshak anaaj ke liye beej, cluster pradarshan aur poshak tatva sahayata; seema aur pratishat rajya yojana ke hisaab se. Mission ab Rashtriya Khadya Suraksha evam Poshan Mission ke roop me Krishonnati Yojana ke tahat chalta hai. Ye nakad transfer nahi hai — beej aur pradarshan ke roop me sahayata milti hai.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>National Food Security Mission</td></tr><tr><td>Laabh</td><td>dhan, gehun, dal, mota anaaj aur poshak anaaj ke liye beej, cluster pradarshan aur poshak tatva sahayata</td></tr><tr><td>Kiske liye</td><td>chayanit jilon ke kisan, khaas taur par chhote aur seemant kisan</td></tr><tr><td>Kahan sampark karein</td><td>jila/block krishi karyalaya ke madhyam se; har saal jile aur lakshya tay hote hain</td></tr><tr><td>Adhikrit srot</td><td>National Food Security Mission (NFSM)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: chayanit jilon ke kisan, khaas taur par chhote aur seemant kisan.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Jila/block krishi karyalaya ke madhyam se; har saal jile aur lakshya tay hote hain par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>National Food Security Mission</strong> is an important government facility for farmers. It provides seed, cluster demonstrations and nutrient support for rice, wheat, pulses, coarse and nutri-cereals; limits and percentages follow the state plan. The mission now runs as the National Food Security and Nutrition Mission under Krishonnati Yojana. It is not a cash transfer — support comes as seed and demonstrations.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>National Food Security Mission</td></tr><tr><td>Benefit</td><td>seed, cluster demonstrations and nutrient support for rice, wheat, pulses, coarse and nutri-cereals</td></tr><tr><td>Who it is for</td><td>farmers in selected districts, especially small and marginal farmers</td></tr><tr><td>Where to apply/contact</td><td>through the district/block agriculture office; districts and targets are set each year</td></tr><tr><td>Official source</td><td>National Food Security Mission (NFSM)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: farmers in selected districts, especially small and marginal farmers.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact through the district/block agriculture office; districts and targets are set each year and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "sub-mission-seeds-beej",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Sub-Mission on Seeds: Beej Gram Se Sasta Pramanit Beej Kaise Mile",
+    "en": "Sub-Mission on Seeds: Affordable Certified Seed Through Seed Villages"
+  },
+  "excerpt": {
+    "hi": "Sub-Mission on Seeds Beej: beej gram karyakram se pramanit/foundation beej par sahayata — adhikrit jaankari ke anusaar anaaj par 50% aur dal-tilhan-chaara par 60% tak, seema ke saath. Yogyata, dastavej aur aavedan ka sahi tarika yahan saral bhasha me samjhaya gaya hai.",
+    "en": "Sub-Mission on Seeds Beej: assistance on certified/foundation seed through the Seed Village Programme — official information states 50% for cereals and up to 60% for pulses, oilseeds and fodder, within limits. Eligibility, documents and the correct way to apply are explained here in simple language."
+  },
+  "tags": [
+    "sub mission seeds",
+    "beej gram yojana",
+    "pramanit beej subsidy",
+    "sasta beej kaise mile",
+    "beej mishan yojana"
+  ],
+  "official": {
+    "name": "National Food Security Mission (NFSM)",
+    "url": "https://www.nfsm.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Sub-Mission on Seeds: Beej Gram Se Sasta Pramanit Beej",
+      "description": "Sub-Mission on Seeds Beej: laabh, yogyata, dastavej aur aavedan ka tarika saral Hindi me. Adhikrit jaankari ke saath subsidy aur sampark vivaran yahan padhein.",
+      "keywords": "sub mission seeds, beej gram yojana, pramanit beej subsidy, sasta beej kaise mile, beej mishan yojana"
+    }
+  },
+  "body": {
+    "hi": "<p><strong>Sub-Mission on Seeds Beej</strong> kisanon ke liye ek mahatvapurna sarkari suvidha hai. Iske tahat beej gram karyakram se pramanit/foundation beej par sahayata — adhikrit jaankari ke anusaar anaaj par 50% aur dal-tilhan-chaara par 60% tak, seema ke saath. SMSP ab NFSNM me mil chuka hai, isliye aavedan ka rasta jila krishi karyalaya hi hai. Beej ki thaili par tag, lot number aur ankuran pratishat dekh kar hi khareedein.</p>\n<h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><td>Yojana/seva</td><td>Sub-Mission on Seeds Beej</td></tr><tr><td>Laabh</td><td>beej gram karyakram se pramanit/foundation beej par sahayata — adhikrit jaankari ke anusaar anaaj par 50% aur dal-tilhan-chaara par 60% tak, seema ke saath</td></tr><tr><td>Kiske liye</td><td>beej utpadan aur gunvatta beej chahne wale kisan samooh</td></tr><tr><td>Kahan sampark karein</td><td>jila krishi karyalaya aur rajya beej nigam ke madhyam se, mausam se pehle</td></tr><tr><td>Adhikrit srot</td><td>National Food Security Mission (NFSM)</td></tr></table>\n<h3>Yogyata</h3><ul><li>Laabharthi: beej utpadan aur gunvatta beej chahne wale kisan samooh.</li><li>Aadhaar se juda chalu mobile number ho.</li><li>Apne naam ka Aadhaar-juda bank khata ho.</li><li>Chayan rajya/jila lakshya aur guideline se hoga.</li></ul>\n<h3>Zaroori dastavej</h3><ul><li>Aadhaar card aur mobile number</li><li>Bank passbook ki copy</li><li>Zameen record (khatauni/khasra), yadi laagu ho</li><li>Photo aur category praman-patra, yadi maanga jaye</li><li>Sambandhit panjikaran/rasid, yadi pehle se hai</li></ul>\n<h3>Kaise karein</h3><ol><li>Adhikrit srot se vartaman niyam confirm karein.</li><li>Jila krishi karyalaya aur rajya beej nigam ke madhyam se, mausam se pehle par sampark karke apni yogyata aur lakshya ki sthiti poochhein.</li><li>Dastavej taiyaar karke form bharein; naam vartani ek jaisi rakhein.</li><li>Raseed/number rakhein aur sthiti jaanchte rahein.</li><li>Chayan/sahayata ki suchna aane par hi aage ka kharch karein.</li></ol>\n<h3>Dhyaan dein</h3><p>Subsidy rajya/ghatak/varsh se badal sakti hai; antim pushti adhikrit srot se karein. OTP, PIN ya pehle paisa maangne wale se savdhaan rahein. Galat jaankari par aavedan radd ho sakta hai.</p>",
+    "en": "<p><strong>Sub-Mission on Seeds Beej</strong> is an important government facility for farmers. It provides assistance on certified/foundation seed through the Seed Village Programme — official information states 50% for cereals and up to 60% for pulses, oilseeds and fodder, within limits. SMSP has merged into NFSNM, so the district agriculture office is the route. Check the tag, lot number and germination percentage on the seed bag before buying.</p>\n<h3>Key information</h3><table class=\"info-table\"><tr><td>Scheme/service</td><td>Sub-Mission on Seeds Beej</td></tr><tr><td>Benefit</td><td>assistance on certified/foundation seed through the Seed Village Programme — official information states 50% for cereals and up to 60% for pulses, oilseeds and fodder, within limits</td></tr><tr><td>Who it is for</td><td>farmer groups producing seed or seeking quality seed</td></tr><tr><td>Where to apply/contact</td><td>through the district agriculture office and state seed corporation, before the season</td></tr><tr><td>Official source</td><td>National Food Security Mission (NFSM)</td></tr></table>\n<h3>Eligibility</h3><ul><li>Beneficiaries: farmer groups producing seed or seeking quality seed.</li><li>An active Aadhaar-linked mobile number.</li><li>An Aadhaar-linked bank account in your name.</li><li>Selection follows state/district targets and guidelines.</li></ul>\n<h3>Documents needed</h3><ul><li>Aadhaar card and mobile number</li><li>Copy of bank passbook</li><li>Land record (khatauni/khasra), if applicable</li><li>Photo and category certificate, if asked</li><li>Related registration/receipt, if already available</li></ul>\n<h3>How to apply</h3><ol><li>Confirm current rules from the official source.</li><li>Contact through the district agriculture office and state seed corporation, before the season and ask about your eligibility and target availability.</li><li>Prepare documents and fill the form; keep name spelling identical.</li><li>Keep the receipt/number and check status.</li><li>Spend further money only after selection/assistance is confirmed.</li></ol>\n<h3>Please note</h3><p>Subsidy can change by state/component/year; confirm from the official source. Beware anyone asking for OTP, PIN or advance money. Wrong information can cause rejection.</p>"
+  }
+},
+{
+  "id": "up-mukhyamantri-samuhik-vivah",
+  "category": "mahila",
+  "column": "women",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Samuhik Vivah Yojana 2026: Online Aavedan, Yogyata, Laabh",
+    "en": "UP Mukhyamantri Samuhik Vivah Yojana: Apply, Eligibility"
+  },
+  "excerpt": {
+    "hi": "UP Samuhik Vivah Yojana me gareeb parivaar ki beti ke saamuhik vivaah par sarkari sahayata milti hai. Rakam aur aay seema jile me official portal par confirm karein.",
+    "en": "UP mass marriage scheme helps poor families with a government wedding event and financial support for the bride. Confirm current amount on the official portal."
+  },
+  "tags": [
+    "up samuhik vivah yojana",
+    "mahila yojana",
+    "online aavedan kaise karein",
+    "beti ki shaadi sahayata",
+    "cmsvy portal",
+    "samuhik vivah aavedan",
+    "samuhik vivah yojna"
+  ],
+  "official": {
+    "name": "Samaj Kalyan Vibhag, UP Sarkar (CMSVY Portal)",
+    "url": "https://cmsvy.upsdc.gov.in"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Samuhik Vivah Yojana 2026 | Online Aavedan Aur Yogyata",
+      "description": "UP Samuhik Vivah Yojana me online aavedan kaise karein, yogyata, dastavej aur sahayata ki jaankari. Rakam official portal par confirm karke hi aavedan karein.",
+      "keywords": "up samuhik vivah yojana, samuhik vivah online aavedan, beti shaadi sahayata up, cmsvy, mahila yojana up"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Samuhik Vivah Yojana Uttar Pradesh ke gareeb aur zarooratmand parivaaron ke liye hai, jisme sarkar ke saamuhik vivaah karyakram me jode ka vivaah karaya jata hai aur vadhu ko aarthik sahayata di jati hai. Purani rakam 51,000 rupaye thi, baad ki khabron me kul 1 lakh aur aay seema 3 lakh tak ki baat aayi hai, lekin vibhaag ka taaza aadesh jile ke hisaab se alag ho sakta hai, isliye rakam ko pakka vaada na maanein aur aavedan se pehle official portal ya jila samaj kalyan karyalaya se confirm karein. Is yojana ka maksad hai ki paiso ki tangi ke kaaran beti ki shaadi me parivaar karz me na dube aur vivaah sammaan ke saath ho. Aavedan samay par karein, jaanch ke baad hi joda chuna jata hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Mukhyamantri Samuhik Vivah Yojana</td></tr><tr><th>Rajya</th><td>Uttar Pradesh</td></tr><tr><th>Vibhag</th><td>Samaj Kalyan Vibhag</td></tr><tr><th>Laabh</th><td>Saamuhik vivaah + vadhu ko sahayata, taaza rakam official confirm karein</td></tr><tr><th>Aavedan</th><td>Online, CMSVY portal par</td></tr></table><h3>Yogyata</h3><ul><li>Vadhu Uttar Pradesh ki nivaasi ho aur parivaar aay seema ke andar ho, taaza seema official dekhein</li><li>Vadhu ki umar kam se kam 18 saal aur var ki kam se kam 21 saal ho</li><li>Nirashrit vidhva aur talaakshuda mahila bhi niyam ke hisaab se paatra ho sakti hain</li><li>Antyodaya, nirashrit aur divyang parivaaron ko prathmikta mil sakti hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Var-vadhu ka Aadhaar card</li><li>Aay aur nivaas praman patra</li><li>Umar ka saboot, ankpatra ya janm praman patra</li><li>Vadhu ki bank passbook</li><li>Photo aur mobile number</li></ul><h3>Kaise karein</h3><ol><li>Official CMSVY portal par jaakar panjikaran karein</li><li>Var-vadhu ki jaankari aur dastavej sahi bharein</li><li>Form submit karke print surakshit rakhein</li><li>Jila karyakram se pehle jaanch ke liye bulaye jaane par asal dastavej le jaayein</li><li>Chayan hone par tay taareekh par karyakram me shaamil hon</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, kisi agent ko paisa na dein aur nakli website par Aadhaar na bharein. Rakam, aay seema aur karyakram ki taareekh badal sakti hai, antim jaankari official portal aur jila samaj kalyan karyalaya ki hi maani jayegi. Umar kam hone par aavedan radd ho sakta hai.</p>",
+    "en": "<p>UP Mukhyamantri Samuhik Vivah Yojana supports poor families in Uttar Pradesh through a government mass marriage event and financial assistance for the bride. The older amount was Rs 51,000, while later reports mention Rs 1 lakh per couple and an income limit up to Rs 3 lakh, but the latest district order must be confirmed on the official portal before applying, so do not treat any figure as a promise. The aim is to help families marry their daughters with dignity without falling into debt. Applications are checked before a couple is selected, and the event date is fixed at district level, so apply early and keep documents ready.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Mukhyamantri Samuhik Vivah Yojana</td></tr><tr><th>State</th><td>Uttar Pradesh</td></tr><tr><th>Department</th><td>Social Welfare Department</td></tr><tr><th>Benefit</th><td>Mass marriage event plus bride assistance, confirm latest amount officially</td></tr><tr><th>Apply</th><td>Online on CMSVY portal</td></tr></table><h3>Eligibility</h3><ul><li>Bride is a UP resident and family income is within the current limit</li><li>Bride at least 18 years and groom at least 21 years</li><li>Destitute widows and divorced women may be eligible under rules</li><li>Priority may go to Antyodaya, destitute and divyang families</li></ul><h3>Required documents</h3><ul><li>Aadhaar of bride and groom</li><li>Income and domicile certificates</li><li>Age proof such as marksheet or birth certificate</li><li>Bride bank passbook</li><li>Photo and mobile number</li></ul><h3>How to apply</h3><ol><li>Register on the official CMSVY portal</li><li>Fill bride and groom details with documents carefully</li><li>Submit and keep the printout safe</li><li>Carry originals when called for verification before the event</li><li>Attend the district event on the fixed date if selected</li></ol><h3>Please note</h3><p>Do not pay any agent and do not enter Aadhaar on fake websites. Amount, income limit and event dates can change; only the official portal and district social welfare office information is final. Underage applications can be rejected.</p>"
+  }
+},
+{
+  "id": "up-mukhyamantri-bal-seva-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Bal Seva Yojana 2026: 2500-4000 Mahina, Online Aavedan Karein",
+    "en": "UP Mukhyamantri Bal Seva Yojana: Rs 2,500-4,000 Monthly"
+  },
+  "excerpt": {
+    "hi": "UP Bal Seva Yojana me mata-pita kho chuke bachcho ko har mahine 2,500 ya COVID mamle me 4,000 rupaye aur padhai me sahayata milti hai.",
+    "en": "UP Bal Seva Yojana gives Rs 2,500 a month, or Rs 4,000 in COVID cases, to children who lost parents, with education support."
+  },
+  "tags": [
+    "up bal seva yojana",
+    "bachcho ke liye yojana",
+    "online aavedan kaise karein",
+    "anath bachcha sahayata",
+    "mbsyup portal",
+    "bal seva 4000",
+    "bal seva yojna"
+  ],
+  "official": {
+    "name": "Mahila Kalyan Vibhag, UP Sarkar (Bal Seva Portal)",
+    "url": "https://mbsyup.in/Home/Registration"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Bal Seva Yojana 2026 | 2500-4000 Mahina Aavedan Karein",
+      "description": "UP Mukhyamantri Bal Seva Yojana me 2,500 ya 4,000 rupaye mahina, yogyata, dastavej aur online aavedan ki jaankari official portal ke hisaab se padhein.",
+      "keywords": "up bal seva yojana, bal seva online aavedan, anath bachcha 4000, mbsyup, up bachcha yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Mukhyamantri Bal Seva Yojana un bachcho ke liye hai jinhone mata, pita ya abhibhavak kho diye hain. Aam shreni me paatra bachche ko 2,500 rupaye har mahine aur COVID se mata-pita ki mrityu wale mamle me 4,000 rupaye har mahine diye jate hain, aam taur par 18 saal ki umar tak. COVID shreni me aavaasiya school me muft padhai, kuch chhatron ko laptop aur paatra ladki ke vivaah par 1,01,000 rupaye ki sahayata ki bhi vyavastha batayi gayi hai. Paisa bachche ya abhibhavak ke saath wale bank khaate me DBT se jata hai. Sahi shreni chunna sabse zaroori hai, kyunki galat kagaz lagne par form ruk sakta hai. Aavedan muft hai, kisi ko paisa dene ki zaroorat nahi hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Mukhyamantri Bal Seva Yojana</td></tr><tr><th>Aam shreni</th><td>2,500 rupaye har mahine</td></tr><tr><th>COVID shreni</th><td>4,000 rupaye har mahine</td></tr><tr><th>Umar</th><td>Aam taur par 18 saal tak</td></tr><tr><th>Aavedan</th><td>Online, Bal Seva portal par</td></tr></table><h3>Yogyata</h3><ul><li>Bachcha Uttar Pradesh ka nivaasi aur 18 saal se kam umar ka ho</li><li>Mata-pita ya abhibhavak ki mrityu ya dekhbhal na milne ki sthiti ho</li><li>COVID shreni ke liye mrityu COVID se hui ho</li><li>Bank khaata bachche ya abhibhavak ke saath ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Bachche ka Aadhaar aur janm praman patra</li><li>Mata-pita ka mrityu praman patra, COVID mamle me sambandhit kagaz</li><li>Nivaas praman patra</li><li>Bank passbook</li><li>Photo aur abhibhavak ka Aadhaar</li></ul><h3>Kaise karein</h3><ol><li>Official Bal Seva portal par naya panjikaran chunein</li><li>Sahi shreni, COVID ya aam, dhyaan se chunein</li><li>Bachche aur abhibhavak ki jaankari bharkar dastavej lagayein</li><li>Submit karke panjikaran number note karein</li><li>Jila probation adhikari karyalaya se jaanch ki sthiti poochhte rahein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, purane form aur nakli website se bachein. Rakam aur shartein sarkari aadesh se badal sakti hain, isliye antim jaankari official portal aur jila probation adhikari se hi lein. Bachche ki jaankari kisi anjaan ko na dein.</p>",
+    "en": "<p>UP Mukhyamantri Bal Seva Yojana supports children who have lost a parent or guardian. The general category pays Rs 2,500 a month and the COVID category, where a parent died of COVID, pays Rs 4,000 a month, generally until age 18. The COVID category also includes free residential schooling, a laptop for some students and Rs 1,01,000 marriage support for an eligible girl. Money is sent by DBT to the child or joint guardian account. Choosing the correct category matters, because wrong papers can hold up the form. Applying is free and no one should be paid for it.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Mukhyamantri Bal Seva Yojana</td></tr><tr><th>General category</th><td>Rs 2,500 per month</td></tr><tr><th>COVID category</th><td>Rs 4,000 per month</td></tr><tr><th>Age</th><td>Generally up to 18 years</td></tr><tr><th>Apply</th><td>Online on Bal Seva portal</td></tr></table><h3>Eligibility</h3><ul><li>Child is a UP resident below 18 years</li><li>Parent or guardian has died or care is unavailable</li><li>For COVID category, death was due to COVID</li><li>Bank account of child or joint with guardian</li></ul><h3>Required documents</h3><ul><li>Child Aadhaar and birth certificate</li><li>Parent death certificate and COVID papers where relevant</li><li>Domicile certificate</li><li>Bank passbook</li><li>Photo and guardian Aadhaar</li></ul><h3>How to apply</h3><ol><li>Choose new registration on the official Bal Seva portal</li><li>Select the correct COVID or general category</li><li>Fill child and guardian details and upload documents</li><li>Submit and note the registration number</li><li>Follow up verification with the district probation officer</li></ol><h3>Please note</h3><p>Avoid old forms and fake websites. Amounts and conditions can change by government order, so rely only on the official portal and district probation officer. Do not share the child details with strangers.</p>"
+  }
+},
+{
+  "id": "up-abhyudaya-coaching-yojana",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Abhyudaya Coaching 2026: Muft UPSC NEET JEE Taiyaari Karein",
+    "en": "UP Abhyudaya Free Coaching: UPSC, NEET, JEE Registration"
+  },
+  "excerpt": {
+    "hi": "Abhyudaya Yojana me UP ke chhatron ko UPSC, UPPSC, NEET, JEE aur NDA ki muft coaching online aur jila kendra par milti hai. Panjikaran official portal par hota hai.",
+    "en": "Abhyudaya Yojana gives free UPSC, UPPSC, NEET, JEE and NDA coaching to UP students online and at district centres through official registration."
+  },
+  "tags": [
+    "abhyudaya coaching yojana",
+    "muft coaching up",
+    "online aavedan kaise karein",
+    "upsc free coaching",
+    "neet jee coaching",
+    "abhyudayup portal",
+    "abhyudaya yojna"
+  ],
+  "official": {
+    "name": "Samaj Kalyan Vibhag, UP Sarkar (Abhyuday Portal)",
+    "url": "https://abhyudayup.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Abhyudaya Coaching 2026 | Muft UPSC NEET JEE Panjikaran",
+      "description": "UP Abhyudaya muft coaching me UPSC, UPPSC, NEET, JEE taiyaari ke liye panjikaran, yogyata aur dastavej ki jaankari official portal ke hisaab se padhein.",
+      "keywords": "abhyudaya coaching, muft upsc coaching up, abhyudayup registration, neet jee free coaching, up coaching yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Abhyudaya Coaching Yojana un chhatron ke liye hai jo paiso ki kami ke kaaran mehngi private coaching nahi le sakte. Isme UPSC, UPPSC, NEET, JEE, NDA, CDS aur anya pratiyogi parikshaon ki muft coaching online aur jila kendron par di jati hai, saath me margdarshan aur adhyayan samagri bhi milti hai. Har satra ke liye panjikaran aur kabhi pravesh pariksha ki taareekh official portal par aati hai, isliye purani taareekh par bharosa na karein. Chayan seat aur niyam ke hisaab se hota hai, panjikaran karne se seat pakki nahi ho jati. Chhatra ko apne jile aur pariksha ka sahi chayan karna chahiye taaki class aur test ki jaankari samay par mile.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Mukhyamantri Abhyudaya Yojana</td></tr><tr><th>Coaching</th><td>UPSC, UPPSC, NEET, JEE, NDA, CDS aadi</td></tr><tr><th>Fees</th><td>Muft</td></tr><tr><th>Mode</th><td>Online aur jila kendra</td></tr><tr><th>Panjikaran</th><td>Official Abhyuday portal par</td></tr></table><h3>Yogyata</h3><ul><li>Chhatra Uttar Pradesh ka mool nivaasi ho</li><li>Tay pariksha ki taiyaari kar raha ho aur shiksha yogyata poori ho</li><li>Aarthik roop se kamzor parivaar ke chhatron ko prathmikta mil sakti hai</li><li>Satra ke niyam aur pravesh prakriya official portal par dekhein</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Nivaas praman patra</li><li>Shiksha ankpatra</li><li>Photo</li><li>Mobile number aur email</li></ul><h3>Kaise karein</h3><ol><li>Official Abhyuday portal par Student Registration kholein</li><li>Naam, jila, shiksha aur pariksha sahi bharein</li><li>Password banakar panjikaran poora karein</li><li>Login karke class, test aur soochna dekhte rahein</li><li>Offline kendra ke liye bulaye jaane par dastavej le jaayein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, coaching ke naam par fees maangne wali website ya vyakti se bachein. Satra, seat aur taareekh har saal badal sakti hai, antim jaankari official portal aur jila kendra ki hi maani jayegi.</p>",
+    "en": "<p>UP Abhyudaya Coaching Yojana is for students who cannot afford costly private coaching. It offers free coaching for UPSC, UPPSC, NEET, JEE, NDA, CDS and other competitive exams, online and at district centres, with mentoring and study material. Registration and any entrance test dates for each session appear on the official portal, so do not rely on old dates. Selection depends on seats and rules; registration alone does not guarantee a seat. Students should choose the correct district and exam so class and test updates reach them on time.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Mukhyamantri Abhyudaya Yojana</td></tr><tr><th>Coaching</th><td>UPSC, UPPSC, NEET, JEE, NDA, CDS etc.</td></tr><tr><th>Fee</th><td>Free</td></tr><tr><th>Mode</th><td>Online and district centres</td></tr><tr><th>Registration</th><td>On official Abhyuday portal</td></tr></table><h3>Eligibility</h3><ul><li>Student is a domicile of Uttar Pradesh</li><li>Preparing for a listed exam with required education</li><li>Priority may go to economically weaker students</li><li>Check session rules and admission process on official portal</li></ul><h3>Required documents</h3><ul><li>Aadhaar card</li><li>Domicile certificate</li><li>Education marksheets</li><li>Photo</li><li>Mobile number and email</li></ul><h3>How to apply</h3><ol><li>Open Student Registration on the official Abhyuday portal</li><li>Fill name, district, education and exam correctly</li><li>Create a password and complete registration</li><li>Log in to check classes, tests and notices</li><li>Carry documents if called to an offline centre</li></ol><h3>Please note</h3><p>Beware of websites or people asking fees in the name of this coaching. Session, seats and dates can change every year; only official portal and district centre information is final.</p>"
+  }
+},
+{
+  "id": "up-tablet-smartphone-yojana-sthiti",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Tablet Yojana Sthiti 2026: DigiShakti Status Check Karein",
+    "en": "UP Tablet Yojana Status 2026: DigiShakti e-KYC Check"
+  },
+  "excerpt": {
+    "hi": "UP Tablet Yojana me ab smartphone ki jagah tablet diye ja rahe hain aur koi online form nahi bharna hota. College data bhejta hai, chhatra sirf DigiShakti par e-KYC aur sthiti dekhta hai.",
+    "en": "UP Tablet Yojana now gives tablets instead of smartphones and has no student application form. Colleges upload data; students only do DigiShakti e-KYC and check status."
+  },
+  "tags": [
+    "up tablet yojana",
+    "digishakti status check",
+    "free tablet up",
+    "tablet yojana sthiti",
+    "ekyc kaise karein",
+    "swami vivekananda yojana",
+    "tablet yojna"
+  ],
+  "official": {
+    "name": "DigiShakti Portal, UP Sarkar",
+    "url": "https://digishakti.up.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Tablet Yojana Sthiti 2026 | DigiShakti Status Check",
+      "description": "UP Tablet Yojana ki taaza sthiti, smartphone ki jagah tablet, DigiShakti e-KYC aur status check ka sahi tarika yahan padhein. Koi online form ya fees nahi hai.",
+      "keywords": "up tablet yojana status, digishakti ekyc, free tablet up 2026, tablet yojana sthiti, up smartphone yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Tablet Smartphone Yojana ka asal naam Swami Vivekananda Yuva Sashaktikaran Yojana hai. Saaf sthiti ye hai ki July 2025 ke faisle ke baad ab smartphone ki jagah sirf tablet diye ja rahe hain, isliye smartphone milega ye vaada koi nahi kar sakta. November 2026 se 25 lakh tablet baantne ka charan shuru hua aur December 2026 tak kai mandalon me baant ho chuki thi, lekin har chhatra ko kab milega ye uske college aur jile ke karyakram par nirbhar hai. Sabse badi baat, chhatra ko koi online form nahi bharna hota aur na hi fees deni hoti hai. College ya sansthan chhatra ka data DigiShakti portal par bhejta hai, chhatra sirf enrollment number se sthiti dekhkar MeriPehchaan se Aadhaar e-KYC karta hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Swami Vivekananda Yuva Sashaktikaran Yojana</td></tr><tr><th>Ab kya mil raha hai</th><td>Tablet, smartphone nahi</td></tr><tr><th>Form</th><td>Chhatra ko koi form nahi bharna</td></tr><tr><th>Status</th><td>DigiShakti portal par enrollment number se</td></tr><tr><th>Baant</th><td>College aur jila karyakram ke hisaab se</td></tr></table><h3>Yogyata</h3><ul><li>UP ke maanyata praapt college ya sansthan ka chhatra ya prashikshu ho</li><li>Snatak, parasaatak, diploma, takneeki, chikitsa, ITI aadi paathyakram me padh raha ho</li><li>College ne data portal par bheja ho</li><li>Aadhaar e-KYC poora ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Enrollment number</li><li>Aadhaar se juda mobile number</li><li>College parichay patra</li><li>Naam me galti ho to college ke kagaz</li></ul><h3>Kaise karein</h3><ol><li>Official DigiShakti portal kholein</li><li>Student Corner ya e-KYC link par jaayein</li><li>Vishvavidyalaya aur college chunein</li><li>Enrollment number daalkar sthiti dekhein</li><li>Sthiti sahi ho to MeriPehchaan se e-KYC poora karein aur college ki soochna ka intzaar karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, form ya fees maangne wali website nakli hai. Naam na dikhe to pehle college ke nodal adhikari se poochhein, kyunki data wahi bhejte hain. Baant ki taareekh ka koi pakka vaada is post se nahi kiya ja sakta.</p>",
+    "en": "<p>The UP Tablet Smartphone Yojana is officially the Swami Vivekananda Yuva Sashaktikaran Yojana. The clear position is that after the July 2025 decision only tablets are being given instead of smartphones, so no one can promise a smartphone. A phase to distribute 25 lakh tablets began in November 2026 and several divisions were covered by December 2026, but when an individual student receives one depends on the college and district programme. Most importantly, students fill no online form and pay no fee. The college uploads data to DigiShakti; the student only checks status with the enrollment number and completes Aadhaar e-KYC through MeriPehchaan.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Swami Vivekananda Yuva Sashaktikaran Yojana</td></tr><tr><th>Now given</th><td>Tablet, not smartphone</td></tr><tr><th>Form</th><td>No student form to fill</td></tr><tr><th>Status</th><td>On DigiShakti with enrollment number</td></tr><tr><th>Distribution</th><td>As per college and district programme</td></tr></table><h3>Eligibility</h3><ul><li>Student or trainee of a recognised UP institution</li><li>Studying graduation, post-graduation, diploma, technical, medical, ITI etc.</li><li>College has uploaded data to the portal</li><li>Aadhaar e-KYC is complete</li></ul><h3>Required documents</h3><ul><li>Enrollment number</li><li>Mobile number linked with Aadhaar</li><li>College identity card</li><li>College papers if name is wrong</li></ul><h3>How to apply</h3><ol><li>Open the official DigiShakti portal</li><li>Go to Student Corner or e-KYC link</li><li>Select university and college</li><li>Enter enrollment number and check status</li><li>If correct, complete e-KYC through MeriPehchaan and wait for college notice</li></ol><h3>Please note</h3><p>Websites asking for a form or fee are fake. If your name does not appear, first ask the college nodal officer, because they upload the data. No fixed distribution date can be promised here.</p>"
+  }
+},
+{
+  "id": "rani-lakshmibai-mahila-samman-kosh",
+  "category": "mahila",
+  "column": "women",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Rani Lakshmibai Mahila Samman Kosh UP: 1-15 Lakh Tak Sahayata",
+    "en": "Rani Lakshmibai Mahila Samman Kosh UP: Victim Assistance"
+  },
+  "excerpt": {
+    "hi": "Rani Lakshmibai Mahila Evam Bal Samman Kosh se jghanya apradh ki peedita mahilaon aur balikaon ko aarthik, chikitsa aur kanooni sahayata milti hai.",
+    "en": "Rani Lakshmibai Mahila Evam Bal Samman Kosh gives financial, medical and legal help to women and girl victims of heinous crimes in UP."
+  },
+  "tags": [
+    "rani lakshmibai kosh",
+    "mahila samman kosh",
+    "peedita sahayata up",
+    "mahila yojana",
+    "muavza kaise mile",
+    "acid attack sahayata",
+    "samman kosh yojna"
+  ],
+  "official": {
+    "name": "Mahila Kalyan Vibhag, UP Sarkar",
+    "url": "https://up.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Rani Lakshmibai Mahila Samman Kosh | Peedita Sahayata UP",
+      "description": "Rani Lakshmibai Mahila Samman Kosh me peedita ko sahayata kaise mile, yogyata, dastavej aur jila aavedan ka tarika samjhein. Rakam shreni par nirbhar hai.",
+      "keywords": "rani lakshmibai mahila samman kosh, peedita muavza up, mahila sahayata kosh, acid attack sahayata, up mahila yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>Rani Lakshmibai Mahila Evam Bal Samman Kosh Uttar Pradesh me jghanya hinsa aur apradh ki shikaar mahilaon aur balikaon ke liye hai. November 2026 me manzoor nayi niyamavali ke hisaab se apradh ki shreni ke anusaar 1 lakh se 15 lakh rupaye tak kshatipurti ke saath turant aarthik, chikitsiya aur kanooni sahayata ki vyavastha batayi gayi hai. Ye har mamle me ek jitni rakam nahi hai aur antim rakam shreni, jaanch aur jila samiti ke faisle par nirbhar karti hai, isliye kisi rakam ka pakka vaada na samjhein. Peedita ya uske parivaar ko jila prashasan, mahila kalyan vibhag ya one stop centre se sampark karke mamla darj karana chahiye taaki sahayata ki prakriya shuru ho sake.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Kosh</th><td>Rani Lakshmibai Mahila Evam Bal Samman Kosh</td></tr><tr><th>Rajya</th><td>Uttar Pradesh</td></tr><tr><th>Sahayata</th><td>Aarthik, chikitsa aur kanooni madad</td></tr><tr><th>Rakam</th><td>Shreni ke hisaab se, nayi niyamavali me 1-15 lakh tak batayi gayi</td></tr><tr><th>Sampark</th><td>Jila prashasan / Mahila Kalyan / One Stop Centre</td></tr></table><h3>Yogyata</h3><ul><li>Mahila ya balika jghanya apradh ki peedita ho, jaise yaun hinsa ya acid hamla</li><li>Mamla UP me darj ya jila samiti ke saamne ho</li><li>Sahayata shreni niyamavali ke hisaab se tay ho</li><li>Parivaar ya pratinidhi bhi madad ke liye sampark kar sakta hai</li></ul><h3>Zaroori dastavej</h3><ul><li>FIR ya mamle ke kagaz, jo uplabdh hon</li><li>Chikitsa report, yadi ho</li><li>Peedita ka Aadhaar aur bank khaata vivaran</li><li>Photo aur sampark number</li></ul><h3>Kaise karein</h3><ol><li>Turant suraksha aur ilaaj ke liye 112 ya nazdeeki hospital jaayein</li><li>Mahila helpline 181 ya one stop centre par sampark karein</li><li>Jila mahila kalyan karyalaya me mamla aur kagaz dein</li><li>Jila samiti ki jaanch me sahyog karein</li><li>Sahayata ki sthiti karyalaya se lete rahein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, ye post kanooni salaah nahi hai aur rakam ka vaada nahi karti. Peedita ki pehchan aur niji jaankari saarvajanik na karein. Antim faisla niyamavali aur jila samiti ka hoga, official vibhag se confirm karein.</p>",
+    "en": "<p>Rani Lakshmibai Mahila Evam Bal Samman Kosh is for women and girls in Uttar Pradesh who are victims of heinous violence and crime. Under the new rules approved in November 2026, compensation of Rs 1 lakh to Rs 15 lakh by offence category, with immediate financial, medical and legal help, has been reported. It is not a uniform amount in every case; the final sum depends on category, enquiry and the district committee decision, so do not treat any figure as a promise. The victim or family should contact district administration, women welfare department or a one stop centre so the assistance process can start.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Fund</th><td>Rani Lakshmibai Mahila Evam Bal Samman Kosh</td></tr><tr><th>State</th><td>Uttar Pradesh</td></tr><tr><th>Help</th><td>Financial, medical and legal assistance</td></tr><tr><th>Amount</th><td>By category, reported Rs 1-15 lakh in new rules</td></tr><tr><th>Contact</th><td>District administration / Women Welfare / One Stop Centre</td></tr></table><h3>Eligibility</h3><ul><li>Woman or girl is a victim of a heinous crime such as sexual violence or acid attack</li><li>Case is registered in UP or before the district committee</li><li>Assistance category is fixed under the rules</li><li>Family or representative may also seek help</li></ul><h3>Required documents</h3><ul><li>FIR or case papers, if available</li><li>Medical report, if any</li><li>Victim Aadhaar and bank account details</li><li>Photo and contact number</li></ul><h3>How to apply</h3><ol><li>For safety and treatment go to 112 or nearest hospital at once</li><li>Contact women helpline 181 or a one stop centre</li><li>Give case papers at district women welfare office</li><li>Cooperate with district committee enquiry</li><li>Keep checking assistance status with the office</li></ol><h3>Please note</h3><p>This post is not legal advice and does not promise any amount. Do not make the victim identity or private details public. The final decision rests on the rules and district committee; confirm with the official department.</p>"
+  }
+},
+{
+  "id": "saksham-anganwadi-poshan-2",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Saksham Anganwadi Poshan 2.0: Muft Poshan, Panjikaran Karein",
+    "en": "Saksham Anganwadi Poshan 2.0: Free Nutrition, Registration"
+  },
+  "excerpt": {
+    "hi": "Saksham Anganwadi Poshan 2.0 me 6 saal se kam bachcho, garbhavati aur dhatri mataon ko anganwadi se muft poshan, jaanch aur school-purv shiksha milti hai.",
+    "en": "Saksham Anganwadi Poshan 2.0 gives free nutrition, health checks and pre-school education through anganwadi centres to young children and mothers."
+  },
+  "tags": [
+    "saksham anganwadi",
+    "poshan 2.0 yojana",
+    "anganwadi panjikaran",
+    "mahila yojana",
+    "bachcha poshan",
+    "garbhavati poshan",
+    "poshan yojna"
+  ],
+  "official": {
+    "name": "Mahila Evam Bal Vikas Mantralaya, Bharat Sarkar",
+    "url": "https://wcd.gov.in/offerings/nutrition-mission-saksham-anganwadi-and-poshan-2-0-mission-saksham-anganwadi-poshan-2-0"
+  },
+  "meta": {
+    "seo": {
+      "title": "Saksham Anganwadi Poshan 2.0 | Muft Poshan Panjikaran",
+      "description": "Saksham Anganwadi Poshan 2.0 me bachcho aur mataon ko muft poshan, yogyata, dastavej aur anganwadi panjikaran ka tarika yahan padhein. Seva bilkul muft hai.",
+      "keywords": "saksham anganwadi poshan, anganwadi panjikaran, poshan 2.0, bachcha poshan yojana, garbhavati poshan"
+    }
+  },
+  "body": {
+    "hi": "<p>Saksham Anganwadi aur Poshan 2.0 Bharat sarkar ka bada poshan karyakram hai jo anganwadi kendron se chalta hai. Isme 6 saal se kam umar ke bachcho, garbhavati mahilaon, dhatri mataon aur kuch jilon me 14 se 18 saal ki kishoriyon ko poorak poshan diya jata hai. Saath me 3 se 6 saal ke bachcho ki school-purv shiksha, teekakaran me sahayata, swasthya jaanch, vikas ki nigrani aur poshan shiksha bhi milti hai. Ye nakad paisa dene wali yojana nahi hai, seva aur poshan aahar ke roop me laabh milta hai. Panjikaran nazdeeki anganwadi kendra par hota hai aur record Poshan Tracker par rakha jata hai, iske liye koi fees nahi lagti.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Karyakram</th><td>Mission Saksham Anganwadi aur Poshan 2.0</td></tr><tr><th>Laabhaarthi</th><td>6 saal se kam bachche, garbhavati aur dhatri mata</td></tr><tr><th>Seva</th><td>Poshan, jaanch, teeka sahayata, school-purv shiksha</td></tr><tr><th>Fees</th><td>Muft</td></tr><tr><th>Panjikaran</th><td>Nazdeeki anganwadi kendra par</td></tr></table><h3>Yogyata</h3><ul><li>Bachcha 6 saal se kam umar ka ho</li><li>Mahila garbhavati ya bachche ko doodh pilane wali maa ho</li><li>Kishori laabh kuch chune hue jilon me 14-18 saal ke liye hai</li><li>Parivaar anganwadi kshetra me rehta ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Mata aur bachche ka Aadhaar, yadi ho</li><li>Janm praman patra ya MCP card</li><li>Bank vivaran, yadi kendra maange</li><li>Mobile number</li></ul><h3>Kaise karein</h3><ol><li>Nazdeeki anganwadi kendra par jaayein</li><li>Anganwadi karyakarta ko mata-bachche ki jaankari dein</li><li>Panjikaran karakar poshan aur jaanch ki taareekh poochhein</li><li>Niyamit roop se kendra jaakar vajan aur vikas jaanch karayein</li><li>Ration ya aahar samay par lein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, panjikaran ya poshan ke liye koi paisa na dein. Kendra band mile ya seva na mile to supervisor ya jila karyakram adhikari se shikayat karein. Taaza niyam official mantralaya ki website par dekhein.</p>",
+    "en": "<p>Saksham Anganwadi and Poshan 2.0 is a large Government of India nutrition programme run through anganwadi centres. It provides supplementary nutrition to children below 6 years, pregnant women, lactating mothers and, in some districts, adolescent girls aged 14 to 18. It also includes pre-school education for ages 3 to 6, immunisation support, health check-ups, growth monitoring and nutrition education. This is not a cash scheme; the benefit is services and nutrition food. Registration is done at the nearest anganwadi centre and records are kept on Poshan Tracker, with no fee charged.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Programme</th><td>Mission Saksham Anganwadi and Poshan 2.0</td></tr><tr><th>Beneficiaries</th><td>Children below 6, pregnant and lactating mothers</td></tr><tr><th>Services</th><td>Nutrition, check-up, immunisation support, pre-school</td></tr><tr><th>Fee</th><td>Free</td></tr><tr><th>Registration</th><td>At nearest anganwadi centre</td></tr></table><h3>Eligibility</h3><ul><li>Child is below 6 years of age</li><li>Woman is pregnant or a lactating mother</li><li>Adolescent benefit is for ages 14-18 in selected districts</li><li>Family lives in the anganwadi area</li></ul><h3>Required documents</h3><ul><li>Mother and child Aadhaar, if available</li><li>Birth certificate or MCP card</li><li>Bank details if the centre asks</li><li>Mobile number</li></ul><h3>How to apply</h3><ol><li>Go to the nearest anganwadi centre</li><li>Give mother and child details to the worker</li><li>Register and ask nutrition and check-up dates</li><li>Visit regularly for weight and growth checks</li><li>Collect ration or meal on time</li></ol><h3>Please note</h3><p>Do not pay anyone for registration or nutrition. If the centre is closed or service is denied, complain to the supervisor or district programme officer. See latest rules on the official ministry website.</p>"
+  }
+},
+{
+  "id": "swadhar-greh-mahila",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Swadhar Greh Ab Shakti Sadan: Mahilaon Ko Muft Aashray Mile",
+    "en": "Swadhar Greh Now Shakti Sadan: Free Shelter for Women"
+  },
+  "excerpt": {
+    "hi": "Swadhar Greh ab Shakti Sadan ke naam se chalta hai, jahan sankat me padi mahilaon ko muft aashray, khana, ilaaj, salaah aur kanooni madad milti hai.",
+    "en": "Swadhar Greh now runs as Shakti Sadan, giving women in distress free shelter, food, care, counselling and legal help."
+  },
+  "tags": [
+    "swadhar greh",
+    "shakti sadan",
+    "mahila aashray",
+    "mahila yojana",
+    "sankat mahila madad",
+    "muft aashray mahila",
+    "swadhar yojna"
+  ],
+  "official": {
+    "name": "Mahila Evam Bal Vikas Mantralaya, Bharat Sarkar",
+    "url": "https://wcd.gov.in/offerings/shakti-sadan"
+  },
+  "meta": {
+    "seo": {
+      "title": "Swadhar Greh Shakti Sadan | Mahilaon Ko Muft Aashray",
+      "description": "Swadhar Greh ab Shakti Sadan hai. Sankat me padi mahila ko muft aashray, khana aur madad kaise mile, yogyata aur sampark ka tarika yahan samjhein.",
+      "keywords": "swadhar greh, shakti sadan mahila, mahila aashray yojana, sankat mahila madad, women helpline 181"
+    }
+  },
+  "body": {
+    "hi": "<p>Swadhar Greh mushkil haalaat me padi mahilaon ke liye aashray yojana thi. Saaf sthiti ye hai ki 1 April 2022 se Swadhar Greh aur Ujjawala ko milakar Shakti Sadan naam diya gaya hai, jo Mission Shakti ke tahat chalta hai. Yahan nirashrit, chhodi gayi, hinsa se peedit ya bina sahare wali mahilaon ko surakshit rehne ki jagah, khana, kapde, salaah, prathmik swasthya seva, kanooni madad aur kaam seekhne me sahayata milti hai. Bachcho ke saath aayi maa ke bachcho ki dekhbhal aur padhai me bhi madad ki vyavastha hoti hai. Aapat sthiti me kagaz na hone par bhi pehle suraksha ke liye sampark karein, dastavej baad me poore ho sakte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Purana naam</th><td>Swadhar Greh</td></tr><tr><th>Ab naam</th><td>Shakti Sadan, Mission Shakti</td></tr><tr><th>Seva</th><td>Aashray, khana, salaah, ilaaj, kanooni madad</td></tr><tr><th>Fees</th><td>Muft</td></tr><tr><th>Sampark</th><td>Mahila helpline 181 / One Stop Centre / Jila karyalaya</td></tr></table><h3>Yogyata</h3><ul><li>Mahila 18 saal ya usse zyada umar ki aur sankat me ho</li><li>Parivaar ya aarthik sahara na ho ya hinsa ka khatra ho</li><li>Tasakari se bachi ya beghar mahila bhi madad le sakti hai</li><li>Bachcho ke saath maa ko bhi aashray mil sakta hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Aapat me koi kagaz zaroori nahi, pehle sampark karein</li><li>Aadhaar, yadi uplabdh ho</li><li>FIR ya chikitsa kagaz, yadi ho</li><li>Bank vivaran baad me diya ja sakta hai</li></ul><h3>Kaise karein</h3><ol><li>Turant khatra ho to 112 par call karein</li><li>Mahila helpline 181 par apni sthiti batayein</li><li>Nazdeeki one stop centre ya jila mahila karyalaya jaayein</li><li>Shakti Sadan me pravesh ke liye adhikari se baat karein</li><li>Rehte hue salaah, ilaaj aur kaam ki yojana banayein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, aashray ke naam par paisa maangne wale se bachein. Har jile me kendra ki uplabdhata alag ho sakti hai, isliye 181 par call karke nazdeeki sahi kendra ki jaankari lein. Pehchan gupt rakhne ki maang aap kar sakti hain.</p>",
+    "en": "<p>Swadhar Greh was a shelter scheme for women in difficult circumstances. The clear position is that from 1 April 2022 Swadhar Greh and Ujjawala were merged and named Shakti Sadan under Mission Shakti. Here destitute, deserted or violence-affected women without support get a safe place to stay, food, clothing, counselling, primary health care, legal help and support to learn work. Mothers arriving with children also get help for child care and schooling. In an emergency, contact for safety first even without papers; documents can be completed later.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Old name</th><td>Swadhar Greh</td></tr><tr><th>Now called</th><td>Shakti Sadan, Mission Shakti</td></tr><tr><th>Services</th><td>Shelter, food, counselling, care, legal help</td></tr><tr><th>Fee</th><td>Free</td></tr><tr><th>Contact</th><td>Women helpline 181 / One Stop Centre / District office</td></tr></table><h3>Eligibility</h3><ul><li>Woman is 18 or above and in distress</li><li>No family or economic support, or risk of violence</li><li>Trafficking survivors and homeless women can also get help</li><li>Mothers with children can also be sheltered</li></ul><h3>Required documents</h3><ul><li>No paper needed in emergency, contact first</li><li>Aadhaar, if available</li><li>FIR or medical papers, if any</li><li>Bank details can be given later</li></ul><h3>How to apply</h3><ol><li>Call 112 if there is immediate danger</li><li>Tell your situation on women helpline 181</li><li>Go to nearest one stop centre or district women office</li><li>Speak to the officer for Shakti Sadan admission</li><li>While staying, plan counselling, treatment and work</li></ol><h3>Please note</h3><p>Beware of anyone asking money for shelter. Centre availability differs by district, so call 181 for the nearest correct centre. You may ask for your identity to be kept confidential.</p>"
+  }
+},
+{
+  "id": "ujjawala-yojana-tasakari-rok",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Ujjawala Yojana Ab Shakti Sadan: Tasakari Se Bachav Madad",
+    "en": "Ujjawala Scheme Now Shakti Sadan: Anti-Trafficking Help"
+  },
+  "excerpt": {
+    "hi": "Ujjawala tasakari rokne aur peedit mahilaon-bachcho ke bachaav, aashray aur punarvas ke liye thi. Ab ye Shakti Sadan ke roop me chalti hai.",
+    "en": "Ujjawala aimed to prevent trafficking and rescue, shelter and rehabilitate victims. It now runs as Shakti Sadan."
+  },
+  "tags": [
+    "ujjawala yojana",
+    "tasakari rok",
+    "shakti sadan",
+    "mahila yojana",
+    "manav tasakari madad",
+    "peedita punarvas",
+    "ujwala yojna"
+  ],
+  "official": {
+    "name": "Mahila Evam Bal Vikas Mantralaya, Bharat Sarkar",
+    "url": "https://wcd.gov.in/offerings/shakti-sadan"
+  },
+  "meta": {
+    "seo": {
+      "title": "Ujjawala Yojana Shakti Sadan | Tasakari Se Bachav Madad",
+      "description": "Ujjawala yojana ab Shakti Sadan hai. Tasakari peedita ko bachaav, aashray aur punarvas kaise mile aur turant madad kahan se lein, yahan samjhein.",
+      "keywords": "ujjawala yojana, manav tasakari madad, shakti sadan, tasakari peedita sahayata, women helpline 181"
+    }
+  },
+  "body": {
+    "hi": "<p>Ujjawala Yojana mahilaon aur bachcho ki tasakari rokne, peediton ko bachaane, surakshit aashray dene, ilaaj, salaah, kanooni madad aur kaam seekhkar samaj me dobara judne me sahayata ke liye thi. Saaf sthiti ye hai ki 1 April 2022 se Ujjawala aur Swadhar Greh ko milakar Shakti Sadan naam diya gaya hai, isliye aaj madad ke liye Shakti Sadan, one stop centre ya mahila helpline 181 par sampark karna sahi raasta hai. Tasakari ka shak ho to khud ladne na jaayein, police ko soochna dein taaki bachaav surakshit tareeke se ho. Peedita ko dosh dena galat hai, use suraksha, ilaaj aur sammaan ke saath madad milni chahiye.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Purana naam</th><td>Ujjawala Yojana</td></tr><tr><th>Ab naam</th><td>Shakti Sadan, Mission Shakti</td></tr><tr><th>Maksad</th><td>Tasakari rok, bachaav, aashray, punarvas</td></tr><tr><th>Fees</th><td>Muft madad</td></tr><tr><th>Turant sampark</th><td>112, Mahila helpline 181, Childline 1098</td></tr></table><h3>Yogyata</h3><ul><li>Tasakari ki peedita mahila ya bachcha ho ya khatre me ho</li><li>Yaun shoshan ke liye tasakari ka mamla ho</li><li>Bachaav ke baad aashray aur punarvas ki zaroorat ho</li><li>Koi bhi nagrik shak ki soochna de sakta hai</li></ul><h3>Zaroori dastavej</h3><ul><li>Aapat me kagaz zaroori nahi</li><li>Pehchan patra, yadi uplabdh ho</li><li>Police ya chikitsa kagaz, yadi bane hon</li><li>Parivaar ka sampark, yadi surakshit ho</li></ul><h3>Kaise karein</h3><ol><li>Turant khatra ho to 112 par call karein</li><li>Mahila ke liye 181 aur bachche ke liye 1098 par soochna dein</li><li>Police aur one stop centre ke saath bachaav karayein</li><li>Shakti Sadan me aashray, ilaaj aur salaah lein</li><li>Kanooni madad aur kaam ki yojana ke saath punarvas karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, peedita ki pehchan, photo ya pata saarvajanik na karein. Nakli naukri, shaadi ya videsh bhejne ke vaade tasakari ka jaal ho sakte hain, pehle jaanch karein. Antim jaankari official mantralaya aur jila prashasan se lein.</p>",
+    "en": "<p>Ujjawala Scheme was meant to prevent trafficking of women and children, rescue victims, give safe shelter, treatment, counselling, legal help and vocational support to rejoin society. The clear position is that from 1 April 2022 Ujjawala and Swadhar Greh were merged as Shakti Sadan, so today the right route for help is Shakti Sadan, a one stop centre or women helpline 181. If trafficking is suspected, do not confront anyone yourself; inform police so rescue happens safely. A victim must not be blamed; she deserves safety, treatment and dignified help.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Old name</th><td>Ujjawala Scheme</td></tr><tr><th>Now called</th><td>Shakti Sadan, Mission Shakti</td></tr><tr><th>Aim</th><td>Prevent trafficking, rescue, shelter, rehabilitation</td></tr><tr><th>Fee</th><td>Free help</td></tr><tr><th>Immediate contact</th><td>112, Women helpline 181, Childline 1098</td></tr></table><h3>Eligibility</h3><ul><li>Woman or child is a trafficking victim or at risk</li><li>Case involves trafficking for sexual exploitation</li><li>Shelter and rehabilitation are needed after rescue</li><li>Any citizen can report a suspicion</li></ul><h3>Required documents</h3><ul><li>No paper needed in emergency</li><li>Identity proof, if available</li><li>Police or medical papers, if made</li><li>Family contact, if safe</li></ul><h3>How to apply</h3><ol><li>Call 112 in immediate danger</li><li>Report on 181 for women and 1098 for children</li><li>Get rescue done with police and one stop centre</li><li>Take shelter, treatment and counselling at Shakti Sadan</li><li>Rehabilitate with legal help and a work plan</li></ol><h3>Please note</h3><p>Do not make a victim identity, photo or address public. Fake job, marriage or foreign travel promises can be trafficking traps; verify first. Take final information from the official ministry and district administration.</p>"
+  }
+},
+{
+  "id": "kilkari-mobile-seva",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Kilkari Mobile Seva: Garbhavati Ko Muft Call, Panjikaran Karein",
+    "en": "Kilkari Mobile Service: Free Calls for Pregnant Women"
+  },
+  "excerpt": {
+    "hi": "Kilkari seva me garbhavati aur ek saal tak ke bachche ki maa ko mobile par har hafte muft audio sandesh milta hai. Panjikaran ASHA ya swasthya kendra se hota hai.",
+    "en": "Kilkari sends free weekly audio messages to pregnant women and mothers of babies up to one year. Registration is through ASHA or health centre."
+  },
+  "tags": [
+    "kilkari seva",
+    "garbhavati mobile call",
+    "mahila yojana",
+    "muft swasthya sandesh",
+    "asha panjikaran",
+    "bachcha dekhbhal",
+    "kilkari yojna"
+  ],
+  "official": {
+    "name": "Swasthya Evam Parivaar Kalyan Mantralaya, Bharat Sarkar",
+    "url": "https://mohfw.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Kilkari Mobile Seva | Garbhavati Ko Muft Hafta Call",
+      "description": "Kilkari mobile seva me garbhavati ko muft call kaise mile, panjikaran kahan karein aur sandesh kab tak aata hai, poori jaankari yahan padhein.",
+      "keywords": "kilkari mobile seva, garbhavati muft call, kilkari panjikaran, maa bachcha swasthya, asha registration"
+    }
+  },
+  "body": {
+    "hi": "<p>Kilkari ek muft mobile seva hai jisme garbhavati mahila aur chhote bachche ki maa ko har hafte samay ke hisaab se audio sandesh call par sunaya jata hai. Sandesh garbhavastha ke dusre hisse se shuru hokar bachche ke ek saal ke hone tak chalta hai aur isme jaanch, khana, prasav ki taiyaari, stanpaan, teekakaran aur bachche ki dekhbhal ki baatein saral bhasha me batayi jati hain. Iske liye alag se online form nahi bharna hota. Mahila ka panjikaran RCH portal par ASHA, ANM ya sarkari swasthya kendra ke dwara hota hai aur sahi mobile number dena sabse zaroori hai, kyunki call usi number par aati hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Seva</th><td>Kilkari mobile audio sandesh</td></tr><tr><th>Laabhaarthi</th><td>Garbhavati aur ek saal tak ke bachche ki maa</td></tr><tr><th>Fees</th><td>Muft</td></tr><tr><th>Samay</th><td>Har hafte, bachche ke ek saal tak</td></tr><tr><th>Panjikaran</th><td>ASHA / ANM / Sarkari swasthya kendra</td></tr></table><h3>Yogyata</h3><ul><li>Mahila garbhavati ho ya bachcha ek saal se kam umar ka ho</li><li>RCH portal par panjikaran ho</li><li>Mobile number sahi aur chalu ho</li><li>Seva uplabdh rajya ya jile me rehti ho</li></ul><h3>Zaroori dastavej</h3><ul><li>MCP card ya jaanch kagaz</li><li>Mobile number</li><li>Aadhaar, yadi kendra maange</li><li>Prasav ki anumaanit taareekh ki jaankari</li></ul><h3>Kaise karein</h3><ol><li>ASHA didi ya nazdeeki sarkari swasthya kendra jaayein</li><li>Garbhavastha ka panjikaran karayein</li><li>Apna sahi mobile number likhayein</li><li>Kilkari call aane par poora sandesh sunein</li><li>Number badle to ASHA ko turant batayein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, Kilkari call ke naam par paisa ya OTP maanga jaye to na dein. Sandesh jaankari ke liye hai, ilaaj ka vikalp nahi hai. Dard, khoon ya koi khatre ka lakshan ho to turant hospital jaayein.</p>",
+    "en": "<p>Kilkari is a free mobile service that sends weekly time-appropriate audio messages by call to pregnant women and mothers of young babies. Messages begin in the second trimester and continue until the child is one year old, covering check-ups, food, delivery preparation, breastfeeding, immunisation and baby care in simple language. There is no separate online form. The woman is registered on the RCH portal through ASHA, ANM or a government health centre, and giving the correct mobile number is most important because calls come on that number.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Service</th><td>Kilkari mobile audio messages</td></tr><tr><th>Beneficiary</th><td>Pregnant women and mothers of babies up to one year</td></tr><tr><th>Fee</th><td>Free</td></tr><tr><th>Frequency</th><td>Weekly, until child is one year old</td></tr><tr><th>Registration</th><td>ASHA / ANM / Government health centre</td></tr></table><h3>Eligibility</h3><ul><li>Woman is pregnant or baby is below one year</li><li>Registered on RCH portal</li><li>Mobile number is correct and active</li><li>Lives in a state or district where service runs</li></ul><h3>Required documents</h3><ul><li>MCP card or check-up papers</li><li>Mobile number</li><li>Aadhaar if centre asks</li><li>Expected delivery date information</li></ul><h3>How to apply</h3><ol><li>Go to ASHA worker or nearest government health centre</li><li>Register the pregnancy</li><li>Give your correct mobile number</li><li>Listen to the full Kilkari call when it comes</li><li>Inform ASHA at once if number changes</li></ol><h3>Please note</h3><p>If anyone asks money or OTP in the name of Kilkari calls, do not give it. Messages are for information, not a substitute for treatment. Go to hospital at once for pain, bleeding or danger signs.</p>"
+  }
+},
+{
+  "id": "rashtriya-kishor-swasthya-rksk",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "RKSK Kishor Swasthya Karyakram: 10-19 Saal Muft Seva Paayein",
+    "en": "RKSK Adolescent Health Programme: Free Services Age 10-19"
+  },
+  "excerpt": {
+    "hi": "RKSK me 10 se 19 saal ke ladke-ladkiyon ko muft salaah, jaanch, iron goli aur kishor maitri clinic seva milti hai. Koi form ya fees nahi hai.",
+    "en": "RKSK gives adolescents aged 10 to 19 free counselling, check-ups, iron tablets and adolescent friendly clinic services with no form or fee."
+  },
+  "tags": [
+    "rksk karyakram",
+    "kishor swasthya",
+    "muft clinic kishor",
+    "iron goli kishori",
+    "online aavedan kaise karein",
+    "kishor salaah",
+    "rksk yojna"
+  ],
+  "official": {
+    "name": "Rashtriya Swasthya Mission, Bharat Sarkar",
+    "url": "https://nhm.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "RKSK Kishor Swasthya | 10-19 Saal Ke Liye Muft Seva",
+      "description": "Rashtriya Kishor Swasthya Karyakram RKSK me 10-19 saal ke kishoron ko muft salaah, jaanch aur iron goli kaise mile, poori jaankari yahan padhein.",
+      "keywords": "rksk, kishor swasthya karyakram, adolescent health clinic, iron folic acid kishor, muft kishor seva"
+    }
+  },
+  "body": {
+    "hi": "<p>Rashtriya Kishor Swasthya Karyakram, jise RKSK kehte hain, 10 se 19 saal ke ladke aur ladkiyon ke swasthya ke liye hai. Isme poshan, anaemia, mansik swasthya, nasha rok, prajanan swasthya aur hinsa se bachav par salaah aur seva di jati hai. Kishor Maitri Swasthya Clinic me bina jhijhak baat karke jaanch aur ilaaj ke liye margdarshan milta hai, school aur samudaay me iron folic acid goli aur swasthya shiksha bhi di jati hai. Ye nakad paisa dene wali yojana nahi hai aur iske liye koi online aavedan ya fees nahi hai. School na jaane wale kishor bhi ASHA, ANM ya nazdeeki sarkari swasthya kendra se seva le sakte hain.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Karyakram</th><td>Rashtriya Kishor Swasthya Karyakram (RKSK)</td></tr><tr><th>Umar</th><td>10 se 19 saal</td></tr><tr><th>Seva</th><td>Salaah, jaanch, iron goli, clinic seva</td></tr><tr><th>Fees</th><td>Muft</td></tr><tr><th>Kahan jaayein</th><td>Kishor Maitri Clinic / Sarkari swasthya kendra / School</td></tr></table><h3>Yogyata</h3><ul><li>Kishor ya kishori ki umar 10 se 19 saal ho</li><li>School jaata ho ya na jaata ho, dono paatra hain</li><li>Aay ya jaati ki koi shart nahi hai</li><li>Mata-pita bhi salaah ke liye saath aa sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Aam taur par koi kagaz zaroori nahi</li><li>School parichay patra, yadi ho</li><li>Purani jaanch report, yadi ho</li><li>Mobile number, yadi follow-up chahiye</li></ul><h3>Kaise karein</h3><ol><li>Nazdeeki sarkari hospital ya swasthya kendra me kishor clinic poochhein</li><li>ASHA, ANM ya school shikshak se din aur samay jaanein</li><li>Clinic jaakar apni samasya bina dare batayein</li><li>Iron goli aur salaah niyam se lein</li><li>Zaroorat ho to bade hospital ke liye referral lein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, kishor ki niji baat gupt rakhne ki maang ki ja sakti hai. Nasha, mansik tanav ya hinsa ki sthiti me turant bharosemand bade, shikshak ya swasthya karmi ko batayein. Taaza clinic jaankari jila swasthya vibhag se lein.</p>",
+    "en": "<p>Rashtriya Kishor Swasthya Karyakram, called RKSK, is for the health of boys and girls aged 10 to 19. It provides counselling and services on nutrition, anaemia, mental health, substance misuse prevention, reproductive health and protection from violence. At Adolescent Friendly Health Clinics, adolescents can speak without hesitation and get check-ups and treatment guidance, while iron folic acid tablets and health education are given in schools and communities. This is not a cash scheme and needs no online application or fee. Out-of-school adolescents can also take services through ASHA, ANM or the nearest government health centre.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Programme</th><td>Rashtriya Kishor Swasthya Karyakram (RKSK)</td></tr><tr><th>Age</th><td>10 to 19 years</td></tr><tr><th>Services</th><td>Counselling, check-up, iron tablets, clinic care</td></tr><tr><th>Fee</th><td>Free</td></tr><tr><th>Where to go</th><td>Adolescent Friendly Clinic / Govt health centre / School</td></tr></table><h3>Eligibility</h3><ul><li>Adolescent is aged 10 to 19 years</li><li>In school or out of school, both are eligible</li><li>No income or caste condition</li><li>Parents may also come for counselling</li></ul><h3>Required documents</h3><ul><li>Usually no document is required</li><li>School identity card, if any</li><li>Old test reports, if any</li><li>Mobile number if follow-up is needed</li></ul><h3>How to apply</h3><ol><li>Ask for adolescent clinic at nearest government hospital or centre</li><li>Know day and time from ASHA, ANM or school teacher</li><li>Visit clinic and share your problem without fear</li><li>Take iron tablets and advice as directed</li><li>Take referral to a bigger hospital if needed</li></ol><h3>Please note</h3><p>An adolescent may ask for private matters to be kept confidential. In addiction, mental stress or violence, tell a trusted adult, teacher or health worker at once. Get latest clinic details from district health department.</p>"
+  }
+},
+{
+  "id": "mahila-police-volunteer",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Mahila Police Volunteer Sthiti: Yojana Band, Madad Kahan Mile",
+    "en": "Mahila Police Volunteer Status: Scheme Closed, Where to Get Help"
+  },
+  "excerpt": {
+    "hi": "Mahila Police Volunteer yojana 1 April 2022 se band kar di gayi hai. Ab mahila suraksha ke liye 112, 181, one stop centre aur Mission Shakti seva ka upyog karein.",
+    "en": "Mahila Police Volunteer scheme was discontinued from 1 April 2022. For women safety now use 112, 181, one stop centres and Mission Shakti services."
+  },
+  "tags": [
+    "mahila police volunteer",
+    "mahila suraksha",
+    "women helpline 181",
+    "mahila yojana",
+    "police madad mahila",
+    "mission shakti",
+    "mahila volunteer yojna"
+  ],
+  "official": {
+    "name": "Mahila Evam Bal Vikas Mantralaya, Bharat Sarkar",
+    "url": "https://wcd.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Mahila Police Volunteer Sthiti | Yojana Band, Madad Kahan",
+      "description": "Mahila Police Volunteer yojana band ho chuki hai. Mahila ko turant madad kahan mile, 112, 181 aur one stop centre ka sahi upyog yahan samjhein.",
+      "keywords": "mahila police volunteer, mahila suraksha madad, women helpline 181, one stop centre, mission shakti"
+    }
+  },
+  "body": {
+    "hi": "<p>Mahila Police Volunteer yojana me gaon aur mohalle ki mahila swayamsevak police aur samudaay ke beech kadi ka kaam karti thi aur gharelu hinsa, bal vivaah, dahej utpeedan jaisi ghatnaon ki soochna deti thi. Saaf sthiti ye hai ki sarkar ne is yojana ko 1 April 2022 se band kar diya hai aur iske kaam ko Mission Shakti ke anya hisson me joda gaya hai, isliye aaj is naam par bharti ya aavedan ka koi vaada sahi nahi hai. Mahila ko turant madad chahiye to 112 par police, 181 par mahila helpline aur nazdeeki one stop centre ka upyog karein. Bachche ke mamle me Childline 1098 par call karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Mahila Police Volunteer</td></tr><tr><th>Sthiti</th><td>1 April 2022 se band</td></tr><tr><th>Ab madad</th><td>112, Mahila helpline 181, One Stop Centre</td></tr><tr><th>Bachcho ke liye</th><td>Childline 1098</td></tr><tr><th>Bharti aavedan</th><td>Is naam par koi bharosa na karein, official soochna dekhein</td></tr></table><h3>Yogyata</h3><ul><li>Madad ke liye koi bhi mahila ya ladki sampark kar sakti hai</li><li>Gharelu hinsa, chhedchhad, bal vivaah ya dahej mamla ho</li><li>Padosi ya parivaar bhi soochna de sakta hai</li><li>Bharti ke liye purani yogyata ab lagu nahi maani jayegi</li></ul><h3>Zaroori dastavej</h3><ul><li>Turant madad ke liye kagaz zaroori nahi</li><li>Pehchan patra, yadi uplabdh ho</li><li>Photo ya saboot surakshit rakhein, yadi ho</li><li>Ghatna ki taareekh aur jagah note karein</li></ul><h3>Kaise karein</h3><ol><li>Turant khatra ho to 112 par call karein</li><li>Salaah aur madad ke liye 181 par call karein</li><li>Nazdeeki one stop centre ya mahila thana jaayein</li><li>Chot ho to pehle hospital me ilaaj aur report karayein</li><li>Shikayat ki copy aur number surakshit rakhein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, Mahila Police Volunteer bharti ke naam par paisa maangne wala fraud ho sakta hai. Koi bhi bharti sirf official sarkari soochna se hi maanein. Peedita ki pehchan saarvajanik na karein aur use dosh na dein.</p>",
+    "en": "<p>Under Mahila Police Volunteer scheme, women volunteers in villages and localities acted as a link between police and community and reported domestic violence, child marriage and dowry harassment. The clear position is that the government discontinued this scheme from 1 April 2022 and incorporated its work into other Mission Shakti components, so any promise of recruitment or application in this name today is not reliable. A woman needing immediate help should use police on 112, women helpline 181 and the nearest one stop centre. For a child, call Childline 1098.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Mahila Police Volunteer</td></tr><tr><th>Status</th><td>Discontinued from 1 April 2022</td></tr><tr><th>Help now</th><td>112, Women helpline 181, One Stop Centre</td></tr><tr><th>For children</th><td>Childline 1098</td></tr><tr><th>Recruitment</th><td>Do not trust claims in this name, see official notice</td></tr></table><h3>Eligibility</h3><ul><li>Any woman or girl can seek help</li><li>Domestic violence, harassment, child marriage or dowry case</li><li>Neighbour or family can also report</li><li>Old volunteer eligibility no longer applies</li></ul><h3>Required documents</h3><ul><li>No paper needed for immediate help</li><li>Identity proof, if available</li><li>Keep photo or evidence safe, if any</li><li>Note date and place of incident</li></ul><h3>How to apply</h3><ol><li>Call 112 in immediate danger</li><li>Call 181 for advice and help</li><li>Go to nearest one stop centre or women police station</li><li>If injured, get hospital treatment and report first</li><li>Keep complaint copy and number safe</li></ol><h3>Please note</h3><p>Anyone asking money for Mahila Police Volunteer recruitment may be a fraud. Accept recruitment only through an official government notice. Do not make a victim identity public or blame her.</p>"
+  }
+},
+{
+  "id": "nirbhaya-fund-mahila-suraksha",
+  "category": "mahila",
+  "column": "women",
+  "state": "all",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "Nirbhaya Fund: Mahila Suraksha Yojanaon Ke Liye Sarkari Paisa",
+    "en": "Nirbhaya Fund: Money for Women Safety Schemes"
+  },
+  "excerpt": {
+    "hi": "Nirbhaya Fund vyakti ko seedha paisa dene wali yojana nahi hai. Isse one stop centre, mahila helpline aur suraksha pariyojanaon ko paisa milta hai.",
+    "en": "Nirbhaya Fund is not a direct cash scheme for individuals. It funds one stop centres, women helpline and safety projects."
+  },
+  "tags": [
+    "nirbhaya fund",
+    "mahila suraksha",
+    "women helpline 181",
+    "mahila yojana",
+    "one stop centre",
+    "mahila madad",
+    "nirbhaya yojna"
+  ],
+  "official": {
+    "name": "Mahila Evam Bal Vikas Mantralaya, Bharat Sarkar",
+    "url": "https://wcd.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "Nirbhaya Fund | Mahila Suraksha Sevaon Ki Jaankari",
+      "description": "Nirbhaya Fund se mahila ko seedha paisa nahi milta. One stop centre, 181 helpline aur suraksha seva ka laabh kaise lein, sahi jaankari yahan padhein.",
+      "keywords": "nirbhaya fund, mahila suraksha yojana, one stop centre, women helpline 181, mahila madad"
+    }
+  },
+  "body": {
+    "hi": "<p>Nirbhaya Fund Bharat sarkar ka vishesh kosh hai jisse mahilaon ki suraksha badhane wali pariyojanaon ko paisa diya jata hai. Saaf baat ye hai ki ye kisi vyakti ke khaate me seedha paisa bhejne wali yojana nahi hai, isliye is naam par form bharwane ya paisa dilane ka vaada fraud ho sakta hai. Is kosh se one stop centre, mahila helpline 181, mahila help desk aur anya suraksha vyavasthaon ko sahayata mili hai. Aam mahila ke liye laabh in sevaon ke roop me hai, jaise hinsa ke baad ilaaj, salaah, kanooni madad, aashray ki vyavastha aur police se jodna. Zaroorat padne par 112 ya 181 par call karna hi sahi kadam hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Kosh</th><td>Nirbhaya Fund</td></tr><tr><th>Maksad</th><td>Mahila suraksha pariyojanaon ko paisa</td></tr><tr><th>Seedha paisa</th><td>Vyakti ko nahi milta</td></tr><tr><th>Seva</th><td>One Stop Centre, 181 helpline, mahila help desk</td></tr><tr><th>Turant madad</th><td>112 aur 181</td></tr></table><h3>Yogyata</h3><ul><li>Hinsa ya khatre me padi koi bhi mahila seva le sakti hai</li><li>Aay ya jaati ki shart seva ke liye nahi hai</li><li>Parivaar ya padosi bhi soochna de sakta hai</li><li>Pariyojana prastav sarkari vibhag aur rajya bhejte hain, vyakti nahi</li></ul><h3>Zaroori dastavej</h3><ul><li>Turant seva ke liye kagaz zaroori nahi</li><li>Pehchan patra, yadi ho</li><li>Chikitsa ya police kagaz, yadi bane hon</li><li>Sampark number</li></ul><h3>Kaise karein</h3><ol><li>Turant khatra ho to 112 par call karein</li><li>Mahila helpline 181 par madad maangein</li><li>Nazdeeki one stop centre jaakar ilaaj, salaah aur kanooni madad lein</li><li>Thane me mahila help desk par shikayat darj karayein</li><li>Seva na mile to jila prashasan se shikayat karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, Nirbhaya Fund ke naam par aavedan fees ya bank vivaran maangne wale se bachein. Peedita ki pehchan gupt rakhein. Taaza pariyojana jaankari official mantralaya ki website par hi dekhein.</p>",
+    "en": "<p>Nirbhaya Fund is a special Government of India fund that finances projects to improve women safety. The clear point is that it is not a scheme sending money directly to an individual account, so promises of forms or cash in this name can be fraud. This fund has supported one stop centres, women helpline 181, women help desks and other safety arrangements. For an ordinary woman the benefit is these services, such as treatment after violence, counselling, legal help, shelter arrangement and linkage with police. In need, calling 112 or 181 is the right step.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Fund</th><td>Nirbhaya Fund</td></tr><tr><th>Aim</th><td>Finance women safety projects</td></tr><tr><th>Direct cash</th><td>Not given to individuals</td></tr><tr><th>Services</th><td>One Stop Centre, 181 helpline, women help desk</td></tr><tr><th>Immediate help</th><td>112 and 181</td></tr></table><h3>Eligibility</h3><ul><li>Any woman in violence or danger can take services</li><li>No income or caste condition for services</li><li>Family or neighbour can also report</li><li>Project proposals come from departments and states, not individuals</li></ul><h3>Required documents</h3><ul><li>No paper needed for immediate service</li><li>Identity proof, if any</li><li>Medical or police papers, if made</li><li>Contact number</li></ul><h3>How to apply</h3><ol><li>Call 112 in immediate danger</li><li>Ask help on women helpline 181</li><li>Go to nearest one stop centre for treatment, counselling and legal help</li><li>Register complaint at women help desk in police station</li><li>Complain to district administration if service is denied</li></ol><h3>Please note</h3><p>Beware of anyone asking application fee or bank details in the name of Nirbhaya Fund. Keep victim identity confidential. See latest project information only on the official ministry website.</p>"
+  }
+},
+{
+  "id": "up-vriddha-pension-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Vriddha Pension 2026: 1000 Mahina, Online Aavedan Karein",
+    "en": "UP Old Age Pension 2026: Rs 1,000 Monthly, Apply Online"
+  },
+  "excerpt": {
+    "hi": "UP Vriddha Pension me 60 saal se zyada umar ke paatra buzurgon ko 1,000 rupaye mahina, timahi 3,000 rupaye DBT se milta hai. Aavedan SSPY portal par hota hai.",
+    "en": "UP Old Age Pension gives eligible residents above 60 years Rs 1,000 a month, paid quarterly as Rs 3,000 by DBT through SSPY portal."
+  },
+  "tags": [
+    "up vriddha pension",
+    "budhapa pension up",
+    "online aavedan kaise karein",
+    "sspy pension status",
+    "1000 pension up",
+    "buzurg pension",
+    "vridha pension yojna"
+  ],
+  "official": {
+    "name": "Samaj Kalyan Vibhag, UP Sarkar (SSPY Portal)",
+    "url": "https://sspy-up.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Vriddha Pension 2026 | 1000 Mahina Online Aavedan",
+      "description": "UP Vriddha Pension me 1,000 rupaye mahina, yogyata, aay seema, dastavej aur SSPY portal par online aavedan ka tarika yahan padhein. Badhotri ka vaada nahi hai.",
+      "keywords": "up vriddha pension, sspy online aavedan, budhapa pension 1000, pension status check, up pension yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Vriddha Pension, jise Vriddhavastha Pension bhi kehte hain, 60 saal ya usse zyada umar ke gareeb buzurgon ke liye hai. Pakki jaankari ke hisaab se pension 1,000 rupaye har mahine hai aur paisa aam taur par timahi kist me 3,000 rupaye bank khaate me DBT se jata hai. 1,500 rupaye ki badhotri ki khabrein aayi hain lekin jab tak sarkari aadesh aur portal par nayi rakam na dikhe, use pakka na maanein. Aay seema graameen aur shahari kshetra ke liye alag tay hai, isliye aavedan se pehle portal ya block karyalaya se taaza seema confirm karein. Aadhaar se juda bank khaata aur sahi umar ka saboot hona zaroori hai.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Vriddhavastha Pension, UP</td></tr><tr><th>Rakam</th><td>1,000 rupaye mahina, timahi 3,000 DBT</td></tr><tr><th>Umar</th><td>60 saal ya zyada</td></tr><tr><th>Aavedan</th><td>Online, SSPY portal par</td></tr><tr><th>Badhotri</th><td>Aadesh aane par hi maanein</td></tr></table><h3>Yogyata</h3><ul><li>Aavedak UP ka nivaasi aur 60 saal ya zyada umar ka ho</li><li>Parivaar aay tay seema ke andar ho, taaza seema confirm karein</li><li>Bank khaata Aadhaar se juda ho</li><li>Koi anya sarkari pension na mil rahi ho, niyam dekhein</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Umar ka saboot, parivaar register ya shiksha kagaz</li><li>Aay praman patra</li><li>Bank passbook</li><li>Photo aur mobile number</li></ul><h3>Kaise karein</h3><ol><li>Official SSPY portal kholein</li><li>Vriddhavastha Pension chunein</li><li>Jaankari bharkar dastavej upload karein</li><li>Submit karke panjikaran number note karein</li><li>Portal par sthiti dekhte rahein aur jaanch me sahyog karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, pension dilane ke naam par paisa ya OTP na dein. Rakam aur aay seema badal sakti hai, antim jaankari SSPY portal aur jila samaj kalyan karyalaya ki hi maani jayegi.</p>",
+    "en": "<p>UP Old Age Pension, also called Vriddhavastha Pension, is for poor elderly residents aged 60 years or more. As per confirmed information the pension is Rs 1,000 a month and money generally comes quarterly as Rs 3,000 by DBT into the bank account. News of a rise to Rs 1,500 has appeared, but until a government order and the new amount show on the portal, do not treat it as certain. Income limits differ for rural and urban areas, so confirm the current limit on the portal or at the block office before applying. An Aadhaar-linked bank account and correct age proof are essential.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Vriddhavastha Pension, UP</td></tr><tr><th>Amount</th><td>Rs 1,000 monthly, quarterly Rs 3,000 DBT</td></tr><tr><th>Age</th><td>60 years or more</td></tr><tr><th>Apply</th><td>Online on SSPY portal</td></tr><tr><th>Increase</th><td>Accept only after government order</td></tr></table><h3>Eligibility</h3><ul><li>Applicant is UP resident aged 60 or more</li><li>Family income within fixed limit, confirm current limit</li><li>Bank account linked with Aadhaar</li><li>No other government pension, check rules</li></ul><h3>Required documents</h3><ul><li>Aadhaar card</li><li>Age proof such as family register or education paper</li><li>Income certificate</li><li>Bank passbook</li><li>Photo and mobile number</li></ul><h3>How to apply</h3><ol><li>Open the official SSPY portal</li><li>Select Old Age Pension</li><li>Fill details and upload documents</li><li>Submit and note registration number</li><li>Check status on portal and cooperate in verification</li></ol><h3>Please note</h3><p>Do not give money or OTP to anyone promising pension. Amount and income limit can change; only SSPY portal and district social welfare office information is final.</p>"
+  }
+},
+{
+  "id": "up-divyang-pension-yojana",
+  "category": "yojana",
+  "column": "govt",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Divyang Pension 2026: 1000 Mahina, Online Aavedan Karein",
+    "en": "UP Divyang Pension 2026: Rs 1,000 Monthly, Apply Online"
+  },
+  "excerpt": {
+    "hi": "UP Divyang Pension me 40 pratishat ya zyada divyangta wale paatra vyakti ko 1,000 rupaye mahina milta hai. Aavedan SSPY portal par online hota hai.",
+    "en": "UP Divyang Pension gives Rs 1,000 a month to eligible persons with 40 percent or more disability through online SSPY application."
+  },
+  "tags": [
+    "up divyang pension",
+    "viklang pension up",
+    "online aavedan kaise karein",
+    "sspy pension",
+    "1000 pension divyang",
+    "divyang sahayata",
+    "divyang pension yojna"
+  ],
+  "official": {
+    "name": "Divyangjan Sashaktikaran Vibhag, UP Sarkar",
+    "url": "https://www.uphwd.gov.in/hi/article/viklang-pension"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Divyang Pension 2026 | 1000 Mahina Online Aavedan",
+      "description": "UP Divyang Pension me 1,000 rupaye mahina, 40 pratishat divyangta, aay seema, dastavej aur SSPY portal par online aavedan ki poori jaankari yahan padhein.",
+      "keywords": "up divyang pension, viklang pension online, sspy divyang aavedan, divyang 1000 pension, up pension yojana"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Divyang Pension nirashrit divyangjan ke bharan-poshan ke liye hai. Vibhag ki official jaankari ke hisaab se 18 saal poore kar chuke aur kam se kam 40 pratishat divyangta wale paatra vyakti ko 1,000 rupaye har mahine anudaan milta hai, paisa Aadhaar se jude bank khaate me jata hai. Parivaar aay graameen kshetra me 46,080 rupaye aur shahari kshetra me 56,460 rupaye prati varsh ki seema ke andar honi chahiye, phir bhi aavedan se pehle taaza niyam portal par confirm karein. 1,500 rupaye badhotri ki khabar ko sarkari aadesh aane tak pakka na maanein. Divyangta praman patra saksham adhikari se bana hona chahiye.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Divyang Pension, UP</td></tr><tr><th>Rakam</th><td>1,000 rupaye mahina</td></tr><tr><th>Divyangta</th><td>Kam se kam 40 pratishat</td></tr><tr><th>Umar</th><td>18 saal ya zyada</td></tr><tr><th>Aavedan</th><td>Online, SSPY portal par</td></tr></table><h3>Yogyata</h3><ul><li>Aavedak UP ka nivaasi aur 18 saal ya zyada umar ka ho</li><li>Divyangta 40 pratishat ya zyada pramanit ho</li><li>Parivaar aay tay seema ke andar ho</li><li>Bank khaata Aadhaar se juda ho</li></ul><h3>Zaroori dastavej</h3><ul><li>Aadhaar card</li><li>Divyangta praman patra</li><li>Aay praman patra</li><li>Bank passbook</li><li>Photo aur mobile number</li></ul><h3>Kaise karein</h3><ol><li>Official SSPY portal kholein</li><li>Divyang Pension shreni chunein</li><li>Jaankari bharkar dastavej upload karein</li><li>Submit karke panjikaran number note karein</li><li>Portal par sthiti dekhein aur jaanch me sahyog karein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, pension ke naam par paisa ya OTP na dein. Rakam sarkar samay-samay par badal sakti hai, isliye antim rakam SSPY portal aur jila divyangjan karyalaya se confirm karein.</p>",
+    "en": "<p>UP Divyang Pension is for maintenance support of destitute persons with disabilities. As per official department information, an eligible person who has completed 18 years and has at least 40 percent disability gets Rs 1,000 a month, paid into an Aadhaar-linked bank account. Family income should be within Rs 46,080 a year in rural areas and Rs 56,460 in urban areas, yet confirm current rules on the portal before applying. Do not treat news of a rise to Rs 1,500 as certain until a government order comes. The disability certificate must be issued by a competent authority.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Divyang Pension, UP</td></tr><tr><th>Amount</th><td>Rs 1,000 per month</td></tr><tr><th>Disability</th><td>At least 40 percent</td></tr><tr><th>Age</th><td>18 years or more</td></tr><tr><th>Apply</th><td>Online on SSPY portal</td></tr></table><h3>Eligibility</h3><ul><li>Applicant is UP resident aged 18 or more</li><li>Disability certified at 40 percent or more</li><li>Family income within fixed limit</li><li>Bank account linked with Aadhaar</li></ul><h3>Required documents</h3><ul><li>Aadhaar card</li><li>Disability certificate</li><li>Income certificate</li><li>Bank passbook</li><li>Photo and mobile number</li></ul><h3>How to apply</h3><ol><li>Open the official SSPY portal</li><li>Select Divyang Pension category</li><li>Fill details and upload documents</li><li>Submit and note registration number</li><li>Check status on portal and cooperate in verification</li></ol><h3>Please note</h3><p>Do not give money or OTP in the name of pension. Government can revise the amount from time to time, so confirm the final amount on SSPY portal and district divyangjan office.</p>"
+  }
+},
+{
+  "id": "up-kisan-durghatna-bima",
+  "category": "kisan",
+  "column": "farmer",
+  "state": "up",
+  "date": "2026-12-24",
+  "title": {
+    "hi": "UP Kisan Durghatna Yojana: 5 Lakh Tak Sahayata, Aavedan Karein",
+    "en": "UP Farmer Accident Scheme: Up to Rs 5 Lakh Assistance"
+  },
+  "excerpt": {
+    "hi": "UP Mukhyamantri Krishak Durghatna Kalyan Yojana me durghatna me mrityu ya sthayi divyangta par kisan parivaar ko 5 lakh rupaye tak sahayata milti hai, bina premium ke.",
+    "en": "UP Krishak Durghatna Kalyan Yojana gives farmer families up to Rs 5 lakh for accidental death or permanent disability, with no premium."
+  },
+  "tags": [
+    "kisan durghatna yojana",
+    "krishak durghatna kalyan",
+    "kisan bima up",
+    "online aavedan kaise karein",
+    "5 lakh kisan sahayata",
+    "tehsil aavedan",
+    "kisan durghatna yojna"
+  ],
+  "official": {
+    "name": "Rajasva Vibhag, UP Sarkar",
+    "url": "https://up.gov.in/"
+  },
+  "meta": {
+    "seo": {
+      "title": "UP Kisan Durghatna Yojana | 5 Lakh Tak Sahayata Aavedan",
+      "description": "UP Krishak Durghatna Kalyan Yojana me 5 lakh tak sahayata, yogyata, dastavej, samay seema aur tehsil me aavedan karne ka sahi tarika yahan padhein.",
+      "keywords": "up kisan durghatna yojana, krishak durghatna kalyan, kisan 5 lakh sahayata, farmer accident scheme up, tehsil aavedan"
+    }
+  },
+  "body": {
+    "hi": "<p>UP Mukhyamantri Krishak Durghatna Kalyan Yojana kisan parivaaron ke liye suraksha kavach hai. Ye fasal bima nahi hai aur isme kisan ko koi premium ya panjikaran nahi karna hota. Durghatna me mrityu ya poori sthayi divyangta par 5 lakh rupaye, ek haath, ek pair ya ek aankh ki kshati ya 50 pratishat se zyada divyangta par 2.5 lakh aur 25 se 50 pratishat divyangta par 1.25 lakh rupaye tak sahayata ka pravdhaan hai. Aavedan samay par karna sabse zaroori hai, aam taur par durghatna ke 45 din ke andar tehsil me aavedan diya jata hai aur vishesh sthiti me samay badh sakta hai, isliye der na karein aur jila prashasan se taaza samay seema confirm karein.</p><h3>Mukhya jaankari</h3><table class=\"info-table\"><tr><th>Yojana</th><td>Mukhyamantri Krishak Durghatna Kalyan Yojana</td></tr><tr><th>Adhiktam sahayata</th><td>5 lakh rupaye</td></tr><tr><th>Premium</th><td>Koi nahi</td></tr><tr><th>Umar</th><td>Durghatna ke samay 18 se 70 saal</td></tr><tr><th>Aavedan</th><td>Tehsil / Jila prashasan ke dwara</td></tr></table><h3>Yogyata</h3><ul><li>Kisan UP ka nivaasi aur khatedar, sah-khatedar, patta ya batai par kheti karne wala ho</li><li>Durghatna ke samay umar 18 se 70 saal ke beech ho</li><li>Mrityu ya divyangta durghatna se hui ho, beemari se nahi</li><li>Parivaar ke kamaau sadasya bhi niyam ke hisaab se shaamil ho sakte hain</li></ul><h3>Zaroori dastavej</h3><ul><li>Mrityu praman patra ya divyangta praman patra</li><li>FIR ya panchnama</li><li>Khatauni ya kisan hone ka saboot</li><li>Aadhaar aur bank passbook</li><li>Varis ka saboot, mrityu mamle me</li></ul><h3>Kaise karein</h3><ol><li>Durghatna ki soochna police aur tehsil ko dein</li><li>FIR, panchnama aur chikitsa kagaz surakshit rakhein</li><li>Tehsildar ya lekhpal ke paas aavedan dein</li><li>Jaanch me sahyog karke raseed lein</li><li>Sahayata ki sthiti tehsil aur jila karyalaya se poochhte rahein</li></ol><h3>Dhyaan dein</h3><p>Dhyaan dein, anya sarkari yojana se mili rakam samayojit ho sakti hai, isliye kul rakam har mamle me ek jitni nahi hogi. Samay seema aur niyam badal sakte hain, antim jaankari tehsil aur jila prashasan se hi lein. Kisi agent ko paisa na dein.</p>",
+    "en": "<p>UP Mukhyamantri Krishak Durghatna Kalyan Yojana is a safety cover for farmer families. It is not crop insurance and the farmer pays no premium or registration. Assistance is Rs 5 lakh for accidental death or complete permanent disability, Rs 2.5 lakh for loss of one hand, one foot or one eye or disability above 50 percent, and Rs 1.25 lakh for disability between 25 and 50 percent. Applying on time is most important; generally the application is given at the tehsil within 45 days of the accident and time may be extended in special cases, so do not delay and confirm the current time limit with district administration.</p><h3>Key information</h3><table class=\"info-table\"><tr><th>Scheme</th><td>Mukhyamantri Krishak Durghatna Kalyan Yojana</td></tr><tr><th>Maximum help</th><td>Rs 5 lakh</td></tr><tr><th>Premium</th><td>None</td></tr><tr><th>Age</th><td>18 to 70 years at accident</td></tr><tr><th>Apply</th><td>Through tehsil / district administration</td></tr></table><h3>Eligibility</h3><ul><li>Farmer is UP resident landholder, co-holder, lease or sharecropper</li><li>Age between 18 and 70 at time of accident</li><li>Death or disability caused by accident, not illness</li><li>Earning family members may be included under rules</li></ul><h3>Required documents</h3><ul><li>Death certificate or disability certificate</li><li>FIR or panchnama</li><li>Land record or proof of being a farmer</li><li>Aadhaar and bank passbook</li><li>Heir proof in death case</li></ul><h3>How to apply</h3><ol><li>Inform police and tehsil about the accident</li><li>Keep FIR, panchnama and medical papers safe</li><li>Submit application to tehsildar or lekhpal</li><li>Cooperate in enquiry and take receipt</li><li>Keep asking assistance status at tehsil and district office</li></ol><h3>Please note</h3><p>Amount received from another government scheme may be adjusted, so total may differ by case. Time limit and rules can change; take final information only from tehsil and district administration. Do not pay any agent.</p>"
+  }
+}
+];
   NEW.forEach(function (p) {
     if (!byId[p.id]) window.SITE_POSTS.push(p);
   });
