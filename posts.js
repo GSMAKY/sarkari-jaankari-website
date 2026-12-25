@@ -10284,3 +10284,46 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     }
   });
 })();
+
+/* SEO-RUN12-FRESH (25 Dec 2026): NDA/CDS I 2027 form band sthiti saaf. */
+(function () {
+  var F = {
+    "upsc-nda-bharti": {
+      titleHi: "UPSC NDA Bharti: 12vi ke baad Army, Navy, Air Force officer entry, form band",
+      titleEn: "UPSC NDA Recruitment: Officer Entry to Army, Navy and Air Force After Class 12, Form Closed",
+      excerptHi: "NDA aur Naval Academy Pariksha (I) 2027 ke liye aavedan ki antim tithi 24 December 2026 shaam 6 baje beet chuki hai, form ab band hai. Agla vigyapan upsconline.nic.in par dekhein.",
+      excerptEn: "The last date to apply for the NDA and Naval Academy Examination (I) 2027 was 24 December 2026, 6 PM, and applications are now closed. Watch upsconline.nic.in for the next notification.",
+      lastDate: "Form band (24 December 2026)",
+      noticeHi: "<p><b>Stithi update (25 December 2026):</b> NDA/NA (I) 2027 ke liye aavedan ki antim tithi 24 December 2026 shaam 6 baje beet chuki hai, isliye form ab band hai. Jin ummeedvaaron ne form bhara hai ve likhit pariksha (11 April 2027 prastavit) ki taiyari karein; naye ummeedvaar agla vigyapan UPSC ki official website par dekhein.</p>",
+      noticeEn: "<p><b>Status update (25 December 2026):</b> The last date to apply for NDA/NA (I) 2027 was 24 December 2026, 6 PM, so applications are now closed. Candidates who applied should prepare for the written examination (scheduled 11 April 2027); new candidates should watch UPSC's official website for the next notification.</p>"
+    },
+    "upsc-cds-bharti": {
+      titleHi: "UPSC CDS Bharti: Graduation ke baad IMA, INA, AFA, OTA officer entry, form band",
+      titleEn: "UPSC CDS Recruitment: IMA, INA, AFA and OTA Officer Entry After Graduation, Form Closed",
+      excerptHi: "Combined Defence Services (I) 2027 ke liye aavedan ki antim tithi 24 December 2026 shaam 6 baje beet chuki hai, form ab band hai. Agla vigyapan upsconline.nic.in par dekhein.",
+      excerptEn: "The last date to apply for the Combined Defence Services (I) 2027 was 24 December 2026, 6 PM, and applications are now closed. Watch upsconline.nic.in for the next notification.",
+      lastDate: "Form band (24 December 2026)",
+      noticeHi: "<p><b>Stithi update (25 December 2026):</b> CDS (I) 2027 ke liye aavedan ki antim tithi 24 December 2026 shaam 6 baje beet chuki hai, isliye form ab band hai. Jin ummeedvaaron ne form bhara hai ve likhit pariksha (11 April 2027 prastavit) ki taiyari karein; naye ummeedvaar agla vigyapan UPSC ki official website par dekhein.</p>",
+      noticeEn: "<p><b>Status update (25 December 2026):</b> The last date to apply for CDS (I) 2027 was 24 December 2026, 6 PM, so applications are now closed. Candidates who applied should prepare for the written examination (scheduled 11 April 2027); new candidates should watch UPSC's official website for the next notification.</p>"
+    }
+  };
+  window.SITE_POSTS.forEach(function (p) {
+    var f = F[p.id];
+    if (!f) return;
+    p.title.hi = f.titleHi; p.title.en = f.titleEn;
+    p.excerpt.hi = f.excerptHi; p.excerpt.en = f.excerptEn;
+    if (p.meta && p.meta.seo) p.meta.seo.title = f.titleHi;
+    if (p.jobInfo) {
+      p.jobInfo.lastDate = f.lastDate;
+      if (p.jobInfo.dates && p.jobInfo.dates[1]) p.jobInfo.dates[1] = "Aavedan ki antim tithi: 24 December 2026 (form band)";
+    }
+    p.body.hi = f.noticeHi + p.body.hi
+      .replace("aavedan ki antim tithi badhakar 24 December 2026 shaam 6 baje tak kar di gayi hai, isliye yogy ummeedvaar turant form bharein", "aavedan ki antim tithi 24 December 2026 shaam 6 baje thi, jo beet chuki hai")
+      .replace("aavedan ki antim tithi 24 December 2026 shaam 6 baje tak hai", "aavedan ki antim tithi 24 December 2026 shaam 6 baje thi, jo beet chuki hai")
+      .replace("bina der kiye form bharein", "taiyari jaari rakhein");
+    p.body.en = f.noticeEn + p.body.en
+      .replace("the last date to apply has been extended to 24 December 2026, 6 PM, so eligible candidates should apply immediately", "the last date to apply was 24 December 2026, 6 PM, which has passed")
+      .replace("the last date to apply is 24 December 2026, 6 PM", "the last date to apply was 24 December 2026, 6 PM, which has passed")
+      .replace("eligible candidates should apply without delay", "applicants should continue their preparation");
+  });
+})();

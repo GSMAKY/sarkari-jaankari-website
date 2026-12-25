@@ -135,3 +135,17 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js + app.js pass, 861 posts, 861 unique id, duplicate seo description 0 (861 unique), seo description <90 akshar wali 0.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
 - Agla kadam: priority 3 poora. Ab priority 4 freshness (band form/last-date guzri posts par saaf note, official source se) ya priority 5 speed (posts.js ~4 MB split/lazy — app.js ka bada refactor, dhyaan se), ya priority 1 ka bacha prerender/static HTML agar index na aaye.
+- Upload commit: 954477f. Live verify PASS (25 Dec ~19:37 IST): homepage 861+ posts, /post/krishi-yantra-subsidy-smam sahi title/body ke saath khula, live app.js me seo12 cache version (seo11 kahin nahi). (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 12 — 25 Dec 2026, ~23:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified aur sitemap Success submit 24 Dec ko ho chuka hai (memory ke anusaar); Google index me samay lag raha hai, jhootha rank daava nahi.
+- Posts kul: 861. Priority 3 poora ho chuka tha, is run me priority 4 freshness + priority 2 internal linking ka bacha hissa.
+- Kiya gaya:
+  1. Freshness: UPSC NDA aur CDS (I) 2027 ki antim tithi 24 Dec 2026 shaam 6 baje beet chuki thi, par title/excerpt/body ab bhi "aaj antim tithi / turant form bharein" keh rahe the — dono posts ka title (hi+en), excerpt, seo title, jobInfo lastDate/dates aur body ki shuruaat "form band" sthiti par saaf ki, body ke upar 25 Dec sthiti-update note joda (likhit pariksha 11 April 2027 prastavit, agla vigyapan official site par). Tathya sirf post ke apne diye hue, kuch invent nahi. Script: seo-fix-run12.js (local).
+  2. Internal linking (crawlable): index.html footer me 7 category + /tools ke seedhe link (har page par dikhte hain, JS bina bhi Google follow kar sakta hai) aur noscript block me category + 18 flagship post (PM Kisan, Ayushman, UP Police SI/Constable, Aadhaar, PAN, ration, PM Awas, SSC GD, RRB NTPC, scholarship, voter ID, Vishwakarma, Ladli Behna, KCC, driving licence, Surya Ghar, NSP) ke seedhe /post/ link.
+  3. Sitemap lastmod: homepage + NDA + CDS post 2026-12-25.
+  4. Cache version 20261225-seo12 -> 20261225-seo13 (index.html + app.js tools loader).
+- Note (agli freshness): PPF Oct-Dec 2026 dar, Floating Rate Bond Jul-Dec 2026 dar aur RoDTEP vistar 31 Dec 2026 tak hain — 1 Jan 2027 ke aas-paas inki sthiti official source se check karke update karni hai. UP Police SI (4 Jan 2027) aur Constable (10 Jan 2027) form abhi khule hain.
+- Test: node --check posts.js + app.js pass, 861 posts, 861 unique id, duplicate seo description 0, sitemap XML parse pass, local server par footer links + seo13 dikhe.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, sitemap.xml, seo-rank-log.md), phir live verify.
+- Agla kadam: priority 5 speed (posts.js ~4 MB split/lazy — app.js ka bada refactor, dhyaan se) ya priority 1 ka bacha prerender/static HTML agar index na aaye; 31 Dec ke baad PPF/bond/RoDTEP freshness.
