@@ -125,3 +125,13 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js + app.js pass, 861 posts, 861 unique id, duplicate seo description 0 (853 unique).
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
 - Agla kadam: no-seo bachi aakhri 8 posts (kisan/mahila) ka batch khatm karke priority 4 freshness / priority 5 speed (posts.js ~4 MB split/lazy) par jana.
+- Upload commit: b226b4b. Live verify PASS (25 Dec ~15:33 IST): homepage 861+ posts, /post/pm-surakshit-matritva-abhiyan sahi title/body ke saath khula, live app.js me seo11 cache version (seo10 kahin nahi). (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 11 — 25 Dec 2026, ~19:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified aur sitemap Success submit 24 Dec ko ho chuka hai (memory ke anusaar); Google index me samay lag raha hai, jhootha rank daava nahi.
+- Posts kul: 861.
+- Kiya gaya (priority 3 ka aakhri batch — poora): meta.seo.description bina wali aakhri 8 posts (Krishi Yantra SMAM, PMFME, Madhumakkhi Honey Mission, PM Kisan Maandhan, Kisan FPO, Beti Bachao Beti Padhao, Sakhi Niwas, Mahila E-Haat) me meta.seo (title/description/keywords) joda — description unique, keyword-first, 120-165 akshar, tathya sirf post ke title/tags/excerpt se. Script: seo-fix-run11.js (local). No-seo posts 8 se 0 — ab saari 861 posts me unique meta description hai.
+- Cache version 20261225-seo11 -> 20261225-seo12 (index.html + app.js tools loader).
+- Test: node --check posts.js + app.js pass, 861 posts, 861 unique id, duplicate seo description 0 (861 unique), seo description <90 akshar wali 0.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
+- Agla kadam: priority 3 poora. Ab priority 4 freshness (band form/last-date guzri posts par saaf note, official source se) ya priority 5 speed (posts.js ~4 MB split/lazy — app.js ka bada refactor, dhyaan se), ya priority 1 ka bacha prerender/static HTML agar index na aaye.

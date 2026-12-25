@@ -10233,3 +10233,54 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     }
   });
 })();
+
+/* SEO-RUN11-META (25 Dec 2026): aakhri 8 posts ka meta description. */
+(function () {
+  var M = {
+  "krishi-yantra-subsidy-smam": {
+    "title": "Krishi Yantra Subsidy (SMAM): Tractor aur Machine par 40-50% Tak Anudan",
+    "description": "Krishi Yantra Subsidy SMAM me chhote, SC/ST aur mahila kisanon ko machine par 50% tak, anya kisanon ko 40% tak anudan mil sakta hai: aavedan jaanein.",
+    "keywords": "SMAM, krishi yantra, tractor subsidy, machine anudan, agrimachinery"
+  },
+  "pmfme-khadya-prasanskaran-yojana": {
+    "title": "PMFME Yojana: Khadya Prasanskaran Unit par 35% Subsidy, 10 Lakh Tak",
+    "description": "PMFME Yojana me achaar, masala, aata ya tel jaisi khadya prasanskaran unit par 35% credit-linked subsidy, 10 lakh tak mil sakti hai: shartein jaanein.",
+    "keywords": "PMFME, food processing, khadya prasanskaran, ODOP, subsidy"
+  },
+  "madhumakkhi-palan-honey-mission": {
+    "title": "Madhumakkhi Palan: Honey Mission me 50-75% Tak Sahayata, Registration Kaise Karein",
+    "description": "Madhumakkhi Palan Honey Mission me 50 se 75% tak sahayata mil sakti hai: NBHM dar, Madhukranti registration aur shahad ke saath fasal laabh jaanein.",
+    "keywords": "madhumakkhi palan, honey mission, NBHM, shahad, Madhukranti"
+  },
+  "pm-kisan-maandhan-yojana": {
+    "title": "PM Kisan Maandhan Yojana: 55-200 Rupaye Mahina Jama, 60 Saal ke Baad 3,000 Pension",
+    "description": "PM Kisan Maandhan Yojana me 18 se 40 saal ke chhote kisan 55 se 200 rupaye mahina jama karke 60 saal ke baad 3,000 pension pa sakte hain: jaanein.",
+    "keywords": "PM Kisan Maandhan, kisan pension, PM-KMY, maandhan"
+  },
+  "kisan-fpo-gathan-yojana": {
+    "title": "Kisan FPO Gathan Yojana: Samooh Banakar Behtar Daam aur Loan ki Suvidha",
+    "description": "Kisan FPO Gathan Yojana me samooh banakar behtar daam aur loan suvidha milti hai: equity grant, management sahayata aur vartaman sthiti yahan jaanein.",
+    "keywords": "FPO, kisan samooh, SFAC, equity grant, credit guarantee"
+  },
+  "beti-bachao-beti-padhao": {
+    "title": "Beti Bachao Beti Padhao: Yojana ka Asli Maksad, Cash ka Vaada Kyun Galat Hai",
+    "description": "Beti Bachao Beti Padhao yojana beti ki suraksha aur shiksha ke liye jila star par chalti hai, vyaktigat cash ke liye nahi: sahi jaankari yahan jaanein.",
+    "keywords": "Beti Bachao Beti Padhao, BBBP, Mission Shakti, beti shiksha"
+  },
+  "sakhi-niwas-working-women-hostel": {
+    "title": "Sakhi Niwas: Kaamkaji Mahilaon ke Liye Surakshit Hostel, Aay Seema aur Aavedan",
+    "description": "Sakhi Niwas kaamkaji mahilaon ke liye surakshit aur sasta hostel hai: doosre shahar me naukri ya training par aay seema aur aavedan prakriya jaanein.",
+    "keywords": "Sakhi Niwas, working women hostel, Mission Shakti, mahila hostel"
+  },
+  "mahila-e-haat": {
+    "title": "Mahila E-Haat: Mahilaon ke Utpaad ke Liye Online Bazaar, Vartaman Sthiti Bhi Janiye",
+    "description": "Mahila E-Haat mahila udyamiyon aur SHG utpaad online dikhane ka manch tha: iska tarika aur portal ki vartaman sthiti par savdhani yahan jaanein.",
+    "keywords": "Mahila E-Haat, mahila udyami, SHG, online bazaar, RMK"
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (M[p.id] && !(p.meta && p.meta.seo && p.meta.seo.description)) {
+      p.meta = p.meta || {}; p.meta.seo = M[p.id];
+    }
+  });
+})();
