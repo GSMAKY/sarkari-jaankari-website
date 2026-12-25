@@ -115,3 +115,13 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js + app.js pass, 861 posts, 861 unique id, duplicate seo description 0 (828 unique).
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
 - Agla kadam: no-seo bachi 33 posts ka agla batch (25 + 8), phir priority 4 freshness / priority 5 speed (posts.js ~4 MB split/lazy).
+- Upload commit: 9631e96. Live verify PASS (25 Dec ~11:35 IST): homepage 861+ posts, /post/aadhaar-pvc-card-order sahi title/body ke saath khula, live app.js me seo10 cache version (roz3 kahin nahi). (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 10 — 25 Dec 2026, ~15:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified aur sitemap Success submit 24 Dec ko ho chuka hai (memory ke anusaar); Google index me samay lag raha hai, jhootha rank daava nahi.
+- Posts kul: 861.
+- Kiya gaya (priority 3 ka agla batch): meta.seo.description bina wali agli 25 posts (PM Surakshit Matritva, Rashtriya Arogya Nidhi, PM National Dialysis, Mission Vatsalya, DDU-GKY, PM-DAKSH, Voter ID Form 8, PAN Sudhar, RC Transfer, UP Police Satyapan, Charitra Praman Patra, Uttaradhikari, Janm Praman Patra Sudhar, Post Matric SC, AICTE Pragati, INSPIRE SHE, PM Research Fellowship, Begum Hazrat Mahal, Post Office MIS, Post Office Time Deposit, RBI Retail Direct, PM Vaya Vandana, Floating Rate Savings Bond, PM AASHA, RKVY) me meta.seo (title/description/keywords) joda — description unique, keyword-first, 120-165 akshar, tathya sirf post ke title/tags/excerpt se. Band/merger wali sthiti (PM Vaya Vandana band, Begum Hazrat Mahal mili hui) description me saaf likhi (freshness). Script: seo-fix-run10.js (local). No-seo posts 33 se 8.
+- Cache version 20261225-seo10 -> 20261225-seo11 (index.html + app.js tools loader).
+- Test: node --check posts.js + app.js pass, 861 posts, 861 unique id, duplicate seo description 0 (853 unique).
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
+- Agla kadam: no-seo bachi aakhri 8 posts (kisan/mahila) ka batch khatm karke priority 4 freshness / priority 5 speed (posts.js ~4 MB split/lazy) par jana.

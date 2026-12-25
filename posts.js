@@ -10097,3 +10097,139 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     }
   });
 })();
+
+/* SEO-RUN10-META (25 Dec 2026): agli 25 posts ka meta description. */
+(function () {
+  var M = {
+  "pm-surakshit-matritva-abhiyan": {
+    "title": "PM Surakshit Matritva Abhiyan: Har Mahine Ki 9 Tareekh Ko Muft Garbh Jaanch",
+    "description": "PM Surakshit Matritva Abhiyan PMSMA me har mahine ki 9 tareekh ko sarkari kendra par garbh jaanch, test aur dawa muft milti hai: yogyata aur tarika jaanein.",
+    "keywords": "PMSMA, garbh jaanch, matritva, 9 tareekh"
+  },
+  "rashtriya-arogya-nidhi": {
+    "title": "Rashtriya Arogya Nidhi: Gambheer Bimari Ke Ilaaj Ke Liye 15 Lakh Tak Sahayta",
+    "description": "Rashtriya Arogya Nidhi RAN me BPL mareez ko sarkari super-speciality aspatal me gambheer bimari ke ilaaj ke liye 15 lakh tak sahayta mil sakti hai.",
+    "keywords": "Rashtriya Arogya Nidhi, RAN, ilaaj sahayta, BPL"
+  },
+  "pm-national-dialysis-programme": {
+    "title": "PM National Dialysis Programme: BPL Mareezon Ke Liye Muft Dialysis",
+    "description": "PM National Dialysis Programme me gurda rog ke BPL mareezon ko jila aspatal ke dialysis kendra par muft haemodialysis milta hai: tarika yahan jaanein.",
+    "keywords": "PMNDP, dialysis, gurda rog, muft ilaaj"
+  },
+  "mission-vatsalya": {
+    "title": "Mission Vatsalya: Bachchon Ki Suraksha, Sponsorship Aur Child Helpline 1098",
+    "description": "Mission Vatsalya bachchon ki suraksha ke liye sponsorship, foster care aur sanstha dekhbhal deta hai: Child Helpline 1098 par madad kaise milegi jaanein.",
+    "keywords": "Mission Vatsalya, child helpline 1098, bachcha suraksha, sponsorship"
+  },
+  "ddu-gky-kaushal-rozgar": {
+    "title": "DDU-GKY: Grameen Yuvaon Ke Liye Muft Kaushal Prashikshan Aur Rozgar",
+    "description": "DDU-GKY me 15 se 35 saal ke garib grameen yuvaon ko muft kaushal prashikshan ke saath naukri placement se jodne ka lakshya hai: judne ka tarika jaanein.",
+    "keywords": "DDU-GKY, kaushal prashikshan, grameen rozgar, placement"
+  },
+  "pm-daksh-yojana": {
+    "title": "PM-DAKSH Yojana: SC, OBC Aur Safai Karmiyon Ke Liye Muft Kaushal Prashikshan",
+    "description": "PM-DAKSH Yojana me 18 se 45 saal ke SC, OBC aur safai karmi samoohon ko muft kaushal prashikshan aur niyam anusar stipend milta hai: jaankari yahan.",
+    "keywords": "PM-DAKSH, kaushal prashikshan, SC OBC, stipend"
+  },
+  "voter-id-sudhar-form-8": {
+    "title": "Voter ID Sudhar Form 8: Naam, Pata, Photo Kaise Theek Karein",
+    "description": "Voter ID Sudhar Form 8 se naam, pata aur photo ki galti online bina fees theek hoti hai: Election Commission portal par aavedan ka poora tarika jaanein.",
+    "keywords": "voter id, form 8, epic, election commission"
+  },
+  "pan-card-sudhar": {
+    "title": "PAN Card Sudhar Online: Naam, Janm Tithi, Photo Kaise Badlein",
+    "description": "PAN Card Sudhar online Protean aur UTIITSL se hota hai: naam, janm tithi aur photo badlein, PAN number wahi rahega, prakriya aur savdhani yahan jaanein.",
+    "keywords": "pan card, pan correction, protean, utiitsl"
+  },
+  "vahan-rc-transfer": {
+    "title": "Vahan RC Transfer: Dusre ke Naam Gaadi Kaise Karein",
+    "description": "Vahan RC Transfer purani gaadi kharidne par zaroor karwayein: Form 29, 30, fees aur samay seema ke saath Parivahan RTO prakriya ki poori jaankari yahan.",
+    "keywords": "rc transfer, parivahan, vahan, rto"
+  },
+  "police-satypan-praman-patra-up": {
+    "title": "UP Police Satyapan: Kirayedaar, Karmchari aur Ghar Kamgar Verification",
+    "description": "UP Police Satyapan kirayedaar, karmchari aur ghar kamgar ke liye UPCOP app aur CCTNS portal se online hota hai: verification ka tarika yahan jaanein.",
+    "keywords": "police verification, upcop, cctns, up police"
+  },
+  "charitra-praman-patra-up": {
+    "title": "Charitra Praman Patra UP: Police Character Certificate Kaise Banwayein",
+    "description": "Charitra Praman Patra UP me naukri aur bharti ke liye police character certificate online CCTNS portal se kaise milega, poori prakriya yahan jaanein.",
+    "keywords": "character certificate, charitra praman patra, up police, cctns"
+  },
+  "uttaradhikari-praman-patra-up": {
+    "title": "Uttaradhikari Praman Patra UP: Varis Praman Patra Kaise Banwayein",
+    "description": "Uttaradhikari Praman Patra UP tehsil se banta hai: bank, pension aur beema daave ke liye varis praman patra banwane ki prakriya aur dastavej jaanein.",
+    "keywords": "uttaradhikari, legal heir, varis, tehsil"
+  },
+  "janm-praman-patra-sudhar": {
+    "title": "Janm Praman Patra Sudhar: Naam aur Janm Tithi Kaise Theek Karein",
+    "description": "Janm Praman Patra Sudhar me naam jodna aur naam ya janm tithi badalna alag-alag prakriya hai: CRS par galti theek karne ka sahi tarika yahan jaanein.",
+    "keywords": "birth certificate, janm praman patra, crs, correction"
+  },
+  "post-matric-sc-scholarship": {
+    "title": "Post Matric SC Scholarship: Class 10 ke baad fees aur allowance kaise mile",
+    "description": "Post Matric SC Scholarship me Class 11 se aage ki padhai par non-refundable fees aur saalana academic allowance milta hai: aay seema aur NSP aavedan jaanein.",
+    "keywords": "post matric scholarship, sc scholarship, nsp, scholarships.gov.in, chhatravritti"
+  },
+  "aicte-pragati-scholarship": {
+    "title": "AICTE Pragati Scholarship: Technical padhai wali ladkiyon ko Rs 50,000 saalana",
+    "description": "AICTE Pragati Scholarship technical degree ya diploma padhne wali ladkiyon ko saalana 50,000 rupaye deti hai: aay seema 8 lakh, NSP aavedan jaanein.",
+    "keywords": "aicte pragati, girls scholarship, technical education, nsp, ladkiyon ki scholarship"
+  },
+  "inspire-she-scholarship": {
+    "title": "INSPIRE SHE Scholarship: Science padhne par Rs 5,000 mahina tak madad",
+    "description": "INSPIRE SHE Scholarship basic science me BSc ya integrated MSc chhatron ko saalana 60,000 rupaye aur mentorship grant deti hai: yogyata yahan jaanein.",
+    "keywords": "inspire scholarship, she, dst, science scholarship, bsc scholarship"
+  },
+  "pm-research-fellowship": {
+    "title": "PM Research Fellowship: PhD chhatron ko Rs 70,000 se Rs 80,000 mahina",
+    "description": "PM Research Fellowship PMRF me chune hue PhD chhatron ko 70,000 se 80,000 rupaye mahina aur saalana 2 lakh research grant milta hai: shartein jaanein.",
+    "keywords": "pmrf, pm research fellowship, phd fellowship, research, iit phd"
+  },
+  "begum-hazrat-mahal-scholarship": {
+    "title": "Begum Hazrat Mahal Scholarship: Sthiti pehle jaanein, purani khabar par aavedan na karein",
+    "description": "Begum Hazrat Mahal Scholarship ki sthiti pehle jaanein: ye 2022-23 se anya yojanaon me milayi gayi batayi gayi hai, purani khabar par aavedan na karein.",
+    "keywords": "begum hazrat mahal, minority girls scholarship, maef, class 9 12 scholarship"
+  },
+  "post-office-monthly-income-scheme": {
+    "title": "Post Office Monthly Income Scheme: Har mahine byaj, 5 saal me mool rakam wapas",
+    "description": "Post Office Monthly Income Scheme me ek baar jama karke har mahine byaj milta hai: Oct-Dec 2026 dar 7.4% rahi, seema single 9 lakh, joint 15 lakh.",
+    "keywords": "post office mis, monthly income scheme, pomis, bachat yojana, india post"
+  },
+  "post-office-time-deposit": {
+    "title": "Post Office Time Deposit: Bank FD jaisi bachat, 1 se 5 saal ke vikalp",
+    "description": "Post Office Time Deposit bank FD jaisi bachat hai, 1 se 5 saal ke vikalp ke saath: Oct-Dec 2026 me byaj dar 6.9% se 7.5% saalana ke beech rahi, jaanein.",
+    "keywords": "post office td, time deposit, post office fd, bachat, india post"
+  },
+  "rbi-retail-direct": {
+    "title": "RBI Retail Direct: Sarkari bond aur T-Bill seedha RBI se kaise kharidein",
+    "description": "RBI Retail Direct me aam niveshak sarkari bond aur T-Bill seedha RBI se kharid sakta hai: RDG khata muft, nyuntam nivesh aam taur par 10,000 se shuru.",
+    "keywords": "rbi retail direct, g-sec, t-bill, sarkari bond, nivesh"
+  },
+  "pm-vaya-vandana-yojana": {
+    "title": "PM Vaya Vandana Yojana band hai: Nayi policy nahi milegi, purani chalti rahegi",
+    "description": "PM Vaya Vandana Yojana band hai: 31 March 2023 ke baad nayi policy nahi milegi, purani chalti rahegi, koi nayi policy ka dawa kare to savdhaan rahein.",
+    "keywords": "pmvvy, pm vaya vandana, lic pension, varishth nagrik, band yojana"
+  },
+  "floating-rate-savings-bond": {
+    "title": "Floating Rate Savings Bond: 7 saal ka sarkari bond, byaj har 6 mahine badal sakta hai",
+    "description": "Floating Rate Savings Bond 7 saal ka sarkari bond hai: July-Dec 2026 byaj dar 8.05% saalana rahi, dar har 6 mahine me badal sakti hai, jaankari yahan.",
+    "keywords": "floating rate savings bond, rbi bond, sarkari bond, frsb, nivesh"
+  },
+  "pm-aasha-yojana": {
+    "title": "PM AASHA Yojana: Dalhan-Tilhan par MSP ka Suraksha Kavach",
+    "description": "PM AASHA Yojana dalhan-tilhan par MSP suraksha kavach hai: bhaav MSP se neeche gire to kharid ya keemat antar bhugtan mil sakta hai, registration jaanein.",
+    "keywords": "PM AASHA, MSP, dalhan, tilhan, NAFED, kisan"
+  },
+  "rashtriya-krishi-vikas-yojana": {
+    "title": "Rashtriya Krishi Vikas Yojana (RKVY): Rajya ke Project se Kisan ko Laabh Kaise Mile",
+    "description": "Rashtriya Krishi Vikas Yojana RKVY me kisan ko kendra se seedha paisa nahi milta: rajya sarkar project banati hai, laabh kahan se milega yahan samjhein.",
+    "keywords": "RKVY, PM-RKVY, krishi vikas, rajya yojana, kisan"
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (M[p.id] && !(p.meta && p.meta.seo && p.meta.seo.description)) {
+      p.meta = p.meta || {}; p.meta.seo = M[p.id];
+    }
+  });
+})();
