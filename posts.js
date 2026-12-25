@@ -9961,3 +9961,139 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     if (!byId[p.id]) window.SITE_POSTS.push(p);
   });
 })();
+
+/* SEO-RUN9-META (25 Dec 2026): agli 25 posts ka meta description. */
+(function () {
+  var M = {
+  "aadhaar-pvc-card-order": {
+    "title": "Aadhaar PVC Card order: myAadhaar se ghar baithe kaise mangwayein",
+    "description": "Aadhaar PVC Card order UIDAI ke myAadhaar portal se ghar baithe hota hai: wallet me rakhne layak mazboot plastic card ki fees 75 rupaye dikhayi gayi hai.",
+    "keywords": "aadhaar pvc, pvc card, myaadhaar, uidai, aadhaar order"
+  },
+  "national-savings-certificate-nsc-2026": {
+    "title": "National Savings Certificate (NSC): 5 Saal Ki Sarkari Bachat Yojana",
+    "description": "National Savings Certificate NSC post office ki 5 saal ki sarkari bachat yojana hai: byaj har saal judkar maturity par ek saath milta hai, dar check karein.",
+    "keywords": "NSC, National Savings Certificate, post office, bachat yojana, finance"
+  },
+  "kisan-vikas-patra-kvp-2026": {
+    "title": "Kisan Vikas Patra (KVP): Jama Rakam Maturity Par Dugni",
+    "description": "Kisan Vikas Patra KVP me jama rakam maturity par dugni hoti hai: dugna hone ki avadhi khata kholte samay ki byaj dar par nirbhar hai, vartaman dar jaanein.",
+    "keywords": "KVP, Kisan Vikas Patra, post office, bachat, finance"
+  },
+  "senior-citizens-savings-scheme-scss-2026": {
+    "title": "Senior Citizens Savings Scheme (SCSS): Buzurgon Ke Liye Timahi Byaj",
+    "description": "Senior Citizens Savings Scheme SCSS 60 saal ya adhik umr walon ke liye hai: ek-mushth jama par har timahi byaj, avadhi 5 saal, vartaman dar check karein.",
+    "keywords": "SCSS, senior citizen, varishth nagrik, post office, pension bachat"
+  },
+  "post-office-recurring-deposit-rd-2026": {
+    "title": "Post Office Recurring Deposit (RD): Har Mahine Chhoti Bachat",
+    "description": "Post Office Recurring Deposit RD me har mahine nishchit kist jama karke 5 saal me badi rakam jodi ja sakti hai: vartaman byaj dar official site par dekhein.",
+    "keywords": "post office RD, recurring deposit, mahina bachat, dak ghar, finance"
+  },
+  "income-tax-return-itr-e-filing-2026": {
+    "title": "Income Tax Return (ITR) E-Filing: Ghar Baithe Online Return Bharein",
+    "description": "Income Tax Return ITR e-filing aaykar vibhag ke official portal par muft hoti hai: sahi form chunein, pehle se bhari jaankari jaanchein, e-verify karein.",
+    "keywords": "ITR, income tax return, e-filing, aaykar, tax"
+  },
+  "pm-krishi-sinchai-yojana-per-drop-more-crop": {
+    "title": "PM Krishi Sinchai Yojana: Drip-Sprinkler par 55% tak subsidy, Per Drop More Crop me kaise milegi",
+    "description": "PM Krishi Sinchai Yojana Per Drop More Crop me drip-sprinkler par chhote kisaanon ko 55% aur anya kisaanon ko 45% subsidy milti hai: aavedan tarika jaanein.",
+    "keywords": "PMKSY, Per Drop More Crop, drip irrigation subsidy, sprinkler, kisan yojana"
+  },
+  "paramparagat-krishi-vikas-yojana-jaivik-kheti": {
+    "title": "Paramparagat Krishi Vikas Yojana: Jaivik kheti par 3 saal me Rs 31,500 prati hectare sahayata",
+    "description": "Paramparagat Krishi Vikas Yojana PKVY me jaivik kheti par 3 saal me 31,500 rupaye prati hectare sahayata, prashikshan aur PGS pramanikaran milta hai.",
+    "keywords": "PKVY, jaivik kheti, organic farming, PGS, kisan yojana"
+  },
+  "day-nrlm-mahila-swayam-sahayata-samooh": {
+    "title": "DAY-NRLM: Mahila swaym sahayata samooh se judkar bachat, rin aur rozgaar ka mauka",
+    "description": "DAY-NRLM me grameen mahilayein swaym sahayata samooh SHG bana kar bachat, bank rin aur aajeevika rozgaar se jud sakti hain: judne ka tarika yahan jaanein.",
+    "keywords": "DAY-NRLM, SHG, mahila samooh, Aajeevika, swayam sahayata samooh"
+  },
+  "mission-shakti-mahila-suraksha-sashaktikaran": {
+    "title": "Mission Shakti: Mahila suraksha ke liye One Stop Centre, 181 helpline aur sashaktikaran ki suvidhayein",
+    "description": "Mission Shakti mahila suraksha ke liye One Stop Centre, 181 helpline, aashray aur sashaktikaran suvidhayein deta hai: Sambal aur Samarthya hisse jaanein.",
+    "keywords": "Mission Shakti, mahila suraksha, One Stop Centre, women helpline 181, Sambal Samarthya"
+  },
+  "nikshay-poshan-yojana-tb-poshan-sahayata": {
+    "title": "Nikshay Poshan Yojana: TB mareez ko ilaaj ke dauran har mahine Rs 1,000 poshan sahayata",
+    "description": "Nikshay Poshan Yojana me Ni-kshay portal par panjikrit TB mareez ko ilaaj ki avadhi tak har mahine 1,000 rupaye poshan sahayata DBT se milti hai.",
+    "keywords": "Nikshay Poshan Yojana, TB, poshan sahayata, DBT, swasthya yojana"
+  },
+  "ssc-cpo-bharti": {
+    "title": "SSC CPO Bharti: Delhi Police aur CAPF me Sub Inspector, yogyata aur aavedan",
+    "description": "SSC CPO Bharti Delhi Police aur CAPF BSF, CISF, CRPF, ITBP, SSB me Sub Inspector ke liye hoti hai: pichhla form band, naya notification ssc.gov.in par.",
+    "keywords": "ssc cpo, sub inspector, delhi police si, capf, ssc bharti"
+  },
+  "upsc-nda-bharti": {
+    "title": "UPSC NDA Bharti: 12vi ke baad Army, Navy, Air Force officer entry, aaj antim tithi",
+    "description": "UPSC NDA Bharti 12vi ke baad Army, Navy, Air Force officer entry hai: NDA I 2027 form ki antim tithi 24 December 2026 beet chuki, agla vigyapan dekhein.",
+    "keywords": "upsc nda, nda bharti, naval academy, 12vi ke baad naukri, defence bharti"
+  },
+  "upsc-cds-bharti": {
+    "title": "UPSC CDS Bharti: Graduation ke baad IMA, INA, AFA, OTA officer entry, aaj antim tithi",
+    "description": "UPSC CDS Bharti graduation ke baad IMA, INA, AFA, OTA officer entry hai: CDS I 2027 form ki antim tithi 24 December 2026 beet chuki, agla vigyapan dekhein.",
+    "keywords": "upsc cds, cds bharti, ima ota, defence officer, graduation naukri"
+  },
+  "afcat-bharti": {
+    "title": "AFCAT Bharti: Indian Air Force me Flying aur Ground Duty officer, yogyata aur aavedan",
+    "description": "AFCAT Bharti Indian Air Force me Flying Branch aur Ground Duty Technical, Non-Technical officer ke liye hoti hai: pichhla form band, naya notification dekhein.",
+    "keywords": "afcat, indian air force, flying branch, ground duty, defence bharti"
+  },
+  "indian-coast-guard-navik-bharti": {
+    "title": "Indian Coast Guard Navik Bharti: Navik GD aur DB, yogyata aur aavedan",
+    "description": "Indian Coast Guard Navik Bharti me Navik GD ke liye 12vi Physics-Ganit aur Navik DB ke liye 10vi chahiye: pichhla form band, naya notification dekhein.",
+    "keywords": "coast guard navik, navik gd, navik db, cgept, 10vi 12vi naukri"
+  },
+  "rrb-je-bharti": {
+    "title": "RRB JE Bharti: Railway me Junior Engineer, diploma/degree yogyata aur aavedan",
+    "description": "RRB JE Bharti Railway me Junior Engineer aur Depot Material Superintendent padon ke liye hai: pichhla form band, naya CEN rrbapply.gov.in par aayega.",
+    "keywords": "rrb je, junior engineer railway, railway bharti, diploma naukri, rrb"
+  },
+  "india-post-gds-bharti": {
+    "title": "India Post GDS Bharti: 10vi pass par BPM, ABPM aur Dak Sevak, bina pariksha merit se chayan",
+    "description": "India Post GDS Bharti me 10vi pass par BPM, ABPM aur Dak Sevak chayan bina likhit pariksha merit se hota hai: pichhla form band, naya notification dekhein.",
+    "keywords": "india post gds, gramin dak sevak, bpm abpm, 10vi pass naukri, post office bharti"
+  },
+  "sbi-po-bharti": {
+    "title": "SBI PO Bharti: State Bank me Probationary Officer, graduation yogyata aur aavedan",
+    "description": "SBI PO Bharti State Bank me Probationary Officer pad ke liye graduation yogyata ke saath hoti hai: prelims, mains, interview; pichhla form band hai.",
+    "keywords": "sbi po, probationary officer, bank bharti, sbi careers, graduation naukri"
+  },
+  "lic-aao-bharti": {
+    "title": "LIC AAO Bharti: Assistant Administrative Officer, graduation yogyata aur aavedan",
+    "description": "LIC AAO Bharti Assistant Administrative Officer Generalist aur Specialist stream ke liye hoti hai: abhi naya notification nahi, licindia.in careers dekhein.",
+    "keywords": "lic aao, assistant administrative officer, lic bharti, insurance naukri, graduation naukri"
+  },
+  "fci-bharti": {
+    "title": "FCI Bharti: Food Corporation me Manager aur Assistant Grade III, yogyata aur aavedan",
+    "description": "FCI Bharti Food Corporation me Manager Category II aur Assistant Grade III padon ke liye hoti hai: abhi naya official notification nahi aaya hai, jaanein.",
+    "keywords": "fci bharti, food corporation, assistant grade iii, fci manager, graduation naukri"
+  },
+  "pm-garib-kalyan-anna-yojana": {
+    "title": "PM Garib Kalyan Anna Yojana: Muft Ration Kisko Aur Kitna Milta Hai",
+    "description": "PM Garib Kalyan Anna Yojana me NFSA ration card par Antyodaya parivar ko 35 kg aur Priority parivar ke har sadasya ko 5 kg anaaj har mahine muft milta hai.",
+    "keywords": "PMGKAY, muft ration, NFSA, ration card"
+  },
+  "esanjeevani-telemedicine": {
+    "title": "eSanjeevani: Ghar Baithe Muft Online Doctor Salah Kaise Lein",
+    "description": "eSanjeevani telemedicine Swasthya Mantralaya ki muft online OPD hai: mobile ya computer par ghar baithe video doctor salah aur e-prescription milta hai.",
+    "keywords": "eSanjeevani, telemedicine, online doctor, muft OPD"
+  },
+  "tele-manas-helpline": {
+    "title": "Tele-MANAS 14416: Mansik Tanav Ke Liye Muft 24x7 Helpline",
+    "description": "Tele-MANAS 14416 mansik tanav, chinta ya neend ki pareshani ke liye muft aur gopniya 24x7 helpline hai: din-raat salah ke liye call karne ki jaankari.",
+    "keywords": "Tele-MANAS, 14416, mental health, helpline"
+  },
+  "janani-shishu-suraksha-karyakram": {
+    "title": "Janani Shishu Suraksha Karyakram: Sarkari Aspatal Me Muft Delivery",
+    "description": "Janani Shishu Suraksha Karyakram JSSK me sarkari aspatal me muft delivery, caesarean, dawa, jaanch, khoon, khana aur transport milta hai, jaanein.",
+    "keywords": "JSSK, muft delivery, garbhavati, NHM"
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (M[p.id] && !(p.meta && p.meta.seo && p.meta.seo.description)) {
+      p.meta = p.meta || {}; p.meta.seo = M[p.id];
+    }
+  });
+})();

@@ -105,3 +105,13 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test: node --check posts.js + app.js pass, 836 posts, 836 unique id, duplicate seo description 0 (778 unique).
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
 - Agla kadam: no-seo bachi 58 posts ka agla 25 batch, ya priority 5 speed (posts.js ~3.9 MB split/lazy), ya priority 4 freshness. Index ke liye Search Console me sitemap submit sabse bada kadam hai (user ka kaam).
+- Upload commit: 2da9f0f. Live verify PASS (25 Dec ~07:35 IST): homepage 836+ posts, /post/udid-disability-card sahi title/body ke saath khula, live app.js me seo9 cache version (seo8 kahin nahi). (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 9 — 25 Dec 2026, ~11:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console me sitemap submit user ko khud karna hai — wahi index tez karega. Note: Memory ke anusaar Search Console verified aur sitemap Success submit 24 Dec ko ho chuka hai; Google index me samay lag raha hai, jhootha rank daava nahi.
+- Posts kul: 861 (roz wale naye posts ke baad; sitemap alag run se update hota hai).
+- Kiya gaya (priority 3 ka agla batch): meta.seo.description bina wali agli 25 posts (Aadhaar PVC, NSC, KVP, SCSS, Post Office RD, ITR e-filing, PM Krishi Sinchai, PKVY, DAY-NRLM, Mission Shakti, Nikshay Poshan, SSC CPO, UPSC NDA, UPSC CDS, AFCAT, Coast Guard Navik, RRB JE, India Post GDS, SBI PO, LIC AAO, FCI, PM Garib Kalyan Anna, eSanjeevani, Tele-MANAS, JSSK) me meta.seo (title/description/keywords) joda — description unique, keyword-first, 120-165 akshar, tathya sirf post ke title/tags/excerpt se. NDA/CDS description me antim tithi 24 Dec 2026 beet chuki saaf likha (freshness). Script: seo-fix-run9.js (local). No-seo posts 58 se 33.
+- Cache version 20261225-roz3 -> 20261225-seo10 (index.html + app.js tools loader).
+- Test: node --check posts.js + app.js pass, 861 posts, 861 unique id, duplicate seo description 0 (828 unique).
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, index.html, app.js, seo-rank-log.md), phir live verify.
+- Agla kadam: no-seo bachi 33 posts ka agla batch (25 + 8), phir priority 4 freshness / priority 5 speed (posts.js ~4 MB split/lazy).
