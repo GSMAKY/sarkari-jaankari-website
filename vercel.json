@@ -47,15 +47,20 @@
   "rewrites": [
     {
       "source": "/post/:slug",
-      "destination": "/"
+      "destination": "/api/render?type=post&slug=:slug"
     },
     {
       "source": "/category/:id",
-      "destination": "/"
+      "destination": "/api/render?type=category&id=:id"
     },
     {
       "source": "/tools",
       "destination": "/"
     }
-  ]
+  ],
+  "functions": {
+    "api/render.js": {
+      "includeFiles": "{posts.js,index.html}"
+    }
+  }
 }
