@@ -9815,3 +9815,139 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     }
   });
 })();
+
+/* SEO-RUN8-META (25 Dec 2026): agli 25 posts ka meta description. */
+(function () {
+  var M = {
+  "udid-disability-card": {
+    "title": "UDID Card: divyangjan ke liye rashtriya pehchan card, muft aavedan",
+    "description": "UDID Card divyangjan ke liye poore Bharat me maanya rashtriya pehchan card hai: aavedan swavlambancard.gov.in par muft, 40% divyangta benchmark maani jati hai.",
+    "keywords": "udid card, divyang card, disability certificate, swavlamban card"
+  },
+  "up-bhulekh-khatauni": {
+    "title": "UP Bhulekh Khatauni: ghar baithe muft dekhein, pramanit prati kaise lein",
+    "description": "UP Bhulekh Khatauni upbhulekh.gov.in par bina login ghar baithe muft dekhein: bank ya court ke liye pramanit prati online bhugtan ya tehsil CSC se milegi.",
+    "keywords": "up bhulekh, khatauni, khasra, zameen record, up"
+  },
+  "nps-pension": {
+    "title": "NPS Pension: budhape ke liye bazaar-juda bachat, ₹250 se khata shuru",
+    "description": "NPS Pension National Pension System me 18 se 85 saal ke Bharatiya Tier-I khata 250 rupaye se khol sakte hain: return bazaar par nirbhar hai, guarantee nahi.",
+    "keywords": "nps, national pension system, pension, retirement, pran"
+  },
+  "mahila-samman-savings": {
+    "title": "Mahila Samman Savings Certificate: naya khata band, purane khate ki jaankari",
+    "description": "Mahila Samman Savings Certificate me naya khata 31 March 2025 ke baad band hai: purane khate par 7.5% byaaj milta hai aur 2 saal me paripakv hota hai.",
+    "keywords": "mahila samman savings, mssc, post office, mahila bachat, 7.5 byaaj"
+  },
+  "cibil-score-free-check": {
+    "title": "CIBIL Score Muft Check: saal me ek baar poori report bilkul muft",
+    "description": "CIBIL Score muft check RBI niyam se har credit bureau saal me ek baar poori credit report aur score muft deta hai: chaar bureau se chaar muft report jaanein.",
+    "keywords": "cibil score, credit score free, credit report, loan, rbi"
+  },
+  "jnvst-navodaya-admission": {
+    "title": "Navodaya Vidyalaya Admission (JNVST): kaksha 6 me muft padhai, pariksha jaankari",
+    "description": "Navodaya Vidyalaya Admission JNVST pariksha se kaksha 6 me hota hai: form muft hai, padhai, rehna-khana aur kitabein muft milti hain, jaankari yahan.",
+    "keywords": "jnvst, navodaya admission, kaksha 6, muft padhai, jawahar navodaya"
+  },
+  "vidya-lakshmi-education-loan": {
+    "title": "Vidya Lakshmi / PM-Vidyalaxmi: padhai ke liye bina guarantee education loan",
+    "description": "Vidya Lakshmi portal se ek form bhar kar teen bankon tak education loan aavedan hota hai: PM-Vidyalaxmi me bina collateral loan ki jaankari yahan dekhein.",
+    "keywords": "vidya lakshmi, education loan, pm vidyalaxmi, padhai loan, student loan"
+  },
+  "pm-yasasvi-scholarship": {
+    "title": "PM YASASVI Scholarship: OBC/EBC/DNT chhatron ke liye chhatravritti",
+    "description": "PM YASASVI Scholarship me OBC, EBC aur DNT chhatron ko school aur college star par chhatravritti milti hai: parivar saalana aay 2.5 lakh tak honi chahiye.",
+    "keywords": "pm yasasvi, scholarship, obc scholarship, chhatravritti, nsp"
+  },
+  "jal-jeevan-mission": {
+    "title": "Jal Jeevan Mission: har grameen ghar me nal se paani, kaise milega",
+    "description": "Jal Jeevan Mission me har grameen parivar ko ghar par nal connection se roz prati vyakti kam se kam 55 litre saaf paani dene ka lakshya hai, jaanein.",
+    "keywords": "jal jeevan mission, har ghar jal, nal ka paani, grameen paani"
+  },
+  "swachh-bharat-shauchalay": {
+    "title": "Swachh Bharat Shauchalay: grameen parivar ko ₹12,000 tak ki sahayata",
+    "description": "Swachh Bharat Shauchalay me grameen patra parivar ko shauchalay banane par 12,000 rupaye tak protsahan rakam DBT se milti hai: aavedan panchayat se hota hai.",
+    "keywords": "swachh bharat, shauchalay subsidy, toilet yojana, sbm gramin"
+  },
+  "one-nation-one-ration-card": {
+    "title": "One Nation One Ration Card: desh me kahin bhi ration, kaise kaam karta hai",
+    "description": "One Nation One Ration Card se NFSA parivar desh ki kisi bhi ePoS wali sarkari dukaan se ration le sakta hai: alag panjikaran ya shulk nahi hai, jaanein.",
+    "keywords": "one nation one ration card, onorc, ration card portability, nfsa, mera ration"
+  },
+  "ssc-je-junior-engineer": {
+    "title": "SSC JE Junior Engineer Bharti: Diploma/Degree walon ke liye yogyata aur aavedan",
+    "description": "SSC JE Junior Engineer Bharti Civil, Electrical aur Mechanical Diploma Degree walon ke liye hai: pichhla form band, naya notification ssc.gov.in par dekhein.",
+    "keywords": "ssc je, junior engineer, ssc, diploma naukri, engineering bharti"
+  },
+  "ibps-rrb-office-assistant-officer": {
+    "title": "IBPS RRB Bharti: Gramin Bank me Office Assistant aur Officer pad, yogyata samjhein",
+    "description": "IBPS RRB Bharti Gramin Bank me Office Assistant aur Officer Scale I, II, III padon ke liye hoti hai: pichhla form band, naya vigyapan ibps.in par dekhein.",
+    "keywords": "ibps rrb, gramin bank, office assistant, officer scale, bank naukri"
+  },
+  "rbi-assistant-bharti": {
+    "title": "RBI Assistant Bharti: Graduate ke liye yogyata, umar aur chayan prakriya",
+    "description": "RBI Assistant Bharti Reserve Bank of India ke karyalayon me graduate ke liye hoti hai: pichhla form band hai, naya vigyapan rbi.org.in par aayega, jaanein.",
+    "keywords": "rbi assistant, rbi, bank naukri, graduate naukri, reserve bank"
+  },
+  "indian-navy-agniveer-ssr-mr": {
+    "title": "Indian Navy Agniveer SSR/MR: 10vi-12vi pass ke liye yogyata aur bharti prakriya",
+    "description": "Indian Navy Agniveer SSR 12vi Maths Physics aur MR 10vi pass ke liye Agnipath bharti hai: pichhla batch band, naya notification joinindiannavy.gov.in par.",
+    "keywords": "indian navy, agniveer, ssr, mr, navy bharti, agnipath"
+  },
+  "upsssc-lekhpal-bharti": {
+    "title": "UPSSSC Lekhpal Bharti: 12vi pass + PET score se aavedan, poori jaankari",
+    "description": "UPSSSC Lekhpal Bharti Rajasva Lekhpal pad ke liye 12vi pass ke saath valid PET scorecard zaroori hai: pichhla form band, naya vigyapan upsssc.gov.in par.",
+    "keywords": "upsssc, lekhpal, up lekhpal, pet, uttar pradesh naukri"
+  },
+  "pm-poshan-mid-day-meal": {
+    "title": "PM POSHAN Yojana: Balvatika se Class 8 tak muft garam khana",
+    "description": "PM POSHAN Yojana me sarkari school ke Balvatika se Class 8 tak bachcho ko har school din muft garam poshtik khana milta hai: calorie norm jaankari yahan.",
+    "keywords": "PM POSHAN, mid day meal, school khana, Balvatika, Class 8"
+  },
+  "janani-suraksha-yojana": {
+    "title": "Janani Suraksha Yojana: Aspatal me delivery par maa ko nakad sahayata",
+    "description": "Janani Suraksha Yojana me aspatal delivery par maa ko nakad sahayata milti hai: UP jaise LPS rajyon me gramin maa ko 1,400 aur shahri maa ko 1,000 rupaye.",
+    "keywords": "Janani Suraksha Yojana, JSY, delivery, ASHA, NHM"
+  },
+  "mission-indradhanush": {
+    "title": "Mission Indradhanush: Chhoote hue bachcho aur garbhvati mahilaon ka muft teekakaran",
+    "description": "Mission Indradhanush abhiyan niyamit teekakaran se chhoote bachcho aur garbhvati mahilaon tak muft teeke pahunchata hai: December 2014 se chala karyakram.",
+    "keywords": "Mission Indradhanush, teekakaran, vaccination, bachche, NHM"
+  },
+  "pm-shri-schools": {
+    "title": "PM SHRI Schools: 14,500 se zyada school NEP 2020 ke model school banenge",
+    "description": "PM SHRI Schools me 14,500 se zyada chune hue sarkari school NEP 2020 ke model school banenge: behtar suvidha aur padhai ki jaankari yahan saral Hindi me.",
+    "keywords": "PM SHRI, school, NEP 2020, shiksha"
+  },
+  "samagra-shiksha": {
+    "title": "Samagra Shiksha: Pre-school se Class 12 tak ek hi shiksha karyakram",
+    "description": "Samagra Shiksha karyakram pre-school se Class 12 tak ek hi shiksha yojana hai: SSA, RMSA aur Teacher Education ko jodkar school shiksha majboot hoti hai.",
+    "keywords": "Samagra Shiksha, school shiksha, Class 12, shiksha"
+  },
+  "ews-praman-patra": {
+    "title": "EWS Praman Patra: ₹8 lakh aay seema, yogyata aur aavedan kaise karein",
+    "description": "EWS Praman Patra Income and Asset Certificate aarthik kamzor varg ke liye chahiye: parivar ki kul saalana aay 8 lakh rupaye se kam honi chahiye, jaanein.",
+    "keywords": "ews, ews praman patra, income asset certificate, aay seema, reservation"
+  },
+  "obc-non-creamy-layer-praman-patra": {
+    "title": "OBC Non-Creamy Layer Praman Patra: kise milega, online aavedan kaise karein",
+    "description": "OBC Non-Creamy Layer Praman Patra aarakshan ke liye jaati praman patra ke saath zaroori hai: UP me aavedan e-District e-Sathi portal se online hota hai.",
+    "keywords": "obc, non creamy layer, jati praman patra, edistrict, caste certificate"
+  },
+  "vivah-panjikaran-up": {
+    "title": "Vivah Panjikaran UP: Marriage Certificate online kaise banwayein",
+    "description": "Vivah Panjikaran UP Marriage Certificate IGRS UP portal se online shuru hota hai: form ke baad pati-patni aur do gavaahon ko karyalaya jaana pad sakta hai.",
+    "keywords": "vivah panjikaran, marriage certificate, igrsup, up, shaadi certificate"
+  },
+  "mrityu-praman-patra-up": {
+    "title": "Mrityu Praman Patra: 21 din me panjikaran, online aavedan aur download",
+    "description": "Mrityu Praman Patra Death Certificate ke liye panjikaran aam taur par 21 din ke andar karana chahiye: der hone par late fee aur anumati lag sakti hai.",
+    "keywords": "mrityu praman patra, death certificate, crsorgi, edistrict, panjikaran"
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (M[p.id] && !(p.meta && p.meta.seo && p.meta.seo.description)) {
+      p.meta = p.meta || {}; p.meta.seo = M[p.id];
+    }
+  });
+})();
