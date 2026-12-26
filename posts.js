@@ -10327,3 +10327,918 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
       .replace("eligible candidates should apply without delay", "applicants should continue their preparation");
   });
 })();
+
+/* 26 Dec 2026: roz ki 25 nayi post (official jaankari check karke, apne shabdon me) */
+(function () {
+  var byId = {};
+  window.SITE_POSTS.forEach(function (p) { byId[p.id] = true; });
+  [
+    {
+      "id": "pm-e-drive-yojana",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "PM E-DRIVE Yojana: Electric Scooter Par Rs 5,000 Tak Chhoot, 31 March 2028 Tak",
+        "en": "PM E-DRIVE Scheme: Up to Rs 5,000 Off on Electric Scooters Till 31 March 2028"
+      },
+      "excerpt": {
+        "hi": "PM E-DRIVE me registered electric two-wheeler par Rs 2,500 per kWh, adhiktam Rs 5,000 protsahan milta hai. Yojana 31 March 2028 tak badhi hai, lekin fund seemit hai.",
+        "en": "PM E-DRIVE gives Rs 2,500 per kWh, up to Rs 5,000, on registered electric two-wheelers. The scheme runs till 31 March 2028 but funds are limited."
+      },
+      "tags": [
+        "pm e-drive",
+        "electric scooter subsidy",
+        "ev subsidy",
+        "e-2w",
+        "heavy industries"
+      ],
+      "official": {
+        "name": "PM E-DRIVE Portal (Ministry of Heavy Industries)",
+        "url": "https://pmedrive.heavyindustries.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "PM E-DRIVE Yojana: Electric Scooter Par Rs 5,000 Tak Chhoot, 31 March 2028 Tak",
+          "description": "PM E-DRIVE me registered electric two-wheeler par Rs 2,500 per kWh, adhiktam Rs 5,000 protsahan milta hai. Yojana 31 March 2028 tak badhi hai, lekin fund seemit hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "pm e-drive, electric scooter subsidy, ev subsidy, e-2w, heavy industries"
+        }
+      },
+      "body": {
+        "hi": "<p>PM E-DRIVE me registered electric two-wheeler par Rs 2,500 per kWh, adhiktam Rs 5,000 protsahan milta hai. Yojana 31 March 2028 tak badhi hai, lekin fund seemit hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Kul parivyay</td><td>Rs 11,900 crore</td></tr><tr><td>Samay</td><td>31 March 2028 tak (fund seemit)</td></tr><tr><td>E-two-wheeler protsahan</td><td>Rs 2,500/kWh, adhiktam Rs 5,000 prati vahan</td></tr><tr><td>Keemat seema</td><td>Ex-factory keemat Rs 1.5 lakh tak</td></tr><tr><td>E-3W (L5) sthiti</td><td>Lakshya poora hone par 26 December 2025 ko band</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Registered electric two-wheeler, e-rickshaw/e-cart, e-ambulance, e-truck aur e-bus jaise shreniyon ko sahayata hai. Private electric car is yojana ke protsahan me shaamil nahi hai. Model approved list me hona chahiye.</p><h3>Zaroori dastavej</h3><p>Vahan panjikaran, kharid bill aur dealer ke e-voucher ke liye zaroori pehchan vivaran. Aavedan khariddar alag se nahi karta; dealer/OEM prakriya karta hai.</p><h3>Kaise karein</h3><ol><li>Kharid se pehle official portal par model aur segment ki sthiti check karein.</li><li>Adhikrit dealer se e-voucher ke saath keemat me chhoot ki pushti lein.</li><li>Vahan ka panjikaran karayein aur bill par protsahan rakam dekhein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>PM E-DRIVE gives Rs 2,500 per kWh, up to Rs 5,000, on registered electric two-wheelers. The scheme runs till 31 March 2028 but funds are limited.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Total outlay</td><td>Rs 11,900 crore</td></tr><tr><td>Period</td><td>Till 31 March 2028 (fund-limited)</td></tr><tr><td>E-two-wheeler incentive</td><td>Rs 2,500/kWh, maximum Rs 5,000 per vehicle</td></tr><tr><td>Price cap</td><td>Ex-factory price up to Rs 1.5 lakh</td></tr><tr><td>E-3W (L5) status</td><td>Closed on 26 December 2025 after target was met</td></tr></table><h3>Eligibility / who it is for</h3><p>Registered electric two-wheelers, e-rickshaws/e-carts, e-ambulances, e-trucks and e-buses are supported. Private electric cars are not covered by this incentive. The model must be on the approved list.</p><h3>Documents needed</h3><p>Vehicle registration, purchase bill and identity details needed for the dealer e-voucher. The buyer does not apply separately; the dealer/OEM processes it.</p><h3>How to proceed</h3><ol><li>Check the model and segment status on the official portal before buying.</li><li>Confirm the upfront e-voucher discount with the authorised dealer.</li><li>Register the vehicle and verify the incentive amount on the bill.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "pm-ebus-sewa",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "PM-eBus Sewa: 116 Shaharon Me 10,000 Electric Bus Manzoor",
+        "en": "PM-eBus Sewa: 10,000 Electric Buses Sanctioned in 116 Cities"
+      },
+      "excerpt": {
+        "hi": "PM-eBus Sewa me 3 se 40 lakh aabadi wale shaharon ke liye 10,000 AC electric bus manzoor hui hain. Ye vyaktigat aavedan wali yojana nahi hai; shahar/rajya prastav bhejte hain.",
+        "en": "PM-eBus Sewa has sanctioned 10,000 AC electric buses for cities of 3 to 40 lakh population. Individuals cannot apply; cities and states send proposals."
+      },
+      "tags": [
+        "pm ebus sewa",
+        "electric bus",
+        "shahari parivahan",
+        "mohua"
+      ],
+      "official": {
+        "name": "PM-eBus Sewa (MoHUA)",
+        "url": "https://pm-ebus-sewa.mohua.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "PM-eBus Sewa: 116 Shaharon Me 10,000 Electric Bus Manzoor",
+          "description": "PM-eBus Sewa me 3 se 40 lakh aabadi wale shaharon ke liye 10,000 AC electric bus manzoor hui hain. Ye vyaktigat aavedan wali yojana nahi hai; shahar/rajya prastav bhejte hain. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "pm ebus sewa, electric bus, shahari parivahan, mohua"
+        }
+      },
+      "body": {
+        "hi": "<p>PM-eBus Sewa me 3 se 40 lakh aabadi wale shaharon ke liye 10,000 AC electric bus manzoor hui hain. Ye vyaktigat aavedan wali yojana nahi hai; shahar/rajya prastav bhejte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Bus</td><td>10,000 AC electric bus manzoor</td></tr><tr><td>Shahar</td><td>116 shahar, 20 rajya aur 6 kendra shasit pradesh</td></tr><tr><td>Anumaanit laagat</td><td>Rs 57,613 crore, kendra sahayata Rs 20,000 crore</td></tr><tr><td>Shahar yogyata</td><td>3-40 lakh aabadi; rajdhani shaharon ko chhoot</td></tr><tr><td>Sanchalan sahayata</td><td>10 saal ya March 2037 tak, jo pehle ho</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Yogyata shahar ki hai, vyakti ki nahi. February 2026 ke Sansad jawab ke anusaar Uttar Pradesh is yojana me shaamil nahi hua tha, isliye UP ke shaharon me is yojana ki bus ki ummeed abhi na rakhein.</p><h3>Zaroori dastavej</h3><p>Nagrik ke liye dastavej lagu nahi. Shahar prastav rajya sarkar ke madhyam se jaata hai.</p><h3>Kaise karein</h3><ol><li>Official portal par apne shahar ka naam sanction suchi me dekhein.</li><li>Bus seva shuru hone ki jaankari nagar nigam/parivahan nigam se lein.</li><li>Kiraya aur route sthaniya parivahan vibhag tay karta hai.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>PM-eBus Sewa has sanctioned 10,000 AC electric buses for cities of 3 to 40 lakh population. Individuals cannot apply; cities and states send proposals.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Buses</td><td>10,000 AC electric buses sanctioned</td></tr><tr><td>Cities</td><td>116 cities in 20 states and 6 UTs</td></tr><tr><td>Estimated cost</td><td>Rs 57,613 crore, central support Rs 20,000 crore</td></tr><tr><td>City eligibility</td><td>3-40 lakh population; capitals exempted</td></tr><tr><td>Operations support</td><td>10 years or till March 2037, whichever is earlier</td></tr></table><h3>Eligibility / who it is for</h3><p>Eligibility is for cities, not individuals. As per a February 2026 Parliament reply, Uttar Pradesh had not participated, so UP cities should not expect buses under this scheme yet.</p><h3>Documents needed</h3><p>No documents apply to citizens. City proposals go through the state government.</p><h3>How to proceed</h3><ol><li>Check your city in the sanctioned list on the official portal.</li><li>Ask the municipal corporation or transport undertaking about service start.</li><li>Fares and routes are fixed by the local transport authority.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "national-green-hydrogen-mission",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "National Green Hydrogen Mission: 2030 Tak 5 MMT Utpadan Ka Lakshya",
+        "en": "National Green Hydrogen Mission: 5 MMT Production Target by 2030"
+      },
+      "excerpt": {
+        "hi": "Green Hydrogen Mission ka parivyay Rs 19,744 crore hai aur 2030 tak saalana kam se kam 5 million metric tonne green hydrogen kshamata ka lakshya hai. Ye udyog-kendrit mission hai, nagrik nagad yojana nahi.",
+        "en": "The Green Hydrogen Mission has an outlay of Rs 19,744 crore and targets at least 5 million metric tonnes of annual green hydrogen capacity by 2030. It is industry-focused, not a citizen cash scheme."
+      },
+      "tags": [
+        "green hydrogen mission",
+        "nghm",
+        "sight",
+        "mnre",
+        "clean energy"
+      ],
+      "official": {
+        "name": "MNRE National Green Hydrogen Mission",
+        "url": "https://mnre.gov.in/en/national-green-hydrogen-mission/"
+      },
+      "meta": {
+        "seo": {
+          "title": "National Green Hydrogen Mission: 2030 Tak 5 MMT Utpadan Ka Lakshya",
+          "description": "Green Hydrogen Mission ka parivyay Rs 19,744 crore hai aur 2030 tak saalana kam se kam 5 million metric tonne green hydrogen kshamata ka lakshya hai. Ye udyog-kendrit mission hai, nagrik nagad yojana nahi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "green hydrogen mission, nghm, sight, mnre, clean energy"
+        }
+      },
+      "body": {
+        "hi": "<p>Green Hydrogen Mission ka parivyay Rs 19,744 crore hai aur 2030 tak saalana kam se kam 5 million metric tonne green hydrogen kshamata ka lakshya hai. Ye udyog-kendrit mission hai, nagrik nagad yojana nahi.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Parivyay</td><td>Rs 19,744 crore (2029-30 tak)</td></tr><tr><td>Lakshya</td><td>2030 tak 5 MMT saalana kshamata</td></tr><tr><td>SIGHT karyakram</td><td>Rs 17,490 crore protsahan</td></tr><tr><td>Pilot pariyojna</td><td>Rs 1,466 crore</td></tr><tr><td>Mantralaya</td><td>Naveen aur Navikaraniya Urja Mantralaya (MNRE)</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Electrolyser banane wali companiyan, green hydrogen utpadak aur pilot pariyojnaon ke liye pratispardhi chayan hota hai. Aam nagrik ke liye seedha aavedan nahi hai.</p><h3>Zaroori dastavej</h3><p>Udyogon ke liye tender/guideline ke anusaar dastavej lagte hain; nagrik dastavej lagu nahi.</p><h3>Kaise karein</h3><ol><li>MNRE mission page par SIGHT aur pilot suchna dekhein.</li><li>Udyog aavedak SECI/MNRE tender shartein padhein.</li><li>Rozgar ke avsar sambandhit companiyon ke madhyam se aayenge.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>The Green Hydrogen Mission has an outlay of Rs 19,744 crore and targets at least 5 million metric tonnes of annual green hydrogen capacity by 2030. It is industry-focused, not a citizen cash scheme.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Outlay</td><td>Rs 19,744 crore (till 2029-30)</td></tr><tr><td>Target</td><td>5 MMT annual capacity by 2030</td></tr><tr><td>SIGHT programme</td><td>Rs 17,490 crore incentives</td></tr><tr><td>Pilot projects</td><td>Rs 1,466 crore</td></tr><tr><td>Ministry</td><td>Ministry of New and Renewable Energy (MNRE)</td></tr></table><h3>Eligibility / who it is for</h3><p>Electrolyser manufacturers, green hydrogen producers and pilot projects are selected competitively. There is no direct application for citizens.</p><h3>Documents needed</h3><p>Industry documents follow tender/guideline requirements; no citizen documents apply.</p><h3>How to proceed</h3><ol><li>See SIGHT and pilot notices on the MNRE mission page.</li><li>Industry applicants should read SECI/MNRE tender terms.</li><li>Jobs will come through participating companies.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "digital-agriculture-mission-agristack",
+      "category": "kisan",
+      "column": "farmer",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "Farmer ID (AgriStack): Kisan Ki Digital Pehchan Kaise Banayein",
+        "en": "Farmer ID (AgriStack): How to Create Your Digital Farmer Identity"
+      },
+      "excerpt": {
+        "hi": "Digital Agriculture Mission ke tahat rajya Farmer Registry me Aadhaar aur bhumi record se judkar Farmer ID banti hai. October 2026 tak 11 crore Farmer ID ban chuki thi.",
+        "en": "Under the Digital Agriculture Mission, a Farmer ID is created in the state Farmer Registry linked to Aadhaar and land records. 11 crore Farmer IDs were created by October 2026."
+      },
+      "tags": [
+        "farmer id",
+        "agristack",
+        "digital agriculture mission",
+        "kisan registry",
+        "up farmer registry"
+      ],
+      "official": {
+        "name": "AgriStack (Agriculture Ministry)",
+        "url": "https://agristack.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "Farmer ID (AgriStack): Kisan Ki Digital Pehchan Kaise Banayein",
+          "description": "Digital Agriculture Mission ke tahat rajya Farmer Registry me Aadhaar aur bhumi record se judkar Farmer ID banti hai. October 2026 tak 11 crore Farmer ID ban chuki thi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "farmer id, agristack, digital agriculture mission, kisan registry, up farmer registry"
+        }
+      },
+      "body": {
+        "hi": "<p>Digital Agriculture Mission ke tahat rajya Farmer Registry me Aadhaar aur bhumi record se judkar Farmer ID banti hai. October 2026 tak 11 crore Farmer ID ban chuki thi.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Mission manzoori</td><td>2 September 2024, parivyay Rs 2,817 crore</td></tr><tr><td>Teen registry</td><td>Farmer Registry, geo-referenced gaon naksha, Crop Sown Registry</td></tr><tr><td>Farmer ID</td><td>October 2026 tak 11 crore</td></tr><tr><td>UP portal</td><td>upfr.agristack.gov.in</td></tr><tr><td>Data swamitva</td><td>Rajya ke paas, kisan ki sahmati par aadharit</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Bhumi record wale kisan, mahila kisan samet, rajya registry me panjikaran kar sakte hain. Kuchh rajyon me PM-Kisan ke naye panjikaran ke liye Farmer ID zaroori ki gayi hai; purane labharthiyon ke liye aisa aadesh humne official roop se nahi dekha.</p><h3>Zaroori dastavej</h3><p>Aadhaar, Aadhaar se juda mobile number (OTP ke liye) aur khatauni/bhumi record vivaran.</p><h3>Kaise karein</h3><ol><li>Apne rajya ka Farmer Registry portal kholein (UP: upfr.agristack.gov.in) ya CSC/camp jayein.</li><li>Aadhaar OTP se satyapan karke bhumi vivaran jodein.</li><li>Sahmati padhkar jama karein aur enrolment number sambhal kar rakhein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>Under the Digital Agriculture Mission, a Farmer ID is created in the state Farmer Registry linked to Aadhaar and land records. 11 crore Farmer IDs were created by October 2026.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Mission approval</td><td>2 September 2024, outlay Rs 2,817 crore</td></tr><tr><td>Three registries</td><td>Farmer Registry, geo-referenced village maps, Crop Sown Registry</td></tr><tr><td>Farmer IDs</td><td>11 crore by October 2026</td></tr><tr><td>UP portal</td><td>upfr.agristack.gov.in</td></tr><tr><td>Data ownership</td><td>With the state, based on farmer consent</td></tr></table><h3>Eligibility / who it is for</h3><p>Farmers with land records, including women farmers, can register in the state registry. Some states require Farmer ID for new PM-Kisan registration; we found no official order making it compulsory for existing beneficiaries.</p><h3>Documents needed</h3><p>Aadhaar, Aadhaar-linked mobile number (for OTP) and khatauni/land record details.</p><h3>How to proceed</h3><ol><li>Open your state Farmer Registry portal (UP: upfr.agristack.gov.in) or visit a CSC/camp.</li><li>Verify with Aadhaar OTP and add land details.</li><li>Read the consent, submit, and keep the enrolment number safe.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "pm-dhan-dhaanya-krishi-yojana",
+      "category": "kisan",
+      "column": "farmer",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "PM Dhan-Dhaanya Krishi Yojana: 100 Jilon Me Kheti Sudhar, Alag Form Nahi",
+        "en": "PM Dhan-Dhaanya Krishi Yojana: Farm Development in 100 Districts, No Separate Form"
+      },
+      "excerpt": {
+        "hi": "PMDDKY 100 chune hue krishi jilon me 36 maujooda yojanaon ko jodkar chalti hai. Iska alag nagad labh ya alag form nahi hai; labh unhi yojanaon se milta hai.",
+        "en": "PMDDKY works in 100 selected agricultural districts by converging 36 existing schemes. There is no separate cash benefit or form; benefits come through those schemes."
+      },
+      "tags": [
+        "pm dhan dhaanya",
+        "pmddky",
+        "100 jile",
+        "krishi yojana"
+      ],
+      "official": {
+        "name": "PMDDKY Dashboard (NITI Aayog)",
+        "url": "https://pmddky.niti.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "PM Dhan-Dhaanya Krishi Yojana: 100 Jilon Me Kheti Sudhar, Alag Form Nahi",
+          "description": "PMDDKY 100 chune hue krishi jilon me 36 maujooda yojanaon ko jodkar chalti hai. Iska alag nagad labh ya alag form nahi hai; labh unhi yojanaon se milta hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "pm dhan dhaanya, pmddky, 100 jile, krishi yojana"
+        }
+      },
+      "body": {
+        "hi": "<p>PMDDKY 100 chune hue krishi jilon me 36 maujooda yojanaon ko jodkar chalti hai. Iska alag nagad labh ya alag form nahi hai; labh unhi yojanaon se milta hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Manzoori</td><td>16 July 2025, 6 saal (2025-26 se)</td></tr><tr><td>Jile</td><td>100 krishi jile</td></tr><tr><td>Saalana parivyay</td><td>Rs 24,000 crore</td></tr><tr><td>Tareeka</td><td>36 kendriya yojanaon ka convergence</td></tr><tr><td>Chayan aadhar</td><td>Kam utpadakta, kam fasal ghanatva, kam rin vitaran</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>In 100 jilon ke kisanon ko bhandaran, sinchai, fasal vividhikaran aur rin suvidhaon me prathmikta se sahayata milti hai. Apna jila suchi me hai ya nahi, dashboard par dekhein.</p><h3>Zaroori dastavej</h3><p>Alag dastavej nahi; jis yojana ka labh lein, usi ke dastavej lagenge.</p><h3>Kaise karein</h3><ol><li>PMDDKY dashboard par apna jila dekhein.</li><li>Jila krishi karyalay se jila karyayojana ki jaankari lein.</li><li>Sambandhit yojana (rin, bhandaran, sinchai) me aam tareeke se aavedan karein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>PMDDKY works in 100 selected agricultural districts by converging 36 existing schemes. There is no separate cash benefit or form; benefits come through those schemes.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Approval</td><td>16 July 2025, six years from 2025-26</td></tr><tr><td>Districts</td><td>100 agricultural districts</td></tr><tr><td>Annual outlay</td><td>Rs 24,000 crore</td></tr><tr><td>Method</td><td>Convergence of 36 central schemes</td></tr><tr><td>Selection basis</td><td>Low productivity, low cropping intensity, low credit disbursement</td></tr></table><h3>Eligibility / who it is for</h3><p>Farmers in these 100 districts get focused support for storage, irrigation, crop diversification and credit. Check the dashboard to see if your district is included.</p><h3>Documents needed</h3><p>No separate documents; documents of the specific scheme you use will apply.</p><h3>How to proceed</h3><ol><li>Check your district on the PMDDKY dashboard.</li><li>Ask the district agriculture office about the district action plan.</li><li>Apply under the relevant scheme (credit, storage, irrigation) as usual.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "mission-aatmanirbharta-pulses-dalhan",
+      "category": "kisan",
+      "column": "farmer",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "Dalhan Aatmanirbharta Mission: Arhar, Urad, Masoor Ki 100% Kharid Ka Vaada",
+        "en": "Pulses Self-Reliance Mission: 100% Procurement Promise for Tur, Urad, Masoor"
+      },
+      "excerpt": {
+        "hi": "Rs 11,440 crore ke is mission me panjikrit kisanon se NAFED aur NCCF chaar saal tak arhar, urad aur masoor MSP par kharidenge. 2026-27 MSP: arhar Rs 8,450, urad Rs 8,200, masoor Rs 7,000 prati quintal.",
+        "en": "Under this Rs 11,440 crore mission, NAFED and NCCF will buy tur, urad and masoor at MSP from registered farmers for four years. 2026-27 MSP: tur Rs 8,450, urad Rs 8,200, masoor Rs 7,000 per quintal."
+      },
+      "tags": [
+        "dalhan mission",
+        "pulses mission",
+        "arhar msp",
+        "urad masoor",
+        "nafed nccf"
+      ],
+      "official": {
+        "name": "Agriculture Ministry",
+        "url": "https://agriwelfare.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "Dalhan Aatmanirbharta Mission: Arhar, Urad, Masoor Ki 100% Kharid Ka Vaada",
+          "description": "Rs 11,440 crore ke is mission me panjikrit kisanon se NAFED aur NCCF chaar saal tak arhar, urad aur masoor MSP par kharidenge. 2026-27 MSP: arhar Rs 8,450, urad Rs 8,200, masoor Rs 7,000 prati quintal. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "dalhan mission, pulses mission, arhar msp, urad masoor, nafed nccf"
+        }
+      },
+      "body": {
+        "hi": "<p>Rs 11,440 crore ke is mission me panjikrit kisanon se NAFED aur NCCF chaar saal tak arhar, urad aur masoor MSP par kharidenge. 2026-27 MSP: arhar Rs 8,450, urad Rs 8,200, masoor Rs 7,000 prati quintal.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Parivyay</td><td>Rs 11,440 crore, 2025-26 se 2030-31</td></tr><tr><td>Fasal</td><td>Arhar (tur), urad, masoor</td></tr><tr><td>Kharid</td><td>Panjikrit kisanon se 100%, 2025-26 se 2028-29</td></tr><tr><td>Agency</td><td>NAFED (e-Samridhi) aur NCCF (e-Samyukti)</td></tr><tr><td>Muft beej kit</td><td>87.5 lakh kit ka lakshya</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Arhar, urad ya masoor ugane wale kisan jo NAFED/NCCF par panjikaran karein. Doosri dalon par ye 100% kharid vaada lagu nahi hai.</p><h3>Zaroori dastavej</h3><p>Panjikaran ke liye pehchan, bank khata aur fasal/bhumi vivaran agency portal ke anusaar rakhein.</p><h3>Kaise karein</h3><ol><li>NAFED e-Samridhi ya NCCF e-Samyukti par panjikaran karein.</li><li>Fasal vivaran sahi bharein aur kendra ki jaankari lein.</li><li>Fasal bechne par bhugtan bank khate me aata hai; raseed sambhalein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>Under this Rs 11,440 crore mission, NAFED and NCCF will buy tur, urad and masoor at MSP from registered farmers for four years. 2026-27 MSP: tur Rs 8,450, urad Rs 8,200, masoor Rs 7,000 per quintal.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Outlay</td><td>Rs 11,440 crore, 2025-26 to 2030-31</td></tr><tr><td>Crops</td><td>Tur, urad, masoor</td></tr><tr><td>Procurement</td><td>100% from registered farmers, 2025-26 to 2028-29</td></tr><tr><td>Agencies</td><td>NAFED (e-Samridhi) and NCCF (e-Samyukti)</td></tr><tr><td>Free seed kits</td><td>Target of 87.5 lakh kits</td></tr></table><h3>Eligibility / who it is for</h3><p>Farmers growing tur, urad or masoor who register with NAFED/NCCF. The 100% procurement promise does not apply to other pulses.</p><h3>Documents needed</h3><p>Keep identity, bank account and crop/land details ready as per the agency portal for registration.</p><h3>How to proceed</h3><ol><li>Register on NAFED e-Samridhi or NCCF e-Samyukti.</li><li>Fill crop details correctly and note your centre.</li><li>Payment comes to your bank account after sale; keep the receipt.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "pm-setu-iti-upgradation",
+      "category": "shiksha",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "PM-SETU: 1,000 Sarkari ITI Modern Honge, Rs 60,000 Crore Ka Plan",
+        "en": "PM-SETU: 1,000 Government ITIs to Be Modernised, Rs 60,000 Crore Plan"
+      },
+      "excerpt": {
+        "hi": "PM-SETU me 200 Hub aur 800 Spoke ITI industry se jodkar upgrade honge. October 2026 tak 850 ITI chune ja chuke the. Admission ITI ke aam niyam se hi hoga.",
+        "en": "PM-SETU will upgrade 200 Hub and 800 Spoke ITIs with industry linkage. 850 ITIs were identified by October 2026. Admission follows normal ITI rules."
+      },
+      "tags": [
+        "pm setu",
+        "iti upgradation",
+        "hub spoke iti",
+        "skill india"
+      ],
+      "official": {
+        "name": "Ministry of Skill Development (MSDE)",
+        "url": "https://www.msde.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "PM-SETU: 1,000 Sarkari ITI Modern Honge, Rs 60,000 Crore Ka Plan",
+          "description": "PM-SETU me 200 Hub aur 800 Spoke ITI industry se jodkar upgrade honge. October 2026 tak 850 ITI chune ja chuke the. Admission ITI ke aam niyam se hi hoga. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "pm setu, iti upgradation, hub spoke iti, skill india"
+        }
+      },
+      "body": {
+        "hi": "<p>PM-SETU me 200 Hub aur 800 Spoke ITI industry se jodkar upgrade honge. October 2026 tak 850 ITI chune ja chuke the. Admission ITI ke aam niyam se hi hoga.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Parivyay</td><td>Rs 60,000 crore (kendra 30,000 + rajya 20,000 + industry 10,000)</td></tr><tr><td>ITI</td><td>1,000 sarkari ITI (200 Hub + 800 Spoke)</td></tr><tr><td>Shuruaat</td><td>4 October 2025</td></tr><tr><td>Lakshya</td><td>5 saal me 20 lakh yuva prashikshan</td></tr><tr><td>NSTI</td><td>5 rashtriya sansthan bhi upgrade honge</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>ITI me padhne wale chhatron ko modern lab, smart class aur industry ke hisaab ke course milenge. Chhatra ke liye alag aavedan nahi hai.</p><h3>Zaroori dastavej</h3><p>Admission ke liye ITI/rajya ke aam dastavej (marksheet, pehchan patra aadi).</p><h3>Kaise karein</h3><ol><li>Apne jile ki sarkari ITI me poochhein ki woh Hub/Spoke suchi me hai ya nahi.</li><li>Trade chunte samay naye industry course ki jaankari lein.</li><li>Admission rajya ITI portal ke samay par bharein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>PM-SETU will upgrade 200 Hub and 800 Spoke ITIs with industry linkage. 850 ITIs were identified by October 2026. Admission follows normal ITI rules.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Outlay</td><td>Rs 60,000 crore (Centre 30,000 + states 20,000 + industry 10,000)</td></tr><tr><td>ITIs</td><td>1,000 government ITIs (200 Hub + 800 Spoke)</td></tr><tr><td>Launch</td><td>4 October 2025</td></tr><tr><td>Target</td><td>20 lakh youth trained in five years</td></tr><tr><td>NSTIs</td><td>5 national institutes also upgraded</td></tr></table><h3>Eligibility / who it is for</h3><p>ITI students will get modern labs, smart classrooms and industry-aligned courses. There is no separate application for students.</p><h3>Documents needed</h3><p>Normal ITI/state admission documents (marksheet, identity proof etc.).</p><h3>How to proceed</h3><ol><li>Ask your district government ITI if it is in the Hub/Spoke list.</li><li>Check new industry courses while choosing a trade.</li><li>Apply on the state ITI portal during admission time.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "bharatnet-phase-3",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "BharatNet Phase-3: 2.64 Lakh Gram Panchayaton Tak Optical Fibre Internet",
+        "en": "BharatNet Phase-3: Optical Fibre Internet to 2.64 Lakh Gram Panchayats"
+      },
+      "excerpt": {
+        "hi": "Amended BharatNet Programme ka parivyay Rs 1,39,579 crore hai. Lakshya 2.64 lakh gram panchayaton ko tez broadband aur maang par 3.8 lakh anya gaon tak fibre pahunchana hai.",
+        "en": "The Amended BharatNet Programme has an outlay of Rs 1,39,579 crore. It aims to give high-speed broadband to 2.64 lakh gram panchayats and fibre to 3.8 lakh other villages on demand."
+      },
+      "tags": [
+        "bharatnet",
+        "gram panchayat internet",
+        "optical fibre",
+        "digital bharat nidhi"
+      ],
+      "official": {
+        "name": "Department of Telecommunications",
+        "url": "https://dot.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "BharatNet Phase-3: 2.64 Lakh Gram Panchayaton Tak Optical Fibre Internet",
+          "description": "Amended BharatNet Programme ka parivyay Rs 1,39,579 crore hai. Lakshya 2.64 lakh gram panchayaton ko tez broadband aur maang par 3.8 lakh anya gaon tak fibre pahunchana hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "bharatnet, gram panchayat internet, optical fibre, digital bharat nidhi"
+        }
+      },
+      "body": {
+        "hi": "<p>Amended BharatNet Programme ka parivyay Rs 1,39,579 crore hai. Lakshya 2.64 lakh gram panchayaton ko tez broadband aur maang par 3.8 lakh anya gaon tak fibre pahunchana hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Manzoori</td><td>4 August 2023</td></tr><tr><td>Parivyay</td><td>Rs 1,39,579 crore</td></tr><tr><td>Lakshya</td><td>2.64 lakh gram panchayat + 3.8 lakh gaon (maang par)</td></tr><tr><td>Tareeka</td><td>Ring topology, IP-MPLS network</td></tr><tr><td>Kosh</td><td>Digital Bharat Nidhi se 100% kendriya vitt</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Gaon ke nagrikon, school, swasthya kendra aur panchayat ko broadband seva milegi. Ghar tak FTTH connection seva pradata se lena hota hai; BharatNet seedha muft ghar connection ka vaada nahi karta.</p><h3>Zaroori dastavej</h3><p>FTTH ke liye seva pradata ke niyam anusaar pehchan/pata praman.</p><h3>Kaise karein</h3><ol><li>Gram panchayat se poochhein ki aapke gaon me BharatNet seva chalu hai ya nahi.</li><li>BSNL/sthaniya pradata se FTTH plan ki jaankari lein.</li><li>Shikayat ke liye pradata aur panchayat dono ko suchit karein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>The Amended BharatNet Programme has an outlay of Rs 1,39,579 crore. It aims to give high-speed broadband to 2.64 lakh gram panchayats and fibre to 3.8 lakh other villages on demand.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Approval</td><td>4 August 2023</td></tr><tr><td>Outlay</td><td>Rs 1,39,579 crore</td></tr><tr><td>Target</td><td>2.64 lakh gram panchayats + 3.8 lakh villages (on demand)</td></tr><tr><td>Method</td><td>Ring topology, IP-MPLS network</td></tr><tr><td>Funding</td><td>100% central, through Digital Bharat Nidhi</td></tr></table><h3>Eligibility / who it is for</h3><p>Villagers, schools, health centres and panchayats will get broadband service. Home FTTH connections are taken from service providers; BharatNet does not promise a free home connection directly.</p><h3>Documents needed</h3><p>Identity/address proof as per the service provider for FTTH.</p><h3>How to proceed</h3><ol><li>Ask the gram panchayat whether BharatNet service is live in your village.</li><li>Check FTTH plans with BSNL/local providers.</li><li>Report problems to both the provider and the panchayat.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "national-ayush-mission",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "National AYUSH Mission: Ayurved, Yoga, Unani, Homeopathy Sevaon Ka Vistaar",
+        "en": "National AYUSH Mission: Expansion of Ayurveda, Yoga, Unani, Homoeopathy Services"
+      },
+      "excerpt": {
+        "hi": "National AYUSH Mission se Ayushman Arogya Mandir (Ayush), sarkari Ayush aspatal/dispensary aur dawaiyon ko sahayata milti hai. 2026-27 budget me iske liye Rs 1,300 crore rakhe gaye.",
+        "en": "The National AYUSH Mission supports Ayushman Arogya Mandirs (Ayush), government Ayush hospitals/dispensaries and medicines. Rs 1,300 crore was allocated in the 2026-27 Budget."
+      },
+      "tags": [
+        "national ayush mission",
+        "ayurved",
+        "ayushman arogya mandir ayush",
+        "yoga"
+      ],
+      "official": {
+        "name": "Ministry of Ayush",
+        "url": "https://ayush.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "National AYUSH Mission: Ayurved, Yoga, Unani, Homeopathy Sevaon Ka Vistaar",
+          "description": "National AYUSH Mission se Ayushman Arogya Mandir (Ayush), sarkari Ayush aspatal/dispensary aur dawaiyon ko sahayata milti hai. 2026-27 budget me iske liye Rs 1,300 crore rakhe gaye. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "national ayush mission, ayurved, ayushman arogya mandir ayush, yoga"
+        }
+      },
+      "body": {
+        "hi": "<p>National AYUSH Mission se Ayushman Arogya Mandir (Ayush), sarkari Ayush aspatal/dispensary aur dawaiyon ko sahayata milti hai. 2026-27 budget me iske liye Rs 1,300 crore rakhe gaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>29 September 2014 se kendra-prayojit yojana</td></tr><tr><td>2026-27 budget</td><td>Rs 1,300 crore</td></tr><tr><td>Suvidha</td><td>Ayush Arogya Mandir, PHC/CHC/jila aspatal me Ayush seva</td></tr><tr><td>Aspatal</td><td>10/30/50 bistar ke integrated Ayush aspatal</td></tr><tr><td>Tareeka</td><td>Rajya ke prastav (State Annual Action Plan) par anudan</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Sabhi nagrik sarkari Ayush suvidhaon me ilaaj le sakte hain. Vyaktigat nagad labh is mission me nahi hai.</p><h3>Zaroori dastavej</h3><p>Ilaaj ke liye aam taur par koi vishesh dastavej nahi; purani report le jayein.</p><h3>Kaise karein</h3><ol><li>Najdeeki sarkari Ayush dispensary/Arogya Mandir ka samay pata karein.</li><li>Gambhir bimari me pehle aadhunik chikitsa salah bhi lein.</li><li>Dawai sarkari kendra se hi lein, bazaar ke daawon se bachein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>The National AYUSH Mission supports Ayushman Arogya Mandirs (Ayush), government Ayush hospitals/dispensaries and medicines. Rs 1,300 crore was allocated in the 2026-27 Budget.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Start</td><td>Centrally sponsored scheme since 29 September 2014</td></tr><tr><td>2026-27 budget</td><td>Rs 1,300 crore</td></tr><tr><td>Facilities</td><td>Ayush Arogya Mandirs, Ayush services in PHCs/CHCs/district hospitals</td></tr><tr><td>Hospitals</td><td>10/30/50-bed integrated Ayush hospitals</td></tr><tr><td>Method</td><td>Grants on state proposals (State Annual Action Plans)</td></tr></table><h3>Eligibility / who it is for</h3><p>All citizens can take treatment at government Ayush facilities. There is no individual cash benefit in this mission.</p><h3>Documents needed</h3><p>Usually no special documents for treatment; carry old reports.</p><h3>How to proceed</h3><ol><li>Find timings of the nearest government Ayush dispensary/Arogya Mandir.</li><li>For serious illness, also take modern medical advice first.</li><li>Take medicines from government centres; avoid market claims.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "pm-abhim-health-infrastructure",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "PM-ABHIM: Jila Aspatal, Lab Aur Critical Care Block Ke Liye Rs 64,180 Crore",
+        "en": "PM-ABHIM: Rs 64,180 Crore for District Hospitals, Labs and Critical Care Blocks"
+      },
+      "excerpt": {
+        "hi": "PM Ayushman Bharat Health Infrastructure Mission se block public health unit, jila lab aur critical care block bane hain. November 2026 tak 19,983 buniyadi ikaiyan manzoor ho chuki thi.",
+        "en": "PM Ayushman Bharat Health Infrastructure Mission builds block public health units, district labs and critical care blocks. 19,983 infrastructure units were approved by November 2026."
+      },
+      "tags": [
+        "pm abhim",
+        "health infrastructure",
+        "critical care block",
+        "public health lab"
+      ],
+      "official": {
+        "name": "Ministry of Health and Family Welfare",
+        "url": "https://mohfw.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "PM-ABHIM: Jila Aspatal, Lab Aur Critical Care Block Ke Liye Rs 64,180 Crore",
+          "description": "PM Ayushman Bharat Health Infrastructure Mission se block public health unit, jila lab aur critical care block bane hain. November 2026 tak 19,983 buniyadi ikaiyan manzoor ho chuki thi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "pm abhim, health infrastructure, critical care block, public health lab"
+        }
+      },
+      "body": {
+        "hi": "<p>PM Ayushman Bharat Health Infrastructure Mission se block public health unit, jila lab aur critical care block bane hain. November 2026 tak 19,983 buniyadi ikaiyan manzoor ho chuki thi.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>25 October 2021</td></tr><tr><td>Parivyay</td><td>Rs 64,180 crore (2021-22 se 2025-26)</td></tr><tr><td>Manzoor ikai</td><td>19,983 (November 2026 tak)</td></tr><tr><td>Mukhya kaam</td><td>Arogya Mandir, Block Public Health Unit, jila lab, critical care block</td></tr><tr><td>Lab</td><td>744 Integrated Public Health Lab manzoor</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Ye buniyadi dhancha mission hai; nagrik ko seedha paisa nahi milta. Labh behtar sarkari ilaaj aur jaanch suvidha ke roop me milta hai.</p><h3>Zaroori dastavej</h3><p>Nagrik dastavej lagu nahi.</p><h3>Kaise karein</h3><ol><li>Apne jile me critical care block/lab ki sthiti jila aspatal se poochhein.</li><li>Jaanch ke liye sarkari lab ki suchi aur samay dekhein.</li><li>Aapat sthiti me 108 ambulance seva ka upyog karein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>PM Ayushman Bharat Health Infrastructure Mission builds block public health units, district labs and critical care blocks. 19,983 infrastructure units were approved by November 2026.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Launch</td><td>25 October 2021</td></tr><tr><td>Outlay</td><td>Rs 64,180 crore (2021-22 to 2025-26)</td></tr><tr><td>Approved units</td><td>19,983 (by November 2026)</td></tr><tr><td>Main work</td><td>Arogya Mandirs, Block Public Health Units, district labs, critical care blocks</td></tr><tr><td>Labs</td><td>744 Integrated Public Health Laboratories approved</td></tr></table><h3>Eligibility / who it is for</h3><p>This is an infrastructure mission; citizens do not get direct money. The benefit is better government treatment and testing facilities.</p><h3>Documents needed</h3><p>No citizen documents apply.</p><h3>How to proceed</h3><ol><li>Ask the district hospital about critical care block/lab status in your district.</li><li>Check government lab test lists and timings.</li><li>Use 108 ambulance service in emergencies.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "jan-shikshan-sansthan",
+      "category": "shiksha",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "Jan Shikshan Sansthan: 15-45 Saal Ke Liye Sasta Skill Course, Mahilaon Ko Prathmikta",
+        "en": "Jan Shikshan Sansthan: Low-Cost Skill Courses for Ages 15-45, Priority to Women"
+      },
+      "excerpt": {
+        "hi": "Jan Shikshan Sansthan (JSS) me silai, beauty care, wiring jaise 83 course hote hain. SC/ST, divyangjan aur BPL ke liye fees muft, anya ke liye adhiktam Rs 100 mahina.",
+        "en": "Jan Shikshan Sansthans (JSS) run 83 courses like tailoring, beauty care and wiring. Fees are free for SC/ST, Divyangjan and BPL learners, and at most Rs 100 a month for others."
+      },
+      "tags": [
+        "jan shikshan sansthan",
+        "jss course",
+        "skill training",
+        "silai course"
+      ],
+      "official": {
+        "name": "Skill India Digital Hub - JSS",
+        "url": "https://www.skillindiadigital.gov.in/jss"
+      },
+      "meta": {
+        "seo": {
+          "title": "Jan Shikshan Sansthan: 15-45 Saal Ke Liye Sasta Skill Course, Mahilaon Ko Prathmikta",
+          "description": "Jan Shikshan Sansthan (JSS) me silai, beauty care, wiring jaise 83 course hote hain. SC/ST, divyangjan aur BPL ke liye fees muft, anya ke liye adhiktam Rs 100 mahina. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "jan shikshan sansthan, jss course, skill training, silai course"
+        }
+      },
+      "body": {
+        "hi": "<p>Jan Shikshan Sansthan (JSS) me silai, beauty care, wiring jaise 83 course hote hain. SC/ST, divyangjan aur BPL ke liye fees muft, anya ke liye adhiktam Rs 100 mahina.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Umr</td><td>15 se 45 saal</td></tr><tr><td>Sansthan</td><td>294 JSS, 290 jilon me</td></tr><tr><td>Course</td><td>83 course, 70% practical</td></tr><tr><td>Fees</td><td>SC/ST/divyangjan/BPL muft; anya adhiktam Rs 100/mahina</td></tr><tr><td>Prathmikta</td><td>Mahila, SC/ST/OBC, alpsankhyak, divyangjan</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Nirakshar, nav-sakshar, kaksha 8 tak padhe aur kaksha 12 tak school chhodne wale mukhya labharthi hain. Guideline avadhi March 2026 tak thi, lekin budget aur prashikshan aage bhi chalta dikha hai; sthaniya kendra se vartaman batch confirm karein.</p><h3>Zaroori dastavej</h3><p>Pehchan patra, photo aur shreni praman (yadi fees chhoot chahiye) kendra ke anusaar rakhein.</p><h3>Kaise karein</h3><ol><li>Skill India Digital Hub par apne jile ka JSS khojein.</li><li>Kendra jaakar course, samay aur fees confirm karein.</li><li>Course poora karne par online praman patra milta hai.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>Jan Shikshan Sansthans (JSS) run 83 courses like tailoring, beauty care and wiring. Fees are free for SC/ST, Divyangjan and BPL learners, and at most Rs 100 a month for others.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Age</td><td>15 to 45 years</td></tr><tr><td>Institutes</td><td>294 JSS in 290 districts</td></tr><tr><td>Courses</td><td>83 courses, 70% practical</td></tr><tr><td>Fees</td><td>Free for SC/ST/Divyangjan/BPL; others max Rs 100/month</td></tr><tr><td>Priority</td><td>Women, SC/ST/OBC, minorities, Divyangjan</td></tr></table><h3>Eligibility / who it is for</h3><p>Non-literates, neo-literates, those educated up to Class 8 and school dropouts up to Class 12 are the main beneficiaries. Guidelines ran till March 2026 but funding and training appear to continue; confirm the current batch at your local centre.</p><h3>Documents needed</h3><p>Keep identity proof, photo and category proof (if seeking fee waiver) as the centre requires.</p><h3>How to proceed</h3><ol><li>Find your district JSS on the Skill India Digital Hub.</li><li>Visit the centre to confirm course, timings and fees.</li><li>You get an online certificate on completing the course.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "ullas-nav-bharat-saksharta",
+      "category": "shiksha",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "ULLAS Nav Bharat Saksharta: 15 Saal Se Upar Ke Liye Muft Padhna-Likhna Seekhna",
+        "en": "ULLAS Nav Bharat Saksharta: Free Reading-Writing Learning for Ages 15 and Above"
+      },
+      "excerpt": {
+        "hi": "ULLAS karyakram 2022-27 tak 15 saal se upar ke un logon ke liye hai jo school nahi ja paye. Isme padhna-likhna, hisaab, digital aur vittiya saksharta sikhayi jaati hai.",
+        "en": "The ULLAS programme runs till 2026-27 for people aged 15 and above who could not go to school. It teaches reading, writing, numeracy, digital and financial literacy."
+      },
+      "tags": [
+        "ullas",
+        "nav bharat saksharta",
+        "adult literacy",
+        "saksharta"
+      ],
+      "official": {
+        "name": "Ministry of Education",
+        "url": "https://www.education.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "ULLAS Nav Bharat Saksharta: 15 Saal Se Upar Ke Liye Muft Padhna-Likhna Seekhna",
+          "description": "ULLAS karyakram 2022-27 tak 15 saal se upar ke un logon ke liye hai jo school nahi ja paye. Isme padhna-likhna, hisaab, digital aur vittiya saksharta sikhayi jaati hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "ullas, nav bharat saksharta, adult literacy, saksharta"
+        }
+      },
+      "body": {
+        "hi": "<p>ULLAS karyakram 2022-27 tak 15 saal se upar ke un logon ke liye hai jo school nahi ja paye. Isme padhna-likhna, hisaab, digital aur vittiya saksharta sikhayi jaati hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Avadhi</td><td>2022-23 se 2026-27</td></tr><tr><td>Parivyay</td><td>Rs 1,037.90 crore</td></tr><tr><td>Umr</td><td>15 saal aur usse upar</td></tr><tr><td>Lakshya</td><td>5 crore shiksharthi</td></tr><tr><td>Pariksha</td><td>FLNAT, saal me do baar (September aur March)</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>School na ja paye vayask, vishesh roop se mahila, divyangjan aur vanchit samudaay. Paanch hisse hain: buniyadi saksharta-ganit, jeevan kaushal, buniyadi shiksha, vyavasayik kaushal aur satat shiksha.</p><h3>Zaroori dastavej</h3><p>Panjikaran ke liye sthaniya kendra ke anusaar pehchan vivaran; fees ki jaankari kendra se confirm karein.</p><h3>Kaise karein</h3><ol><li>Gram panchayat/school me ULLAS kendra ya swayamsevak shikshak ki jaankari lein.</li><li>DIKSHA/ULLAS app se bhi seekhne ki samagri milti hai.</li><li>FLNAT pariksha dekar sakshar praman lein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>The ULLAS programme runs till 2026-27 for people aged 15 and above who could not go to school. It teaches reading, writing, numeracy, digital and financial literacy.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Period</td><td>2022-23 to 2026-27</td></tr><tr><td>Outlay</td><td>Rs 1,037.90 crore</td></tr><tr><td>Age</td><td>15 years and above</td></tr><tr><td>Target</td><td>5 crore learners</td></tr><tr><td>Test</td><td>FLNAT, twice a year (September and March)</td></tr></table><h3>Eligibility / who it is for</h3><p>Adults who missed school, especially women, Divyangjan and marginalised communities. Five components: foundational literacy-numeracy, life skills, basic education, vocational skills and continuing education.</p><h3>Documents needed</h3><p>Identity details as per the local centre for registration; confirm fee details at the centre.</p><h3>How to proceed</h3><ol><li>Ask the gram panchayat/school about the ULLAS centre or volunteer teacher.</li><li>Learning material is also available on DIKSHA/ULLAS app.</li><li>Take the FLNAT test to get the literacy certificate.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "nipun-bharat-mission",
+      "category": "shiksha",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "NIPUN Bharat: Kaksha 3 Tak Har Baccha Padhna Aur Hisaab Seekhe",
+        "en": "NIPUN Bharat: Every Child Reads and Learns Numeracy by Class 3"
+      },
+      "excerpt": {
+        "hi": "NIPUN Bharat mission ka lakshya hai ki 2026-27 tak har baccha kaksha 3 ke ant tak samajh ke saath padhe aur buniyadi ganit seekhe. Kaksha 3 ka lakshya 60 shabd prati minute padhna hai.",
+        "en": "NIPUN Bharat aims that by 2026-27 every child reads with understanding and learns basic numeracy by the end of Class 3. The Class 3 goal is reading 60 words per minute."
+      },
+      "tags": [
+        "nipun bharat",
+        "foundational literacy",
+        "kaksha 3",
+        "fln"
+      ],
+      "official": {
+        "name": "Ministry of Education",
+        "url": "https://www.education.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "NIPUN Bharat: Kaksha 3 Tak Har Baccha Padhna Aur Hisaab Seekhe",
+          "description": "NIPUN Bharat mission ka lakshya hai ki 2026-27 tak har baccha kaksha 3 ke ant tak samajh ke saath padhe aur buniyadi ganit seekhe. Kaksha 3 ka lakshya 60 shabd prati minute padhna hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "nipun bharat, foundational literacy, kaksha 3, fln"
+        }
+      },
+      "body": {
+        "hi": "<p>NIPUN Bharat mission ka lakshya hai ki 2026-27 tak har baccha kaksha 3 ke ant tak samajh ke saath padhe aur buniyadi ganit seekhe. Kaksha 3 ka lakshya 60 shabd prati minute padhna hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>5 July 2021, Samagra Shiksha ke tahat</td></tr><tr><td>Umr samuh</td><td>3 se 9 saal (Balvatika se kaksha 3)</td></tr><tr><td>Lakshya varsh</td><td>2026-27</td></tr><tr><td>Kaksha 3 padhna</td><td>60 shabd prati minute, samajh ke saath</td></tr><tr><td>Kaksha 3 ganit</td><td>9,999 tak sankhya, saral guna</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Sarkari aur sahayata prapt schoolon ke chhote bacche. Mata-pita ke liye koi form nahi hai; ye school shikshan sudhar mission hai.</p><h3>Zaroori dastavej</h3><p>Dastavej lagu nahi.</p><h3>Kaise karein</h3><ol><li>Bacche se roz 10-15 minute zor se padhwayein.</li><li>Shikshak se bacche ke padhne ki gati aur ganit star poochhein.</li><li>Ghar par sankhya aur shabd khel se abhyaas karayein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>NIPUN Bharat aims that by 2026-27 every child reads with understanding and learns basic numeracy by the end of Class 3. The Class 3 goal is reading 60 words per minute.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Launch</td><td>5 July 2021, under Samagra Shiksha</td></tr><tr><td>Age group</td><td>3 to 9 years (Balvatika to Class 3)</td></tr><tr><td>Target year</td><td>2026-27</td></tr><tr><td>Class 3 reading</td><td>60 words per minute with understanding</td></tr><tr><td>Class 3 numeracy</td><td>Numbers up to 9,999, simple multiplication</td></tr></table><h3>Eligibility / who it is for</h3><p>Young children in government and aided schools. There is no form for parents; this is a school teaching improvement mission.</p><h3>Documents needed</h3><p>No documents apply.</p><h3>How to proceed</h3><ol><li>Make your child read aloud 10-15 minutes daily.</li><li>Ask the teacher about reading speed and numeracy level.</li><li>Practise with number and word games at home.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "swayam-plus-courses",
+      "category": "shiksha",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "SWAYAM Plus: Industry Course Online, Kuchh Muft Kuchh Paid, Credit Bhi Mil Sakta Hai",
+        "en": "SWAYAM Plus: Industry Courses Online, Some Free Some Paid, Credit Possible"
+      },
+      "excerpt": {
+        "hi": "SWAYAM Plus par 250 se adhik industry course hain, kuchh muft aur kuchh paid. Keval credit-eligible course ka credit sansthan maan sakta hai; har course par credit pakka nahi hai.",
+        "en": "SWAYAM Plus has over 250 industry courses, some free and some paid. Only credit-eligible courses can earn institute-recognised credit; credit is not guaranteed for every course."
+      },
+      "tags": [
+        "swayam plus",
+        "online course",
+        "industry course",
+        "credit course",
+        "iit madras"
+      ],
+      "official": {
+        "name": "SWAYAM Plus (Ministry of Education)",
+        "url": "https://swayamplus.education.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "SWAYAM Plus: Industry Course Online, Kuchh Muft Kuchh Paid, Credit Bhi Mil Sakta Hai",
+          "description": "SWAYAM Plus par 250 se adhik industry course hain, kuchh muft aur kuchh paid. Keval credit-eligible course ka credit sansthan maan sakta hai; har course par credit pakka nahi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "swayam plus, online course, industry course, credit course, iit madras"
+        }
+      },
+      "body": {
+        "hi": "<p>SWAYAM Plus par 250 se adhik industry course hain, kuchh muft aur kuchh paid. Keval credit-eligible course ka credit sansthan maan sakta hai; har course par credit pakka nahi hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Course</td><td>250 se adhik industry course</td></tr><tr><td>Bhasha</td><td>12 Bharatiya bhashaon me samagri</td></tr><tr><td>Fees</td><td>Muft aur paid dono prakar ke course</td></tr><tr><td>Credit</td><td>Keval credit-eligible (NCrF) course par</td></tr><tr><td>Sanchalan</td><td>IIT Madras, Shiksha Mantralaya ke tahat</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>College chhatra aur naukri ki taiyari karne wale seekhne wale. Course ki yogyata aur fees har course page par alag hoti hai.</p><h3>Zaroori dastavej</h3><p>Panjikaran ke liye email/mobile; praman patra ke liye course shartein dekhein.</p><h3>Kaise karein</h3><ol><li>Official portal par course khojein aur muft/paid filter lagayein.</li><li>Credit chahiye to credit-eligible chinh aur apne sansthan ki manjuri pehle confirm karein.</li><li>Fees bharne se pehle course avadhi aur praman patra shart padhein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>SWAYAM Plus has over 250 industry courses, some free and some paid. Only credit-eligible courses can earn institute-recognised credit; credit is not guaranteed for every course.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Courses</td><td>Over 250 industry courses</td></tr><tr><td>Languages</td><td>Content in 12 Indian languages</td></tr><tr><td>Fees</td><td>Both free and paid courses</td></tr><tr><td>Credit</td><td>Only on credit-eligible (NCrF) courses</td></tr><tr><td>Run by</td><td>IIT Madras, under Ministry of Education</td></tr></table><h3>Eligibility / who it is for</h3><p>College students and job aspirants. Eligibility and fees differ on each course page.</p><h3>Documents needed</h3><p>Email/mobile for registration; check course terms for certificates.</p><h3>How to proceed</h3><ol><li>Search courses on the official portal and use free/paid filters.</li><li>For credit, first confirm the credit-eligible mark and your institute approval.</li><li>Read duration and certificate terms before paying fees.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "day-nulm-shahari-ajeevika-sthiti",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "DAY-NULM Band Ho Chuki Hai: Shahari Garibon Ke Liye Ab Kya Vikalp Hai",
+        "en": "DAY-NULM Has Ended: What Options Urban Poor Families Have Now"
+      },
+      "excerpt": {
+        "hi": "DAY-NULM 30 September 2024 ko samapt ho gayi, isme naye aavedan nahi hote. Rehdi-patri vikreta PM SVANidhi ka labh le sakte hain; nayi shahari aajeevika yojana ka rashtriya launch abhi pakka nahi hai.",
+        "en": "DAY-NULM ended on 30 September 2024 and takes no new applications. Street vendors can use PM SVANidhi; a national launch of the successor urban livelihood scheme is not yet confirmed."
+      },
+      "tags": [
+        "day nulm",
+        "shahari aajeevika",
+        "nulm band",
+        "pm svanidhi vikalp"
+      ],
+      "official": {
+        "name": "DAY-NULM (MoHUA)",
+        "url": "https://nulm.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "DAY-NULM Band Ho Chuki Hai: Shahari Garibon Ke Liye Ab Kya Vikalp Hai",
+          "description": "DAY-NULM 30 September 2024 ko samapt ho gayi, isme naye aavedan nahi hote. Rehdi-patri vikreta PM SVANidhi ka labh le sakte hain; nayi shahari aajeevika yojana ka rashtriya launch abhi pakka nahi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "day nulm, shahari aajeevika, nulm band, pm svanidhi vikalp"
+        }
+      },
+      "body": {
+        "hi": "<p>DAY-NULM 30 September 2024 ko samapt ho gayi, isme naye aavedan nahi hote. Rehdi-patri vikreta PM SVANidhi ka labh le sakte hain; nayi shahari aajeevika yojana ka rashtriya launch abhi pakka nahi hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Sthiti</td><td>30 September 2024 ko samapt</td></tr><tr><td>Mahila samooh</td><td>10,02,545 swayam sahayata samooh bane</td></tr><tr><td>Prashikshan</td><td>15,42,952 log prashikshit</td></tr><tr><td>Rain basera</td><td>1,995 ashray, lagbhag 1.41 lakh bistar</td></tr><tr><td>Vikalp</td><td>PM SVANidhi (vikreta), nagar nigam sevaein</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>DAY-NULM me nayi yogyata nahi banti. Purane samooh apna kaam jaari rakh sakte hain; naye samooh/loan ke liye nagar nigam ke samudaay sangathak se poochhein.</p><h3>Zaroori dastavej</h3><p>DAY-NULM ke naam par koi form ya fees na dein; ye thagi ho sakti hai.</p><h3>Kaise karein</h3><ol><li>Vikreta hain to PM SVANidhi ki jaankari bank/nagar nigam se lein.</li><li>Rain basere ke liye nagar nigam se sampark karein.</li><li>Koi DAY-NULM form beche to shikayat karein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>DAY-NULM ended on 30 September 2024 and takes no new applications. Street vendors can use PM SVANidhi; a national launch of the successor urban livelihood scheme is not yet confirmed.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Status</td><td>Ended on 30 September 2024</td></tr><tr><td>Women groups</td><td>10,02,545 self-help groups formed</td></tr><tr><td>Training</td><td>15,42,952 people trained</td></tr><tr><td>Night shelters</td><td>1,995 shelters, about 1.41 lakh beds</td></tr><tr><td>Alternatives</td><td>PM SVANidhi (vendors), municipal services</td></tr></table><h3>Eligibility / who it is for</h3><p>No new eligibility arises under DAY-NULM. Existing groups can continue; ask the municipal community organiser for new groups/loans.</p><h3>Documents needed</h3><p>Do not pay any form fee in the name of DAY-NULM; it could be fraud.</p><h3>How to proceed</h3><ol><li>If you are a vendor, ask the bank/municipality about PM SVANidhi.</li><li>Contact the municipality for night shelters.</li><li>Complain if anyone sells a DAY-NULM form.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "rashtriya-gram-swaraj-abhiyan",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "Rashtriya Gram Swaraj Abhiyan: Panchayat Pratinidhiyon Ka Prashikshan Aur GP Bhawan",
+        "en": "Rashtriya Gram Swaraj Abhiyan: Panchayat Training and Gram Panchayat Buildings"
+      },
+      "excerpt": {
+        "hi": "Revamped RGSA 2022-23 se 2025-26 tak Rs 5,911 crore parivyay ke saath chali, jisme panchayat prashikshan, e-governance aur gram panchayat bhawan shaamil the. Aage ki avadhi ki pushti mantralaya se karein.",
+        "en": "Revamped RGSA ran from 2022-23 to 2025-26 with an outlay of Rs 5,911 crore covering panchayat training, e-governance and gram panchayat buildings. Confirm continuation with the ministry."
+      },
+      "tags": [
+        "rgsa",
+        "rashtriya gram swaraj",
+        "panchayat prashikshan",
+        "gp bhawan"
+      ],
+      "official": {
+        "name": "Ministry of Panchayati Raj",
+        "url": "https://panchayat.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "Rashtriya Gram Swaraj Abhiyan: Panchayat Pratinidhiyon Ka Prashikshan Aur GP Bhawan",
+          "description": "Revamped RGSA 2022-23 se 2025-26 tak Rs 5,911 crore parivyay ke saath chali, jisme panchayat prashikshan, e-governance aur gram panchayat bhawan shaamil the. Aage ki avadhi ki pushti mantralaya se karein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "rgsa, rashtriya gram swaraj, panchayat prashikshan, gp bhawan"
+        }
+      },
+      "body": {
+        "hi": "<p>Revamped RGSA 2022-23 se 2025-26 tak Rs 5,911 crore parivyay ke saath chali, jisme panchayat prashikshan, e-governance aur gram panchayat bhawan shaamil the. Aage ki avadhi ki pushti mantralaya se karein.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Revamped avadhi</td><td>2022-23 se 2025-26</td></tr><tr><td>Parivyay</td><td>Rs 5,911 crore (kendra 3,700 + rajya 2,211)</td></tr><tr><td>Vitt anupaat</td><td>Aam rajya 60:40, pahadi/NE 90:10</td></tr><tr><td>Mukhya kaam</td><td>Prashikshan, e-panchayat, GP bhawan, gram sabha majbooti</td></tr><tr><td>GP bhawan</td><td>12,940 manzoor (July 2025 tak)</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Labharthi panchayati raj sansthan aur chune hue pratinidhi hain; nagrik ko seedha paisa nahi milta.</p><h3>Zaroori dastavej</h3><p>Nagrik dastavej lagu nahi.</p><h3>Kaise karein</h3><ol><li>Apni panchayat ke prashikshan/GP bhawan ki sthiti gram sabha me poochhein.</li><li>Panchayat yojana aur kharch eGramSwaraj par dekhein.</li><li>Aage ki yojana avadhi ke liye Panchayati Raj mantralaya ki suchna dekhein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>Revamped RGSA ran from 2022-23 to 2025-26 with an outlay of Rs 5,911 crore covering panchayat training, e-governance and gram panchayat buildings. Confirm continuation with the ministry.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Revamped period</td><td>2022-23 to 2025-26</td></tr><tr><td>Outlay</td><td>Rs 5,911 crore (Centre 3,700 + states 2,211)</td></tr><tr><td>Funding ratio</td><td>General states 60:40, hill/NE 90:10</td></tr><tr><td>Main work</td><td>Training, e-panchayat, GP buildings, stronger gram sabhas</td></tr><tr><td>GP buildings</td><td>12,940 approved (till July 2025)</td></tr></table><h3>Eligibility / who it is for</h3><p>Beneficiaries are panchayati raj institutions and elected representatives; citizens do not get direct money.</p><h3>Documents needed</h3><p>No citizen documents apply.</p><h3>How to proceed</h3><ol><li>Ask in the gram sabha about training/GP building status.</li><li>See panchayat plans and spending on eGramSwaraj.</li><li>Check Panchayati Raj ministry notices for the next period.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "egramswaraj-portal",
+      "category": "documents",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "eGramSwaraj Portal: Apni Gram Panchayat Ka Paisa Aur Yojana Online Dekhein",
+        "en": "eGramSwaraj Portal: See Your Gram Panchayat Funds and Plans Online"
+      },
+      "excerpt": {
+        "hi": "eGramSwaraj par gram panchayat ki vikas yojana (GPDP), aay-vyay aur bhugtan ki jaankari online milti hai. March 2026 tak 96% se adhik panchayaton ne GPDP upload ki thi.",
+        "en": "eGramSwaraj shows gram panchayat development plans (GPDP), receipts-expenditure and payments online. Over 96% of panchayats had uploaded GPDPs by March 2026."
+      },
+      "tags": [
+        "egramswaraj",
+        "gram panchayat paisa",
+        "gpdp",
+        "panchayat kharch"
+      ],
+      "official": {
+        "name": "eGramSwaraj (Panchayati Raj Ministry)",
+        "url": "https://egramswaraj.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "eGramSwaraj Portal: Apni Gram Panchayat Ka Paisa Aur Yojana Online Dekhein",
+          "description": "eGramSwaraj par gram panchayat ki vikas yojana (GPDP), aay-vyay aur bhugtan ki jaankari online milti hai. March 2026 tak 96% se adhik panchayaton ne GPDP upload ki thi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "egramswaraj, gram panchayat paisa, gpdp, panchayat kharch"
+        }
+      },
+      "body": {
+        "hi": "<p>eGramSwaraj par gram panchayat ki vikas yojana (GPDP), aay-vyay aur bhugtan ki jaankari online milti hai. March 2026 tak 96% se adhik panchayaton ne GPDP upload ki thi.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>24 April 2020</td></tr><tr><td>Kaam</td><td>Yojana, lekha, nigrani aur online bhugtan</td></tr><tr><td>GPDP upload</td><td>2,54,604 panchayat (March 2026 tak)</td></tr><tr><td>Bhugtan</td><td>eGramSwaraj-PFMS se Rs 38,491 crore (2025-26)</td></tr><tr><td>Nagrik upyog</td><td>Report bina login dekhi ja sakti hai</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Koi bhi nagrik apni panchayat ki report dekh sakta hai. Login keval panchayat adhikariyon ke liye hai; apna OTP/password kisi ko na dein.</p><h3>Zaroori dastavej</h3><p>Report dekhne ke liye dastavej nahi chahiye.</p><h3>Kaise karein</h3><ol><li>egramswaraj.gov.in kholkar Reports/Dashboard me jayein.</li><li>Rajya, jila, block aur gram panchayat chunein.</li><li>Yojana aur kharch me antar dikhe to gram sabha me prashn uthayein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>eGramSwaraj shows gram panchayat development plans (GPDP), receipts-expenditure and payments online. Over 96% of panchayats had uploaded GPDPs by March 2026.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Launch</td><td>24 April 2020</td></tr><tr><td>Work</td><td>Planning, accounting, monitoring and online payments</td></tr><tr><td>GPDP uploads</td><td>2,54,604 panchayats (till March 2026)</td></tr><tr><td>Payments</td><td>Rs 38,491 crore via eGramSwaraj-PFMS (2025-26)</td></tr><tr><td>Citizen use</td><td>Reports can be seen without login</td></tr></table><h3>Eligibility / who it is for</h3><p>Any citizen can view panchayat reports. Login is only for panchayat officials; never share your OTP/password.</p><h3>Documents needed</h3><p>No documents needed to view reports.</p><h3>How to proceed</h3><ol><li>Open egramswaraj.gov.in and go to Reports/Dashboard.</li><li>Select state, district, block and gram panchayat.</li><li>Raise questions in the gram sabha if plan and spending differ.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "svamitva-yojana-property-card",
+      "category": "documents",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "SVAMITVA Property Card: Gaon Ke Ghar-Plots Ka Drone Survey Aur Adhikar Abhilekh",
+        "en": "SVAMITVA Property Card: Drone Survey and Record of Rights for Village Homes"
+      },
+      "excerpt": {
+        "hi": "SVAMITVA me gaon ki aabadi bhoomi ka drone survey karke ghar malikon ko Property Card (UP me Gharauni) milta hai. August 2026 tak 2.72 crore card bante ja chuke the.",
+        "en": "SVAMITVA drone-surveys village inhabited land and gives house owners a Property Card (Gharauni in UP). 2.72 crore cards were distributed by August 2026."
+      },
+      "tags": [
+        "svamitva",
+        "property card",
+        "gharauni",
+        "drone survey gaon"
+      ],
+      "official": {
+        "name": "SVAMITVA (Panchayati Raj Ministry)",
+        "url": "https://svamitva.nic.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "SVAMITVA Property Card: Gaon Ke Ghar-Plots Ka Drone Survey Aur Adhikar Abhilekh",
+          "description": "SVAMITVA me gaon ki aabadi bhoomi ka drone survey karke ghar malikon ko Property Card (UP me Gharauni) milta hai. August 2026 tak 2.72 crore card bante ja chuke the. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "svamitva, property card, gharauni, drone survey gaon"
+        }
+      },
+      "body": {
+        "hi": "<p>SVAMITVA me gaon ki aabadi bhoomi ka drone survey karke ghar malikon ko Property Card (UP me Gharauni) milta hai. August 2026 tak 2.72 crore card bante ja chuke the.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>24 April 2020 pilot</td></tr><tr><td>Survey</td><td>3.30 lakh gaon me drone survey (2026)</td></tr><tr><td>Card</td><td>2.72 crore card vitrit (August 2026 tak)</td></tr><tr><td>UP sthiti</td><td>90,573 gaon survey, 1.01 crore card (July 2026)</td></tr><tr><td>Avadhi</td><td>September 2026 tak badhai gayi thi; aage ki sthiti check karein</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Chune hue gaon ki aabadi me ghar/plot ke malik. Vyaktigat form nahi hota; poore gaon ka survey hota hai aur aapatti gram panchayat/tehsil me di jaati hai.</p><h3>Zaroori dastavej</h3><p>Survey ke samay ghar/plot ke purane kagaz aur pehchan patra rakhein.</p><h3>Kaise karein</h3><ol><li>Gram sabha me survey ki tareekh aur naksha jaanch ki jaankari lein.</li><li>Draft naksha me apna plot aur naam dhyaan se dekhein.</li><li>Galti ho to nirdharit samay me aapatti darj karein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>SVAMITVA drone-surveys village inhabited land and gives house owners a Property Card (Gharauni in UP). 2.72 crore cards were distributed by August 2026.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Start</td><td>Pilot on 24 April 2020</td></tr><tr><td>Survey</td><td>Drone survey in 3.30 lakh villages (2026)</td></tr><tr><td>Cards</td><td>2.72 crore cards distributed (by August 2026)</td></tr><tr><td>UP status</td><td>90,573 villages surveyed, 1.01 crore cards (July 2026)</td></tr><tr><td>Period</td><td>Extended till September 2026; check further status</td></tr></table><h3>Eligibility / who it is for</h3><p>Owners of houses/plots in the inhabited area of selected villages. There is no individual form; the whole village is surveyed and objections go to the gram panchayat/tehsil.</p><h3>Documents needed</h3><p>Keep old house/plot papers and identity proof ready during the survey.</p><h3>How to proceed</h3><ol><li>Get survey dates and map-checking details in the gram sabha.</li><li>Carefully check your plot and name in the draft map.</li><li>File objections within the given time if there is an error.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "jal-shakti-abhiyan-catch-the-rain",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "Jal Shakti Abhiyan Catch the Rain: Barsaat Ka Pani Bachane Ka Abhiyan",
+        "en": "Jal Shakti Abhiyan Catch the Rain: Campaign to Save Rainwater"
+      },
+      "excerpt": {
+        "hi": "Catch the Rain abhiyan me varsha jal sanchayan, bhujal recharge aur talab sudhar par kaam hota hai. 2026 me ye Jal Sanchay Jan Bhagidari ke saath 1 June 2026 se chala.",
+        "en": "Catch the Rain works on rainwater harvesting, groundwater recharge and pond restoration. In 2026 it ran with Jal Sanchay Jan Bhagidari from 1 June 2026."
+      },
+      "tags": [
+        "jal shakti abhiyan",
+        "catch the rain",
+        "varsha jal sanchayan",
+        "bhujal recharge"
+      ],
+      "official": {
+        "name": "Ministry of Jal Shakti",
+        "url": "https://jalshakti-dowr.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "Jal Shakti Abhiyan Catch the Rain: Barsaat Ka Pani Bachane Ka Abhiyan",
+          "description": "Catch the Rain abhiyan me varsha jal sanchayan, bhujal recharge aur talab sudhar par kaam hota hai. 2026 me ye Jal Sanchay Jan Bhagidari ke saath 1 June 2026 se chala. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "jal shakti abhiyan, catch the rain, varsha jal sanchayan, bhujal recharge"
+        }
+      },
+      "body": {
+        "hi": "<p>Catch the Rain abhiyan me varsha jal sanchayan, bhujal recharge aur talab sudhar par kaam hota hai. 2026 me ye Jal Sanchay Jan Bhagidari ke saath 1 June 2026 se chala.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>2019 me 256 jal-sankat jilon se</td></tr><tr><td>Catch the Rain</td><td>22 March 2021 se desh bhar me</td></tr><tr><td>2026 roop</td><td>Jal Sanchay Jan Bhagidari: Catch the Rain, 1 June 2026</td></tr><tr><td>Mukhya kaam</td><td>Recharge gaddha, talab sudhar, vriksharopan, jagrukta</td></tr><tr><td>Labh</td><td>Vyaktigat subsidy nahi; samudaayik kaam</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Gaon, school, awasiya samudaay aur sthaniya nikay isme bhaag le sakte hain. Kaam jila prashasan aur doosri yojanaon ke convergence se hota hai.</p><h3>Zaroori dastavej</h3><p>Samudaayik kaam ke liye sthaniya nikay ke niyam lagu hote hain.</p><h3>Kaise karein</h3><ol><li>Apne gaon/mohalle me recharge sthan chunein aur panchayat/nagar nikay ko prastav dein.</li><li>Chhat ke pani ko recharge gaddhe tak le jaane ki vyavastha karein.</li><li>Kaam ki photo aur sthiti abhiyan portal/panchayat me darj karayein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>Catch the Rain works on rainwater harvesting, groundwater recharge and pond restoration. In 2026 it ran with Jal Sanchay Jan Bhagidari from 1 June 2026.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Start</td><td>2019 in 256 water-stressed districts</td></tr><tr><td>Catch the Rain</td><td>Nationwide from 22 March 2021</td></tr><tr><td>2026 form</td><td>Jal Sanchay Jan Bhagidari: Catch the Rain, 1 June 2026</td></tr><tr><td>Main work</td><td>Recharge pits, pond restoration, afforestation, awareness</td></tr><tr><td>Benefit</td><td>No individual subsidy; community works</td></tr></table><h3>Eligibility / who it is for</h3><p>Villages, schools, housing communities and local bodies can participate. Work happens through district administration and convergence with other schemes.</p><h3>Documents needed</h3><p>Local body rules apply for community works.</p><h3>How to proceed</h3><ol><li>Choose a recharge site in your village/locality and propose it to the panchayat/municipality.</li><li>Arrange roof water flow to the recharge pit.</li><li>Record work photos and status on the campaign portal/panchayat.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "national-clean-air-programme-ncap",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "National Clean Air Programme: 130 Shaharon Me Hawa Sudhar Ka Lakshya",
+        "en": "National Clean Air Programme: Air Quality Improvement in 130 Cities"
+      },
+      "excerpt": {
+        "hi": "NCAP January 2019 se 130 shaharon me PM10 kam karne ke liye chalta hai. December 2026 ki PIB report ke anusaar 108 shaharon me 2017-18 ke mukable PM10 ghata hai.",
+        "en": "NCAP has worked since January 2019 to reduce PM10 in 130 cities. As per the December 2026 PIB report, PM10 fell in 108 cities compared to 2017-18."
+      },
+      "tags": [
+        "ncap",
+        "clean air programme",
+        "pm10",
+        "vayu pradushan shahar"
+      ],
+      "official": {
+        "name": "Ministry of Environment (MoEFCC)",
+        "url": "https://moefcc.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "National Clean Air Programme: 130 Shaharon Me Hawa Sudhar Ka Lakshya",
+          "description": "NCAP January 2019 se 130 shaharon me PM10 kam karne ke liye chalta hai. December 2026 ki PIB report ke anusaar 108 shaharon me 2017-18 ke mukable PM10 ghata hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "ncap, clean air programme, pm10, vayu pradushan shahar"
+        }
+      },
+      "body": {
+        "hi": "<p>NCAP January 2019 se 130 shaharon me PM10 kam karne ke liye chalta hai. December 2026 ki PIB report ke anusaar 108 shaharon me 2017-18 ke mukable PM10 ghata hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>January 2019</td></tr><tr><td>Shahar</td><td>130 shahar, 24 rajya/kendra shasit pradesh</td></tr><tr><td>Lakshya</td><td>PM10 me 40% tak kami ya 60 microgram/m3 manak (2025-26)</td></tr><tr><td>Pragati</td><td>108 shaharon me PM10 ghata (2025-26 banam 2017-18)</td></tr><tr><td>Nigrani</td><td>PRANA portal</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Ye shahar-stariya karyakram hai; nagrik ko seedha paisa nahi milta. Sadak dhool, kachra, vahan aur nirman dhool par shahar karyayojana banti hai.</p><h3>Zaroori dastavej</h3><p>Nagrik dastavej lagu nahi.</p><h3>Kaise karein</h3><ol><li>Apne shahar ki hawa ki jaankari CPCB/PRANA par dekhein.</li><li>Kachra jalane aur dhool ki shikayat nagar nigam ko karein.</li><li>Mask aur hawa jaankari ke liye sarkari AQI dekhein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>NCAP has worked since January 2019 to reduce PM10 in 130 cities. As per the December 2026 PIB report, PM10 fell in 108 cities compared to 2017-18.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Launch</td><td>January 2019</td></tr><tr><td>Cities</td><td>130 cities in 24 states/UTs</td></tr><tr><td>Target</td><td>Up to 40% PM10 reduction or 60 microgram/m3 standard (2025-26)</td></tr><tr><td>Progress</td><td>PM10 fell in 108 cities (2025-26 vs 2017-18)</td></tr><tr><td>Monitoring</td><td>PRANA portal</td></tr></table><h3>Eligibility / who it is for</h3><p>This is a city-level programme; citizens do not get direct money. City action plans cover road dust, waste, vehicles and construction dust.</p><h3>Documents needed</h3><p>No citizen documents apply.</p><h3>How to proceed</h3><ol><li>See your city air data on CPCB/PRANA.</li><li>Complain to the municipality about waste burning and dust.</li><li>Check official AQI for mask and air information.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "mission-organic-value-chain-ner",
+      "category": "kisan",
+      "column": "farmer",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "MOVCDNER: Poorvottar Rajyon Me Jaivik Kheti Par Rs 46,500 Prati Hectare",
+        "en": "MOVCDNER: Rs 46,500 per Hectare for Organic Farming in North-Eastern States"
+      },
+      "excerpt": {
+        "hi": "MOVCDNER keval poorvottar rajyon ke liye hai. 3 saal me Rs 46,500 prati hectare sahayata milti hai, jisme kisan ko jaivik input ke liye Rs 32,500 prati hectare (Rs 15,000 DBT samet) shaamil hai.",
+        "en": "MOVCDNER is only for North-Eastern states. Assistance is Rs 46,500 per hectare over 3 years, including Rs 32,500 per hectare to farmers for organic inputs (including Rs 15,000 DBT)."
+      },
+      "tags": [
+        "movcdner",
+        "jaivik kheti poorvottar",
+        "organic farming northeast",
+        "fpo"
+      ],
+      "official": {
+        "name": "MOVCDNER (Agriculture Ministry)",
+        "url": "https://movcd.dac.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "MOVCDNER: Poorvottar Rajyon Me Jaivik Kheti Par Rs 46,500 Prati Hectare",
+          "description": "MOVCDNER keval poorvottar rajyon ke liye hai. 3 saal me Rs 46,500 prati hectare sahayata milti hai, jisme kisan ko jaivik input ke liye Rs 32,500 prati hectare (Rs 15,000 DBT samet) shaamil hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "movcdner, jaivik kheti poorvottar, organic farming northeast, fpo"
+        }
+      },
+      "body": {
+        "hi": "<p>MOVCDNER keval poorvottar rajyon ke liye hai. 3 saal me Rs 46,500 prati hectare sahayata milti hai, jisme kisan ko jaivik input ke liye Rs 32,500 prati hectare (Rs 15,000 DBT samet) shaamil hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Kshetra</td><td>Keval 8 poorvottar rajya</td></tr><tr><td>Sahayata</td><td>Rs 46,500/hectare, 3 saal me</td></tr><tr><td>Kisan input</td><td>Rs 32,500/hectare, jisme Rs 15,000 DBT</td></tr><tr><td>Seema</td><td>Prati kisan adhiktam 2 hectare</td></tr><tr><td>Tareeka</td><td>Cluster aur FPO ke madhyam se</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Poorvottar rajyon ke jaivik cluster se judne wale kisan, chhote-seemant kisanon ko prathmikta. Doosre rajyon ke kisan Paramparagat Krishi Vikas Yojana dekhein.</p><h3>Zaroori dastavej</h3><p>Rajya agency/FPO ke anusaar bhumi aur bank vivaran rakhein.</p><h3>Kaise karein</h3><ol><li>Jila krishi/bagwani karyalay se jaivik cluster ki jaankari lein.</li><li>FPO se judkar pramanikaran prakriya samjhein.</li><li>Input sahayata aur DBT ki sthiti FPO se confirm karein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>MOVCDNER is only for North-Eastern states. Assistance is Rs 46,500 per hectare over 3 years, including Rs 32,500 per hectare to farmers for organic inputs (including Rs 15,000 DBT).</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Area</td><td>Only 8 North-Eastern states</td></tr><tr><td>Assistance</td><td>Rs 46,500/hectare over 3 years</td></tr><tr><td>Farmer inputs</td><td>Rs 32,500/hectare, including Rs 15,000 DBT</td></tr><tr><td>Limit</td><td>Maximum 2 hectares per farmer</td></tr><tr><td>Method</td><td>Through clusters and FPOs</td></tr></table><h3>Eligibility / who it is for</h3><p>Farmers joining organic clusters in North-Eastern states, with priority to small-marginal farmers. Farmers in other states should see Paramparagat Krishi Vikas Yojana.</p><h3>Documents needed</h3><p>Keep land and bank details ready as per the state agency/FPO.</p><h3>How to proceed</h3><ol><li>Ask the district agriculture/horticulture office about organic clusters.</li><li>Join an FPO and understand certification.</li><li>Confirm input assistance and DBT status with the FPO.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "sub-mission-agricultural-mechanisation-smam",
+      "category": "kisan",
+      "column": "farmer",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "SMAM Krishi Yantra Subsidy: Machine Par 40-50% Chhoot, Custom Hiring Centre Par 40%",
+        "en": "SMAM Farm Machinery Subsidy: 40-50% Off on Machines, 40% for Custom Hiring Centres"
+      },
+      "excerpt": {
+        "hi": "SMAM me kisan ko krishi machine par 40-50% sahayata milti hai. Custom Hiring Centre par pariyojna laagat ka 40% (Rs 250 lakh tak ki pariyojna) aur Farm Machinery Bank par 80% tak sahayata hai.",
+        "en": "SMAM gives farmers 40-50% assistance on farm machines. Custom Hiring Centres get 40% of project cost (projects up to Rs 250 lakh) and Farm Machinery Banks up to 80%."
+      },
+      "tags": [
+        "smam",
+        "krishi yantra subsidy",
+        "custom hiring centre",
+        "farm machinery bank"
+      ],
+      "official": {
+        "name": "Agri Machinery Portal (Agriculture Ministry)",
+        "url": "https://agrimachinery.nic.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "SMAM Krishi Yantra Subsidy: Machine Par 40-50% Chhoot, Custom Hiring Centre Par 40%",
+          "description": "SMAM me kisan ko krishi machine par 40-50% sahayata milti hai. Custom Hiring Centre par pariyojna laagat ka 40% (Rs 250 lakh tak ki pariyojna) aur Farm Machinery Bank par 80% tak sahayata hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "smam, krishi yantra subsidy, custom hiring centre, farm machinery bank"
+        }
+      },
+      "body": {
+        "hi": "<p>SMAM me kisan ko krishi machine par 40-50% sahayata milti hai. Custom Hiring Centre par pariyojna laagat ka 40% (Rs 250 lakh tak ki pariyojna) aur Farm Machinery Bank par 80% tak sahayata hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Machine sahayata</td><td>40-50% laagat, shreni anusaar seema ke saath</td></tr><tr><td>CHC sahayata</td><td>40% pariyojna laagat, Rs 250 lakh tak pariyojna</td></tr><tr><td>Machinery Bank</td><td>80% pariyojna laagat, Rs 30 lakh tak; poorvottar 95%</td></tr><tr><td>Adhik sahayata</td><td>Chhote-seemant, SC/ST, mahila kisan ko 50%</td></tr><tr><td>Aavedan</td><td>Rajya portal, kendriya portal se juda</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Kisan machine kharid ke liye aur yuva udyami, FPO, sahkari samiti, panchayat CHC ke liye aavedan kar sakte hain. Machine-wise seema aur rajya samay-seema alag hoti hai.</p><h3>Zaroori dastavej</h3><p>Pehchan, bhumi vivaran, bank khata aur machine quotation rajya portal ke anusaar rakhein.</p><h3>Kaise karein</h3><ol><li>Rajya krishi yantra portal par panjikaran aur machine chunein.</li><li>Manzoori se pehle machine na kharidein; niyam rajya se confirm karein.</li><li>Manzoori ke baad kharid aur satyapan par DBT subsidy milti hai.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>SMAM gives farmers 40-50% assistance on farm machines. Custom Hiring Centres get 40% of project cost (projects up to Rs 250 lakh) and Farm Machinery Banks up to 80%.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Machine assistance</td><td>40-50% of cost, with category-wise ceilings</td></tr><tr><td>CHC assistance</td><td>40% of project cost, projects up to Rs 250 lakh</td></tr><tr><td>Machinery Bank</td><td>80% of project cost up to Rs 30 lakh; 95% in North-East</td></tr><tr><td>Higher assistance</td><td>50% for small-marginal, SC/ST and women farmers</td></tr><tr><td>Application</td><td>State portal linked to central portal</td></tr></table><h3>Eligibility / who it is for</h3><p>Farmers can apply for machine purchase; rural entrepreneurs, FPOs, cooperatives and panchayats can apply for CHCs. Machine-wise ceilings and state timelines differ.</p><h3>Documents needed</h3><p>Keep identity, land details, bank account and machine quotation ready as per the state portal.</p><h3>How to proceed</h3><ol><li>Register on the state farm machinery portal and choose the machine.</li><li>Do not buy before approval; confirm rules with the state.</li><li>Subsidy comes by DBT after purchase and verification.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "national-mission-edible-oils-oilseeds",
+      "category": "kisan",
+      "column": "farmer",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "National Mission on Edible Oils: Sarson, Moongphali, Soybean Utpadan Badhane Ka Mission",
+        "en": "National Mission on Edible Oils: Mission to Raise Mustard, Groundnut, Soybean Output"
+      },
+      "excerpt": {
+        "hi": "NMEO-Oilseeds ka parivyay Rs 10,103 crore hai aur 2030-31 tak telhan utpadan 69.7 million tonne karne ka lakshya hai. Sahayata cluster aur rajya karyakram ke madhyam se milti hai.",
+        "en": "NMEO-Oilseeds has an outlay of Rs 10,103 crore and targets 69.7 million tonnes of oilseed production by 2030-31. Support comes through clusters and state programmes."
+      },
+      "tags": [
+        "nmeo oilseeds",
+        "edible oils mission",
+        "sarson soybean",
+        "telhan"
+      ],
+      "official": {
+        "name": "Agriculture Ministry",
+        "url": "https://agriwelfare.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "National Mission on Edible Oils: Sarson, Moongphali, Soybean Utpadan Badhane Ka Mission",
+          "description": "NMEO-Oilseeds ka parivyay Rs 10,103 crore hai aur 2030-31 tak telhan utpadan 69.7 million tonne karne ka lakshya hai. Sahayata cluster aur rajya karyakram ke madhyam se milti hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "nmeo oilseeds, edible oils mission, sarson soybean, telhan"
+        }
+      },
+      "body": {
+        "hi": "<p>NMEO-Oilseeds ka parivyay Rs 10,103 crore hai aur 2030-31 tak telhan utpadan 69.7 million tonne karne ka lakshya hai. Sahayata cluster aur rajya karyakram ke madhyam se milti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Manzoori</td><td>3 October 2024</td></tr><tr><td>Parivyay</td><td>Rs 10,103 crore, 2024-25 se 2030-31</td></tr><tr><td>Lakshya</td><td>69.7 million tonne telhan utpadan (2030-31)</td></tr><tr><td>Fasal</td><td>Sarson, moongphali, soybean, surajmukhi, til aadi</td></tr><tr><td>Tareeka</td><td>Value chain cluster, beej hub, prasanskaran sahayata</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Telhan ugane wale kisan aur FPO cluster ke madhyam se jud sakte hain. Har jile me har fasal par sahayata pakki nahi hai; rajya karyakram dekhein.</p><h3>Zaroori dastavej</h3><p>Cluster/FPO ke anusaar bhumi, bank aur fasal vivaran rakhein.</p><h3>Kaise karein</h3><ol><li>Jila krishi karyalay se telhan cluster aur beej sahayata poochhein.</li><li>FPO se judkar beej aur bikri vyavastha samjhein.</li><li>MSP aur mandi bhav bechne se pehle confirm karein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>NMEO-Oilseeds has an outlay of Rs 10,103 crore and targets 69.7 million tonnes of oilseed production by 2030-31. Support comes through clusters and state programmes.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Approval</td><td>3 October 2024</td></tr><tr><td>Outlay</td><td>Rs 10,103 crore, 2024-25 to 2030-31</td></tr><tr><td>Target</td><td>69.7 million tonnes oilseed production (2030-31)</td></tr><tr><td>Crops</td><td>Mustard, groundnut, soybean, sunflower, sesamum etc.</td></tr><tr><td>Method</td><td>Value chain clusters, seed hubs, processing support</td></tr></table><h3>Eligibility / who it is for</h3><p>Oilseed farmers and FPOs can join through clusters. Support for every crop in every district is not guaranteed; check the state programme.</p><h3>Documents needed</h3><p>Keep land, bank and crop details ready as per the cluster/FPO.</p><h3>How to proceed</h3><ol><li>Ask the district agriculture office about oilseed clusters and seed support.</li><li>Join an FPO to understand seed and sale arrangements.</li><li>Confirm MSP and mandi prices before selling.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "sugamya-bharat-abhiyan-accessible-india",
+      "category": "yojana",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "Sugamya Bharat Abhiyan: Divyangjan Ke Liye Bhavan, Parivahan Aur Website Sulabh",
+        "en": "Sugamya Bharat Abhiyan: Accessible Buildings, Transport and Websites for Divyangjan"
+      },
+      "excerpt": {
+        "hi": "Sugamya Bharat Abhiyan 3 December 2015 se chala aur 1 April 2024 se SIPDA ke Barrier-Free Environment hisse me sama gaya. Isme vyaktigat nagad labh nahi hai; badha ki report Sugamya Bharat App par hoti hai.",
+        "en": "Sugamya Bharat Abhiyan ran from 3 December 2015 and merged into SIPDA Barrier-Free Environment component from 1 April 2024. There is no individual cash benefit; barriers are reported on the Sugamya Bharat App."
+      },
+      "tags": [
+        "sugamya bharat",
+        "accessible india",
+        "divyangjan sulabh",
+        "barrier free"
+      ],
+      "official": {
+        "name": "DEPwD Accessible India Campaign",
+        "url": "https://depwd.gov.in/en/accessible-india-campaign/"
+      },
+      "meta": {
+        "seo": {
+          "title": "Sugamya Bharat Abhiyan: Divyangjan Ke Liye Bhavan, Parivahan Aur Website Sulabh",
+          "description": "Sugamya Bharat Abhiyan 3 December 2015 se chala aur 1 April 2024 se SIPDA ke Barrier-Free Environment hisse me sama gaya. Isme vyaktigat nagad labh nahi hai; badha ki report Sugamya Bharat App par hoti hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "sugamya bharat, accessible india, divyangjan sulabh, barrier free"
+        }
+      },
+      "body": {
+        "hi": "<p>Sugamya Bharat Abhiyan 3 December 2015 se chala aur 1 April 2024 se SIPDA ke Barrier-Free Environment hisse me sama gaya. Isme vyaktigat nagad labh nahi hai; badha ki report Sugamya Bharat App par hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Shuruaat</td><td>3 December 2015</td></tr><tr><td>Vartaman sthiti</td><td>1 April 2024 se SIPDA me sama gaya</td></tr><tr><td>Kshetra</td><td>Bhavan, parivahan, ICT/website</td></tr><tr><td>Pragati</td><td>1,844 sarkari bhavan sulabh (March 2026 jawab)</td></tr><tr><td>Report</td><td>Sugamya Bharat App</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Divyangjan nagrik badha ki report kar sakte hain. Anudan sarkari bhavanon/website ko audit ke baad milta hai, vyakti ko nahi.</p><h3>Zaroori dastavej</h3><p>Report ke liye badha ki photo aur sthan vivaran kaafi hai.</p><h3>Kaise karein</h3><ol><li>Sugamya Bharat App par photo aur sahi sthan ke saath report karein.</li><li>Samadhan na ho to Rajya Divyangjan Ayukt se sampark karein.</li><li>UDID card aur divyangjan yojanaon ki jaankari alag se dekhein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>Sugamya Bharat Abhiyan ran from 3 December 2015 and merged into SIPDA Barrier-Free Environment component from 1 April 2024. There is no individual cash benefit; barriers are reported on the Sugamya Bharat App.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Launch</td><td>3 December 2015</td></tr><tr><td>Current status</td><td>Merged into SIPDA from 1 April 2024</td></tr><tr><td>Areas</td><td>Buildings, transport, ICT/websites</td></tr><tr><td>Progress</td><td>1,844 government buildings made accessible (March 2026 reply)</td></tr><tr><td>Report</td><td>Sugamya Bharat App</td></tr></table><h3>Eligibility / who it is for</h3><p>Divyangjan citizens can report barriers. Grants go to government buildings/websites after audit, not to individuals.</p><h3>Documents needed</h3><p>A photo of the barrier and location details are enough for a report.</p><h3>How to proceed</h3><ol><li>Report on the Sugamya Bharat App with photo and exact location.</li><li>Contact the State Commissioner for Persons with Disabilities if unresolved.</li><li>See UDID card and disability schemes separately.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    },
+    {
+      "id": "fame-india-ev-subsidy-sthiti",
+      "category": "finance",
+      "column": "govt",
+      "state": "all",
+      "date": "2026-12-26",
+      "title": {
+        "hi": "FAME India Subsidy Band Hai: Electric Vahan Par Ab PM E-DRIVE Ke Niyam Lagu",
+        "en": "FAME India Subsidy Has Ended: PM E-DRIVE Rules Now Apply to Electric Vehicles"
+      },
+      "excerpt": {
+        "hi": "FAME-II 31 March 2024 ko samapt ho gayi, isliye nayi kharid par FAME subsidy nahi milti. Ab electric two-wheeler aadi par PM E-DRIVE ke niyam lagu hain.",
+        "en": "FAME-II ended on 31 March 2024, so FAME subsidy is not available on new purchases. PM E-DRIVE rules now apply to electric two-wheelers etc."
+      },
+      "tags": [
+        "fame india",
+        "fame subsidy band",
+        "ev subsidy sthiti",
+        "pm e-drive"
+      ],
+      "official": {
+        "name": "Ministry of Heavy Industries",
+        "url": "https://heavyindustries.gov.in"
+      },
+      "meta": {
+        "seo": {
+          "title": "FAME India Subsidy Band Hai: Electric Vahan Par Ab PM E-DRIVE Ke Niyam Lagu",
+          "description": "FAME-II 31 March 2024 ko samapt ho gayi, isliye nayi kharid par FAME subsidy nahi milti. Ab electric two-wheeler aadi par PM E-DRIVE ke niyam lagu hain. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+          "keywords": "fame india, fame subsidy band, ev subsidy sthiti, pm e-drive"
+        }
+      },
+      "body": {
+        "hi": "<p>FAME-II 31 March 2024 ko samapt ho gayi, isliye nayi kharid par FAME subsidy nahi milti. Ab electric two-wheeler aadi par PM E-DRIVE ke niyam lagu hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>FAME-I</td><td>2015 se 31 March 2019</td></tr><tr><td>FAME-II</td><td>1 April 2019 se 31 March 2024</td></tr><tr><td>FAME-II budget</td><td>Rs 11,500 crore</td></tr><tr><td>Vartaman yojana</td><td>PM E-DRIVE, 31 March 2028 tak</td></tr><tr><td>Savdhani</td><td>FAME ke naam par fees maangna thagi ho sakti hai</td></tr></table><h3>Yogyata / kiske liye hai</h3><p>Nayi kharid par FAME yogyata nahi banti. PM E-DRIVE me registered electric two-wheeler par Rs 2,500/kWh, adhiktam Rs 5,000 tak protsahan hai, sharton ke saath.</p><h3>Zaroori dastavej</h3><p>FAME ke liye koi form na bharein. PM E-DRIVE me dealer e-voucher prakriya karta hai.</p><h3>Kaise karein</h3><ol><li>Dealer se FAME ki jagah PM E-DRIVE protsahan ki likhit jaankari lein.</li><li>Official PM E-DRIVE portal par model check karein.</li><li>Bill me protsahan rakam alag se dekhein.</li></ol><p><b>Dhyaan dein:</b> Niyam aur tareekh badal sakte hain. Aavedan se pehle official link par vartaman jaankari zaroor check karein aur kisi anjaan link par OTP ya fees na dein.</p>",
+        "en": "<p>FAME-II ended on 31 March 2024, so FAME subsidy is not available on new purchases. PM E-DRIVE rules now apply to electric two-wheelers etc.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>FAME-I</td><td>2015 to 31 March 2019</td></tr><tr><td>FAME-II</td><td>1 April 2019 to 31 March 2024</td></tr><tr><td>FAME-II budget</td><td>Rs 11,500 crore</td></tr><tr><td>Current scheme</td><td>PM E-DRIVE, till 31 March 2028</td></tr><tr><td>Caution</td><td>Asking fees in FAME name could be fraud</td></tr></table><h3>Eligibility / who it is for</h3><p>No FAME eligibility arises on new purchases. PM E-DRIVE gives Rs 2,500/kWh up to Rs 5,000 on registered electric two-wheelers, with conditions.</p><h3>Documents needed</h3><p>Do not fill any FAME form. In PM E-DRIVE the dealer processes the e-voucher.</p><h3>How to proceed</h3><ol><li>Ask the dealer for written PM E-DRIVE incentive details instead of FAME.</li><li>Check the model on the official PM E-DRIVE portal.</li><li>See the incentive amount separately on the bill.</li></ol><p><b>Note:</b> Rules and dates can change. Always check current information on the official link before applying and never give OTP or fees on unknown links.</p>"
+      }
+    }
+  ].forEach(function (p) {
+    if (!byId[p.id]) window.SITE_POSTS.push(p);
+  });
+})();
