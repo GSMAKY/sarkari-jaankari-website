@@ -146,6 +146,16 @@ async function renderPost(slug, host) {
           { "@type": "ListItem", position: 3, name: post.title.hi, item: canonical },
         ],
       },
+      ...((seo.hiFaq || []).length
+        ? [{
+            "@type": "FAQPage",
+            mainEntity: seo.hiFaq.map((f) => ({
+              "@type": "Question",
+              name: f[0],
+              acceptedAnswer: { "@type": "Answer", text: f[1] },
+            })),
+          }]
+        : []),
     ],
   };
   const mainHtml =
@@ -154,6 +164,13 @@ async function renderPost(slug, host) {
     `<article><h1>${esc(post.title.hi)}</h1>` +
     `<p>${esc(post.excerpt.hi)}</p>` +
     cleanBody(post.body && post.body.hi) +
+    ((seo.hiFaq || []).length
+      ? `<section><h2>Aksar poochhe jaane wale sawaal</h2>` +
+        seo.hiFaq
+          .map((f) => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`)
+          .join("") +
+        `</section>`
+      : "") +
     (post.official && post.official.url
       ? `<p><b>Official website:</b> <a href="${esc(post.official.url)}" rel="noopener" target="_blank">${esc(post.official.name || post.official.url)}</a></p>`
       : "") +
