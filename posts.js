@@ -12462,3 +12462,763 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
       p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
   });
 })();
+
+/* SEO-RUN17-FAQ (26 Dec 2026): agle 25 bade posts ka FAQ. */
+(function () {
+  var F = {
+  "personal-loan-savdhani": {
+    "hi": [
+      [
+        "Personal Loan lete samay sirf EMI dekhna kaafi hai?",
+        "Nahi, sirf EMI nahi, kul wapas dene wali rakam dekhni chahiye."
+      ],
+      [
+        "Nakli loan app se kaise bachein?",
+        "Nakli loan app aur OTP dhokhe se bachein; OTP kisi ke saath saajha na karein."
+      ],
+      [
+        "Loan lene se pehle kya samajhna zaroori hai?",
+        "Is post me loan lene se pehle samajhne wali 7 baatein di gayi hain."
+      ]
+    ],
+    "en": [
+      [
+        "Is checking only the EMI enough for a personal loan?",
+        "No, look at the total repayment amount, not just the EMI."
+      ],
+      [
+        "How do I avoid fake loan apps?",
+        "Beware of fake loan apps and OTP fraud; never share an OTP with anyone."
+      ],
+      [
+        "What should I understand before taking a loan?",
+        "This post explains 7 things to understand before taking a loan."
+      ]
+    ]
+  },
+  "lakhpati-didi": {
+    "hi": [
+      [
+        "Lakhpati Didi Yojana ka lakshya kya hai?",
+        "Swayam sahayata samooh ki mahilaon ki parivarik aay saal me 1 lakh rupaye se upar le jaana lakshya hai."
+      ],
+      [
+        "Lakhpati Didi kin mahilaon ke liye hai?",
+        "Ye swayam sahayata samooh ki mahilaon ke liye hai."
+      ],
+      [
+        "Lakhpati Didi ki official jaankari kahan milegi?",
+        "Official jaankari aajeevika.gov.in par milegi; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the goal of Lakhpati Didi Yojana?",
+        "To raise self-help group women's household income above Rs 1 lakh a year."
+      ],
+      [
+        "Which women is Lakhpati Didi for?",
+        "It is for women in self-help groups."
+      ],
+      [
+        "Where is the official Lakhpati Didi information?",
+        "On aajeevika.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "pm-kusum": {
+    "hi": [
+      [
+        "PM-KUSUM Yojana me kis par subsidy milti hai?",
+        "Khet me solar pump lagane par kendra aur rajya sarkar se subsidy mil sakti hai."
+      ],
+      [
+        "PM-KUSUM ka aavedan kahan hota hai?",
+        "Aavedan rajya portal se hota hai."
+      ],
+      [
+        "PM-KUSUM ki official jaankari kahan milegi?",
+        "Official jaankari mnre.gov.in par milegi; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does PM-KUSUM give a subsidy for?",
+        "Installing a solar pump in the field, with subsidy from the central and state governments."
+      ],
+      [
+        "Where is the PM-KUSUM application made?",
+        "Through the state portal."
+      ],
+      [
+        "Where is the official PM-KUSUM information?",
+        "On mnre.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "soil-health-card": {
+    "hi": [
+      [
+        "Soil Health Card se kya pata chalta hai?",
+        "Mitti jaanch ki report se pata chalta hai kaun si khaad kitni daalein."
+      ],
+      [
+        "Soil Health Card ka fayda kya hai?",
+        "Sahi khaad se kharch bhi bachta hai aur fasal bhi sudharti hai."
+      ],
+      [
+        "Soil Health Card ki official jaankari kahan milegi?",
+        "Official jaankari soilhealth.dac.gov.in par milegi; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does a Soil Health Card tell you?",
+        "The soil test report tells you which fertiliser to use and how much."
+      ],
+      [
+        "What is the benefit of a Soil Health Card?",
+        "Right fertiliser use saves cost and improves the crop."
+      ],
+      [
+        "Where is the official Soil Health Card information?",
+        "On soilhealth.dac.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "eshram-card": {
+    "hi": [
+      [
+        "e-Shram Card kin ke liye hai?",
+        "Ye asangathit kshetra ke kaamgaron ke liye hai."
+      ],
+      [
+        "e-Shram panjikaran ka shulk kitna hai?",
+        "Panjikaran muft hai aur 12 ank ka UAN card milta hai."
+      ],
+      [
+        "e-Shram Card ka fayda kya hai?",
+        "Isse kai yojanaon se judna aasan hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is the e-Shram Card for?",
+        "It is for unorganised-sector workers."
+      ],
+      [
+        "What is the fee for e-Shram registration?",
+        "Registration is free and gives a 12-digit UAN card."
+      ],
+      [
+        "What is the benefit of the e-Shram Card?",
+        "It makes it easier to join many welfare schemes."
+      ]
+    ]
+  },
+  "upsc-civil-services": {
+    "hi": [
+      [
+        "UPSC Civil Services ke liye yogyata kya hai?",
+        "Graduation zaroori hai."
+      ],
+      [
+        "UPSC Civil Services me aayu kitni hoti hai?",
+        "Aam shreni me aayu 21 se 32 saal ke beech hoti hai."
+      ],
+      [
+        "UPSC pariksha kin padon ke liye hoti hai?",
+        "IAS, IPS jaise padon ke liye UPSC har saal pariksha leti hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for UPSC Civil Services?",
+        "Graduation is required."
+      ],
+      [
+        "What is the age limit for UPSC Civil Services?",
+        "21 to below 32 years for the general category."
+      ],
+      [
+        "Which posts does the UPSC exam fill?",
+        "UPSC holds it every year for posts like IAS and IPS."
+      ]
+    ]
+  },
+  "ssc-mts-havaldar": {
+    "hi": [
+      [
+        "SSC MTS ke liye yogyata kya hai?",
+        "10th pass yuvaon ke liye SSC MTS aur Havaldar ke pad aate hain."
+      ],
+      [
+        "SSC MTS ka vetan kitna hota hai?",
+        "Vetan Pay Level-1 hota hai, 18,000 rupaye mool vetan se shuru."
+      ],
+      [
+        "SSC MTS ki official jaankari kahan milegi?",
+        "Official jaankari ssc.gov.in par milegi; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for SSC MTS?",
+        "SSC MTS and Havaldar posts open for 10th-pass youth."
+      ],
+      [
+        "What is the SSC MTS pay?",
+        "Pay Level-1, starting at Rs 18,000 basic pay."
+      ],
+      [
+        "Where is the official SSC MTS information?",
+        "On ssc.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "national-scholarship-portal": {
+    "hi": [
+      [
+        "National Scholarship Portal kis kaam aata hai?",
+        "Kendra sarkar ki chhatravrittiyon ke liye ek hi portal hai."
+      ],
+      [
+        "NSP par pehla kadam kya hai?",
+        "Pehle OTR number banta hai, fir yojana chun kar aavedan hota hai."
+      ],
+      [
+        "NSP ki official website kaun si hai?",
+        "scholarships.gov.in; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the National Scholarship Portal for?",
+        "It is the single portal for central government scholarships."
+      ],
+      [
+        "What is the first step on NSP?",
+        "First you create an OTR number, then apply for a scheme."
+      ],
+      [
+        "What is the official NSP website?",
+        "scholarships.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "ayushman-vay-vandana": {
+    "hi": [
+      [
+        "Ayushman Vay Vandana Card kin ko milta hai?",
+        "70 saal ya usse adhik aayu ke har nagrik ko, aay chahe kitni bhi ho."
+      ],
+      [
+        "Vay Vandana me ilaaj cover kitna hai?",
+        "Ayushman Bharat ke tahat saal me 5 lakh rupaye tak ka cashless ilaaj cover milta hai."
+      ],
+      [
+        "Vay Vandana ki official jaankari kahan milegi?",
+        "Official jaankari beneficiary.nha.gov.in par milegi; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets the Ayushman Vay Vandana Card?",
+        "Every citizen aged 70 or above, whatever their income."
+      ],
+      [
+        "How much treatment cover does Vay Vandana give?",
+        "Cashless treatment cover of up to Rs 5 lakh a year under Ayushman Bharat."
+      ],
+      [
+        "Where is the official Vay Vandana information?",
+        "On beneficiary.nha.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "pm-jeevan-jyoti-bima": {
+    "hi": [
+      [
+        "PM Jeevan Jyoti Bima ka saalana premium kitna hai?",
+        "Saal ke 436 rupaye me 2 lakh rupaye ka jeevan bima milta hai."
+      ],
+      [
+        "PMJJBY kin ke liye hai?",
+        "18 se 50 saal ke bank khata dharkon ke liye hai."
+      ],
+      [
+        "PMJJBY me parivar ko kab paisa milta hai?",
+        "Kisi bhi karan se mrityu par parivar ko 2 lakh rupaye milte hain."
+      ]
+    ],
+    "en": [
+      [
+        "What is the yearly PM Jeevan Jyoti Bima premium?",
+        "Rs 436 a year for Rs 2 lakh life insurance."
+      ],
+      [
+        "Who is PMJJBY for?",
+        "Bank account holders aged 18 to 50."
+      ],
+      [
+        "When does the family get PMJJBY money?",
+        "The family gets Rs 2 lakh on death due to any reason."
+      ]
+    ]
+  },
+  "pm-suraksha-bima": {
+    "hi": [
+      [
+        "PM Suraksha Bima ka saalana premium kitna hai?",
+        "Saal ke 20 rupaye me 2 lakh rupaye ka durghatna bima milta hai."
+      ],
+      [
+        "PMSBY kin ke liye hai?",
+        "18 se 70 saal ke khata dharkon ke liye durghatna bima hai."
+      ],
+      [
+        "PMSBY me aanshik viklangta par kitna milta hai?",
+        "Aanshik viklangta par 1 lakh rupaye aur poori viklangta ya durghatna me mrityu par 2 lakh rupaye milte hain."
+      ]
+    ],
+    "en": [
+      [
+        "What is the yearly PM Suraksha Bima premium?",
+        "Rs 20 a year for Rs 2 lakh accident insurance."
+      ],
+      [
+        "Who is PMSBY for?",
+        "Account holders aged 18 to 70."
+      ],
+      [
+        "How much does PMSBY give for partial disability?",
+        "Rs 1 lakh for partial disability and Rs 2 lakh on accidental death or total disability."
+      ]
+    ]
+  },
+  "ssc-chsl": {
+    "hi": [
+      [
+        "SSC CHSL ke liye yogyata kya hai?",
+        "Yogyata 12th pass hai, aayu 18-27 saal (aam shreni)."
+      ],
+      [
+        "SSC CHSL se kaun se pad milte hain?",
+        "LDC, JSA aur Data Entry Operator jaise clerk aur data entry pad milte hain."
+      ],
+      [
+        "SSC CHSL pariksha kaun karata hai?",
+        "SSC har saal kendra sarkar ke vibhagon ke liye CHSL pariksha leta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for SSC CHSL?",
+        "12th pass, age 18-27 years (general category)."
+      ],
+      [
+        "Which posts does SSC CHSL fill?",
+        "Clerk and data entry posts like LDC, JSA and Data Entry Operator."
+      ],
+      [
+        "Who conducts the SSC CHSL exam?",
+        "SSC holds it every year for central government departments."
+      ]
+    ]
+  },
+  "pm-internship-scheme": {
+    "hi": [
+      [
+        "PM Internship Scheme kin ke liye hai?",
+        "18-25 saal ke yuvaon ko badi companiyon me 6-9 mahine internship milti hai."
+      ],
+      [
+        "PM Internship me mahina kitna milta hai?",
+        "March 2026 ke naye niyamon me mahina 9,000 rupaye aur ek baar 6,000 rupaye grant hai."
+      ],
+      [
+        "PM Internship ka form kahan bharein?",
+        "Form sirf official portal par bharein, bilkul muft hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is PM Internship Scheme for?",
+        "Youth aged 18-25, for 6-9 month internships in top companies."
+      ],
+      [
+        "How much does PM Internship give monthly?",
+        "Under the March 2026 revised rules, Rs 9,000 a month plus a one-time Rs 6,000 grant."
+      ],
+      [
+        "Where do I fill the PM Internship form?",
+        "Only on the official portal, completely free."
+      ]
+    ]
+  },
+  "ssc-stenographer": {
+    "hi": [
+      [
+        "SSC Stenographer ke liye yogyata kya hai?",
+        "Yogyata 12th pass hai, lekin asal chayan shorthand ki gati par tikta hai."
+      ],
+      [
+        "Stenographer Grade C aur D ki shorthand gati kitni chahiye?",
+        "Grade C ke liye 100 aur Grade D ke liye 80 shabd prati minute."
+      ],
+      [
+        "SSC Stenographer pad kahan hote hain?",
+        "Kendra sarkar ke vibhagon me Stenographer Grade C aur D ke pad SSC bharta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for SSC Stenographer?",
+        "12th pass, but selection really rests on shorthand speed."
+      ],
+      [
+        "What shorthand speed do Grade C and D need?",
+        "100 words per minute for Grade C and 80 for Grade D."
+      ],
+      [
+        "Where are SSC Stenographer posts?",
+        "SSC fills Grade C and D stenographer posts in central government departments."
+      ]
+    ]
+  },
+  "pm-shram-yogi-maandhan": {
+    "hi": [
+      [
+        "PM Shram Yogi Maandhan me kab jud sakte hain?",
+        "Asangathit kshetra ke mazdoor 18-40 saal ki umar me jud sakte hain."
+      ],
+      [
+        "Shram Yogi Maandhan me pension kitni milti hai?",
+        "60 saal ke baad 3,000 rupaye mahina pension milti hai."
+      ],
+      [
+        "Shram Yogi Maandhan me mahina yogdan kitna hai?",
+        "Mahina yogdan 55 se 200 rupaye tak hai, utna hi kendra sarkar deti hai."
+      ]
+    ],
+    "en": [
+      [
+        "At what age can I join PM Shram Yogi Maandhan?",
+        "Unorganised-sector workers aged 18-40 can join."
+      ],
+      [
+        "How much pension does Shram Yogi Maandhan give?",
+        "Rs 3,000 a month after age 60."
+      ],
+      [
+        "What is the monthly contribution in Shram Yogi Maandhan?",
+        "Rs 55 to Rs 200 a month, matched equally by the central government."
+      ]
+    ]
+  },
+  "stand-up-india-loan": {
+    "hi": [
+      [
+        "Stand-Up India Loan kin ke liye hai?",
+        "Mahila ya SC/ST udyami apna pehla (greenfield) karobar shuru karne ke liye le sakte hain."
+      ],
+      [
+        "Stand-Up India me kitna loan mil sakta hai?",
+        "Bank se 10 lakh se 1 crore rupaye tak ka loan mil sakta hai."
+      ],
+      [
+        "Kya Stand-Up India subsidy hai?",
+        "Nahi, ye loan hai, subsidy nahi — byaj ke saath wapas karna hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Stand-Up India Loan for?",
+        "Women and SC/ST entrepreneurs starting their first (greenfield) enterprise."
+      ],
+      [
+        "How much loan does Stand-Up India give?",
+        "A bank loan of Rs 10 lakh to Rs 1 crore."
+      ],
+      [
+        "Is Stand-Up India a subsidy?",
+        "No, it is a loan, not a subsidy, and must be repaid with interest."
+      ]
+    ]
+  },
+  "pmkvy-kaushal-vikas": {
+    "hi": [
+      [
+        "PMKVY me kya milta hai?",
+        "Chhoti avadhi ka muft prashikshan aur sarkari certificate milta hai."
+      ],
+      [
+        "PMKVY kin umar walon ke liye hai?",
+        "15-45 saal ke liye hai, electrician, data entry, beautician jaise kaam seekh sakte hain."
+      ],
+      [
+        "PMKVY panjikaran kahan hota hai?",
+        "Panjikaran Skill India Digital Hub (skillindiadigital.gov.in) se hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does PMKVY give?",
+        "Free short-term training and a government certificate."
+      ],
+      [
+        "What age group is PMKVY for?",
+        "15-45 years, in trades like electrician, data entry and beautician."
+      ],
+      [
+        "Where is PMKVY registration done?",
+        "Through the Skill India Digital Hub (skillindiadigital.gov.in)."
+      ]
+    ]
+  },
+  "rrb-group-d": {
+    "hi": [
+      [
+        "RRB Group D ke liye yogyata kya hai?",
+        "Yogyata 10th pass ya ITI hai."
+      ],
+      [
+        "RRB Group D ka shuruaati vetan kitna hai?",
+        "Shuruaati basic vetan 18,000 rupaye hai."
+      ],
+      [
+        "RRB Group D me chayan kaise hota hai?",
+        "Chayan computer pariksha aur sharirik pariksha se hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for RRB Group D?",
+        "10th pass or ITI."
+      ],
+      [
+        "What is the starting pay in RRB Group D?",
+        "Starting basic pay is Rs 18,000."
+      ],
+      [
+        "How is selection done in RRB Group D?",
+        "Through a computer test and physical test."
+      ]
+    ]
+  },
+  "vb-gram-g-rozgar": {
+    "hi": [
+      [
+        "VB-G RAM G me kitne din kaam ki guarantee hai?",
+        "Gramin parivar ko saal me 125 din kaam ki guarantee hai."
+      ],
+      [
+        "VB-G RAM G me UP me majdoori kitni hai?",
+        "UP me majdoori 300 rupaye roz hai."
+      ],
+      [
+        "Kya purana job card chalega?",
+        "Purana eKYC wala job card abhi chalega."
+      ]
+    ],
+    "en": [
+      [
+        "How many days of work does VB-G RAM G guarantee?",
+        "125 days of work a year for a rural household."
+      ],
+      [
+        "What is the wage in UP under VB-G RAM G?",
+        "Rs 300 a day in UP."
+      ],
+      [
+        "Will the old job card still work?",
+        "The old eKYC job card still works for now."
+      ]
+    ]
+  },
+  "ppf-khata": {
+    "hi": [
+      [
+        "PPF me saal me kitna jama kar sakte hain?",
+        "Saal me 500 se 1,50,000 rupaye tak jama hota hai."
+      ],
+      [
+        "PPF ka byaj kitna hai?",
+        "October-December 2026 me byaj dar 7.1% hai."
+      ],
+      [
+        "PPF khata kab pakta hai?",
+        "Khata 15 saal me pakta hai, fir 5-5 saal badhaya ja sakta hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much can be deposited yearly in PPF?",
+        "Rs 500 to Rs 1,50,000 a year."
+      ],
+      [
+        "What is the PPF interest rate?",
+        "7.1% for October-December 2026."
+      ],
+      [
+        "When does a PPF account mature?",
+        "In 15 years, extendable in 5-year blocks."
+      ]
+    ]
+  },
+  "udyam-registration": {
+    "hi": [
+      [
+        "Udyam Registration ka shulk kitna hai?",
+        "Udyam Registration udyamregistration.gov.in par bilkul muft hota hai."
+      ],
+      [
+        "Udyam Registration ke liye kya chahiye?",
+        "Sirf Aadhaar OTP aur PAN chahiye, koi dastavej upload nahi hota."
+      ],
+      [
+        "Udyam Registration kis kaam aata hai?",
+        "Ye chhote karobar ko sarkari MSME pehchan deta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the fee for Udyam Registration?",
+        "It is completely free on udyamregistration.gov.in."
+      ],
+      [
+        "What is needed for Udyam Registration?",
+        "Only Aadhaar OTP and PAN; no documents are uploaded."
+      ],
+      [
+        "What is Udyam Registration for?",
+        "It gives a small business its government MSME identity."
+      ]
+    ]
+  },
+  "up-vidhva-pension": {
+    "hi": [
+      [
+        "UP Vidhva Pension me kitna milta hai?",
+        "Vidhva mahila ko 1,000 rupaye mahina milta hai, har teen mahine me 3,000 rupaye bank khate me aata hai."
+      ],
+      [
+        "UP Vidhva Pension ke liye aay seema kya hai?",
+        "Parivar ki saalana aay 2 lakh rupaye se zyada na ho."
+      ],
+      [
+        "UP Vidhva Pension ka aavedan kahan hota hai?",
+        "Aavedan sspy-up.gov.in par hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much does UP Widow Pension give?",
+        "Rs 1,000 a month, paid as Rs 3,000 every quarter into the bank account."
+      ],
+      [
+        "What is the income limit for UP Widow Pension?",
+        "Family annual income must not exceed Rs 2 lakh."
+      ],
+      [
+        "Where is the UP Widow Pension application made?",
+        "On sspy-up.gov.in."
+      ]
+    ]
+  },
+  "ibps-po": {
+    "hi": [
+      [
+        "IBPS PO ke liye yogyata kya hai?",
+        "Graduation zaroori hai, aayu 20-30 saal hoti hai."
+      ],
+      [
+        "IBPS PO ka mool vetan kitna hai?",
+        "Mool vetan 48,480 rupaye se shuru hota hai (pichhle vigyapan anusar)."
+      ],
+      [
+        "IBPS PO pariksha kin bankon ke liye hai?",
+        "Sarkari bankon me PO pad ke liye IBPS har saal pariksha leta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for IBPS PO?",
+        "Graduation is required, age 20-30 years."
+      ],
+      [
+        "What is the IBPS PO basic pay?",
+        "Basic pay starts at Rs 48,480 (as per the last notification)."
+      ],
+      [
+        "Which banks is the IBPS PO exam for?",
+        "IBPS holds it every year for PO posts in public sector banks."
+      ]
+    ]
+  },
+  "sbi-clerk": {
+    "hi": [
+      [
+        "SBI Clerk ke liye yogyata kya hai?",
+        "Graduation chahiye, aayu 20-28 saal hoti hai."
+      ],
+      [
+        "SBI Clerk ka shulk kitna hai?",
+        "Shulk 750 rupaye hai aur SC/ST/PwBD ke liye muft (pichhle vigyapan anusar)."
+      ],
+      [
+        "SBI Clerk pad ka naam kya hai?",
+        "State Bank of India me Clerk ko Junior Associate kaha jata hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for SBI Clerk?",
+        "Graduation is required, age 20-28 years."
+      ],
+      [
+        "What is the SBI Clerk fee?",
+        "Rs 750, and free for SC/ST/PwBD (as per the last notification)."
+      ],
+      [
+        "What is the SBI Clerk post called?",
+        "Junior Associate in the State Bank of India."
+      ]
+    ]
+  },
+  "rrb-alp": {
+    "hi": [
+      [
+        "RRB ALP ke liye yogyata kya hai?",
+        "10th ke saath ITI ya sambandhit diploma/degree chahiye."
+      ],
+      [
+        "RRB ALP ka vetan kitna hai?",
+        "Vetan Pay Level-2 hai, mool vetan 19,900 rupaye se shuru."
+      ],
+      [
+        "RRB ALP ka poora naam kya hai?",
+        "Assistant Loco Pilot, railway ka pad hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for RRB ALP?",
+        "10th pass with ITI or a relevant diploma/degree."
+      ],
+      [
+        "What is the RRB ALP pay?",
+        "Pay Level-2, basic pay starting at Rs 19,900."
+      ],
+      [
+        "What is the full form of RRB ALP?",
+        "Assistant Loco Pilot, a railway post."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (F[p.id]) { p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+      p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
+  });
+})();

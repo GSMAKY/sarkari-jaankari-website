@@ -203,3 +203,15 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check posts.js + app.js + api/render.js pass, 886 posts, 886 unique id, duplicate seo description 0, FAQ wali 40 posts sab me 3-3 sawaal, sitemap XML parse pass (895 URL); render handler se Jan Dhan post 200 + visible FAQ + FAQPage, bina-FAQ post par FAQPage nahi, category/tools/unknown slug 200.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, sitemap.xml, seo-rank-log.md), phir live verify.
 - Agla kadam: FAQ agle 25 bade posts par badhana (ab 40/886), ya priority 5 speed (posts.js ~4.2 MB split/lazy — roz wale post script ke saath taal-mel zaroori), ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
+- Upload commit: f78b90c. Live verify PASS (26 Dec ~15:35 IST): /post/jan-dhan-khata par FAQ section 3 sawaal ke saath, homepage 886+, /tools 41 tool, sitemap.xml sahi. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 17 — 26 Dec 2026, ~19:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified + sitemap Success 24 Dec ko ho chuka hai; prerender Run 13-14 me live hua, index me samay lagega, jhootha rank daava nahi.
+- Posts kul: 886.
+- Kiya gaya (priority 6 schema — FAQ agla batch):
+  1. Agle 25 bade posts (Personal Loan savdhani, Lakhpati Didi, PM-KUSUM, Soil Health Card, e-Shram, UPSC, SSC MTS, NSP, Ayushman Vay Vandana, PMJJBY, PMSBY, SSC CHSL, PM Internship, SSC Stenographer, PM Shram Yogi Maandhan, Stand-Up India, PMKVY, RRB Group D, VB-G RAM G, PPF, Udyam, UP Vidhva Pension, IBPS PO, SBI Clerk, RRB ALP) par 3-3 FAQ hi+en meta.seo.hiFaq/enFaq me — tathya sirf post ke title/excerpt se. Script: seo-fix-run17.js (local). FAQ wali posts 40 se 65.
+  2. app.js + api/render.js pehle se FAQ dikhate aur FAQPage JSON-LD banate hain (Run 15), isliye in 25 par bhi visible FAQ + schema apne aap aayega.
+  3. Sitemap me in 25 post ka lastmod 2026-12-26. Cache version 20261226-seo18 -> 20261226-seo19 (index.html + app.js tools loader).
+- Test (local): node --check posts.js + app.js + api/render.js pass, 886 posts, 886 unique id, duplicate seo description 0, FAQ wali 65 posts sab me 3-3 sawaal, sitemap XML parse pass (895 URL); render handler se e-Shram/PPF/Soil Health post 200 + visible FAQ + FAQPage, category/unknown slug 200.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, sitemap.xml, seo-rank-log.md), phir live verify.
+- Agla kadam: FAQ agle 25 bade posts par badhana (ab 65/886), ya priority 5 speed (posts.js ~4.2 MB split/lazy — roz wale post script ke saath taal-mel zaroori), ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
