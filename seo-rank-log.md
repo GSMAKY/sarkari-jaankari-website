@@ -164,3 +164,17 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check api/render.js + app.js pass, vercel.json valid; saari 861 post prerender 200 + H1 + body (bad 0), 7 category sahi link-count ke saath, unknown/XSS slug par shell aur koi reflection nahi, admin box + scripts page me maujood.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (api/render.js naya, vercel.json, index.html, app.js, seo-rank-log.md), phir live verify (view-source me body dikhna chahiye).
 - Agla kadam: index aana shuru ho to rank keywords note karna; priority 5 speed (posts.js ~4 MB split/lazy) ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me sitemap dobara submit / URL inspection se kuch post request-indexing user kare to tez hoga.
+- Upload commits: b9bc6a6 (root files), 2066f30 (api/render.js placeholder), e9b43ee (asli api/render.js). Live verify PASS (26 Dec ~03:39 IST): /post/pm-kisan-samman-nidhi poora body+6 related, /category/naukri list, homepage 861+, /tools 41 tool. Crawler-text check me bhi post ka poora body, sambandhit link aur Article schema (name/description/published) bina JS ke dikha — prerender kaam kar raha hai. Chhoti dikkat note: post page par top-nav "होम" link #/ par jaata hai aur page nahi badalta (logo link sahi kaam karta hai) — agle run me nav home link "/" karna hai. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 14 — 26 Dec 2026, ~07:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified + sitemap Success 24 Dec ko ho chuka hai; prerender Run 13 me live hua, index me samay lagega, jhootha rank daava nahi.
+- Posts kul: 861.
+- Kiya gaya (priority 1/2 ka bacha hissa — homepage + tools prerender):
+  1. Homepage static prerender: index.html ke <main> me pehle se H1, intro, 861+/7/₹0 stats, 7 category + tools link (count ke saath) aur taaza 30 post ke link+excerpt — bina JS crawler ko poora homepage content milta hai; browser me app.js load hote hi apna home render kar deta hai (search/admin/chat same). Script: seo-fix-run14.js (local, roz ke naye posts ke baad dobara chalane se taaza list update hogi).
+  2. /tools prerender: vercel.json rewrite ab /api/render?type=tools par; server se sahi title/meta/canonical/OG, CollectionPage+Breadcrumb schema, H1 aur tools.js se nikle 32 tool-naam ki list (kul 41 tool site par hain, baaki photo aadi tool JS se bante hain). Browser me app.js tools page pehle jaisa render karta hai.
+  3. api/render.js: main-content replace ab regex se (homepage static content ke baad bhi post/category prerender sahi), includeFiles me tools.js joda.
+  4. Run 13 ka note fix: top-nav "होम" link #/ se "/" — post page se home ab sahi khulta hai.
+  5. Sitemap homepage + /tools lastmod 2026-12-26. Cache version 20261226-seo15 -> 20261226-seo16 (index.html + app.js tools loader).
+- Test (local): node --check app.js + api/render.js pass, vercel.json valid; render handler se post (6 related, home-static leak nahi), category naukri (183 post link), tools (32 naam, sahi canonical), unknown slug par shell — sab 200.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (index.html, app.js, api/render.js, vercel.json, sitemap.xml, seo-rank-log.md), phir live verify.
+- Agla kadam: index aana shuru ho to rank keywords note karna; priority 5 speed (posts.js ~4 MB split/lazy — bada refactor, dhyaan se) ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me URL inspection se homepage + kuch post request-indexing user kare to tez hoga.

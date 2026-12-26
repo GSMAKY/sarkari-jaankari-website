@@ -55,12 +55,12 @@
     },
     {
       "source": "/tools",
-      "destination": "/"
+      "destination": "/api/render?type=tools"
     }
   ],
   "functions": {
     "api/render.js": {
-      "includeFiles": "{posts.js,index.html}"
+      "includeFiles": "{posts.js,index.html,tools.js}"
     }
   }
 }

@@ -409,7 +409,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261226-seo15";
+  s.src = "/tools.js?v=20261226-seo16";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -809,7 +809,7 @@ function route() {
 }
 function renderNav(hash) {
   const items = [
-    { href: "#/", label: t().menuHome },
+    { href: "/", label: t().menuHome },
     { href: "/category/documents", label: t().menuKaam + " ▾" },
     { href: "/category/naukri", label: t().menuNaukri + " ▾" },
     { href: "/category/yojana", label: t().menuYojana + " ▾" },
