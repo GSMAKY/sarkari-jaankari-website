@@ -89,8 +89,9 @@ function page(shell, { title, desc, canonical, type, jsonLd, mainHtml }) {
       `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, "\\u003c")}</script>\n</head>`
     );
   }
+  // index.html me homepage ka static content pehle se hai — poora main badlo.
   html = html.replace(
-    '<main id="app" class="container" tabindex="-1"></main>',
+    /<main id="app" class="container" tabindex="-1">[\s\S]*?<\/main>/,
     `<main id="app" class="container" tabindex="-1">${mainHtml}</main>`
   );
   return html;
@@ -216,6 +217,42 @@ async function renderCategory(id, host) {
   return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
 }
 
+async function renderTools(host) {
+  const { shell } = await load(host);
+  // Tool ke naam tools.js se hi nikalo — alag list maintain nahi karni.
+  let names = [];
+  try {
+    let code;
+    try { code = fs.readFileSync(path.join(process.cwd(), "tools.js"), "utf8"); }
+    catch (_) { code = await (await fetch("https://" + (host || "sarkarijaankari.vercel.app") + "/tools.js")).text(); }
+    const seen = new Set();
+    // card(cat, icon, hindiNaam, englishNaam, ...) aur pdfCard(icon, hindiNaam, englishNaam, ...)
+    for (const re of [/\bcard\("[^"]*",\s*"[^"]*",\s*"([^"]+)"/g, /\bpdfCard\("[^"]*",\s*"([^"]+)"/g]) {
+      let m;
+      while ((m = re.exec(code))) { if (!seen.has(m[1])) { seen.add(m[1]); names.push(m[1]); } }
+    }
+  } catch (_) { /* naam na mile to bhi page bane */ }
+  const title = "फ्री टूल्स — EMI, SIP, GST, PDF, Photo Calculator | Sarkari Jaankari";
+  const desc = "41 मुफ़्त online tool — EMI, SIP, GST, PDF, photo resize, उम्र और प्रतिशत calculator, बिना किसी शुल्क और बिना signup के।";
+  const canonical = SITE + "/tools";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jaankari", url: SITE + "/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: "फ्री टूल्स", item: canonical } ] },
+    ],
+  };
+  const mainHtml =
+    `<nav aria-label="breadcrumb"><p><a href="/">Home</a> › फ्री टूल्स</p></nav>` +
+    `<h1>🧮 फ्री टूल्स (41)</h1><p>${esc(desc)}</p>` +
+    (names.length ? `<ul>` + names.map(n => `<li>${esc(n)}</li>`).join("") + `</ul>` : "") +
+    `<p><a href="/category/yojana">सरकारी योजना</a> · <a href="/category/naukri">नौकरी / भर्ती</a> · <a href="/category/documents">दस्तावेज़</a></p>`;
+  return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
+}
+
 module.exports = async (req, res) => {
   const host = req.headers && req.headers.host;
   try {
@@ -224,6 +261,7 @@ module.exports = async (req, res) => {
     let html = null;
     if (type === "post") html = await renderPost(url.searchParams.get("slug") || "", host);
     else if (type === "category") html = await renderCategory(url.searchParams.get("id") || "", host);
+    else if (type === "tools") html = await renderTools(host);
     if (!html) html = (await load(host)).shell; // SPA shell — app.js route sambhalega.
     res.setHeader("Content-Type", "text/html; charset=utf-8");
     res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
