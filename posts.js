@@ -13222,3 +13222,763 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
       p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
   });
 })();
+
+/* SEO-RUN18-FAQ (26 Dec 2026): agle 25 bade posts ka FAQ. */
+(function () {
+  var F = {
+  "rrb-technician": {
+    "hi": [
+      [
+        "RRB Technician Grade I ke liye yogyata kya hai?",
+        "Grade I Signal ke liye B.Sc./engineering chahiye."
+      ],
+      [
+        "RRB Technician Grade III ke liye yogyata kya hai?",
+        "Grade III ke liye 10th ke saath ITI chahiye."
+      ],
+      [
+        "RRB Technician ka mool vetan kitna hai?",
+        "Mool vetan 29,200 rupaye aur 19,900 rupaye se shuru hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for RRB Technician Grade I?",
+        "B.Sc./engineering for Grade I Signal."
+      ],
+      [
+        "What is the qualification for RRB Technician Grade III?",
+        "10th pass with ITI for Grade III."
+      ],
+      [
+        "What is the RRB Technician basic pay?",
+        "Basic pay starts at Rs 29,200 and Rs 19,900."
+      ]
+    ]
+  },
+  "delhi-police-constable": {
+    "hi": [
+      [
+        "Delhi Police Constable ke liye yogyata kya hai?",
+        "Constable (Executive) ke liye 12th pass chahiye."
+      ],
+      [
+        "Kya driving licence bhi chahiye?",
+        "Purush ummeedwar ke paas LMV driving licence bhi chahiye."
+      ],
+      [
+        "Delhi Police Constable ka vetan kitna hai?",
+        "Vetan Pay Level-3, 21,700 se 69,100 rupaye hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for Delhi Police Constable?",
+        "12th pass for Constable (Executive)."
+      ],
+      [
+        "Is a driving licence also needed?",
+        "Male candidates also need an LMV driving licence."
+      ],
+      [
+        "What is the Delhi Police Constable pay?",
+        "Pay Level-3, Rs 21,700 to Rs 69,100."
+      ]
+    ]
+  },
+  "agniveer-vayu": {
+    "hi": [
+      [
+        "Agniveer Vayu ke liye yogyata kya hai?",
+        "12th me 50% ank chahiye."
+      ],
+      [
+        "Agniveer Vayu ka pehle saal ka package kitna hai?",
+        "Pehle saal package 30,000 rupaye mahina hai."
+      ],
+      [
+        "4 saal baad Seva Nidhi kitni milti hai?",
+        "4 saal baad lagbhag 10.04 lakh rupaye Seva Nidhi milti hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the qualification for Agniveer Vayu?",
+        "50% marks in 12th."
+      ],
+      [
+        "What is the first-year Agniveer Vayu package?",
+        "Rs 30,000 a month in the first year."
+      ],
+      [
+        "How much Seva Nidhi is given after 4 years?",
+        "About Rs 10.04 lakh after 4 years."
+      ]
+    ]
+  },
+  "maiya-samman-jharkhand": {
+    "hi": [
+      [
+        "Maiya Samman Yojana me kitna milta hai?",
+        "Patra mahila ko 2,500 rupaye mahina milta hai."
+      ],
+      [
+        "Maiya Samman kin mahilaon ke liye hai?",
+        "18-50 saal ki patra mahilaon ke liye hai."
+      ],
+      [
+        "Kya naya panjikaran khula hai?",
+        "Naya panjikaran abhi band hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much does Maiya Samman Yojana give?",
+        "Rs 2,500 a month to eligible women."
+      ],
+      [
+        "Which women is Maiya Samman for?",
+        "Eligible women aged 18-50."
+      ],
+      [
+        "Is new registration open?",
+        "New registration is currently closed."
+      ]
+    ]
+  },
+  "one-stop-centre-sakhi": {
+    "hi": [
+      [
+        "One Stop Centre par kya madad milti hai?",
+        "Ilaaj, police, kanooni madad aur asthayi aashray ek hi jagah muft milta hai."
+      ],
+      [
+        "One Stop Centre kin ke liye hai?",
+        "Hinsa ka saamna kar rahi mahilaon ke liye hai."
+      ],
+      [
+        "Kya koi dastavej zaroori hai?",
+        "Koi dastavej zaroori nahi hai; helpline 181 hai."
+      ]
+    ],
+    "en": [
+      [
+        "What help does a One Stop Centre give?",
+        "Treatment, police, legal help and temporary shelter free at one place."
+      ],
+      [
+        "Who is the One Stop Centre for?",
+        "Women facing violence."
+      ],
+      [
+        "Is any document required?",
+        "No document is required; the helpline is 181."
+      ]
+    ]
+  },
+  "e-nam": {
+    "hi": [
+      [
+        "e-NAM Portal kis kaam aata hai?",
+        "Kisan apni fasal judi hui mandiyon me pardarshi online boli se bech sakta hai."
+      ],
+      [
+        "e-NAM par panjikaran ka shulk kitna hai?",
+        "Panjikaran muft hai."
+      ],
+      [
+        "Fasal ka paisa kahan aata hai?",
+        "Paisa seedha bank khate me aata hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the e-NAM Portal for?",
+        "Farmers can sell produce through transparent online bidding in linked mandis."
+      ],
+      [
+        "What is the e-NAM registration fee?",
+        "Registration is free."
+      ],
+      [
+        "Where does the crop payment go?",
+        "Directly into the bank account."
+      ]
+    ]
+  },
+  "agriculture-infrastructure-fund": {
+    "hi": [
+      [
+        "Agriculture Infrastructure Fund me kya chhoot milti hai?",
+        "Bank loan par 2 crore rupaye tak 3% saalana byaaj chhoot milti hai."
+      ],
+      [
+        "Byaaj chhoot kitne saal tak milti hai?",
+        "7 saal tak milti hai."
+      ],
+      [
+        "Ye fund kin kaamon ke liye hai?",
+        "Godam, cold chain, pack-house jaise kheti se jude kaamon ke liye hai."
+      ]
+    ],
+    "en": [
+      [
+        "What benefit does the Agriculture Infrastructure Fund give?",
+        "3% yearly interest subvention on bank loans up to Rs 2 crore."
+      ],
+      [
+        "For how many years is the subvention given?",
+        "Up to 7 years."
+      ],
+      [
+        "What works is this fund for?",
+        "Farm-linked works like warehouses, cold chains and pack-houses."
+      ]
+    ]
+  },
+  "pm-matsya-sampada": {
+    "hi": [
+      [
+        "PM Matsya Sampada me kitni subsidy milti hai?",
+        "Aam shreni ko 40% tak sarkari sahayata mil sakti hai."
+      ],
+      [
+        "SC/ST/mahila ko kitni sahayata milti hai?",
+        "SC/ST/mahila ko 60% tak sahayata mil sakti hai."
+      ],
+      [
+        "Ye yojana kin kaamon ke liye hai?",
+        "Machhli palan, talab, biofloc, naav-jaal jaise kaamon ke liye hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much subsidy does PM Matsya Sampada give?",
+        "Up to 40% government assistance for the general category."
+      ],
+      [
+        "How much assistance do SC/ST/women get?",
+        "Up to 60% assistance."
+      ],
+      [
+        "What works is this scheme for?",
+        "Fish farming, ponds, biofloc, boats and nets."
+      ]
+    ]
+  },
+  "abha-health-id": {
+    "hi": [
+      [
+        "ABHA Health ID kitne ank ki hoti hai?",
+        "14 ank ka muft swasthya khata hota hai."
+      ],
+      [
+        "ABHA se kya judta hai?",
+        "Report, parchi aur discharge summary ek jagah jud jate hain."
+      ],
+      [
+        "Kya ABHA bima ya muft ilaaj hai?",
+        "Nahi, ye bima ya muft ilaaj nahi hai; card muft banta hai."
+      ]
+    ],
+    "en": [
+      [
+        "How many digits is an ABHA Health ID?",
+        "It is a 14-digit free health account."
+      ],
+      [
+        "What gets linked with ABHA?",
+        "Reports, prescriptions and discharge summaries at one place."
+      ],
+      [
+        "Is ABHA insurance or free treatment?",
+        "No, it is not insurance or free treatment; the card is free."
+      ]
+    ]
+  },
+  "apaar-id": {
+    "hi": [
+      [
+        "APAAR ID kitne ank ki hoti hai?",
+        "Chhatron ki 12 ank ki sthayi pehchan hai."
+      ],
+      [
+        "APAAR ID me kya judta hai?",
+        "Marksheet, degree aur praman patra digital roop me judte hain."
+      ],
+      [
+        "APAAR ID kaise banti hai?",
+        "Ye school ke dwara banti hai, khud aavedan nahi hota."
+      ]
+    ],
+    "en": [
+      [
+        "How many digits is an APAAR ID?",
+        "It is a 12-digit permanent student identity."
+      ],
+      [
+        "What is linked in APAAR ID?",
+        "Marksheets, degrees and certificates digitally."
+      ],
+      [
+        "How is APAAR ID made?",
+        "Through the school; students do not apply themselves."
+      ]
+    ]
+  },
+  "udid-disability-card": {
+    "hi": [
+      [
+        "UDID Card kya hai?",
+        "Poore Bharat me maanya divyang pehchan card hai."
+      ],
+      [
+        "UDID ka aavedan kahan hota hai?",
+        "swavlambancard.gov.in par muft hota hai."
+      ],
+      [
+        "Benchmark divyangta kitni maani jati hai?",
+        "40% ya zyada divyangta benchmark maani jati hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is a UDID Card?",
+        "A disability identity card valid across India."
+      ],
+      [
+        "Where is the UDID application made?",
+        "Free on swavlambancard.gov.in."
+      ],
+      [
+        "What disability is treated as benchmark?",
+        "40% or more."
+      ]
+    ]
+  },
+  "up-bhulekh-khatauni": {
+    "hi": [
+      [
+        "UP Bhulekh par khatauni kaise dekhein?",
+        "upbhulekh.gov.in par bina login khatauni ki nakal muft dekhi ja sakti hai."
+      ],
+      [
+        "Pramanit prati kahan se milti hai?",
+        "Bank/court ke liye pramanit prati online bhugtan ya tehsil/CSC se milti hai."
+      ],
+      [
+        "Kya khatauni dekhne ke liye login chahiye?",
+        "Nahi, bina login muft dekhi ja sakti hai."
+      ]
+    ],
+    "en": [
+      [
+        "How do I see khatauni on UP Bhulekh?",
+        "Free without login on upbhulekh.gov.in."
+      ],
+      [
+        "Where is a certified copy obtained?",
+        "Through online payment or from tehsil/CSC for bank/court use."
+      ],
+      [
+        "Is login needed to view khatauni?",
+        "No, it can be viewed free without login."
+      ]
+    ]
+  },
+  "nps-pension": {
+    "hi": [
+      [
+        "NPS khata kin ke liye hai?",
+        "18-85 saal ke Bharatiya khata khol sakte hain."
+      ],
+      [
+        "NPS Tier-I khata kitne se khulta hai?",
+        "Tier-I khata 250 rupaye se khulta hai."
+      ],
+      [
+        "Kya NPS return ki guarantee hai?",
+        "Nahi, return bazaar par nirbhar hai, guarantee nahi."
+      ]
+    ],
+    "en": [
+      [
+        "Who can open an NPS account?",
+        "Indians aged 18-85."
+      ],
+      [
+        "With how much does an NPS Tier-I account open?",
+        "Rs 250."
+      ],
+      [
+        "Is NPS return guaranteed?",
+        "No, returns depend on the market; there is no guarantee."
+      ]
+    ]
+  },
+  "mahila-samman-savings": {
+    "hi": [
+      [
+        "Kya Mahila Samman me naya khata khul sakta hai?",
+        "Naya khata 31 March 2025 ke baad band hai."
+      ],
+      [
+        "Purane khate par byaaj kitna hai?",
+        "Purane khate par 7.5% byaaj milta hai."
+      ],
+      [
+        "Mahila Samman khata kab pakta hai?",
+        "2 saal me paripakv hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Can a new Mahila Samman account be opened?",
+        "New accounts are closed after 31 March 2025."
+      ],
+      [
+        "What interest do old accounts get?",
+        "7.5% interest."
+      ],
+      [
+        "When does a Mahila Samman account mature?",
+        "In 2 years."
+      ]
+    ]
+  },
+  "cibil-score-free-check": {
+    "hi": [
+      [
+        "CIBIL report muft kab milti hai?",
+        "Har credit bureau saal me ek baar muft poori credit report aur score deta hai."
+      ],
+      [
+        "Saal me kitni muft report mil sakti hain?",
+        "Chaar bureau se saal me chaar muft report mil sakti hain."
+      ],
+      [
+        "Ye niyam kis ka hai?",
+        "Ye RBI ke niyam se milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is a CIBIL report free?",
+        "Every credit bureau gives one free full report and score a year."
+      ],
+      [
+        "How many free reports can I get in a year?",
+        "Four free reports from four bureaus."
+      ],
+      [
+        "Whose rule is this?",
+        "It is under RBI rules."
+      ]
+    ]
+  },
+  "jnvst-navodaya-admission": {
+    "hi": [
+      [
+        "Navodaya me pravesh kis kaksha me hota hai?",
+        "Kaksha 6 me pravesh JNVST pariksha se hota hai."
+      ],
+      [
+        "JNVST form ka shulk kitna hai?",
+        "Form muft hai."
+      ],
+      [
+        "Navodaya me kya muft milta hai?",
+        "Padhai, rehna-khana aur kitabein muft milti hain."
+      ]
+    ],
+    "en": [
+      [
+        "Admission to Navodaya is in which class?",
+        "Class 6 through the JNVST exam."
+      ],
+      [
+        "What is the JNVST form fee?",
+        "The form is free."
+      ],
+      [
+        "What is free in Navodaya?",
+        "Study, boarding and books are free."
+      ]
+    ]
+  },
+  "vidya-lakshmi-education-loan": {
+    "hi": [
+      [
+        "Vidya Lakshmi portal se kitne bankon me aavedan hota hai?",
+        "Ek form bhar kar teen bankon tak education loan ke liye aavedan hota hai."
+      ],
+      [
+        "PM-Vidyalaxmi me kya milta hai?",
+        "Chune hue sansthanon ke chhatron ko bina collateral loan milta hai."
+      ],
+      [
+        "Vidya Lakshmi kis kaam aata hai?",
+        "Padhai ke liye education loan ke aavedan ke kaam aata hai."
+      ]
+    ],
+    "en": [
+      [
+        "How many banks can I apply to on Vidya Lakshmi?",
+        "Up to three banks with one form."
+      ],
+      [
+        "What does PM-Vidyalaxmi give?",
+        "Collateral-free loans to students of selected institutions."
+      ],
+      [
+        "What is Vidya Lakshmi for?",
+        "Applying for an education loan for studies."
+      ]
+    ]
+  },
+  "pm-yasasvi-scholarship": {
+    "hi": [
+      [
+        "PM YASASVI kin chhatron ke liye hai?",
+        "OBC, EBC aur DNT chhatron ke liye hai."
+      ],
+      [
+        "PM YASASVI ke liye aay seema kya hai?",
+        "Parivar ki saalana aay 2.5 lakh rupaye tak honi chahiye."
+      ],
+      [
+        "PM YASASVI kis star par milti hai?",
+        "School aur college star par chhatravritti milti hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is PM YASASVI for?",
+        "OBC, EBC and DNT students."
+      ],
+      [
+        "What is the PM YASASVI income limit?",
+        "Family annual income up to Rs 2.5 lakh."
+      ],
+      [
+        "At what levels is PM YASASVI given?",
+        "School and college level scholarships."
+      ]
+    ]
+  },
+  "jal-jeevan-mission": {
+    "hi": [
+      [
+        "Jal Jeevan Mission ka lakshya kya hai?",
+        "Har grameen parivar ko ghar par nal connection se saaf paani dena hai."
+      ],
+      [
+        "Roz kitna paani dene ka lakshya hai?",
+        "Prati vyakti kam se kam 55 litre saaf paani roz dene ka lakshya hai."
+      ],
+      [
+        "Ye mission kin parivaron ke liye hai?",
+        "Grameen parivaron ke liye hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the Jal Jeevan Mission goal?",
+        "Tap water connection at home for every rural family."
+      ],
+      [
+        "How much water per day is targeted?",
+        "At least 55 litres of clean water per person daily."
+      ],
+      [
+        "Which families is this mission for?",
+        "Rural families."
+      ]
+    ]
+  },
+  "swachh-bharat-shauchalay": {
+    "hi": [
+      [
+        "Shauchalay ke liye kitni sahayata milti hai?",
+        "Patra parivar ko 12,000 rupaye tak ki protsahan rakam milti hai."
+      ],
+      [
+        "Sahayata kaise milti hai?",
+        "DBT se milti hai."
+      ],
+      [
+        "Aavedan kahan hota hai?",
+        "Gram panchayat/block se hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much assistance is given for a toilet?",
+        "Up to Rs 12,000 incentive to eligible families."
+      ],
+      [
+        "How is the assistance paid?",
+        "Through DBT."
+      ],
+      [
+        "Where is the application made?",
+        "Through the gram panchayat/block."
+      ]
+    ]
+  },
+  "one-nation-one-ration-card": {
+    "hi": [
+      [
+        "One Nation One Ration Card se kya hota hai?",
+        "NFSA ration card wala parivar desh ki kisi bhi ePoS wali sarkari dukaan se ration le sakta hai."
+      ],
+      [
+        "Kya alag se panjikaran chahiye?",
+        "Alag se koi panjikaran ya shulk nahi hai."
+      ],
+      [
+        "Ye suvidha kin ke liye hai?",
+        "NFSA ration card wale parivaron ke liye hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does One Nation One Ration Card do?",
+        "NFSA card families can take ration from any ePoS fair price shop in the country."
+      ],
+      [
+        "Is separate registration needed?",
+        "No separate registration or fee."
+      ],
+      [
+        "Who is this facility for?",
+        "Families with an NFSA ration card."
+      ]
+    ]
+  },
+  "ssc-je-junior-engineer": {
+    "hi": [
+      [
+        "SSC JE kin shakhaon ke liye hota hai?",
+        "Civil, Electrical aur Mechanical ke Junior Engineer padon ke liye hota hai."
+      ],
+      [
+        "SSC JE ke liye yogyata kya hai?",
+        "Diploma/Degree walon ke liye hai."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band ho chuka hai; naya notification aane par ssc.gov.in par aavedan hoga."
+      ]
+    ],
+    "en": [
+      [
+        "Which branches is SSC JE for?",
+        "Junior Engineer posts in Civil, Electrical and Mechanical."
+      ],
+      [
+        "What is the SSC JE qualification?",
+        "Diploma/Degree holders."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle form is closed; apply on ssc.gov.in when a new notification comes."
+      ]
+    ]
+  },
+  "ibps-rrb-office-assistant-officer": {
+    "hi": [
+      [
+        "IBPS RRB me kaun se pad hote hain?",
+        "Office Assistant aur Officer Scale I, II, III ke pad hote hain."
+      ],
+      [
+        "IBPS RRB kin bankon ke liye hai?",
+        "Regional Rural Banks (Gramin Bankon) ke liye hai."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band hai; naya notification aane par ibps.in par aavedan hoga."
+      ]
+    ],
+    "en": [
+      [
+        "Which posts are in IBPS RRB?",
+        "Office Assistant and Officer Scale I, II and III."
+      ],
+      [
+        "Which banks is IBPS RRB for?",
+        "Regional Rural Banks."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle form is closed; apply on ibps.in when a new notification comes."
+      ]
+    ]
+  },
+  "rbi-assistant-bharti": {
+    "hi": [
+      [
+        "RBI Assistant ke liye yogyata kya hai?",
+        "Graduate ke liye hai."
+      ],
+      [
+        "RBI Assistant bharti kaun karta hai?",
+        "Reserve Bank of India apne karyalayon ke liye karta hai."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band ho chuka hai; naya vigyapan aane par rbi.org.in par aavedan hoga."
+      ]
+    ],
+    "en": [
+      [
+        "What is the RBI Assistant qualification?",
+        "Graduation."
+      ],
+      [
+        "Who conducts RBI Assistant recruitment?",
+        "The Reserve Bank of India for its offices."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle form is closed; apply on rbi.org.in when a new notification comes."
+      ]
+    ]
+  },
+  "indian-navy-agniveer-ssr-mr": {
+    "hi": [
+      [
+        "Navy Agniveer SSR ke liye yogyata kya hai?",
+        "SSR ke liye 12vi Maths-Physics chahiye."
+      ],
+      [
+        "Navy Agniveer MR ke liye yogyata kya hai?",
+        "MR ke liye 10vi pass chahiye."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle batch ka form band hai; naya notification joinindiannavy.gov.in par aayega."
+      ]
+    ],
+    "en": [
+      [
+        "What is the Navy Agniveer SSR qualification?",
+        "12th with Maths-Physics."
+      ],
+      [
+        "What is the Navy Agniveer MR qualification?",
+        "10th pass."
+      ],
+      [
+        "Is the form open now?",
+        "The last batch form is closed; the new notification will come on joinindiannavy.gov.in."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (F[p.id]) { p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+      p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
+  });
+})();

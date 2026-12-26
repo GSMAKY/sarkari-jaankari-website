@@ -215,3 +215,15 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check posts.js + app.js + api/render.js pass, 886 posts, 886 unique id, duplicate seo description 0, FAQ wali 65 posts sab me 3-3 sawaal, sitemap XML parse pass (895 URL); render handler se e-Shram/PPF/Soil Health post 200 + visible FAQ + FAQPage, category/unknown slug 200.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, sitemap.xml, seo-rank-log.md), phir live verify.
 - Agla kadam: FAQ agle 25 bade posts par badhana (ab 65/886), ya priority 5 speed (posts.js ~4.2 MB split/lazy — roz wale post script ke saath taal-mel zaroori), ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
+- Upload commit: 374d01d. Live verify PASS (26 Dec ~19:36 IST): /post/eshram-card par FAQ section 3 sawaal ke saath, homepage 886+, sitemap.xml sahi. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 18 — 26 Dec 2026, ~23:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified + sitemap Success 24 Dec ko ho chuka hai; prerender Run 13-14 me live hua, index me samay lagega, jhootha rank daava nahi.
+- Posts kul: 886.
+- Kiya gaya (priority 6 schema — FAQ agla batch):
+  1. Agle 25 bade posts (RRB Technician, Delhi Police Constable, Agniveer Vayu, Maiya Samman Jharkhand, One Stop Centre Sakhi, e-NAM, Agriculture Infrastructure Fund, PM Matsya Sampada, ABHA, APAAR, UDID, UP Bhulekh, NPS, Mahila Samman Savings (naya khata band saaf likha), CIBIL muft check, Navodaya JNVST, Vidya Lakshmi, PM YASASVI, Jal Jeevan, Swachh Bharat Shauchalay, One Nation One Ration Card, SSC JE, IBPS RRB, RBI Assistant, Navy Agniveer SSR/MR — band form wali sthiti saaf) par 3-3 FAQ hi+en meta.seo.hiFaq/enFaq me — tathya sirf post ke title/excerpt se. Script: seo-fix-run18.js (local). FAQ wali posts 65 se 90.
+  2. app.js + api/render.js pehle se FAQ dikhate aur FAQPage JSON-LD banate hain (Run 15), isliye in 25 par bhi visible FAQ + schema apne aap aayega.
+  3. Sitemap me in 25 post ka lastmod 2026-12-26. Cache version 20261226-seo19 -> 20261226-seo20 (index.html + app.js tools loader).
+- Test (local): node --check posts.js + app.js + api/render.js pass, 886 posts, 886 unique id, duplicate seo description 0, FAQ wali 90 posts sab me 3-3 sawaal, sitemap XML parse pass (895 URL); render handler se e-NAM/UDID post 200 + FAQPage, category/unknown slug 200.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, sitemap.xml, seo-rank-log.md), phir live verify.
+- Agla kadam: FAQ agle 25 bade posts par badhana (ab 90/886), ya priority 5 speed (posts.js ~4.2 MB split/lazy — roz wale post script ke saath taal-mel zaroori), ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
