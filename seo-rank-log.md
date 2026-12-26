@@ -236,3 +236,12 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Sitemap 895 -> 995 URL, homepage static prerender 986+ (seo-fix-run14.js), cache 20261226-seo20 -> seo21 (index.html + app.js).
 - Test local PASS: node --check posts.js/app.js/api/render.js, 986 posts/986 unique id, sitemap XML parse 995, render handler se 4 nayi post 200 + FAQPage, category kisan 200, unknown slug shell 200.
 - Upload: GitHub connector connected nahi hai, isliye files taiyaar karke parent ko di gayin — posts.js, index.html, app.js, sitemap.xml, seo-rank-log.md browser se upload karne hain, phir live verify.
+
+## 500 naye SEO posts — 26 Dec 2026, ~23:52 IST (user order)
+- User: "500 or dal do".
+- 500 nayi original posts jodi gayin (986 -> 1486): batch1 documents/digital (50), batch2 rajya naukri (50), batch3 kendriya naukri (50), batch4 shiksha (50), batch5 finance (50), batch6 mahila (50), batch7 kisan (50), batch8 kendriya yojana (50), batch9 UP (50), batch10 anya rajya/sevaein (50). Source JSON: new500seo2/batch1-10.json, assemble script new500seo2/assemble.js.
+- SEO: keyword-first title, meta description (duplicate 0), tags/keywords, har nayi post par 3-3 FAQ hi+en (FAQ wali posts 190 -> 690), 2 internal link har post (bad 0), official link har post par. Rakam/date invent nahi — "official portal par check karein". Duplicate id/title/existing overlap 0.
+- Category kul: yojana 228, documents 278, naukri 301, shiksha 198, finance 178, mahila 150, kisan 153.
+- Sitemap 995 -> 1495 URL, homepage static prerender 1486+, cache 20261226-seo21 -> seo22 (index.html + app.js). posts.js ab ~8.7 MB — speed split aage ka kaam.
+- Test local PASS: node --check posts.js/app.js/api/render.js, 1486 posts/1486 unique id, duplicate description 0, sitemap XML parse 1495, render handler se nayi post 200 + FAQPage, category kisan 200, unknown slug shell 200.
+- Upload: files taiyaar karke parent ko di gayin — posts.js, index.html, app.js, sitemap.xml, seo-rank-log.md browser se GitHub upload karne hain, phir live verify (homepage 1486+, nayi post FAQ).
