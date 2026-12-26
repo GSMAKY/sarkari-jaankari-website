@@ -409,7 +409,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261226-seo22";
+  s.src = "/tools.js?v=20261227-seo23";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");

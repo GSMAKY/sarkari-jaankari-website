@@ -245,3 +245,12 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Sitemap 995 -> 1495 URL, homepage static prerender 1486+, cache 20261226-seo21 -> seo22 (index.html + app.js). posts.js ab ~8.7 MB — speed split aage ka kaam.
 - Test local PASS: node --check posts.js/app.js/api/render.js, 1486 posts/1486 unique id, duplicate description 0, sitemap XML parse 1495, render handler se nayi post 200 + FAQPage, category kisan 200, unknown slug shell 200.
 - Upload: files taiyaar karke parent ko di gayin — posts.js, index.html, app.js, sitemap.xml, seo-rank-log.md browser se GitHub upload karne hain, phir live verify (homepage 1486+, nayi post FAQ).
+
+## 700 naye SEO posts — 27 Dec 2026, ~00:02 IST (user order)
+- User: "700 or dal do".
+- 700 nayi original posts jodi gayin (1486 -> 2186): 14 batch x 50 — documents/digital, kendriya naukri, rajya naukri, shiksha, finance, mahila, kisan, kendriya yojana, UP, anya rajya, swasthya/samajik suraksha, vyapaar/udyam, parivahan/nagrik seva, kanoon/suraksha. Source JSON: new700seo3/batch1-14.json, assemble script new700seo3/assemble.js.
+- SEO: keyword-first title, meta description (duplicate 0), tags/keywords, har nayi post par 3-3 FAQ hi+en (FAQ wali posts 690 -> 1390), 2 internal link har post (bad 0), official link har post par. Rakam/date invent nahi — "official portal par check karein". Duplicate id/title/existing overlap 0 (ek cross-batch id takraav rename kiya).
+- Category kul: yojana 321, documents 408, naukri 418, shiksha 267, finance 315, mahila 246, kisan 211.
+- Sitemap 1495 -> 2195 URL, homepage static prerender 2186+, cache 20261226-seo22 -> 20261227-seo23 (index.html + app.js). posts.js ab ~13 MB — speed split aage ka zaroori kaam.
+- Test local PASS: node --check posts.js/app.js/api/render.js, 2186 posts/2186 unique id, sitemap XML parse 2195, render handler se nayi post 200 + FAQPage schema, category kisan 200, unknown slug shell 200.
+- Upload: files taiyaar karke parent ko di gayin — posts.js, index.html, app.js, sitemap.xml, seo-rank-log.md browser se GitHub upload karne hain, phir live verify (homepage 2186+, nayi post FAQ).
