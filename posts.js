@@ -11702,3 +11702,763 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
       p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
   });
 })();
+
+/* SEO-RUN16-FAQ (26 Dec 2026): agle 25 bade posts ka FAQ. */
+(function () {
+  var F = {
+  "driving-licence": {
+    "hi": [
+      [
+        "Driving Licence banane ka pehla kadam kya hai?",
+        "Pehle learner licence banta hai, fir test ke baad permanent licence milta hai."
+      ],
+      [
+        "Driving Licence ka aavedan kahan hota hai?",
+        "Aavedan Parivahan portal se hota hai; is post me uska seedha link diya hai."
+      ],
+      [
+        "Permanent licence kab milta hai?",
+        "Learner licence ke baad test dene par permanent licence banta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the first step to get a Driving Licence?",
+        "First a learner licence is made, then after the test a permanent licence is issued."
+      ],
+      [
+        "Where is the Driving Licence application made?",
+        "The application is made on the Parivahan portal; this post links to it directly."
+      ],
+      [
+        "When is the permanent licence issued?",
+        "The permanent licence is issued after passing the test that follows the learner licence."
+      ]
+    ]
+  },
+  "passport-banayein": {
+    "hi": [
+      [
+        "Passport banane me kya-kya hota hai?",
+        "Passport ke liye online form, fees aur Passport Seva Kendra par appointment hota hai."
+      ],
+      [
+        "Passport ke dastavej ki suchi kahan dekhein?",
+        "Dastavej ki suchi official portal par dekhein; is post me uska seedha link diya hai."
+      ],
+      [
+        "Passport appointment kahan hota hai?",
+        "Appointment Passport Seva Kendra par hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does making a passport involve?",
+        "It involves an online form, fees and an appointment at a Passport Seva Kendra."
+      ],
+      [
+        "Where can I see the list of passport documents?",
+        "See the document list on the official portal; this post links to it directly."
+      ],
+      [
+        "Where is the passport appointment held?",
+        "The appointment is held at a Passport Seva Kendra."
+      ]
+    ]
+  },
+  "jan-dhan-khata": {
+    "hi": [
+      [
+        "Jan Dhan Khate me minimum balance rakhna padta hai?",
+        "Nahi, ye bina minimum balance ke bank khata hai."
+      ],
+      [
+        "Jan Dhan Khate me kya-kya suvidha milti hai?",
+        "Muft RuPay card, 2 lakh rupaye durghatna bima aur 10,000 rupaye tak overdraft ki suvidha milti hai."
+      ],
+      [
+        "Jan Dhan Khate me overdraft kitna mil sakta hai?",
+        "10,000 rupaye tak overdraft ki suvidha hai."
+      ]
+    ],
+    "en": [
+      [
+        "Does a Jan Dhan account need a minimum balance?",
+        "No, it is a bank account with no minimum balance."
+      ],
+      [
+        "What facilities does a Jan Dhan account give?",
+        "A free RuPay card, Rs 2 lakh accident insurance and overdraft of up to Rs 10,000."
+      ],
+      [
+        "How much overdraft can a Jan Dhan account get?",
+        "Overdraft of up to Rs 10,000 is available."
+      ]
+    ]
+  },
+  "ujjwala-yojana": {
+    "hi": [
+      [
+        "PM Ujjwala Yojana me kya milta hai?",
+        "Patra mahila ko bina jama rashi ke LPG connection, pehla refill aur chulha muft milta hai."
+      ],
+      [
+        "Ujjwala refill par subsidy kitni hai?",
+        "Refill par 300 rupaye subsidy ke niyam hain."
+      ],
+      [
+        "Ujjwala connection kiske naam milta hai?",
+        "Connection patra mahila ko milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does PM Ujjwala Yojana give?",
+        "An eligible woman gets an LPG connection with no deposit, plus the first refill and stove free."
+      ],
+      [
+        "How much subsidy is there on an Ujjwala refill?",
+        "There is a Rs 300 subsidy on refills under the rules."
+      ],
+      [
+        "In whose name is the Ujjwala connection given?",
+        "The connection is given to the eligible woman."
+      ]
+    ]
+  },
+  "pm-mudra-loan": {
+    "hi": [
+      [
+        "PM Mudra Loan me kitna rin mil sakta hai?",
+        "Chhote vyavasay ke liye bina guarantee 20 lakh rupaye tak rin mil sakta hai."
+      ],
+      [
+        "Mudra Loan ki shreniyan kaun si hain?",
+        "Shishu, Kishor, Tarun aur Tarun Plus shreniyan hain."
+      ],
+      [
+        "Mudra Loan kis kaam ke liye hai?",
+        "Ye chhota vyavasay shuru karne ke liye rin hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much loan can PM Mudra Loan give?",
+        "Up to Rs 20 lakh without guarantee for a small business."
+      ],
+      [
+        "What are the Mudra Loan categories?",
+        "The categories are Shishu, Kishor, Tarun and Tarun Plus."
+      ],
+      [
+        "What is Mudra Loan for?",
+        "It is a loan to start a small business."
+      ]
+    ]
+  },
+  "atal-pension": {
+    "hi": [
+      [
+        "Atal Pension Yojana me kab jud sakte hain?",
+        "18 se 40 saal ki umar me jud sakte hain."
+      ],
+      [
+        "Atal Pension me mahina kitni pension milti hai?",
+        "60 saal ke baad har mahine 1,000 se 5,000 rupaye tak nishchit pension milti hai."
+      ],
+      [
+        "Atal Pension kab shuru hoti hai?",
+        "Pension 60 saal ki umar ke baad shuru hoti hai."
+      ]
+    ],
+    "en": [
+      [
+        "At what age can I join Atal Pension Yojana?",
+        "You can join between 18 and 40 years of age."
+      ],
+      [
+        "How much monthly pension does Atal Pension give?",
+        "After age 60, a fixed pension of Rs 1,000 to Rs 5,000 per month."
+      ],
+      [
+        "When does Atal Pension start?",
+        "The pension starts after the age of 60."
+      ]
+    ]
+  },
+  "sukanya-samriddhi": {
+    "hi": [
+      [
+        "Sukanya Samriddhi me saal me kitna jama kar sakte hain?",
+        "Beti ke naam par saal me 250 se 1.5 lakh rupaye tak jama kar sakte hain."
+      ],
+      [
+        "Sukanya Samriddhi ka byaj kitna hai?",
+        "Byaj sarkar tay karti hai; Oct–Dec 2026 me 8.2% hai."
+      ],
+      [
+        "Sukanya Samriddhi khata kiske naam banta hai?",
+        "Ye beti ke naam par bachat khata hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much can be deposited yearly in Sukanya Samriddhi?",
+        "Rs 250 to Rs 1.5 lakh a year in the daughter's name."
+      ],
+      [
+        "What is the Sukanya Samriddhi interest rate?",
+        "The government sets the rate; it is 8.2% for Oct–Dec 2026."
+      ],
+      [
+        "In whose name is the Sukanya Samriddhi account opened?",
+        "It is a savings account in the daughter's name."
+      ]
+    ]
+  },
+  "pm-surya-ghar": {
+    "hi": [
+      [
+        "PM Surya Ghar me subsidy kitni milti hai?",
+        "2 kW tak 30,000 rupaye prati kW, kul adhiktam 78,000 rupaye subsidy milti hai."
+      ],
+      [
+        "PM Surya Ghar Yojana kis ke liye hai?",
+        "Ghar ki chhat par solar lagane ke liye kendra sarkar subsidy deti hai."
+      ],
+      [
+        "Kya PM Surya Ghar me naya panjikaran khula hai?",
+        "Naya panjikaran abhi ruka ho sakta hai — portal par sthiti dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "How much subsidy does PM Surya Ghar give?",
+        "Rs 30,000 per kW up to 2 kW, with a maximum subsidy of Rs 78,000."
+      ],
+      [
+        "What is PM Surya Ghar Yojana for?",
+        "The central government gives a subsidy to install solar on a house roof."
+      ],
+      [
+        "Is new registration open in PM Surya Ghar?",
+        "New registration may currently be paused — check the status on the portal."
+      ]
+    ]
+  },
+  "digilocker": {
+    "hi": [
+      [
+        "DigiLocker me kaun se dastavej milte hain?",
+        "Aadhaar, driving licence, marksheet jaise dastavej digital roop me milte hain."
+      ],
+      [
+        "DigiLocker ka fayda kya hai?",
+        "Sarkari dastavej mobile me surakshit rakhe ja sakte hain."
+      ],
+      [
+        "Kya DigiLocker me marksheet bhi milti hai?",
+        "Haan, marksheet jaise dastavej bhi digital roop me milte hain."
+      ]
+    ],
+    "en": [
+      [
+        "Which documents are available in DigiLocker?",
+        "Documents like Aadhaar, driving licence and marksheet are available digitally."
+      ],
+      [
+        "What is the benefit of DigiLocker?",
+        "Government documents can be kept safely on the mobile."
+      ],
+      [
+        "Is the marksheet also available in DigiLocker?",
+        "Yes, documents like the marksheet are also available digitally."
+      ]
+    ]
+  },
+  "epfo-uan": {
+    "hi": [
+      [
+        "EPFO UAN kya hai?",
+        "Naukri karne walon ka PF UAN number se judta hai."
+      ],
+      [
+        "PF balance aur KYC kahan check karein?",
+        "Balance aur KYC EPFO portal par check karein; is post me uska seedha link diya hai."
+      ],
+      [
+        "UAN kis ke liye hota hai?",
+        "Ye naukri karne walon ke PF khate ke liye hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is EPFO UAN?",
+        "An employee's PF is linked with the UAN number."
+      ],
+      [
+        "Where can I check PF balance and KYC?",
+        "Check balance and KYC on the EPFO portal; this post links to it directly."
+      ],
+      [
+        "Who is UAN for?",
+        "It is for the PF account of people in jobs."
+      ]
+    ]
+  },
+  "ssc-cgl": {
+    "hi": [
+      [
+        "SSC CGL ka form abhi khula hai?",
+        "Nahi, 2026 cycle me lagbhag 12,256 pad the, form band hai aur Tier-I pariksha ho chuki hai."
+      ],
+      [
+        "SSC CGL kin ke liye hai?",
+        "Ye graduate ke liye sarkari naukri ki bharti hai."
+      ],
+      [
+        "Agla SSC CGL vigyapan kahan aayega?",
+        "Agla vigyapan official site ssc.gov.in par aayega."
+      ]
+    ],
+    "en": [
+      [
+        "Is the SSC CGL form open now?",
+        "No, the 2026 cycle had about 12,256 posts, the form is closed and Tier-I is done."
+      ],
+      [
+        "Who is SSC CGL for?",
+        "It is a government job recruitment for graduates."
+      ],
+      [
+        "Where will the next SSC CGL notification appear?",
+        "The next notification will appear on the official site ssc.gov.in."
+      ]
+    ]
+  },
+  "ibps-clerk": {
+    "hi": [
+      [
+        "IBPS Clerk ka form abhi khula hai?",
+        "Nahi, IBPS Clerk 2026 (CRP CSA-XVI) ke 11,663 padon ka form band hai."
+      ],
+      [
+        "IBPS Clerk mains pariksha kab hai?",
+        "Mains pariksha 27 December 2026 ko hai."
+      ],
+      [
+        "IBPS Clerk bharti kis ke liye hai?",
+        "Ye bank me clerk ki naukri ke liye bharti hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is the IBPS Clerk form open now?",
+        "No, the form for 11,663 IBPS Clerk 2026 (CRP CSA-XVI) posts is closed."
+      ],
+      [
+        "When is the IBPS Clerk mains exam?",
+        "The mains exam is on 27 December 2026."
+      ],
+      [
+        "What is IBPS Clerk recruitment for?",
+        "It is recruitment for clerk jobs in banks."
+      ]
+    ]
+  },
+  "upsssc-pet": {
+    "hi": [
+      [
+        "UPSSSC PET ka form abhi khula hai?",
+        "Nahi, PET 2026 ka form band ho chuka hai aur pariksha Oct–Nov 2026 me hui."
+      ],
+      [
+        "PET score kitne saal maanya rehta hai?",
+        "PET score 3 saal tak maanya rahega."
+      ],
+      [
+        "UPSSSC PET kis ke liye hai?",
+        "Ye UP ke group C padon ke liye pehli pariksha hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is the UPSSSC PET form open now?",
+        "No, the PET 2026 form is closed and the exam was held in Oct–Nov 2026."
+      ],
+      [
+        "For how many years is the PET score valid?",
+        "The PET score remains valid for 3 years."
+      ],
+      [
+        "What is UPSSSC PET for?",
+        "It is the first exam for Group C posts in UP."
+      ]
+    ]
+  },
+  "agniveer-army": {
+    "hi": [
+      [
+        "Agniveer Army ka form abhi khula hai?",
+        "Nahi, 2026 bharti me 25,000 se zyada pad the aur form April 2026 me band ho gaya."
+      ],
+      [
+        "Agli Agniveer bharti kahan aayegi?",
+        "Agli bharti joinindianarmy.nic.in par aayegi."
+      ],
+      [
+        "Agniveer bharti me kya-kya hota hai?",
+        "Is post me yogyata, rally aur online form ki jaankari di gayi hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is the Agniveer Army form open now?",
+        "No, the 2026 recruitment had over 25,000 posts and the form closed in April 2026."
+      ],
+      [
+        "Where will the next Agniveer recruitment appear?",
+        "The next recruitment will appear on joinindianarmy.nic.in."
+      ],
+      [
+        "What does Agniveer recruitment involve?",
+        "This post explains eligibility, the rally and the online form."
+      ]
+    ]
+  },
+  "ctet": {
+    "hi": [
+      [
+        "CTET ka form abhi khula hai?",
+        "Nahi, CTET ka 22va sanskaran 12–13 December 2026 ko ho gaya aur form band hai."
+      ],
+      [
+        "CTET kis ke liye hai?",
+        "Ye teacher banne ke liye pariksha hai."
+      ],
+      [
+        "Agla CTET vigyapan kahan aayega?",
+        "Agla vigyapan ctet.nic.in par aayega."
+      ]
+    ],
+    "en": [
+      [
+        "Is the CTET form open now?",
+        "No, the 22nd edition of CTET was held on 12–13 December 2026 and the form is closed."
+      ],
+      [
+        "What is CTET for?",
+        "It is the exam to become a teacher."
+      ],
+      [
+        "Where will the next CTET notification appear?",
+        "The next notification will appear on ctet.nic.in."
+      ]
+    ]
+  },
+  "pm-svanidhi": {
+    "hi": [
+      [
+        "PM SVANidhi me kitna rin milta hai?",
+        "Bina guarantee pehle 15,000, fir 25,000 aur fir 50,000 rupaye tak rin milta hai."
+      ],
+      [
+        "PM SVANidhi kin ke liye hai?",
+        "Ye rehdi-patri walon ke liye chhota rin hai."
+      ],
+      [
+        "SVANidhi me byaj subsidy kitni hai?",
+        "Samay par bhugtan par 7% byaj subsidy milti hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much loan does PM SVANidhi give?",
+        "Without guarantee, first Rs 15,000, then Rs 25,000 and then up to Rs 50,000."
+      ],
+      [
+        "Who is PM SVANidhi for?",
+        "It is a small loan for street vendors."
+      ],
+      [
+        "What interest subsidy does SVANidhi give?",
+        "A 7% interest subsidy on timely repayment."
+      ]
+    ]
+  },
+  "pmegp-yojana": {
+    "hi": [
+      [
+        "PMEGP me subsidy kitni milti hai?",
+        "Aam shreni ko 15%–25% aur vishesh shreni ko 25%–35% margin money subsidy milti hai."
+      ],
+      [
+        "PMEGP kis ke liye hai?",
+        "Nayi micro unit (factory ya service) ke bank loan par sarkar subsidy deti hai."
+      ],
+      [
+        "PMEGP ka aavedan kahan hota hai?",
+        "Aavedan KVIC portal se hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much subsidy does PMEGP give?",
+        "15%–25% margin money subsidy for the general category and 25%–35% for special categories."
+      ],
+      [
+        "What is PMEGP for?",
+        "The government subsidises a bank loan for a new micro unit (factory or service)."
+      ],
+      [
+        "Where is the PMEGP application made?",
+        "The application is made on the KVIC portal."
+      ]
+    ]
+  },
+  "pm-jan-aushadhi": {
+    "hi": [
+      [
+        "Jan Aushadhi kendra par dawai kitni sasti milti hai?",
+        "Generic dawaiyan branded ke muqable aam taur par 50%–90% kam daam par milti hain."
+      ],
+      [
+        "Nazdeeki Jan Aushadhi kendra kaise khojein?",
+        "Nazdeeki kendra official site ya Janaushadhi Sugam app par khojein."
+      ],
+      [
+        "Jan Aushadhi par kaun si dawai milti hai?",
+        "Quality generic dawaiyan milti hain."
+      ]
+    ],
+    "en": [
+      [
+        "How much cheaper are medicines at Jan Aushadhi kendras?",
+        "Generic medicines are usually 50%–90% cheaper than branded ones."
+      ],
+      [
+        "How do I find the nearest Jan Aushadhi kendra?",
+        "Search on the official site or the Janaushadhi Sugam app."
+      ],
+      [
+        "Which medicines are available at Jan Aushadhi?",
+        "Quality generic medicines are available."
+      ]
+    ]
+  },
+  "aay-praman-patra-up": {
+    "hi": [
+      [
+        "Aay Praman Patra kis kaam aata hai?",
+        "Scholarship aur yojanaon ke liye aay praman patra lagta hai."
+      ],
+      [
+        "UP me Aay Praman Patra ka aavedan kahan hota hai?",
+        "UP me aavedan e-District portal se hota hai."
+      ],
+      [
+        "Kya Aay Praman Patra online ban sakta hai?",
+        "Haan, UP me iska aavedan online e-District portal se hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is an Income Certificate used for?",
+        "It is needed for scholarships and schemes."
+      ],
+      [
+        "Where is the UP Income Certificate application made?",
+        "In UP the application is made on the e-District portal."
+      ],
+      [
+        "Can the Income Certificate be made online?",
+        "Yes, in UP it is applied for online on the e-District portal."
+      ]
+    ]
+  },
+  "niwas-praman-patra-up": {
+    "hi": [
+      [
+        "UP Niwas Praman Patra kahan se banta hai?",
+        "Ye e-District ke e-Sathi portal se banta hai."
+      ],
+      [
+        "Niwas Praman Patra ka shulk kitna hai?",
+        "Khud online aavedan par 15 rupaye aur Jan Seva Kendra se 30 rupaye user charge hai."
+      ],
+      [
+        "Niwas Praman Patra banne me kitna samay lagta hai?",
+        "Nirdharit samay seema 20 din hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is the UP Domicile Certificate made?",
+        "It is made on the e-District e-Sathi portal."
+      ],
+      [
+        "What is the fee for the Domicile Certificate?",
+        "Rs 15 for a self online application and Rs 30 user charge at a Jan Seva Kendra."
+      ],
+      [
+        "How long does the Domicile Certificate take?",
+        "The prescribed time limit is 20 days."
+      ]
+    ]
+  },
+  "jaati-praman-patra-up": {
+    "hi": [
+      [
+        "UP Jaati Praman Patra kahan se banta hai?",
+        "SC/ST/OBC jaati praman patra e-District (e-Sathi) portal se banta hai."
+      ],
+      [
+        "Jaati Praman Patra ka shulk aur samay seema kya hai?",
+        "Khud online aavedan par user charge 15 rupaye hai aur samay seema 20 din hai."
+      ],
+      [
+        "Jaati Praman Patra ki jaanch aur jaari kaun karta hai?",
+        "Jaanch Lekhpal aur jaari Tehsildar karte hain."
+      ]
+    ],
+    "en": [
+      [
+        "Where is the UP Caste Certificate made?",
+        "SC/ST/OBC caste certificates are made on the e-District (e-Sathi) portal."
+      ],
+      [
+        "What is the fee and time limit for the Caste Certificate?",
+        "Rs 15 user charge for a self online application, with a 20-day time limit."
+      ],
+      [
+        "Who verifies and issues the Caste Certificate?",
+        "The Lekhpal verifies and the Tehsildar issues it."
+      ]
+    ]
+  },
+  "janm-praman-patra": {
+    "hi": [
+      [
+        "Janm panjikaran muft kab hota hai?",
+        "Janm ki soochna 21 din ke andar dene par panjikaran aur pehla praman patra muft milta hai."
+      ],
+      [
+        "Janm panjikaran me der ho to kya hota hai?",
+        "Der hone par prakriya lambi ho jati hai."
+      ],
+      [
+        "Pehla Janm Praman Patra muft milta hai?",
+        "21 din ke andar soochna dene par pehla praman patra muft milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is birth registration free?",
+        "If the birth is reported within 21 days, registration and the first certificate are free."
+      ],
+      [
+        "What happens if birth registration is delayed?",
+        "The process becomes longer if it is delayed."
+      ],
+      [
+        "Is the first Birth Certificate free?",
+        "Yes, if reported within 21 days, the first certificate is free."
+      ]
+    ]
+  },
+  "kanya-sumangala-up": {
+    "hi": [
+      [
+        "Kanya Sumangala me kul kitne paise milte hain?",
+        "Beti ko janm se graduation tak 6 charanon me kul 25,000 rupaye milte hain."
+      ],
+      [
+        "Kanya Sumangala ke liye parivar ki aay kitni ho?",
+        "Parivar ki aay 3 lakh rupaye tak honi chahiye."
+      ],
+      [
+        "Kanya Sumangala kis rajya ki yojana hai?",
+        "Ye Uttar Pradesh ki yojana hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much does Kanya Sumangala give in total?",
+        "Rs 25,000 in 6 stages from birth to graduation."
+      ],
+      [
+        "What should the family income be for Kanya Sumangala?",
+        "Family income should be up to Rs 3 lakh."
+      ],
+      [
+        "Which state is Kanya Sumangala from?",
+        "It is an Uttar Pradesh scheme."
+      ]
+    ]
+  },
+  "pm-matru-vandana": {
+    "hi": [
+      [
+        "PM Matru Vandana me pehle bachche par kitna milta hai?",
+        "Pehle bachche par 5,000 rupaye (3,000 + 2,000) milte hain."
+      ],
+      [
+        "Dusri beti par Matru Vandana me kitna milta hai?",
+        "Dusri beti par 6,000 rupaye milte hain."
+      ],
+      [
+        "Matru Vandana ka paisa kahan aata hai?",
+        "Paisa seedha bank khate me aata hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much does PM Matru Vandana give for the first child?",
+        "Rs 5,000 (Rs 3,000 + Rs 2,000) for the first child."
+      ],
+      [
+        "How much for a second daughter under Matru Vandana?",
+        "Rs 6,000 for a second daughter."
+      ],
+      [
+        "Where does the Matru Vandana money come?",
+        "The money comes directly into the bank account."
+      ]
+    ]
+  },
+  "pm-fasal-bima": {
+    "hi": [
+      [
+        "PM Fasal Bima me kisan ko premium kitna dena padta hai?",
+        "Kharif par 2%, Rabi par 1.5% aur vyavasayik fasal par 5% premium kisan deta hai."
+      ],
+      [
+        "Fasal Bima ka baaki premium kaun deta hai?",
+        "Baaki premium sarkar deti hai."
+      ],
+      [
+        "PM Fasal Bima kis kaam aata hai?",
+        "Fasal kharab ho to bima ka sahara milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much premium does the farmer pay in PM Fasal Bima?",
+        "2% for Kharif, 1.5% for Rabi and 5% for commercial crops."
+      ],
+      [
+        "Who pays the rest of the crop insurance premium?",
+        "The government pays the rest."
+      ],
+      [
+        "What is PM Fasal Bima for?",
+        "It gives insurance support if the crop is damaged."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (F[p.id]) { p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+      p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
+  });
+})();
