@@ -178,3 +178,16 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check app.js + api/render.js pass, vercel.json valid; render handler se post (6 related, home-static leak nahi), category naukri (183 post link), tools (32 naam, sahi canonical), unknown slug par shell — sab 200.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (index.html, app.js, api/render.js, vercel.json, sitemap.xml, seo-rank-log.md), phir live verify.
 - Agla kadam: index aana shuru ho to rank keywords note karna; priority 5 speed (posts.js ~4 MB split/lazy — bada refactor, dhyaan se) ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me URL inspection se homepage + kuch post request-indexing user kare to tez hoga.
+- Upload commits: b0de1ba (root files), fe28730 (api/render.js). Live verify PASS (26 Dec ~07:40 IST): homepage 861+ posts + nav home "/", /tools 41 tool EMI calculator ke saath, /post/pm-kisan-samman-nidhi poora body+related, sitemap lastmod 2026-12-26. Crawler-text check me bhi homepage par H1+7 category+taaza 30 post link aur /tools par sahi title+32 tool-naam bina JS ke dikhe — prerender kaam kar raha hai. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 15 — 26 Dec 2026, ~11:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified + sitemap Success 24 Dec ko ho chuka hai; prerender Run 13-14 me live hua, index me samay lagega, jhootha rank daava nahi.
+- Posts kul: 886 (roz ke 25 naye posts ke baad; nayi posts me meta description pehle se hai, duplicate 0; homepage static + sitemap 895 URL roz run se update mile).
+- Kiya gaya (priority 6 schema — post FAQ):
+  1. 15 flagship posts (PM Kisan, Ayushman, UP Police SI/Constable, Aadhaar, PAN, ration UP, PM Awas, SSC GD, RRB NTPC, UP scholarship, voter ID, Vishwakarma, Ladli Behna, KCC) par 3-3 FAQ hi+en meta.seo.hiFaq/enFaq me — tathya sirf post ke title/excerpt se. Script: seo-fix-run15.js (local).
+  2. app.js renderPost: post ke neeche visible FAQ (details/summary) + Article/Breadcrumb ke saath FAQPage JSON-LD.
+  3. api/render.js prerender: bina JS wale crawler ko bhi visible FAQ + FAQPage schema milta hai.
+  4. Sitemap me in 15 post ka lastmod 2026-12-26. Cache version 20261226-roz4 -> 20261226-seo17 (index.html + app.js tools loader).
+- Test (local): node --check posts.js + app.js + api/render.js pass, sitemap XML parse pass; render handler se PM Kisan post 200 + visible FAQ + FAQPage, bina-FAQ post par FAQPage nahi, category/tools/unknown slug 200.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, api/render.js, sitemap.xml, seo-rank-log.md), phir live verify.
+- Agla kadam: FAQ agle 15-25 bade posts par badhana, ya priority 5 speed (posts.js ~4.1 MB split/lazy — roz wale post script ke saath taal-mel zaroori), ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.

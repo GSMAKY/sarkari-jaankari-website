@@ -409,7 +409,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261226-roz4";
+  s.src = "/tools.js?v=20261226-seo17";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -715,6 +715,9 @@ function renderPost(id) {
         <table class="info-table"><tbody>${rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table>` : ""; })()}
       ${p.meta && safeUrl(p.meta.image) ? `<p><img src="${esc(safeUrl(p.meta.image))}" alt="${esc(p.title[lang])}" loading="lazy" style="max-width:100%;border-radius:14px"></p>` : ""}
       ${p.meta && p.meta.lastVerified ? `<p class="muted">✔️ ${esc(at("lastVerified"))}: ${esc(fmtDate(p.meta.lastVerified))}</p>` : ""}
+      ${(() => { const faq = (p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq)) || [];
+        return faq.length ? `<h2 class="section-title">${lang === "hi" ? "अक्सर पूछे जाने वाले सवाल" : "Frequently asked questions"}</h2>
+        <div class="faq-list">${faq.map(f => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>` : ""; })()}
       <div class="notice">⚠️ ${esc(t().notice)}</div>
       <div class="post-actions">
         ${p.official && safeUrl(p.official.url) ? `<a class="btn accent" href="${esc(safeUrl(p.official.url))}" target="_blank" rel="noopener noreferrer">🌐 ${esc(t().officialSite)}: ${esc(p.official.name)} ↗</a>` : ""}
@@ -766,7 +769,12 @@ function renderPost(id) {
         { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
         { "@type": "ListItem", position: 2, name: c ? c[lang] : p.category, item: "https://sarkarijaankari.vercel.app/category/" + p.category },
         { "@type": "ListItem", position: 3, name: p.title[lang], item: url }
-      ] }
+      ] },
+      ...(((p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq)) || []).length
+        ? [{ "@type": "FAQPage", mainEntity: (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq).map(f => ({
+            "@type": "Question", name: f[0],
+            acceptedAnswer: { "@type": "Answer", text: f[1] } })) }]
+        : [])
     ]
   });
   window.scrollTo(0, 0);

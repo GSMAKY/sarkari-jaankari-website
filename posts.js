@@ -11242,3 +11242,463 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     if (!byId[p.id]) window.SITE_POSTS.push(p);
   });
 })();
+
+/* SEO-RUN15-FAQ (26 Dec 2026): 15 flagship posts ka FAQ. */
+(function () {
+  var F = {
+  "pm-kisan-samman-nidhi": {
+    "hi": [
+      [
+        "PM Kisan me saal me kitne paise milte hain?",
+        "Kisan parivaron ko saal me 6,000 rupaye teen kishton me milte hain."
+      ],
+      [
+        "PM Kisan ki kist kyun ruk jaati hai?",
+        "eKYC, bhumi record ya bank details me galti ho to kist ruk sakti hai — teeno sahi hona zaroori hai."
+      ],
+      [
+        "PM Kisan status kahan dekhein?",
+        "Status official website pmkisan.gov.in par dekha jaata hai; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much money is given in PM Kisan per year?",
+        "Farmer families get Rs 6,000 a year in three instalments."
+      ],
+      [
+        "Why does a PM Kisan instalment stop?",
+        "An error in eKYC, land records or bank details can stop the instalment — all three must be correct."
+      ],
+      [
+        "Where can I check PM Kisan status?",
+        "Status is checked on the official website pmkisan.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "ayushman-bharat-card": {
+    "hi": [
+      [
+        "Ayushman Card par kitne ka muft ilaaj milta hai?",
+        "PM-JAY me patra parivar ko saal me 5 lakh rupaye tak ka cashless ilaaj milta hai."
+      ],
+      [
+        "Mera naam Ayushman suchi me hai ya nahi, kaise jaanein?",
+        "Apna naam suchi me hai ya nahi, ghar baithe official portal beneficiary.nha.gov.in par check kar sakte hain."
+      ],
+      [
+        "Ayushman ilaaj ke liye paisa pehle dena padta hai?",
+        "Nahi, patra parivar ke liye ilaaj cashless hota hai — seema saal me 5 lakh rupaye tak hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much free treatment does the Ayushman Card cover?",
+        "Under PM-JAY, an eligible family gets cashless treatment of up to Rs 5 lakh a year."
+      ],
+      [
+        "How do I know if my name is in the Ayushman list?",
+        "You can check from home on the official portal beneficiary.nha.gov.in."
+      ],
+      [
+        "Do I have to pay first for Ayushman treatment?",
+        "No, treatment for an eligible family is cashless, up to Rs 5 lakh a year."
+      ]
+    ]
+  },
+  "up-police-si-bharti": {
+    "hi": [
+      [
+        "UP Police SI Bharti 2026 me kitne pad hain?",
+        "Is bharti me 1,668 pad hain."
+      ],
+      [
+        "UP Police SI form ki antim tareekh kya hai?",
+        "Form 5 December 2026 se 4 January 2027 tak khula hai; aavedan uppbpb.gov.in par hota hai."
+      ],
+      [
+        "UP Police SI ke liye yogyata aur vetan kya hai?",
+        "Graduation zaroori hai. Vetan Pay Level 6 hai — 35,400 se 1,12,400 rupaye."
+      ]
+    ],
+    "en": [
+      [
+        "How many posts are there in UP Police SI Recruitment 2026?",
+        "There are 1,668 posts in this recruitment."
+      ],
+      [
+        "What is the last date for the UP Police SI form?",
+        "The form is open from 5 December 2026 to 4 January 2027; apply at uppbpb.gov.in."
+      ],
+      [
+        "What is the qualification and salary for UP Police SI?",
+        "Graduation is required. Salary is Pay Level 6 — Rs 35,400 to Rs 1,12,400."
+      ]
+    ]
+  },
+  "up-police-constable-2026": {
+    "hi": [
+      [
+        "UP Police Constable Bharti 2026 me kul kitne pad hain?",
+        "Kul 2,954 pad hain — Constable Civil Police ke 2,060 aur Special Security Force ke 894."
+      ],
+      [
+        "UP Police Constable form ki antim tareekh kya hai?",
+        "Form 11 December 2026 se 10 January 2027 tak uppbpb.gov.in par bharega."
+      ],
+      [
+        "UP Police Constable ke liye yogyata aur vetan kya hai?",
+        "12th pass patra hain. Vetan Level 3 hai — 21,700 se 69,100 rupaye."
+      ]
+    ],
+    "en": [
+      [
+        "How many posts are there in UP Police Constable Recruitment 2026?",
+        "There are 2,954 posts in total — 2,060 Constable Civil Police and 894 Special Security Force."
+      ],
+      [
+        "What is the last date for the UP Police Constable form?",
+        "The form runs from 11 December 2026 to 10 January 2027 at uppbpb.gov.in."
+      ],
+      [
+        "What is the qualification and salary for UP Police Constable?",
+        "12th pass candidates are eligible. Salary is Level 3 — Rs 21,700 to Rs 69,100."
+      ]
+    ]
+  },
+  "aadhaar-update": {
+    "hi": [
+      [
+        "Aadhaar me pata online badal sakta hai?",
+        "Haan, pata online badal sakte hain."
+      ],
+      [
+        "Aadhaar me mobile number badalne ke liye kya karna hoga?",
+        "Mobile number ke liye Aadhaar kendra jana padega; ye kaam online nahi hota."
+      ],
+      [
+        "Aadhaar update ka official portal kaun sa hai?",
+        "Official portal myaadhaar.uidai.gov.in hai; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "Can I change the address in Aadhaar online?",
+        "Yes, the address can be changed online."
+      ],
+      [
+        "How do I change the mobile number in Aadhaar?",
+        "For a mobile number change you must visit an Aadhaar centre; it cannot be done online."
+      ],
+      [
+        "What is the official portal for Aadhaar update?",
+        "The official portal is myaadhaar.uidai.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "pan-card-banayein": {
+    "hi": [
+      [
+        "Instant e-PAN kise ban sakta hai?",
+        "Jiske paas Aadhaar hai, uska Instant e-PAN jaldi ban sakta hai."
+      ],
+      [
+        "PAN Card ke liye official website kaun si hai?",
+        "Official website incometax.gov.in hai; is post me uska seedha link diya hai."
+      ],
+      [
+        "Kya is post me PAN-Aadhaar link aur sudhaar ki jaankari bhi hai?",
+        "Haan, PAN-Aadhaar link aur sudhaar ki jaankari bhi is post me di gayi hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who can get an Instant e-PAN?",
+        "Anyone with Aadhaar can get an Instant e-PAN quickly."
+      ],
+      [
+        "What is the official website for a PAN Card?",
+        "The official website is incometax.gov.in; this post links to it directly."
+      ],
+      [
+        "Does this post also cover PAN-Aadhaar linking and correction?",
+        "Yes, this post also explains PAN-Aadhaar linking and correction."
+      ]
+    ]
+  },
+  "ration-card-up": {
+    "hi": [
+      [
+        "UP ration card ki jaankari kahan milegi?",
+        "UP me ration card ke aavedan, naam jodne aur eKYC ki jaankari official site fcs.up.gov.in par milti hai."
+      ],
+      [
+        "Ration card me parivar ke sadasya ka naam jud sakta hai?",
+        "Haan, parivar ke sadasya ka naam jodne ki prakriya is post me aasan bhasha me samjhayi gayi hai."
+      ],
+      [
+        "Ration card me eKYC kyun zaroori hai?",
+        "eKYC se patra parivar ki pehchan pakki hoti hai, isliye ye zaroori hai — poori jaankari is post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where can I get UP ration card information?",
+        "Application, adding a name and eKYC information is on the official site fcs.up.gov.in."
+      ],
+      [
+        "Can a family member's name be added to a ration card?",
+        "Yes, this post explains the process of adding a family member's name in simple language."
+      ],
+      [
+        "Why is eKYC necessary for a ration card?",
+        "eKYC confirms the eligible family's identity, so it is required — details are in this post."
+      ]
+    ]
+  },
+  "pm-awas-yojana": {
+    "hi": [
+      [
+        "PM Awas Yojana gramin aur shahari dono ke liye hai?",
+        "Haan, gramin aur shahari dono ke liye alag vyavastha hai."
+      ],
+      [
+        "PM Awas ki patra suchi kahan dekhein?",
+        "Patra suchi aur aavedan ki sahi jaankari official portal par hi milti hai; gramin ke liye pmayg.nic.in hai."
+      ],
+      [
+        "PM Awas Yojana me kya madad milti hai?",
+        "Patra parivar ko ghar banane me sarkari madad milti hai; shartein official portal par dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "Is PM Awas Yojana for both rural and urban areas?",
+        "Yes, there are separate arrangements for rural and urban areas."
+      ],
+      [
+        "Where can I see the PM Awas beneficiary list?",
+        "The beneficiary list and correct application information are on the official portal; for rural areas it is pmayg.nic.in."
+      ],
+      [
+        "What help does PM Awas Yojana give?",
+        "Eligible families get government help to build a house; check the conditions on the official portal."
+      ]
+    ]
+  },
+  "ssc-gd-constable": {
+    "hi": [
+      [
+        "SSC GD Constable ka form abhi khula hai?",
+        "Nahi, 2026 cycle ke 25,487 padon ka form band ho chuka hai aur sharirik pariksha ho rahi hai."
+      ],
+      [
+        "SSC GD Constable ke liye yogyata kya hai?",
+        "10th pass patra hote hain."
+      ],
+      [
+        "Agli SSC GD bharti ka vigyapan kahan aayega?",
+        "Agli bharti ka vigyapan official site ssc.gov.in par aayega."
+      ]
+    ],
+    "en": [
+      [
+        "Is the SSC GD Constable form open now?",
+        "No, the form for 25,487 posts of the 2026 cycle is closed and the physical test is under way."
+      ],
+      [
+        "What is the qualification for SSC GD Constable?",
+        "10th pass candidates are eligible."
+      ],
+      [
+        "Where will the next SSC GD notification appear?",
+        "The next recruitment notification will appear on the official site ssc.gov.in."
+      ]
+    ]
+  },
+  "rrb-ntpc": {
+    "hi": [
+      [
+        "RRB NTPC ka form abhi khula hai?",
+        "Nahi, NTPC Undergraduate (CEN 07/2026) ke 1,688 padon ka form 15 November 2026 ko band ho gaya."
+      ],
+      [
+        "RRB NTPC ki CBT-1 pariksha kab hai?",
+        "CBT-1 January 2027 me hai."
+      ],
+      [
+        "Railway bharti ki official jaankari kahan milegi?",
+        "Official jaankari indianrailways.gov.in aur sambandhit RRB site par milti hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is the RRB NTPC form open now?",
+        "No, the form for 1,688 NTPC Undergraduate (CEN 07/2026) posts closed on 15 November 2026."
+      ],
+      [
+        "When is the RRB NTPC CBT-1 exam?",
+        "CBT-1 is in January 2027."
+      ],
+      [
+        "Where can I get official railway recruitment information?",
+        "Official information is on indianrailways.gov.in and the concerned RRB website."
+      ]
+    ]
+  },
+  "up-scholarship": {
+    "hi": [
+      [
+        "UP Scholarship ka aavedan kahan hota hai?",
+        "Pre-matric aur post-matric scholarship ka aavedan official portal scholarship.up.gov.in se hota hai."
+      ],
+      [
+        "UP Scholarship ke liye kaun se dastavej sahi rakhne chahiye?",
+        "Aay praman patra aur bank jaankari sahi rakhein, warna aavedan atak sakta hai."
+      ],
+      [
+        "UP Scholarship kin chhatron ke liye hai?",
+        "Ye pre-matric aur post-matric dono star ke chhatron ke liye hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is the UP Scholarship application made?",
+        "Pre-matric and post-matric scholarship applications are made on the official portal scholarship.up.gov.in."
+      ],
+      [
+        "Which documents must be correct for UP Scholarship?",
+        "Keep the income certificate and bank details correct, or the application can get stuck."
+      ],
+      [
+        "Which students is UP Scholarship for?",
+        "It is for both pre-matric and post-matric students."
+      ]
+    ]
+  },
+  "voter-id-banayein": {
+    "hi": [
+      [
+        "Matdata suchi me naam kab judwa sakte hain?",
+        "18 saal poore hone par matdata suchi me naam judwa sakte hain."
+      ],
+      [
+        "Naya voter naam jodne ka form kaun sa hai?",
+        "Naya naam jodne ke liye Form 6 bhara jaata hai."
+      ],
+      [
+        "Voter ID card download ho sakta hai?",
+        "Haan, e-EPIC download ki jaankari is post me hai; official portal voters.eci.gov.in hai."
+      ]
+    ],
+    "en": [
+      [
+        "When can I get my name added to the voter list?",
+        "You can get your name added after turning 18."
+      ],
+      [
+        "Which form is used to add a new voter name?",
+        "Form 6 is filled to add a new name."
+      ],
+      [
+        "Can the Voter ID card be downloaded?",
+        "Yes, this post explains e-EPIC download; the official portal is voters.eci.gov.in."
+      ]
+    ]
+  },
+  "pm-vishwakarma": {
+    "hi": [
+      [
+        "PM Vishwakarma Yojana kin ke liye hai?",
+        "Ye 18 paramparik vyavasayon ke karigaron ke liye hai."
+      ],
+      [
+        "PM Vishwakarma me kya-kya milta hai?",
+        "15,000 rupaye ka toolkit, prashikshan me 500 rupaye roz aur 5% byaj par 3 lakh rupaye tak rin milta hai."
+      ],
+      [
+        "PM Vishwakarma ka official portal kaun sa hai?",
+        "Official portal pmvishwakarma.gov.in hai; is post me uska seedha link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is PM Vishwakarma Yojana for?",
+        "It is for artisans in 18 traditional trades."
+      ],
+      [
+        "What does PM Vishwakarma give?",
+        "A Rs 15,000 toolkit, Rs 500 per day during training and a loan of up to Rs 3 lakh at 5% interest."
+      ],
+      [
+        "What is the official PM Vishwakarma portal?",
+        "The official portal is pmvishwakarma.gov.in; this post links to it directly."
+      ]
+    ]
+  },
+  "ladli-behna-mp": {
+    "hi": [
+      [
+        "Ladli Behna Yojana me mahina kitne paise milte hain?",
+        "Madhya Pradesh me patra mahila ko 1,500 rupaye mahina bank khate me milta hai."
+      ],
+      [
+        "Ladli Behna me naya panjikaran khula hai?",
+        "Naya panjikaran abhi band hai; sthiti official portal cmladlibahna.mp.gov.in par dekhein."
+      ],
+      [
+        "Ladli Behna ka paisa kahan aata hai?",
+        "Paisa patra mahila ke bank khate me aata hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much is given per month in Ladli Behna Yojana?",
+        "In Madhya Pradesh, an eligible woman gets Rs 1,500 a month in her bank account."
+      ],
+      [
+        "Is new registration open in Ladli Behna?",
+        "New registration is currently closed; check status on the official portal cmladlibahna.mp.gov.in."
+      ],
+      [
+        "Where does the Ladli Behna money come?",
+        "The money comes into the eligible woman's bank account."
+      ]
+    ]
+  },
+  "kisan-credit-card": {
+    "hi": [
+      [
+        "Kisan Credit Card (KCC) kis kaam aata hai?",
+        "KCC se kheti ke liye bank se rin milta hai."
+      ],
+      [
+        "KCC par byaj kitna padta hai?",
+        "Samay par bhugtan karne par byaj lagbhag 4% padta hai; seema bank se poochhein."
+      ],
+      [
+        "KCC ki jaankari kahan se lein?",
+        "Apne bank se seema aur shartein poochhein; is post me official link diya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is a Kisan Credit Card (KCC) used for?",
+        "KCC gives a bank loan for farming."
+      ],
+      [
+        "What interest is charged on KCC?",
+        "On timely repayment the interest is about 4%; ask the bank about the limit."
+      ],
+      [
+        "Where can I get KCC information?",
+        "Ask your bank about the limit and conditions; this post gives the official link."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) {
+    if (F[p.id]) { p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+      p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
+  });
+})();
