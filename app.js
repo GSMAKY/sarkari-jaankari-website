@@ -33,6 +33,7 @@ const I18N = {
     back: "← वापस", officialSite: "आधिकारिक वेबसाइट खोलें", share: "साझा करें",
     whatsapp: "WhatsApp पर भेजें", copyLink: "लिंक कॉपी करें", copied: "लिंक कॉपी हो गया ✓",
     print: "प्रिंट करें", save: "सेव करें", savedBtn: "सेव है ✓",
+    showMore: "और जानकारी दिखाएँ", showingOf: "दिख रही हैं", backTop: "ऊपर जाएँ",
     related: "इसी श्रेणी की और जानकारी",
     notice: "महत्वपूर्ण: यह जानकारी केवल समझाने के लिए है। आवेदन, शुल्क और अंतिम तारीख की पुष्टि हमेशा आधिकारिक वेबसाइट पर करें। किसी को OTP, PIN या बैंक जानकारी न दें।",
     disclaimer: "यह वेबसाइट सरकारी वेबसाइट नहीं है। यहाँ दी गई जानकारी सामान्य मार्गदर्शन के लिए है; हर योजना/भर्ती के नियम बदल सकते हैं, इसलिए आवेदन से पहले आधिकारिक पोर्टल पर ज़रूर जाँचें।",
@@ -94,6 +95,7 @@ const I18N = {
     back: "← Back", officialSite: "Open official website", share: "Share",
     whatsapp: "Send on WhatsApp", copyLink: "Copy link", copied: "Link copied ✓",
     print: "Print", save: "Save", savedBtn: "Saved ✓",
+    showMore: "Show more", showingOf: "showing", backTop: "Back to top",
     related: "More in this category",
     notice: "Important: This information is for guidance only. Always confirm applications, fees and last dates on the official website. Never share OTP, PIN or bank details with anyone.",
     disclaimer: "This is not a government website. Information here is general guidance; scheme and recruitment rules can change, so always verify on the official portal before applying.",
@@ -224,19 +226,34 @@ function postCard(p) {
     <h3><a href="/post/${esc(p.id)}">${p.is_pinned ? "📌 " : ""}${esc(p.title[lang])}</a></h3>
     <p>${esc(p.excerpt[lang])}</p>
     <div class="card-foot">
-      <button type="button" class="bookmark-btn ${saved ? "saved" : ""}" data-bookmark="${esc(p.id)}">${saved ? "★ " + esc(t().savedBtn) : "☆ " + esc(t().save)}</button>
+      <button type="button" class="bookmark-btn ${saved ? "saved" : ""}" data-bookmark="${esc(p.id)}" aria-pressed="${saved ? "true" : "false"}">${saved ? "★ " + esc(t().savedBtn) : "☆ " + esc(t().save)}</button>
       <a class="read-btn" href="/post/${esc(p.id)}">${esc(t().readMore)}</a>
     </div>
   </article>`;
 }
-const grid = list => list.length
-  ? `<div class="post-grid">${list.map(postCard).join("")}</div>`
-  : `<div class="empty-box">${esc(t().noResult)}</div>`;
+/* Badi list (category me 1400 tak post) ek saath render karne se mobile
+   atakta tha — pehle 24 card, phir button se 48-48 aur. Prerender
+   (crawler) par asar nahi, woh server se poora page deta hai. */
+const GRID_FIRST = 24, GRID_STEP = 48;
+let gridSeq = 0;
+const gridStore = new Map();
+function grid(list) {
+  if (!list.length) return `<div class="empty-box">${esc(t().noResult)}</div>`;
+  if (list.length <= GRID_FIRST)
+    return `<div class="post-grid">${list.map(postCard).join("")}</div>`;
+  const id = "g" + (++gridSeq);
+  gridStore.set(id, { list, shown: GRID_FIRST });
+  return `<div class="post-grid" data-grid="${id}">${list.slice(0, GRID_FIRST).map(postCard).join("")}</div>
+  <div class="show-more-row">
+    <button type="button" class="btn show-more-btn" data-show-more="${id}">${esc(t().showMore)} ↓</button>
+    <span class="show-more-count" data-grid-count="${id}" aria-live="polite">${GRID_FIRST} / ${list.length} ${esc(t().showingOf)}</span>
+  </div>`;
+}
 
 function chips(active) {
   const items = [{ id: "all", label: t().all }].concat(cats().map(c => ({ id: c.id, label: c.icon + " " + c[lang] })));
   return `<div class="chips">${items.map(i =>
-    `<button type="button" class="chip ${active === i.id ? "active" : ""}" data-chip="${esc(i.id)}" data-cat="${esc(i.id)}">${esc(i.label)}</button>`).join("")}</div>`;
+    `<button type="button" class="chip ${active === i.id ? "active" : ""}" data-chip="${esc(i.id)}" data-cat="${esc(i.id)}" aria-pressed="${active === i.id ? "true" : "false"}">${esc(i.label)}</button>`).join("")}</div>`;
 }
 
 const OFFICIAL = [
@@ -413,7 +430,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261227-seo25", "/posts3.js?v=20261227-seo25"];
+  const files = ["/posts2.js?v=20261227-seo26", "/posts3.js?v=20261227-seo26"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -443,7 +460,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261227-seo25";
+  s.src = "/tools.js?v=20261227-seo26";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -523,13 +540,40 @@ function bindChips() {
     if (id === "all") { history.pushState(null,"","/"); route(); } else { history.pushState(null,"","/category/" + id); route(); }
   }));
 }
-function bindBookmarks() {
-  document.querySelectorAll("[data-bookmark]").forEach(btn => btn.addEventListener("click", () => {
-    const saved = toggleBookmark(btn.getAttribute("data-bookmark"));
-    btn.classList.toggle("saved", saved);
-    btn.textContent = saved ? "★ " + t().savedBtn : "☆ " + t().save;
-    if (location.hash === "#/saved" && !saved) route();
-  }));
+function bindBookmarks(root) {
+  (root || document).querySelectorAll("[data-bookmark]").forEach(btn => {
+    if (btn.dataset.bound) return;
+    btn.dataset.bound = "1";
+    btn.addEventListener("click", () => {
+      const saved = toggleBookmark(btn.getAttribute("data-bookmark"));
+      btn.classList.toggle("saved", saved);
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      btn.textContent = saved ? "★ " + t().savedBtn : "☆ " + t().save;
+      if (location.hash === "#/saved" && !saved) route();
+    });
+  });
+  document.querySelectorAll("[data-show-more]").forEach(btn => {
+    if (btn.dataset.bound) return;
+    btn.dataset.bound = "1";
+    btn.addEventListener("click", () => {
+      const st = gridStore.get(btn.getAttribute("data-show-more"));
+      const box = document.querySelector('[data-grid="' + btn.getAttribute("data-show-more") + '"]');
+      if (!st || !box) { btn.remove(); return; }
+      const next = st.list.slice(st.shown, st.shown + GRID_STEP);
+      st.shown += next.length;
+      const tmp = document.createElement("div");
+      tmp.innerHTML = next.map(postCard).join("");
+      const firstNew = tmp.firstElementChild;
+      while (tmp.firstElementChild) box.appendChild(tmp.firstElementChild);
+      bindBookmarks(box);
+      const count = document.querySelector('[data-grid-count="' + btn.getAttribute("data-show-more") + '"]');
+      if (count) count.textContent = st.shown + " / " + st.list.length + " " + t().showingOf;
+      if (st.shown >= st.list.length) btn.remove();
+      /* Keyboard/screen-reader user naye hisse par pahunche */
+      const link = firstNew && firstNew.querySelector("h3 a");
+      if (link) link.focus({ preventScroll: true });
+    });
+  });
 }
 
 
@@ -771,7 +815,7 @@ function renderPost(id) {
       <div class="notice">⚠️ ${esc(t().notice)}</div>
       <div class="post-actions">
         ${p.official && safeUrl(p.official.url) ? `<a class="btn accent" href="${esc(safeUrl(p.official.url))}" target="_blank" rel="noopener noreferrer">🌐 ${esc(t().officialSite)}: ${esc(p.official.name)} ↗</a>` : ""}
-        <button type="button" class="bookmark-btn ${saved ? "saved" : ""}" data-bookmark="${esc(p.id)}">${saved ? "★ " + esc(t().savedBtn) : "☆ " + esc(t().save)}</button>
+        <button type="button" class="bookmark-btn ${saved ? "saved" : ""}" data-bookmark="${esc(p.id)}" aria-pressed="${saved ? "true" : "false"}">${saved ? "★ " + esc(t().savedBtn) : "☆ " + esc(t().save)}</button>
         <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(p.title[lang] + "\n" + url)}">💬 ${esc(t().whatsapp)}</a>
         <button type="button" class="btn" id="copyBtn">🔗 ${esc(t().copyLink)}</button>
         <button type="button" class="btn" id="printBtn">🖨️ ${esc(t().print)}</button>
@@ -877,7 +921,7 @@ function renderNav(hash) {
     { href: "#/saved", label: "★ " + t().saved }
   ];
   $("#topNav").innerHTML = items.map(i =>
-    `<a href="${esc(i.href)}" class="${hash === i.href ? "active" : ""}">${esc(i.label)}</a>`).join("");
+    `<a href="${esc(i.href)}" class="${hash === i.href ? "active" : ""}"${hash === i.href ? ' aria-current="page"' : ""}>${esc(i.label)}</a>`).join("");
 }
 
 /* ---------- Language / theme / font ---------- */
@@ -888,6 +932,17 @@ function applyChrome() {
   $("#brandTag").textContent = (lang === "hi" ? brandCfg.tagHi : brandCfg.tagEn) || t().tag;
   $("#langHi").classList.toggle("active", lang === "hi");
   $("#langEn").classList.toggle("active", lang === "en");
+  $("#langHi").setAttribute("aria-pressed", lang === "hi" ? "true" : "false");
+  $("#langEn").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+  const darkNow = document.body.classList.contains("dark");
+  $("#themeBtn").setAttribute("aria-pressed", darkNow ? "true" : "false");
+  $("#themeBtn").setAttribute("aria-label", lang === "hi" ? "Dark mode चालू/बंद करें" : "Toggle dark mode");
+  $("#themeBtn").title = $("#themeBtn").getAttribute("aria-label");
+  $("#fontBtn").setAttribute("aria-label", lang === "hi" ? "अक्षर का आकार बदलें" : "Change font size");
+  $("#fontBtn").title = $("#fontBtn").getAttribute("aria-label");
+  const topBtn = $("#backTop");
+  if (topBtn) { topBtn.setAttribute("aria-label", t().backTop); topBtn.title = t().backTop; }
+  $("#chatFab").setAttribute("aria-label", t().chatFab);
   $("#footerDisclaimer").textContent = t().disclaimer;
   $("#footHome").textContent = t().home;
   $("#chatFabText").textContent = t().chatFab;
@@ -909,6 +964,7 @@ $("#themeBtn").addEventListener("click", () => {
   const dark = document.body.classList.toggle("dark");
   store.set("dark", dark);
   $("#themeBtn").textContent = dark ? "☀️" : "🌙";
+  $("#themeBtn").setAttribute("aria-pressed", dark ? "true" : "false");
 });
 if (document.body.classList.contains("dark")) $("#themeBtn").textContent = "☀️";
 
@@ -920,6 +976,27 @@ $("#fontBtn").addEventListener("click", () => {
   store.set("fontScale", fontScale); applyFont();
 });
 $("#year").textContent = new Date().getFullYear();
+/* Lambi list/post me upar jaane ka button — 600px scroll ke baad dikhta
+   hai, chat button se takrata nahi (baayein taraf hai). */
+(function backTopInit() {
+  const btn = $("#backTop");
+  if (!btn) return;
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      btn.classList.toggle("show", (window.scrollY || 0) > 600);
+      ticking = false;
+    });
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  btn.addEventListener("click", () => {
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  });
+})();
 const skipLink = document.querySelector(".skip-link");
 if (skipLink) skipLink.addEventListener("click", e => {
   e.preventDefault();
@@ -986,10 +1063,11 @@ function askBot(text) {
 $("#chatFab").addEventListener("click", () => {
   const open = !panelOpen(chatBox);
   setPanel(chatBox, open);
+  $("#chatFab").setAttribute("aria-expanded", open ? "true" : "false");
   if (open && !chatStarted) { chatStarted = true; addMsg(t().botHello, "bot"); }
   if (open) $("#chatInput").focus();
 });
-$("#chatClose").addEventListener("click", () => setPanel(chatBox, false));
+$("#chatClose").addEventListener("click", () => { setPanel(chatBox, false); $("#chatFab").setAttribute("aria-expanded", "false"); $("#chatFab").focus(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") { setPanel(chatBox, false); setPanel($("#adminBox"), false); } });
 $("#chatForm").addEventListener("submit", e => {
   e.preventDefault();

@@ -1,0 +1,77 @@
+{
+  "name": "Sarkari Jankari — सरकारी जानकारी",
+  "short_name": "Sarkari Jankari",
+  "description": "सरकारी योजना, नौकरी, दस्तावेज़ और लोन जानकारी — आसान हिंदी में, आधिकारिक पोर्टल लिंक के साथ।",
+  "lang": "hi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#073d6b",
+  "theme_color": "#073d6b",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "सरकारी नौकरी",
+      "short_name": "नौकरी",
+      "url": "/category/naukri",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "सरकारी योजना",
+      "short_name": "योजना",
+      "url": "/category/yojana",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "फ्री टूल्स",
+      "short_name": "टूल्स",
+      "url": "/tools",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "सेव की हुई",
+      "short_name": "सेव",
+      "url": "/#/saved",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

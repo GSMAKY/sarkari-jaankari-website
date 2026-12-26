@@ -26,9 +26,15 @@
 <link rel="preconnect" href="https://bpbijpvmerjojzxqswxp.supabase.co" crossorigin>
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/styles.css?v=20261227-seo25">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sarkari Jankari">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="/styles.css?v=20261227-seo26">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Sarkari Jankari","description":"Government schemes, jobs, documents and finance information in simple Hindi and English.","url":"https://sarkarijaankari.vercel.app/","inLanguage":["hi","en"],"publisher":{"@id":"https://sarkarijaankari.vercel.app/#org"}},{"@type":"Organization","@id":"https://sarkarijaankari.vercel.app/#org","name":"Sarkari Jankari","url":"https://sarkarijaankari.vercel.app/","logo":"https://sarkarijaankari.vercel.app/logo.svg"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Sarkari Jankari","description":"Government schemes, jobs, documents and finance information in simple Hindi and English.","url":"https://sarkarijaankari.vercel.app/","inLanguage":["hi","en"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://sarkarijaankari.vercel.app/#/search/{search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://sarkarijaankari.vercel.app/#org"}},{"@type":"Organization","@id":"https://sarkarijaankari.vercel.app/#org","name":"Sarkari Jankari","url":"https://sarkarijaankari.vercel.app/","logo":"https://sarkarijaankari.vercel.app/logo.svg"}]}
 </script>
 </head>
 <body>
@@ -70,7 +76,8 @@
 </footer>
 
 <!-- Chat assistant -->
-<button type="button" id="chatFab" aria-label="Chat assistant">💬<span id="chatFabText"></span></button>
+<button type="button" id="backTop" aria-label="ऊपर जाएँ / Back to top" title="ऊपर जाएँ / Back to top">↑</button>
+<button type="button" id="chatFab" aria-label="Chat assistant" aria-expanded="false" aria-controls="chatBox">💬<span id="chatFabText"></span></button>
 <section id="chatBox" class="chat-box" hidden style="display:none" aria-label="Chat assistant">
   <header class="chat-head">
     <img src="/logo.svg" alt="" width="34" height="34">
@@ -97,9 +104,9 @@
   <div class="admin-body" id="adminBody"></div>
 </section>
 
-<script defer src="/config.js?v=20261227-seo25"></script>
-<script defer src="/posts.js?v=20261227-seo25"></script>
+<script defer src="/config.js?v=20261227-seo26"></script>
+<script defer src="/posts.js?v=20261227-seo26"></script>
 <!-- posts2.js + posts3.js (~29 MB) app.js background me lazy load karta hai — pehla page tez khule -->
-<script defer src="/app.js?v=20261227-seo25"></script>
+<script defer src="/app.js?v=20261227-seo26"></script>
 </body>
 </html>
