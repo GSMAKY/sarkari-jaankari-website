@@ -41,7 +41,7 @@
           "value": "public, max-age=604800, stale-while-revalidate=86400"
         }
       ],
-      "source": "/(app.js|posts.js|tools.js|styles.css|config.js|logo.svg)"
+      "source": "/(app.js|posts.js|posts2.js|posts3.js|tools.js|styles.css|config.js|logo.svg)"
     }
   ],
   "rewrites": [
@@ -60,7 +60,7 @@
   ],
   "functions": {
     "api/render.js": {
-      "includeFiles": "{posts.js,index.html,tools.js}"
+      "includeFiles": "{posts.js,posts2.js,posts3.js,index.html,tools.js}"
     }
   }
 }
