@@ -227,3 +227,12 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check posts.js + app.js + api/render.js pass, 886 posts, 886 unique id, duplicate seo description 0, FAQ wali 90 posts sab me 3-3 sawaal, sitemap XML parse pass (895 URL); render handler se e-NAM/UDID post 200 + FAQPage, category/unknown slug 200.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (posts.js, app.js, index.html, sitemap.xml, seo-rank-log.md), phir live verify.
 - Agla kadam: FAQ agle 25 bade posts par badhana (ab 90/886), ya priority 5 speed (posts.js ~4.2 MB split/lazy — roz wale post script ke saath taal-mel zaroori), ya 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
+- Upload commit: bf89e76. Live verify PASS (26 Dec ~23:36 IST): /post/e-nam par FAQ section 3 sawaal ke saath, homepage 886+ posts. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## 100 naye SEO posts — 26 Dec 2026, ~23:46 IST (user order)
+- User: "Es pr 100 past kr do new sco keywords ke sath".
+- 100 nayi original posts jodi gayin (886 -> 986): batch1 documents/status-check (25), batch2 syllabus/physical-test/exam guide (25), batch3 yojana status-check/account-open (25), batch4 kisan/mahila subsidy-status (25). Source JSON: new100seo/batch1-4.json, assemble script new100seo/assemble.js.
+- SEO: keyword-first title, meta description (duplicate 0), tags/keywords, har nayi post par 3-3 FAQ hi+en (FAQ wali posts 90 -> 190), 200 internal link (bad 0), official link har post par. Rakam/date invent nahi — "official portal par check karein".
+- Sitemap 895 -> 995 URL, homepage static prerender 986+ (seo-fix-run14.js), cache 20261226-seo20 -> seo21 (index.html + app.js).
+- Test local PASS: node --check posts.js/app.js/api/render.js, 986 posts/986 unique id, sitemap XML parse 995, render handler se 4 nayi post 200 + FAQPage, category kisan 200, unknown slug shell 200.
+- Upload: GitHub connector connected nahi hai, isliye files taiyaar karke parent ko di gayin — posts.js, index.html, app.js, sitemap.xml, seo-rank-log.md browser se upload karne hain, phir live verify.

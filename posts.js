@@ -13982,3 +13982,6413 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
       p.meta.seo.hiFaq = F[p.id].hi; p.meta.seo.enFaq = F[p.id].en; }
   });
 })();
+
+/* ---- 100 naye SEO posts (26 Dec 2026): status-check, syllabus, yojana-status,
+   kisan/mahila guides. Original, official link ke saath, rakam/date invent nahi. */
+(function () {
+  var byId = {};
+  window.SITE_POSTS.forEach(function (p) { byId[p.id] = p; });
+  var NEW = [
+ {
+  "id": "aadhaar-seva-kendra-appointment-book",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Aadhaar Seva Kendra Appointment Book Karein Online Ghar Baithe",
+   "en": "Book Aadhaar Seva Kendra Appointment Online From Home"
+  },
+  "excerpt": {
+   "hi": "Aadhaar Seva Kendra par jaane se pehle appointment lene se lambi line aur bheed se bach sakte hain. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Taking an appointment before visiting an Aadhaar Seva Kendra helps you avoid long queues and crowds. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "aadhaar seva kendra appointment",
+   "aadhaar appointment book",
+   "uidai appointment",
+   "aadhaar update appointment"
+  ],
+  "official": {
+   "name": "uidai.gov.in",
+   "url": "https://uidai.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Aadhaar Seva Kendra Appointment Book Karein Online Ghar Baithe",
+    "description": "Aadhaar Seva Kendra par jaane se pehle appointment lene se lambi line aur bheed se bach sakte hain. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "aadhaar seva kendra appointment, aadhaar appointment book, uidai appointment, aadhaar update appointment",
+    "hiFaq": [
+     [
+      "Aadhaar Seva Kendra Appointment Book Karein Online Ghar Baithe kaise karein?",
+      "Official website uidai.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to book aadhaar seva kendra appointment online from home?",
+      "Visit the official website uidai.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Aadhaar Seva Kendra par jaane se pehle appointment lene se lambi line aur bheed se bach sakte hain. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Aadhaar Seva Kendra Appointment Book Karein Online Ghar Baithe</td></tr><tr><td>Official website</td><td>uidai.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website uidai.gov.in kholein aur sahi vikalp chunein.</li><li>UIDAI website par appointment wala vikalp chunein, apna shahar aur najdeeki kendra chunein, mobile number par aaya OTP dal kar samay pakka karein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Appointment ka SMS ya print sambhal kar rakhein aur tay samay se thoda pehle kendra pahunchein taaki token aasani se mil jaye.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card ya enrollment slip, mobile number jo Aadhaar se juda ho, aur sudhaar ke liye sambandhit dastavej ki asli copy. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/aadhaar-update\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Taking an appointment before visiting an Aadhaar Seva Kendra helps you avoid long queues and crowds. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Book Aadhaar Seva Kendra Appointment Online From Home</td></tr><tr><td>Official website</td><td>uidai.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website uidai.gov.in and choose the correct option.</li><li>Choose the appointment option on the UIDAI website, select your city and nearest centre, and confirm the slot with the OTP sent to your mobile.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>Keep the appointment SMS or printout safely and reach the centre a little before your slot so the token is issued smoothly.</li></ol><h3>Required documents</h3><p>Aadhaar card or enrolment slip, the mobile number linked with Aadhaar, and original supporting documents for any correction. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/aadhaar-update\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "aadhaar-card-status-check-online",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Aadhaar Card Status Check Online Enrollment Number Se",
+   "en": "Check Aadhaar Card Status Online With Enrolment Number"
+  },
+  "excerpt": {
+   "hi": "Naya Aadhaar banwaya ho ya sudhaar karaya ho, uski sthiti ghar baithe online dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Whether you applied for a new Aadhaar or a correction, its status can be checked online from home. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "aadhaar card status check",
+   "aadhaar status online",
+   "uidai aadhaar status",
+   "eaadhaar status"
+  ],
+  "official": {
+   "name": "uidai.gov.in",
+   "url": "https://uidai.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Aadhaar Card Status Check Online Enrollment Number Se",
+    "description": "Naya Aadhaar banwaya ho ya sudhaar karaya ho, uski sthiti ghar baithe online dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "aadhaar card status check, aadhaar status online, uidai aadhaar status, eaadhaar status",
+    "hiFaq": [
+     [
+      "Aadhaar Card Status Check Online Enrollment Number Se kaise karein?",
+      "Official website uidai.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check aadhaar card status online with enrolment number?",
+      "Visit the official website uidai.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Naya Aadhaar banwaya ho ya sudhaar karaya ho, uski sthiti ghar baithe online dekhi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Aadhaar Card Status Check Online Enrollment Number Se</td></tr><tr><td>Official website</td><td>uidai.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website uidai.gov.in kholein aur sahi vikalp chunein.</li><li>UIDAI portal par status check wala page kholein, enrollment number aur samay ki jaankari bharein, captcha dal kar sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Agar sthiti me deri dikhe to slip par di gayi jaankari dobara milayein aur phir bhi samasya ho to official helpline se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Enrollment slip par diya number, Aadhaar se juda mobile number, aur sudhaar ki rasid agar sudhaar karaya ho. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/eaadhaar-download-online\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Whether you applied for a new Aadhaar or a correction, its status can be checked online from home. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Aadhaar Card Status Online With Enrolment Number</td></tr><tr><td>Official website</td><td>uidai.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website uidai.gov.in and choose the correct option.</li><li>Open the status check page on the UIDAI portal, enter the enrolment number and time details, fill the captcha and view the status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If the status shows a delay, recheck the details on your slip and contact the official helpline if the problem continues.</li></ol><h3>Required documents</h3><p>The number printed on the enrolment slip, the mobile linked with Aadhaar, and the correction receipt if you applied for an update. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/eaadhaar-download-online\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "pan-card-status-check-online",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PAN Card Status Check Online Application Number Se",
+   "en": "Check PAN Card Status Online With Application Number"
+  },
+  "excerpt": {
+   "hi": "PAN card ke liye aavedan karne ke baad ye jaanna zaroori hai ki card bana ya nahi aur bheja gaya ya nahi. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "After applying for a PAN card, it is important to know whether the card is ready and dispatched. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "pan card status check",
+   "pan status online",
+   "pan card track",
+   "nsdl pan status"
+  ],
+  "official": {
+   "name": "onlineservices.nsdl.com",
+   "url": "https://onlineservices.nsdl.com"
+  },
+  "meta": {
+   "seo": {
+    "title": "PAN Card Status Check Online Application Number Se",
+    "description": "PAN card ke liye aavedan karne ke baad ye jaanna zaroori hai ki card bana ya nahi aur bheja gaya ya nahi. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pan card status check, pan status online, pan card track, nsdl pan status",
+    "hiFaq": [
+     [
+      "PAN Card Status Check Online Application Number Se kaise karein?",
+      "Official website onlineservices.nsdl.com par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check pan card status online with application number?",
+      "Visit the official website onlineservices.nsdl.com and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PAN card ke liye aavedan karne ke baad ye jaanna zaroori hai ki card bana ya nahi aur bheja gaya ya nahi. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>PAN Card Status Check Online Application Number Se</td></tr><tr><td>Official website</td><td>onlineservices.nsdl.com</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website onlineservices.nsdl.com kholein aur sahi vikalp chunein.</li><li>Aavedan wali agency ki official website kholein, acknowledgement number bharein, janm tithi dal kar status dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Status me card dispatch dikhe to post se aane ka intezaar karein aur pata galat ho to agency se turant sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Acknowledgement number wali rasid, aavedan me diya mobile number aur email, aur pehchan ka dastavej. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/pan-card-banayein\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After applying for a PAN card, it is important to know whether the card is ready and dispatched. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check PAN Card Status Online With Application Number</td></tr><tr><td>Official website</td><td>onlineservices.nsdl.com</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website onlineservices.nsdl.com and choose the correct option.</li><li>Open the official website of the agency where you applied, enter the acknowledgement number and date of birth to see the status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If the status shows dispatch, wait for postal delivery and contact the agency at once if the address is wrong.</li></ol><h3>Required documents</h3><p>The receipt with the acknowledgement number, the mobile and email given in the application, and an identity document. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/pan-card-banayein\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "voter-id-status-check-epic",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Voter ID Status Check EPIC Number Se Online",
+   "en": "Check Voter ID Status Online With EPIC Number"
+  },
+  "excerpt": {
+   "hi": "Matdata suchi me naam jodne ya Voter ID ke aavedan ki sthiti online aasani se dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "The status of a voter list name addition or Voter ID application can be checked easily online. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "voter id status check",
+   "epic status",
+   "voter card status",
+   "voters eci status"
+  ],
+  "official": {
+   "name": "voters.eci.gov.in",
+   "url": "https://voters.eci.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Voter ID Status Check EPIC Number Se Online",
+    "description": "Matdata suchi me naam jodne ya Voter ID ke aavedan ki sthiti online aasani se dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "voter id status check, epic status, voter card status, voters eci status",
+    "hiFaq": [
+     [
+      "Voter ID Status Check EPIC Number Se Online kaise karein?",
+      "Official website voters.eci.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check voter id status online with epic number?",
+      "Visit the official website voters.eci.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Matdata suchi me naam jodne ya Voter ID ke aavedan ki sthiti online aasani se dekhi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Voter ID Status Check EPIC Number Se Online</td></tr><tr><td>Official website</td><td>voters.eci.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website voters.eci.gov.in kholein aur sahi vikalp chunein.</li><li>Voters portal par login karein ya reference number dalen, apna rajya chunein aur aavedan ki sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Naam suchi me aane ke baad apna booth aur kram sankhya bhi check kar lein taaki matdaan ke din pareshani na ho.</li></ol><h3>Zaroori dastavej</h3><p>Reference number, mobile number, EPIC number agar pehle se ho, aur pehchan tatha pate ka dastavej. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/voter-id-banayein\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>The status of a voter list name addition or Voter ID application can be checked easily online. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Voter ID Status Online With EPIC Number</td></tr><tr><td>Official website</td><td>voters.eci.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website voters.eci.gov.in and choose the correct option.</li><li>Log in to the voters portal or enter your reference number, select your state and view the application status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>After your name appears in the list, also check your booth and serial number so voting day is hassle free.</li></ol><h3>Required documents</h3><p>Reference number, mobile number, EPIC number if you already have one, and identity and address documents. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/voter-id-banayein\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "ration-card-list-me-naam-check-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Ration Card List Me Naam Check Karein UP Online",
+   "en": "Check Name in Ration Card List UP Online"
+  },
+  "excerpt": {
+   "hi": "UP me ration card suchi me apne parivaar ka naam hai ya nahi, ye online jaanchna bahut aasan hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "In UP, checking whether your family name is in the ration card list online is very easy. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "ration card list up",
+   "ration card naam check",
+   "up ration card list",
+   "fcs up ration"
+  ],
+  "official": {
+   "name": "fcs.up.gov.in",
+   "url": "https://fcs.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Ration Card List Me Naam Check Karein UP Online",
+    "description": "UP me ration card suchi me apne parivaar ka naam hai ya nahi, ye online jaanchna bahut aasan hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "ration card list up, ration card naam check, up ration card list, fcs up ration",
+    "hiFaq": [
+     [
+      "Ration Card List Me Naam Check Karein UP Online kaise karein?",
+      "Official website fcs.up.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check name in ration card list up online?",
+      "Visit the official website fcs.up.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>UP me ration card suchi me apne parivaar ka naam hai ya nahi, ye online jaanchna bahut aasan hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Ration Card List Me Naam Check Karein UP Online</td></tr><tr><td>Official website</td><td>fcs.up.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website fcs.up.gov.in kholein aur sahi vikalp chunein.</li><li>UP khadya vibhag ki website kholein, jila, block aur gaon ya ward chunein, phir dukaan ki suchi me naam khojein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Naam na mile to apni uchit dar ki dukaan aur jila purti karyalaya se sampark karke sudhaar ki prakriya puchein.</li></ol><h3>Zaroori dastavej</h3><p>Ration card number, parivaar ke mukhiya ka naam, aur Aadhaar card jaanch ke samay paas rakhein. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/ration-card-up\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In UP, checking whether your family name is in the ration card list online is very easy. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Name in Ration Card List UP Online</td></tr><tr><td>Official website</td><td>fcs.up.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website fcs.up.gov.in and choose the correct option.</li><li>Open the UP food department website, select district, block and village or ward, then search your name in the shop list.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If the name is missing, contact your fair price shop and district supply office to ask about the correction process.</li></ol><h3>Required documents</h3><p>Ration card number, name of the head of the family, and keep the Aadhaar card handy while checking. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/ration-card-up\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "driving-licence-status-check-sarathi",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Driving Licence Status Check Sarathi Portal Par Online",
+   "en": "Check Driving Licence Status on Sarathi Portal Online"
+  },
+  "excerpt": {
+   "hi": "Driving licence ke aavedan, renewal ya duplicate ki sthiti Sarathi portal par ghar baithe dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "The status of a driving licence application, renewal or duplicate can be seen on the Sarathi portal from home. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "driving licence status",
+   "sarathi licence status",
+   "dl status check",
+   "parivahan dl status"
+  ],
+  "official": {
+   "name": "sarathi.parivahan.gov.in",
+   "url": "https://sarathi.parivahan.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Driving Licence Status Check Sarathi Portal Par Online",
+    "description": "Driving licence ke aavedan, renewal ya duplicate ki sthiti Sarathi portal par ghar baithe dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "driving licence status, sarathi licence status, dl status check, parivahan dl status",
+    "hiFaq": [
+     [
+      "Driving Licence Status Check Sarathi Portal Par Online kaise karein?",
+      "Official website sarathi.parivahan.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check driving licence status on sarathi portal online?",
+      "Visit the official website sarathi.parivahan.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Driving licence ke aavedan, renewal ya duplicate ki sthiti Sarathi portal par ghar baithe dekhi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Driving Licence Status Check Sarathi Portal Par Online</td></tr><tr><td>Official website</td><td>sarathi.parivahan.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website sarathi.parivahan.gov.in kholein aur sahi vikalp chunein.</li><li>Sarathi website par apna rajya chunein, application status wala vikalp kholein, aavedan number aur janm tithi dal kar sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Status me approval dikhne ke baad card post se aata hai, isliye aavedan me diya pata sahi hona bahut zaroori hai.</li></ol><h3>Zaroori dastavej</h3><p>Application number wali rasid, janm tithi, mobile number aur purana licence number agar renewal ho. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/driving-licence\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>The status of a driving licence application, renewal or duplicate can be seen on the Sarathi portal from home. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Driving Licence Status on Sarathi Portal Online</td></tr><tr><td>Official website</td><td>sarathi.parivahan.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website sarathi.parivahan.gov.in and choose the correct option.</li><li>Select your state on the Sarathi website, open application status, and enter the application number and date of birth.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>After approval in the status, the card arrives by post, so the address given in the application must be correct.</li></ol><h3>Required documents</h3><p>Receipt with application number, date of birth, mobile number and old licence number for renewal. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/driving-licence\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "passport-application-status-track",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Passport Application Status Track Karein File Number Se",
+   "en": "Track Passport Application Status With File Number"
+  },
+  "excerpt": {
+   "hi": "Passport ke liye aavedan karne ke baad police verification aur chhapai ki sthiti online track ki ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "After applying for a passport, police verification and printing status can be tracked online. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "passport status track",
+   "passport application status",
+   "passport seva status",
+   "passport file number"
+  ],
+  "official": {
+   "name": "passportindia.gov.in",
+   "url": "https://www.passportindia.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Passport Application Status Track Karein File Number Se",
+    "description": "Passport ke liye aavedan karne ke baad police verification aur chhapai ki sthiti online track ki ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "passport status track, passport application status, passport seva status, passport file number",
+    "hiFaq": [
+     [
+      "Passport Application Status Track Karein File Number Se kaise karein?",
+      "Official website passportindia.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to track passport application status with file number?",
+      "Visit the official website passportindia.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Passport ke liye aavedan karne ke baad police verification aur chhapai ki sthiti online track ki ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Passport Application Status Track Karein File Number Se</td></tr><tr><td>Official website</td><td>passportindia.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website passportindia.gov.in kholein aur sahi vikalp chunein.</li><li>Passport Seva website par track status kholein, file number aur janm tithi bharein, phir vartaman sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Police verification pending dikhe to sthaniya thane se sampark karein aur sabhi dastavej ki asli copy taiyaar rakhein.</li></ol><h3>Zaroori dastavej</h3><p>File number wali rasid, janm tithi, aavedan me diya mobile number aur email. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/passport-banayein\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After applying for a passport, police verification and printing status can be tracked online. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Track Passport Application Status With File Number</td></tr><tr><td>Official website</td><td>passportindia.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website passportindia.gov.in and choose the correct option.</li><li>Open track status on the Passport Seva website, enter the file number and date of birth, and view the current status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If police verification is pending, contact the local police station and keep original documents ready.</li></ol><h3>Required documents</h3><p>Receipt with file number, date of birth, and the mobile number and email given in the application. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/passport-banayein\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "vehicle-rc-status-check-vahan",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Vehicle RC Status Check Vahan Portal Par Online",
+   "en": "Check Vehicle RC Status on Vahan Portal Online"
+  },
+  "excerpt": {
+   "hi": "Gaadi ke RC, transfer ya naye registration ki sthiti Vahan portal par number dal kar dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Vehicle RC, transfer or new registration status can be checked on the Vahan portal by entering the number. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "vehicle rc status",
+   "vahan rc check",
+   "rc status online",
+   "parivahan rc"
+  ],
+  "official": {
+   "name": "vahan.parivahan.gov.in",
+   "url": "https://vahan.parivahan.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Vehicle RC Status Check Vahan Portal Par Online",
+    "description": "Gaadi ke RC, transfer ya naye registration ki sthiti Vahan portal par number dal kar dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "vehicle rc status, vahan rc check, rc status online, parivahan rc",
+    "hiFaq": [
+     [
+      "Vehicle RC Status Check Vahan Portal Par Online kaise karein?",
+      "Official website vahan.parivahan.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check vehicle rc status on vahan portal online?",
+      "Visit the official website vahan.parivahan.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Gaadi ke RC, transfer ya naye registration ki sthiti Vahan portal par number dal kar dekhi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Vehicle RC Status Check Vahan Portal Par Online</td></tr><tr><td>Official website</td><td>vahan.parivahan.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website vahan.parivahan.gov.in kholein aur sahi vikalp chunein.</li><li>Vahan website par status wala vikalp chunein, gaadi ka registration number ya chassis number bharein aur jaankari dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Jaankari me galti dikhe to sambandhit RTO karyalaya me sudhaar ke liye aavedan karein aur rasid sambhal kar rakhein.</li></ol><h3>Zaroori dastavej</h3><p>Gaadi ka number, chassis number ke antim ank, aur malik ka mobile number. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/vahan-rc-transfer\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Vehicle RC, transfer or new registration status can be checked on the Vahan portal by entering the number. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Vehicle RC Status on Vahan Portal Online</td></tr><tr><td>Official website</td><td>vahan.parivahan.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website vahan.parivahan.gov.in and choose the correct option.</li><li>Choose the status option on the Vahan website, enter the vehicle registration or chassis number and view the details.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If any detail looks wrong, apply for correction at the concerned RTO office and keep the receipt safe.</li></ol><h3>Required documents</h3><p>Vehicle number, last digits of the chassis number, and the owner mobile number. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/vahan-rc-transfer\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "property-tax-receipt-download-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Property Tax Receipt Download UP Nagar Nigam Online",
+   "en": "Download Property Tax Receipt UP Municipal Corporation Online"
+  },
+  "excerpt": {
+   "hi": "Ghar ka tax bharne ke baad uski rasid online download karke sambhalna aage ke kaamo ke liye zaroori hota hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "After paying house tax, downloading and saving the receipt online is important for future work. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "property tax receipt up",
+   "house tax receipt download",
+   "nagar nigam tax receipt",
+   "up property tax"
+  ],
+  "official": {
+   "name": "urbanservices.up.gov.in",
+   "url": "https://urbanservices.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Property Tax Receipt Download UP Nagar Nigam Online",
+    "description": "Ghar ka tax bharne ke baad uski rasid online download karke sambhalna aage ke kaamo ke liye zaroori hota hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "property tax receipt up, house tax receipt download, nagar nigam tax receipt, up property tax",
+    "hiFaq": [
+     [
+      "Property Tax Receipt Download UP Nagar Nigam Online kaise karein?",
+      "Official website urbanservices.up.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to download property tax receipt up municipal corporation online?",
+      "Visit the official website urbanservices.up.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ghar ka tax bharne ke baad uski rasid online download karke sambhalna aage ke kaamo ke liye zaroori hota hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Property Tax Receipt Download UP Nagar Nigam Online</td></tr><tr><td>Official website</td><td>urbanservices.up.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website urbanservices.up.gov.in kholein aur sahi vikalp chunein.</li><li>Apne nagar nigam ya nagar palika ki official website kholein, property tax wala hissa chunein, property ID dal kar rasid download karein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Rasid par naam, pata aur bhugtan ki jaankari milan kar lein, galti ho to nagar nigam karyalaya me sudhaar karayein.</li></ol><h3>Zaroori dastavej</h3><p>Property ID ya house number, malik ka naam, mobile number aur purani rasid agar ho. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/up-nagar-nigam-house-tax-online\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After paying house tax, downloading and saving the receipt online is important for future work. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Download Property Tax Receipt UP Municipal Corporation Online</td></tr><tr><td>Official website</td><td>urbanservices.up.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website urbanservices.up.gov.in and choose the correct option.</li><li>Open your municipal corporation or municipality official website, choose property tax, enter the property ID and download the receipt.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>Match name, address and payment details on the receipt, and get corrections done at the municipal office if needed.</li></ol><h3>Required documents</h3><p>Property ID or house number, owner name, mobile number and an old receipt if available. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/up-nagar-nigam-house-tax-online\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "bijli-bill-download-uppcl",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Bijli Bill Download UPPCL Account Number Se Online",
+   "en": "Download Electricity Bill UPPCL With Account Number Online"
+  },
+  "excerpt": {
+   "hi": "UP me bijli ka bill account number se online dekha aur download kiya ja sakta hai bina karyalaya jaye. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "In UP, the electricity bill can be viewed and downloaded online with the account number without visiting an office. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "bijli bill download",
+   "uppcl bill download",
+   "up bijli bill",
+   "electricity bill up"
+  ],
+  "official": {
+   "name": "uppcl.org",
+   "url": "https://www.uppcl.org"
+  },
+  "meta": {
+   "seo": {
+    "title": "Bijli Bill Download UPPCL Account Number Se Online",
+    "description": "UP me bijli ka bill account number se online dekha aur download kiya ja sakta hai bina karyalaya jaye. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "bijli bill download, uppcl bill download, up bijli bill, electricity bill up",
+    "hiFaq": [
+     [
+      "Bijli Bill Download UPPCL Account Number Se Online kaise karein?",
+      "Official website uppcl.org par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to download electricity bill uppcl with account number online?",
+      "Visit the official website uppcl.org and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>UP me bijli ka bill account number se online dekha aur download kiya ja sakta hai bina karyalaya jaye. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Bijli Bill Download UPPCL Account Number Se Online</td></tr><tr><td>Official website</td><td>uppcl.org</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website uppcl.org kholein aur sahi vikalp chunein.</li><li>UPPCL ki official website ya sambandhit discom portal kholein, account number bharein aur vartaman bill download karein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Bill me reading ya rakam galat lage to pehle meter reading milayein aur phir shikayat darj karke shikayat number note karein.</li></ol><h3>Zaroori dastavej</h3><p>Bijli account number, connection dhark ka naam, aur registered mobile number. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/up-bijli-bill-sudhar-1912\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In UP, the electricity bill can be viewed and downloaded online with the account number without visiting an office. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Download Electricity Bill UPPCL With Account Number Online</td></tr><tr><td>Official website</td><td>uppcl.org</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website uppcl.org and choose the correct option.</li><li>Open the UPPCL official website or concerned discom portal, enter the account number and download the current bill.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If reading or amount looks wrong, first match the meter reading and then register a complaint and note the complaint number.</li></ol><h3>Required documents</h3><p>Electricity account number, connection holder name, and registered mobile number. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/up-bijli-bill-sudhar-1912\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "paani-bill-check-nagar-nigam-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Paani Bill Check Nagar Nigam UP Online Connection Number Se",
+   "en": "Check Water Bill Municipal Corporation UP Online With Connection Number"
+  },
+  "excerpt": {
+   "hi": "Nagar nigam kshetra me paani aur sewer ka bill connection number se online check kiya ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "In municipal areas, water and sewer bills can be checked online with the connection number. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "paani bill check up",
+   "water bill nagar nigam",
+   "up paani bill",
+   "jal kal bill"
+  ],
+  "official": {
+   "name": "urbanservices.up.gov.in",
+   "url": "https://urbanservices.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Paani Bill Check Nagar Nigam UP Online Connection Number Se",
+    "description": "Nagar nigam kshetra me paani aur sewer ka bill connection number se online check kiya ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "paani bill check up, water bill nagar nigam, up paani bill, jal kal bill",
+    "hiFaq": [
+     [
+      "Paani Bill Check Nagar Nigam UP Online Connection Number Se kaise karein?",
+      "Official website urbanservices.up.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check water bill municipal corporation up online with connection number?",
+      "Visit the official website urbanservices.up.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Nagar nigam kshetra me paani aur sewer ka bill connection number se online check kiya ja sakta hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Paani Bill Check Nagar Nigam UP Online Connection Number Se</td></tr><tr><td>Official website</td><td>urbanservices.up.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website urbanservices.up.gov.in kholein aur sahi vikalp chunein.</li><li>Apne shahar ke nagar nigam ya jal kal ki official website kholein, water bill wala vikalp chunein aur connection number dalen.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Bakaya zyada dikhe to purani rasido se milan karein aur bhugtan ke baad nayi rasid zaroor download karke rakhein.</li></ol><h3>Zaroori dastavej</h3><p>Paani connection number, malik ka naam, mobile number aur purana bill agar ho. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/up-pani-sewer-connection-aavedan\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In municipal areas, water and sewer bills can be checked online with the connection number. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Water Bill Municipal Corporation UP Online With Connection Number</td></tr><tr><td>Official website</td><td>urbanservices.up.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website urbanservices.up.gov.in and choose the correct option.</li><li>Open your city municipal or water works official website, choose the water bill option and enter the connection number.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If dues look high, match them with old receipts and always download the new receipt after payment.</li></ol><h3>Required documents</h3><p>Water connection number, owner name, mobile number and an old bill if available. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/up-pani-sewer-connection-aavedan\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "lpg-gas-connection-status-check",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "LPG Gas Connection Status Check Online Aavedan Number Se",
+   "en": "Check LPG Gas Connection Status Online With Application Number"
+  },
+  "excerpt": {
+   "hi": "Naye LPG connection ya Ujjwala aavedan ki sthiti online jaanch kar aage ki prakriya samjhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Checking the status of a new LPG connection or Ujjwala application online helps you understand the next step. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "lpg connection status",
+   "gas connection status check",
+   "ujjwala status",
+   "lpg new connection"
+  ],
+  "official": {
+   "name": "pmuy.gov.in",
+   "url": "https://www.pmuy.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "LPG Gas Connection Status Check Online Aavedan Number Se",
+    "description": "Naye LPG connection ya Ujjwala aavedan ki sthiti online jaanch kar aage ki prakriya samjhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "lpg connection status, gas connection status check, ujjwala status, lpg new connection",
+    "hiFaq": [
+     [
+      "LPG Gas Connection Status Check Online Aavedan Number Se kaise karein?",
+      "Official website pmuy.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check lpg gas connection status online with application number?",
+      "Visit the official website pmuy.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Naye LPG connection ya Ujjwala aavedan ki sthiti online jaanch kar aage ki prakriya samjhi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>LPG Gas Connection Status Check Online Aavedan Number Se</td></tr><tr><td>Official website</td><td>pmuy.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmuy.gov.in kholein aur sahi vikalp chunein.</li><li>Sambandhit gas company ya Ujjwala portal kholein, aavedan number ya mobile number bharein aur sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Status me dastavej ki kami dikhe to najdeeki gas agency par jaakar sahi kagaz jama karein aur rasid lein.</li></ol><h3>Zaroori dastavej</h3><p>Aavedan number, Aadhaar card, bank khata jaankari aur registered mobile number. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/ujjwala-yojana\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Checking the status of a new LPG connection or Ujjwala application online helps you understand the next step. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check LPG Gas Connection Status Online With Application Number</td></tr><tr><td>Official website</td><td>pmuy.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website pmuy.gov.in and choose the correct option.</li><li>Open the concerned gas company or Ujjwala portal, enter the application or mobile number and view the status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If the status shows missing documents, visit the nearest gas agency, submit correct papers and take a receipt.</li></ol><h3>Required documents</h3><p>Application number, Aadhaar card, bank account details and registered mobile number. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/ujjwala-yojana\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "lpg-subsidy-bank-account-check",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "LPG Subsidy Bank Account Check Karein Online",
+   "en": "Check LPG Subsidy in Bank Account Online"
+  },
+  "excerpt": {
+   "hi": "Gas refill ke baad subsidy bank khate me aayi ya nahi, ye online aur bank jaankari se check kiya ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "After a gas refill, whether the subsidy reached your bank account can be checked online and through bank details. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "lpg subsidy check",
+   "gas subsidy bank account",
+   "ujjwala subsidy check",
+   "lpg subsidy status"
+  ],
+  "official": {
+   "name": "mylpg.in",
+   "url": "https://www.mylpg.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "LPG Subsidy Bank Account Check Karein Online",
+    "description": "Gas refill ke baad subsidy bank khate me aayi ya nahi, ye online aur bank jaankari se check kiya ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "lpg subsidy check, gas subsidy bank account, ujjwala subsidy check, lpg subsidy status",
+    "hiFaq": [
+     [
+      "LPG Subsidy Bank Account Check Karein Online kaise karein?",
+      "Official website mylpg.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check lpg subsidy in bank account online?",
+      "Visit the official website mylpg.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Gas refill ke baad subsidy bank khate me aayi ya nahi, ye online aur bank jaankari se check kiya ja sakta hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>LPG Subsidy Bank Account Check Karein Online</td></tr><tr><td>Official website</td><td>mylpg.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website mylpg.in kholein aur sahi vikalp chunein.</li><li>MyLPG portal par apni gas company chunein, consumer number se login karein aur subsidy history dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Subsidy na aaye to bank me Aadhaar seeding aur khata sakriya hai ya nahi, ye pehle jaanch lein.</li></ol><h3>Zaroori dastavej</h3><p>Consumer number, registered mobile number, bank khata jaankari aur refill ki rasid. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/ujjwala-refill-subsidy-check\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After a gas refill, whether the subsidy reached your bank account can be checked online and through bank details. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check LPG Subsidy in Bank Account Online</td></tr><tr><td>Official website</td><td>mylpg.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website mylpg.in and choose the correct option.</li><li>On the MyLPG portal select your gas company, log in with the consumer number and view subsidy history.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If subsidy has not come, first check Aadhaar seeding in the bank and whether the account is active.</li></ol><h3>Required documents</h3><p>Consumer number, registered mobile number, bank account details and refill receipt. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/ujjwala-refill-subsidy-check\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "bank-account-balance-check-missed-call",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Bank Account Balance Check Missed Call Se Bina Internet",
+   "en": "Check Bank Account Balance by Missed Call Without Internet"
+  },
+  "excerpt": {
+   "hi": "Bina internet aur bina bank jaye registered mobile se missed call karke khate ka balance jaana ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Without internet and without visiting the bank, the account balance can be known by a missed call from the registered mobile. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "bank balance missed call",
+   "account balance check",
+   "jan dhan balance check",
+   "missed call balance"
+  ],
+  "official": {
+   "name": "pmjdy.gov.in",
+   "url": "https://www.pmjdy.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Bank Account Balance Check Missed Call Se Bina Internet",
+    "description": "Bina internet aur bina bank jaye registered mobile se missed call karke khate ka balance jaana ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "bank balance missed call, account balance check, jan dhan balance check, missed call balance",
+    "hiFaq": [
+     [
+      "Bank Account Balance Check Missed Call Se Bina Internet kaise karein?",
+      "Official website pmjdy.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check bank account balance by missed call without internet?",
+      "Visit the official website pmjdy.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Bina internet aur bina bank jaye registered mobile se missed call karke khate ka balance jaana ja sakta hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Bank Account Balance Check Missed Call Se Bina Internet</td></tr><tr><td>Official website</td><td>pmjdy.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmjdy.gov.in kholein aur sahi vikalp chunein.</li><li>Apne bank ka official missed call number bank ki website ya passbook se lein, registered mobile se call karein aur SMS ka intezaar karein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Kisi anjaan number par call ya OTP share na karein, sirf bank ke official number ka hi upyog karein.</li></ol><h3>Zaroori dastavej</h3><p>Bank me registered mobile number, khata number ki jaankari aur passbook. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/jan-dhan-khata\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Without internet and without visiting the bank, the account balance can be known by a missed call from the registered mobile. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Bank Account Balance by Missed Call Without Internet</td></tr><tr><td>Official website</td><td>pmjdy.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website pmjdy.gov.in and choose the correct option.</li><li>Take your bank official missed call number from the bank website or passbook, call from the registered mobile and wait for the SMS.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>Do not call unknown numbers or share OTP, use only the official number of your bank.</li></ol><h3>Required documents</h3><p>Mobile number registered with the bank, account number details and passbook. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/jan-dhan-khata\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "pf-balance-check-missed-call-uan",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PF Balance Check Missed Call Aur UAN Se Online",
+   "en": "Check PF Balance by Missed Call and UAN Online"
+  },
+  "excerpt": {
+   "hi": "Naukri karne walo ke liye PF balance jaanna zaroori hai aur ye UAN se online ya missed call se ho sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "For employees, knowing the PF balance is important and it can be done online with UAN or by missed call. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "pf balance check",
+   "epfo balance missed call",
+   "uan pf balance",
+   "pf balance online"
+  ],
+  "official": {
+   "name": "epfindia.gov.in",
+   "url": "https://www.epfindia.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PF Balance Check Missed Call Aur UAN Se Online",
+    "description": "Naukri karne walo ke liye PF balance jaanna zaroori hai aur ye UAN se online ya missed call se ho sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pf balance check, epfo balance missed call, uan pf balance, pf balance online",
+    "hiFaq": [
+     [
+      "PF Balance Check Missed Call Aur UAN Se Online kaise karein?",
+      "Official website epfindia.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check pf balance by missed call and uan online?",
+      "Visit the official website epfindia.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Naukri karne walo ke liye PF balance jaanna zaroori hai aur ye UAN se online ya missed call se ho sakta hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>PF Balance Check Missed Call Aur UAN Se Online</td></tr><tr><td>Official website</td><td>epfindia.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website epfindia.gov.in kholein aur sahi vikalp chunein.</li><li>EPFO ki official website ya member portal par UAN se login karein aur passbook me jama rakam dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>UAN sakriya na ho to pehle use sakriya karein aur KYC ki jaankari sahi karwayein taaki nikasi me deri na ho.</li></ol><h3>Zaroori dastavej</h3><p>UAN number, Aadhaar se juda mobile number, aur bank khata jaankari. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/epfo-uan\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>For employees, knowing the PF balance is important and it can be done online with UAN or by missed call. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check PF Balance by Missed Call and UAN Online</td></tr><tr><td>Official website</td><td>epfindia.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website epfindia.gov.in and choose the correct option.</li><li>Log in with UAN on the EPFO official website or member portal and view deposits in the passbook.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If UAN is not active, activate it first and correct KYC details so withdrawal is not delayed.</li></ol><h3>Required documents</h3><p>UAN number, mobile number linked with Aadhaar, and bank account details. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/epfo-uan\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "epfo-claim-status-check-online",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "EPFO Claim Status Check Online UAN Login Se",
+   "en": "Check EPFO Claim Status Online With UAN Login"
+  },
+  "excerpt": {
+   "hi": "PF nikasi ya advance ke claim ki sthiti UAN login se online dekhi ja sakti hai ki paisa kab aayega. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "The status of a PF withdrawal or advance claim can be seen online with UAN login to know when money will come. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "epfo claim status",
+   "pf claim status check",
+   "epf claim track",
+   "uan claim status"
+  ],
+  "official": {
+   "name": "epfindia.gov.in",
+   "url": "https://www.epfindia.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "EPFO Claim Status Check Online UAN Login Se",
+    "description": "PF nikasi ya advance ke claim ki sthiti UAN login se online dekhi ja sakti hai ki paisa kab aayega. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "epfo claim status, pf claim status check, epf claim track, uan claim status",
+    "hiFaq": [
+     [
+      "EPFO Claim Status Check Online UAN Login Se kaise karein?",
+      "Official website epfindia.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check epfo claim status online with uan login?",
+      "Visit the official website epfindia.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PF nikasi ya advance ke claim ki sthiti UAN login se online dekhi ja sakti hai ki paisa kab aayega. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>EPFO Claim Status Check Online UAN Login Se</td></tr><tr><td>Official website</td><td>epfindia.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website epfindia.gov.in kholein aur sahi vikalp chunein.</li><li>Member portal par UAN aur password se login karein, claim status wala vikalp kholein aur apna claim chunein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Claim reject ho to karan padhein, galti sudhar kar dobara aavedan karein aur bank jaankari pehle milan kar lein.</li></ol><h3>Zaroori dastavej</h3><p>UAN number, password, Aadhaar se juda mobile aur claim ki rasid. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/epf-withdrawal-online-pf-nikasi\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>The status of a PF withdrawal or advance claim can be seen online with UAN login to know when money will come. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check EPFO Claim Status Online With UAN Login</td></tr><tr><td>Official website</td><td>epfindia.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website epfindia.gov.in and choose the correct option.</li><li>Log in to the member portal with UAN and password, open claim status and select your claim.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If a claim is rejected, read the reason, correct the mistake, reapply and match bank details first.</li></ol><h3>Required documents</h3><p>UAN number, password, mobile linked with Aadhaar and claim receipt. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/epf-withdrawal-online-pf-nikasi\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "pension-payment-status-check",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Pension Payment Status Check Online Khata Jaankari Se",
+   "en": "Check Pension Payment Status Online With Account Details"
+  },
+  "excerpt": {
+   "hi": "Pension ka paisa khate me aaya ya nahi, iski sthiti online aur bank se jaanchi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Whether pension money has reached the account can be checked online and through the bank. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "pension payment status",
+   "pension status check",
+   "old age pension status",
+   "pension bhugtan sthiti"
+  ],
+  "official": {
+   "name": "pfms.nic.in",
+   "url": "https://pfms.nic.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Pension Payment Status Check Online Khata Jaankari Se",
+    "description": "Pension ka paisa khate me aaya ya nahi, iski sthiti online aur bank se jaanchi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pension payment status, pension status check, old age pension status, pension bhugtan sthiti",
+    "hiFaq": [
+     [
+      "Pension Payment Status Check Online Khata Jaankari Se kaise karein?",
+      "Official website pfms.nic.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check pension payment status online with account details?",
+      "Visit the official website pfms.nic.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Pension ka paisa khate me aaya ya nahi, iski sthiti online aur bank se jaanchi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Pension Payment Status Check Online Khata Jaankari Se</td></tr><tr><td>Official website</td><td>pfms.nic.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website pfms.nic.in kholein aur sahi vikalp chunein.</li><li>PFMS ya sambandhit vibhag ke portal par khata jaankari bharein, bhugtan ki sthiti dekhein aur bank entry milayein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Jeevan praman samay par jama na ho to pension ruk sakti hai, isliye har saal samay par praman patra zaroor dein.</li></ol><h3>Zaroori dastavej</h3><p>Pension aavedan number, bank khata jaankari, Aadhaar card aur jeevan praman ki rasid. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/jeevan-praman-patra-dlc-pension\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Whether pension money has reached the account can be checked online and through the bank. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Pension Payment Status Online With Account Details</td></tr><tr><td>Official website</td><td>pfms.nic.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website pfms.nic.in and choose the correct option.</li><li>Enter account details on PFMS or the concerned department portal, view payment status and match the bank entry.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If the life certificate is not submitted on time, pension may stop, so submit it every year on schedule.</li></ol><h3>Required documents</h3><p>Pension application number, bank account details, Aadhaar card and life certificate receipt. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/jeevan-praman-patra-dlc-pension\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "scholarship-status-check-nsp",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Scholarship Status Check NSP Portal Par Online",
+   "en": "Check Scholarship Status on NSP Portal Online"
+  },
+  "excerpt": {
+   "hi": "Chhatravritti ke aavedan ki sthiti NSP portal par dekh kar pata chal sakta hai ki jaanch kahan tak pahunchi. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "By viewing scholarship application status on the NSP portal, you can know how far verification has reached. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "scholarship status check",
+   "nsp status",
+   "national scholarship status",
+   "scholarship track"
+  ],
+  "official": {
+   "name": "scholarships.gov.in",
+   "url": "https://scholarships.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Scholarship Status Check NSP Portal Par Online",
+    "description": "Chhatravritti ke aavedan ki sthiti NSP portal par dekh kar pata chal sakta hai ki jaanch kahan tak pahunchi. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "scholarship status check, nsp status, national scholarship status, scholarship track",
+    "hiFaq": [
+     [
+      "Scholarship Status Check NSP Portal Par Online kaise karein?",
+      "Official website scholarships.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check scholarship status on nsp portal online?",
+      "Visit the official website scholarships.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Chhatravritti ke aavedan ki sthiti NSP portal par dekh kar pata chal sakta hai ki jaanch kahan tak pahunchi. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Scholarship Status Check NSP Portal Par Online</td></tr><tr><td>Official website</td><td>scholarships.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website scholarships.gov.in kholein aur sahi vikalp chunein.</li><li>NSP website par login karein, application status kholein, sansthan aur vibhag ki jaanch ki sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Status me kami dikhe to sansthan se sampark karke dastavej dobara jaanch karwayein aur antim tithi official portal par check karein.</li></ol><h3>Zaroori dastavej</h3><p>Application ID, registered mobile number, bank khata jaankari aur sansthan ka naam. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/national-scholarship-portal\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>By viewing scholarship application status on the NSP portal, you can know how far verification has reached. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Scholarship Status on NSP Portal Online</td></tr><tr><td>Official website</td><td>scholarships.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website scholarships.gov.in and choose the correct option.</li><li>Log in to the NSP website, open application status and view institute and department verification status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If the status shows a shortage, contact the institute for re-verification and check the last date on the official portal.</li></ol><h3>Required documents</h3><p>Application ID, registered mobile number, bank account details and institute name. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/national-scholarship-portal\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "aay-praman-patra-status-check-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Aay Praman Patra Status Check UP eDistrict Par Online",
+   "en": "Check Income Certificate Status UP on eDistrict Online"
+  },
+  "excerpt": {
+   "hi": "UP me aay praman patra ke aavedan ki sthiti eDistrict portal par aavedan number se dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "In UP, income certificate application status can be seen on the eDistrict portal with the application number. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "aay praman patra status",
+   "income certificate status up",
+   "edistrict status up",
+   "aay praman patra up"
+  ],
+  "official": {
+   "name": "edistrict.up.gov.in",
+   "url": "https://edistrict.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Aay Praman Patra Status Check UP eDistrict Par Online",
+    "description": "UP me aay praman patra ke aavedan ki sthiti eDistrict portal par aavedan number se dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "aay praman patra status, income certificate status up, edistrict status up, aay praman patra up",
+    "hiFaq": [
+     [
+      "Aay Praman Patra Status Check UP eDistrict Par Online kaise karein?",
+      "Official website edistrict.up.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check income certificate status up on edistrict online?",
+      "Visit the official website edistrict.up.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>UP me aay praman patra ke aavedan ki sthiti eDistrict portal par aavedan number se dekhi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Aay Praman Patra Status Check UP eDistrict Par Online</td></tr><tr><td>Official website</td><td>edistrict.up.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website edistrict.up.gov.in kholein aur sahi vikalp chunein.</li><li>eDistrict UP website kholein, aavedan ki sthiti wala vikalp chunein, aavedan number aur captcha dal kar sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Praman patra taiyaar ho jaye to wahi se download karke print nikalein aur asal prati sambhal kar rakhein.</li></ol><h3>Zaroori dastavej</h3><p>Aavedan number, mobile number, Aadhaar card aur aay sambandhi jaankari. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/aay-praman-patra-up\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In UP, income certificate application status can be seen on the eDistrict portal with the application number. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Income Certificate Status UP on eDistrict Online</td></tr><tr><td>Official website</td><td>edistrict.up.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website edistrict.up.gov.in and choose the correct option.</li><li>Open the eDistrict UP website, choose application status, enter the application number and captcha to view status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>Once the certificate is ready, download it from there, take a print and keep the original copy safe.</li></ol><h3>Required documents</h3><p>Application number, mobile number, Aadhaar card and income related details. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/aay-praman-patra-up\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "jaati-praman-patra-status-check-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Jaati Praman Patra Status Check UP eDistrict Online",
+   "en": "Check Caste Certificate Status UP on eDistrict Online"
+  },
+  "excerpt": {
+   "hi": "Jaati praman patra naukri, shiksha aur yojnaon ke liye zaroori hai aur iski sthiti online dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Caste certificate is important for jobs, education and schemes and its status can be checked online. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "jaati praman patra status",
+   "caste certificate status up",
+   "edistrict jaati status",
+   "jaati praman patra up"
+  ],
+  "official": {
+   "name": "edistrict.up.gov.in",
+   "url": "https://edistrict.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Jaati Praman Patra Status Check UP eDistrict Online",
+    "description": "Jaati praman patra naukri, shiksha aur yojnaon ke liye zaroori hai aur iski sthiti online dekhi ja sakti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "jaati praman patra status, caste certificate status up, edistrict jaati status, jaati praman patra up",
+    "hiFaq": [
+     [
+      "Jaati Praman Patra Status Check UP eDistrict Online kaise karein?",
+      "Official website edistrict.up.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check caste certificate status up on edistrict online?",
+      "Visit the official website edistrict.up.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Jaati praman patra naukri, shiksha aur yojnaon ke liye zaroori hai aur iski sthiti online dekhi ja sakti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Jaati Praman Patra Status Check UP eDistrict Online</td></tr><tr><td>Official website</td><td>edistrict.up.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website edistrict.up.gov.in kholein aur sahi vikalp chunein.</li><li>eDistrict UP portal par aavedan sthiti kholein, aavedan number bharein aur jaanch ki vartaman sthiti dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Jaanch me deri ho to sambandhit tehsil karyalaya me aavedan number ke saath sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aavedan number, Aadhaar card, parivaar ke purane praman patra ki copy aur mobile number. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/jaati-praman-patra-up\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Caste certificate is important for jobs, education and schemes and its status can be checked online. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Caste Certificate Status UP on eDistrict Online</td></tr><tr><td>Official website</td><td>edistrict.up.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website edistrict.up.gov.in and choose the correct option.</li><li>Open application status on the eDistrict UP portal, enter the application number and view the current verification status.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If verification is delayed, contact the concerned tehsil office with your application number.</li></ol><h3>Required documents</h3><p>Application number, Aadhaar card, copy of an old family certificate and mobile number. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/jaati-praman-patra-up\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "niwas-praman-patra-status-check-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Niwas Praman Patra Status Check UP eDistrict Online",
+   "en": "Check Domicile Certificate Status UP on eDistrict Online"
+  },
+  "excerpt": {
+   "hi": "Niwas praman patra se UP ka sthayi niwasi hona saabit hota hai aur aavedan ki sthiti online milti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Domicile certificate proves permanent residence of UP and application status is available online. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "niwas praman patra status",
+   "domicile certificate status up",
+   "edistrict niwas status",
+   "niwas praman patra up"
+  ],
+  "official": {
+   "name": "edistrict.up.gov.in",
+   "url": "https://edistrict.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Niwas Praman Patra Status Check UP eDistrict Online",
+    "description": "Niwas praman patra se UP ka sthayi niwasi hona saabit hota hai aur aavedan ki sthiti online milti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "niwas praman patra status, domicile certificate status up, edistrict niwas status, niwas praman patra up",
+    "hiFaq": [
+     [
+      "Niwas Praman Patra Status Check UP eDistrict Online kaise karein?",
+      "Official website edistrict.up.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check domicile certificate status up on edistrict online?",
+      "Visit the official website edistrict.up.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Niwas praman patra se UP ka sthayi niwasi hona saabit hota hai aur aavedan ki sthiti online milti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Niwas Praman Patra Status Check UP eDistrict Online</td></tr><tr><td>Official website</td><td>edistrict.up.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website edistrict.up.gov.in kholein aur sahi vikalp chunein.</li><li>eDistrict UP website par status check karein, aavedan number dalen aur praman patra taiyaar hua ya nahi dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Praman patra download karne ke baad naam aur pata dhyaan se milayein, galti ho to sudhaar ke liye aavedan karein.</li></ol><h3>Zaroori dastavej</h3><p>Aavedan number, Aadhaar card, pate ka saboot aur mobile number. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/niwas-praman-patra-up\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Domicile certificate proves permanent residence of UP and application status is available online. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Domicile Certificate Status UP on eDistrict Online</td></tr><tr><td>Official website</td><td>edistrict.up.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website edistrict.up.gov.in and choose the correct option.</li><li>Check status on the eDistrict UP website, enter the application number and see whether the certificate is ready.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>After downloading the certificate, carefully match name and address, and apply for correction if there is a mistake.</li></ol><h3>Required documents</h3><p>Application number, Aadhaar card, address proof and mobile number. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/niwas-praman-patra-up\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "vivah-praman-patra-download-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Vivah Praman Patra Download UP Online Panjikaran Ke Baad",
+   "en": "Download Marriage Certificate UP Online After Registration"
+  },
+  "excerpt": {
+   "hi": "Vivah panjikaran ke baad vivah praman patra online download karke bank aur sarkari kaamo me lagaya ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "After marriage registration, the marriage certificate can be downloaded online for bank and government work. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "vivah praman patra download",
+   "marriage certificate up",
+   "vivah panjikaran up",
+   "marriage certificate download"
+  ],
+  "official": {
+   "name": "igrsup.gov.in",
+   "url": "https://igrsup.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Vivah Praman Patra Download UP Online Panjikaran Ke Baad",
+    "description": "Vivah panjikaran ke baad vivah praman patra online download karke bank aur sarkari kaamo me lagaya ja sakta hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "vivah praman patra download, marriage certificate up, vivah panjikaran up, marriage certificate download",
+    "hiFaq": [
+     [
+      "Vivah Praman Patra Download UP Online Panjikaran Ke Baad kaise karein?",
+      "Official website igrsup.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to download marriage certificate up online after registration?",
+      "Visit the official website igrsup.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Vivah panjikaran ke baad vivah praman patra online download karke bank aur sarkari kaamo me lagaya ja sakta hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Vivah Praman Patra Download UP Online Panjikaran Ke Baad</td></tr><tr><td>Official website</td><td>igrsup.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website igrsup.gov.in kholein aur sahi vikalp chunein.</li><li>UP panjikaran vibhag ki official website kholein, praman patra wala hissa chunein aur panjikaran jaankari bharein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Download ki gayi prati par mohar aur hastakshar ki jaanch karein aur zaroorat par karyalaya se pramanit prati lein.</li></ol><h3>Zaroori dastavej</h3><p>Panjikaran number, pati patni ke naam, vivah ki tithi aur mobile number. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/vivah-panjikaran-up\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After marriage registration, the marriage certificate can be downloaded online for bank and government work. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Download Marriage Certificate UP Online After Registration</td></tr><tr><td>Official website</td><td>igrsup.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website igrsup.gov.in and choose the correct option.</li><li>Open the UP registration department official website, choose the certificate section and enter registration details.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>Check seal and signature on the downloaded copy and take a certified copy from the office if needed.</li></ol><h3>Required documents</h3><p>Registration number, names of husband and wife, marriage date and mobile number. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/vivah-panjikaran-up\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "mrityu-praman-patra-download-online",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Mrityu Praman Patra Download Online Panjikaran Number Se",
+   "en": "Download Death Certificate Online With Registration Number"
+  },
+  "excerpt": {
+   "hi": "Mrityu panjikaran ke baad praman patra online download karna bank, sampatti aur yojna ke kaamo ke liye zaroori hota hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "After death registration, downloading the certificate online is important for bank, property and scheme work. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "mrityu praman patra download",
+   "death certificate download",
+   "mrityu praman patra online",
+   "crs death certificate"
+  ],
+  "official": {
+   "name": "crsorgi.gov.in",
+   "url": "https://crsorgi.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Mrityu Praman Patra Download Online Panjikaran Number Se",
+    "description": "Mrityu panjikaran ke baad praman patra online download karna bank, sampatti aur yojna ke kaamo ke liye zaroori hota hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "mrityu praman patra download, death certificate download, mrityu praman patra online, crs death certificate",
+    "hiFaq": [
+     [
+      "Mrityu Praman Patra Download Online Panjikaran Number Se kaise karein?",
+      "Official website crsorgi.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to download death certificate online with registration number?",
+      "Visit the official website crsorgi.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Mrityu panjikaran ke baad praman patra online download karna bank, sampatti aur yojna ke kaamo ke liye zaroori hota hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Mrityu Praman Patra Download Online Panjikaran Number Se</td></tr><tr><td>Official website</td><td>crsorgi.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website crsorgi.gov.in kholein aur sahi vikalp chunein.</li><li>Janm mrityu panjikaran ke official portal par login ya search karein, panjikaran number bharein aur praman patra download karein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Naam ya tithi me galti ho to sthaniya nagar nigam ya panchayat karyalaya me sudhaar ki prakriya puchein.</li></ol><h3>Zaroori dastavej</h3><p>Panjikaran number, mritak ka naam, mrityu tithi aur aavedak ka mobile number. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/mrityu-praman-patra-up\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After death registration, downloading the certificate online is important for bank, property and scheme work. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Download Death Certificate Online With Registration Number</td></tr><tr><td>Official website</td><td>crsorgi.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website crsorgi.gov.in and choose the correct option.</li><li>Log in or search on the official birth and death registration portal, enter the registration number and download the certificate.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If name or date is wrong, ask about the correction process at the local municipal or panchayat office.</li></ol><h3>Required documents</h3><p>Registration number, name of the deceased, date of death and applicant mobile number. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/mrityu-praman-patra-up\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "janm-praman-patra-me-naam-jodna",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Janm Praman Patra Me Naam Jodna Online Prakriya",
+   "en": "Add Name in Birth Certificate Online Process"
+  },
+  "excerpt": {
+   "hi": "Kai baar janm praman patra me bacche ka naam baad me jodna padta hai aur iski prakriya panjikaran karyalaya se hoti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "Often a child name has to be added later in the birth certificate and the process is through the registration office. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "janm praman patra naam jodna",
+   "birth certificate name add",
+   "janm praman patra sudhaar",
+   "crs birth certificate"
+  ],
+  "official": {
+   "name": "crsorgi.gov.in",
+   "url": "https://crsorgi.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Janm Praman Patra Me Naam Jodna Online Prakriya",
+    "description": "Kai baar janm praman patra me bacche ka naam baad me jodna padta hai aur iski prakriya panjikaran karyalaya se hoti hai. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "janm praman patra naam jodna, birth certificate name add, janm praman patra sudhaar, crs birth certificate",
+    "hiFaq": [
+     [
+      "Janm Praman Patra Me Naam Jodna Online Prakriya kaise karein?",
+      "Official website crsorgi.gov.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to add name in birth certificate online process?",
+      "Visit the official website crsorgi.gov.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Kai baar janm praman patra me bacche ka naam baad me jodna padta hai aur iski prakriya panjikaran karyalaya se hoti hai. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Janm Praman Patra Me Naam Jodna Online Prakriya</td></tr><tr><td>Official website</td><td>crsorgi.gov.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website crsorgi.gov.in kholein aur sahi vikalp chunein.</li><li>Pehle online portal par jaankari dekhein, phir sambandhit panjikaran karyalaya me aavedan aur dastavej jama karein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Samay seema aur shulk ki sahi jaankari official portal ya karyalaya se hi lein, kisi bicholiye ko paisa na dein.</li></ol><h3>Zaroori dastavej</h3><p>Purana janm praman patra, mata pita ke pehchan patra, aspatal ki discharge slip aur aavedan patra. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/janm-praman-patra\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Often a child name has to be added later in the birth certificate and the process is through the registration office. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Add Name in Birth Certificate Online Process</td></tr><tr><td>Official website</td><td>crsorgi.gov.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website crsorgi.gov.in and choose the correct option.</li><li>First check information on the online portal, then submit the application and documents at the concerned registration office.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>Take correct information about time limit and fees only from the official portal or office, do not pay any middleman.</li></ol><h3>Required documents</h3><p>Old birth certificate, parents identity documents, hospital discharge slip and application form. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/janm-praman-patra\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "gas-booking-status-check-online",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Gas Booking Status Check Online Cylinder Delivery Track",
+   "en": "Check Gas Booking Status Online and Track Cylinder Delivery"
+  },
+  "excerpt": {
+   "hi": "Gas cylinder book karne ke baad delivery ki sthiti online dekhne se pata chalta hai ki cylinder kab aayega. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai.",
+   "en": "After booking a gas cylinder, viewing delivery status online tells you when the cylinder will arrive. Here the full process, required documents and official link are given in simple language."
+  },
+  "tags": [
+   "gas booking status",
+   "lpg booking check",
+   "cylinder delivery status",
+   "gas booking online"
+  ],
+  "official": {
+   "name": "mylpg.in",
+   "url": "https://www.mylpg.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Gas Booking Status Check Online Cylinder Delivery Track",
+    "description": "Gas cylinder book karne ke baad delivery ki sthiti online dekhne se pata chalta hai ki cylinder kab aayega. Yahan aasan bhasha me poori prakriya, zaroori dastavej aur official link diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "gas booking status, lpg booking check, cylinder delivery status, gas booking online",
+    "hiFaq": [
+     [
+      "Gas Booking Status Check Online Cylinder Delivery Track kaise karein?",
+      "Official website mylpg.in par jaakar upar diye gaye steps follow karein, jaankari dhyaan se bharein."
+     ],
+     [
+      "Kya iske liye koi shulk lagta hai?",
+      "Shulk ki sahi jaankari official portal par check karein, kisi anjaan ko paisa na dein."
+     ],
+     [
+      "Jaankari na dikhe to kya karein?",
+      "Number aur jaankari dobara milayein, phir bhi samasya ho to sambandhit karyalaya ya official helpline se sampark karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "How to check gas booking status online and track cylinder delivery?",
+      "Visit the official website mylpg.in and follow the steps given above, filling details carefully."
+     ],
+     [
+      "Is there any fee for this?",
+      "Check the correct fee information on the official portal, do not pay any stranger."
+     ],
+     [
+      "What if information is not showing?",
+      "Recheck the number and details, and if the problem continues contact the concerned office or official helpline."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Gas cylinder book karne ke baad delivery ki sthiti online dekhne se pata chalta hai ki cylinder kab aayega. Bahut se log chhoti si jaankari na hone ke karan karyalaya ke chakkar lagate hain, jabki ye kaam mobile ya computer se ghar baithe ho sakta hai. Is lekh me hum aapko saral Hindi me batayenge ki kahan jaana hai, kya bharna hai aur kin baaton ka dhyaan rakhna hai, taaki aapka samay aur paisa dono bache aur kaam bina bicholiye ke ho jaye.</p><h3>Mukhya jaankari</h3><table><tr><th>Jaankari</th><th>Vivaran</th></tr><tr><td>Seva</td><td>Gas Booking Status Check Online Cylinder Delivery Track</td></tr><tr><td>Official website</td><td>mylpg.in</td></tr><tr><td>Tarika</td><td>Online, ghar baithe mobile ya computer se</td></tr><tr><td>Shulk aur samay</td><td>Official portal par check karein</td></tr></table><p>Online seva ka sabse bada fayda ye hai ki aapko line me khada nahi hona padta aur jaankari turant mil jaati hai. Hamesha wahi website kholein jo sarkar ki official ho, kyunki nakli website par jaankari dalne se dhokha ho sakta hai. Website ka naam upar table me diya gaya hai, use dhyaan se milan karke hi aage badhein.</p><h3>Kaise karein</h3><ol><li>Sabse pehle official website mylpg.in kholein aur sahi vikalp chunein.</li><li>MyLPG portal ya gas company ki website par consumer number se login karein aur booking history dekhein.</li><li>Bharti samay jaankari dhyaan se milayein, galat number dalne se sthiti nahi dikhegi aur samay barbaad hoga.</li><li>Delivery me deri ho to apni gas agency ko booking number bata kar shikayat darj karein aur number note karein.</li></ol><h3>Zaroori dastavej</h3><p>Consumer number, registered mobile number aur booking ki rasid ya SMS. Sabhi dastavej ki saaf copy paas rakhein aur mobile number wahi rakhein jo aavedan ke samay diya gaya tha, kyunki OTP aur suchna usi par aati hai. Agar mobile badal gaya ho to pehle use update karwayein.</p><p>Sambandhit: <a href=\"/post/ujjwala-yojana\">Isse judi jaankari yahan padhein</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After booking a gas cylinder, viewing delivery status online tells you when the cylinder will arrive. Many people visit offices again and again only because they do not know the simple online process, while this work can be done from home on a mobile or computer. In this article we explain in easy English where to go, what to fill and what to take care of, so that your time and money are saved and the work is done without any middleman.</p><h3>Main information</h3><table><tr><th>Information</th><th>Details</th></tr><tr><td>Service</td><td>Check Gas Booking Status Online and Track Cylinder Delivery</td></tr><tr><td>Official website</td><td>mylpg.in</td></tr><tr><td>Method</td><td>Online, from home on mobile or computer</td></tr><tr><td>Fees and time</td><td>Check on the official portal</td></tr></table><p>The biggest benefit of the online service is that you do not have to stand in a queue and information is available immediately. Always open only the official government website, because entering details on a fake website can lead to fraud. The website name is given in the table above, match it carefully before proceeding further.</p><h3>How to do it</h3><ol><li>First open the official website mylpg.in and choose the correct option.</li><li>Log in with consumer number on the MyLPG portal or gas company website and view booking history.</li><li>Match the details carefully while filling, a wrong number will not show the status and will waste time.</li><li>If delivery is delayed, register a complaint with your gas agency using the booking number and note the complaint number.</li></ol><h3>Required documents</h3><p>Consumer number, registered mobile number and booking receipt or SMS. Keep clear copies of all documents ready and keep the same mobile number that was given at the time of application, because OTP and updates come on that number. If the mobile has changed, get it updated first.</p><p>Related: <a href=\"/post/ujjwala-yojana\">Read related information here</a></p><p><b>Note:</b> Rules may change, check on the official link, do not give OTP or fees to any stranger.</p>"
+  }
+ },
+ {
+  "id": "ssc-gd-physical-test-pet-pst",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "SSC GD Physical Test PET PST Guide Hindi Me",
+   "en": "SSC GD Physical Test PET PST Guide"
+  },
+  "excerpt": {
+   "hi": "SSC GD Physical Test PET PST Guide Hindi Me me SSC GD Constable ke physical test ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "SSC GD Physical Test PET PST Guide gives simple and correct information about the SSC GD Constable physical test. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "SSC GD physical test",
+   "SSC GD PET PST",
+   "SSC GD daud",
+   "SSC GD constable"
+  ],
+  "official": {
+   "name": "ssc.gov.in",
+   "url": "https://ssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "SSC GD Physical Test PET PST Guide Hindi Me",
+    "description": "SSC GD Physical Test PET PST Guide Hindi Me me SSC GD Constable ke physical test ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "SSC GD physical test, SSC GD PET PST, SSC GD daud, SSC GD constable",
+    "hiFaq": [
+     [
+      "SSC GD Physical Test PET PST Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for SSC GD Physical Test PET PST Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ssc gd constable ke physical test ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Daud, lambai, chaati aur wajan se judi jaanch</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Daud, lambai, chaati aur wajan se judi jaanch ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ssc-gd-constable\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the SSC GD Constable physical test is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Running, height, chest and weight related checks</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide running, height, chest and weight related checks into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ssc-gd-constable\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "up-police-constable-physical-test",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "UP Police Constable Physical Test Guide Hindi Me",
+   "en": "UP Police Constable Physical Test Guide"
+  },
+  "excerpt": {
+   "hi": "UP Police Constable Physical Test Guide Hindi Me me UP Police Constable ke physical test ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "UP Police Constable Physical Test Guide gives simple and correct information about the UP Police Constable physical test. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "UP Police physical test",
+   "UP Police constable daud",
+   "UP Police PET PST",
+   "UP Police bharti"
+  ],
+  "official": {
+   "name": "uppbpb.gov.in",
+   "url": "https://uppbpb.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "UP Police Constable Physical Test Guide Hindi Me",
+    "description": "UP Police Constable Physical Test Guide Hindi Me me UP Police Constable ke physical test ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "UP Police physical test, UP Police constable daud, UP Police PET PST, UP Police bharti",
+    "hiFaq": [
+     [
+      "UP Police Constable Physical Test Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf uppbpb.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for UP Police Constable Physical Test Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on uppbpb.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Up police constable ke physical test ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Daud, lambai, chaati aur wajan ki jaanch</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>uppbpb.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Daud, lambai, chaati aur wajan ki jaanch ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/up-police-constable-2026\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the UP Police Constable physical test is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Running, height, chest and weight checks</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>uppbpb.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide running, height, chest and weight checks into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/up-police-constable-2026\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "up-police-si-syllabus-pattern",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "UP Police SI Syllabus Pattern Guide Hindi Me",
+   "en": "UP Police SI Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "UP Police SI Syllabus Pattern Guide Hindi Me me UP Police SI pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "UP Police SI Syllabus and Pattern Guide gives simple and correct information about the UP Police SI exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "UP Police SI syllabus",
+   "UP Police SI pattern",
+   "UP Police daroga syllabus",
+   "UP Police SI bharti"
+  ],
+  "official": {
+   "name": "uppbpb.gov.in",
+   "url": "https://uppbpb.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "UP Police SI Syllabus Pattern Guide Hindi Me",
+    "description": "UP Police SI Syllabus Pattern Guide Hindi Me me UP Police SI pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "UP Police SI syllabus, UP Police SI pattern, UP Police daroga syllabus, UP Police SI bharti",
+    "hiFaq": [
+     [
+      "UP Police SI Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf uppbpb.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for UP Police SI Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on uppbpb.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Up police si pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Samanya Hindi, mool vidhi, sankhyatmak yogyata aur mansik abhiruchi</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>uppbpb.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Samanya Hindi, mool vidhi, sankhyatmak yogyata aur mansik abhiruchi ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/up-police-si-bharti\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the UP Police SI exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>General Hindi, basic law, numerical ability and mental aptitude</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>uppbpb.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide general hindi, basic law, numerical ability and mental aptitude into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/up-police-si-bharti\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "rrb-ntpc-syllabus-pattern",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "RRB NTPC Syllabus Pattern Guide Hindi Me",
+   "en": "RRB NTPC Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "RRB NTPC Syllabus Pattern Guide Hindi Me me RRB NTPC pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "RRB NTPC Syllabus and Pattern Guide gives simple and correct information about the RRB NTPC exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "RRB NTPC syllabus",
+   "RRB NTPC pattern",
+   "Railway NTPC syllabus",
+   "RRB NTPC taiyaari"
+  ],
+  "official": {
+   "name": "rrbcdg.gov.in",
+   "url": "https://www.rrbcdg.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "RRB NTPC Syllabus Pattern Guide Hindi Me",
+    "description": "RRB NTPC Syllabus Pattern Guide Hindi Me me RRB NTPC pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "RRB NTPC syllabus, RRB NTPC pattern, Railway NTPC syllabus, RRB NTPC taiyaari",
+    "hiFaq": [
+     [
+      "RRB NTPC Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf rrbcdg.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for RRB NTPC Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on rrbcdg.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Rrb ntpc pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Ganit, samanya buddhi, tark aur samanya jagrukta</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>rrbcdg.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Ganit, samanya buddhi, tark aur samanya jagrukta ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/rrb-ntpc\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the RRB NTPC exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Mathematics, general intelligence, reasoning and general awareness</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>rrbcdg.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide mathematics, general intelligence, reasoning and general awareness into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/rrb-ntpc\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "rrb-group-d-physical-pet-guide",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "RRB Group D Physical PET Guide Hindi Me",
+   "en": "RRB Group D Physical PET Guide"
+  },
+  "excerpt": {
+   "hi": "RRB Group D Physical PET Guide Hindi Me me RRB Group D ke physical test ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "RRB Group D Physical PET Guide gives simple and correct information about the RRB Group D physical test. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "RRB Group D PET",
+   "Railway Group D physical",
+   "RRB Group D daud",
+   "RRB Group D bharti"
+  ],
+  "official": {
+   "name": "rrbcdg.gov.in",
+   "url": "https://www.rrbcdg.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "RRB Group D Physical PET Guide Hindi Me",
+    "description": "RRB Group D Physical PET Guide Hindi Me me RRB Group D ke physical test ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "RRB Group D PET, Railway Group D physical, RRB Group D daud, RRB Group D bharti",
+    "hiFaq": [
+     [
+      "RRB Group D Physical PET Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf rrbcdg.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for RRB Group D Physical PET Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on rrbcdg.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Rrb group d ke physical test ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Daud aur wajan uthane se judi sharirik kshamata jaanch</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>rrbcdg.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Daud aur wajan uthane se judi sharirik kshamata jaanch ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/rrb-group-d\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the RRB Group D physical test is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Running and weight lifting related physical efficiency test</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>rrbcdg.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide running and weight lifting related physical efficiency test into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/rrb-group-d\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "ibps-clerk-syllabus-pattern",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "IBPS Clerk Syllabus Pattern Guide Hindi Me",
+   "en": "IBPS Clerk Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "IBPS Clerk Syllabus Pattern Guide Hindi Me me IBPS Clerk pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "IBPS Clerk Syllabus and Pattern Guide gives simple and correct information about the IBPS Clerk exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "IBPS Clerk syllabus",
+   "IBPS Clerk pattern",
+   "Bank clerk syllabus",
+   "IBPS Clerk taiyaari"
+  ],
+  "official": {
+   "name": "ibps.in",
+   "url": "https://www.ibps.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "IBPS Clerk Syllabus Pattern Guide Hindi Me",
+    "description": "IBPS Clerk Syllabus Pattern Guide Hindi Me me IBPS Clerk pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "IBPS Clerk syllabus, IBPS Clerk pattern, Bank clerk syllabus, IBPS Clerk taiyaari",
+    "hiFaq": [
+     [
+      "IBPS Clerk Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ibps.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for IBPS Clerk Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ibps.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ibps clerk pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>English, sankhyatmak yogyata, tark aur samanya jagrukta</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ibps.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>English, sankhyatmak yogyata, tark aur samanya jagrukta ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ibps-clerk\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the IBPS Clerk exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>English, numerical ability, reasoning and general awareness</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ibps.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide english, numerical ability, reasoning and general awareness into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ibps-clerk\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "sbi-clerk-syllabus-pattern",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "SBI Clerk Syllabus Pattern Guide Hindi Me",
+   "en": "SBI Clerk Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "SBI Clerk Syllabus Pattern Guide Hindi Me me SBI Clerk pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "SBI Clerk Syllabus and Pattern Guide gives simple and correct information about the SBI Clerk exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "SBI Clerk syllabus",
+   "SBI Clerk pattern",
+   "SBI clerk taiyaari",
+   "Bank clerk syllabus"
+  ],
+  "official": {
+   "name": "sbi.co.in",
+   "url": "https://sbi.co.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "SBI Clerk Syllabus Pattern Guide Hindi Me",
+    "description": "SBI Clerk Syllabus Pattern Guide Hindi Me me SBI Clerk pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "SBI Clerk syllabus, SBI Clerk pattern, SBI clerk taiyaari, Bank clerk syllabus",
+    "hiFaq": [
+     [
+      "SBI Clerk Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf sbi.co.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for SBI Clerk Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on sbi.co.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Sbi clerk pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>English, sankhyatmak yogyata, tark aur samanya jagrukta</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>sbi.co.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>English, sankhyatmak yogyata, tark aur samanya jagrukta ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/sbi-clerk\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the SBI Clerk exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>English, numerical ability, reasoning and general awareness</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>sbi.co.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide english, numerical ability, reasoning and general awareness into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/sbi-clerk\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "upsssc-pet-syllabus-score-guide",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "UPSSSC PET Syllabus Score Guide Hindi Me",
+   "en": "UPSSSC PET Syllabus and Score Guide"
+  },
+  "excerpt": {
+   "hi": "UPSSSC PET Syllabus Score Guide Hindi Me me UPSSSC PET pariksha ke syllabus aur score ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "UPSSSC PET Syllabus and Score Guide gives simple and correct information about the UPSSSC PET exam syllabus and score. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "UPSSSC PET syllabus",
+   "UPSSSC PET score",
+   "UP PET pattern",
+   "UPSSSC taiyaari"
+  ],
+  "official": {
+   "name": "upsssc.gov.in",
+   "url": "https://upsssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "UPSSSC PET Syllabus Score Guide Hindi Me",
+    "description": "UPSSSC PET Syllabus Score Guide Hindi Me me UPSSSC PET pariksha ke syllabus aur score ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "UPSSSC PET syllabus, UPSSSC PET score, UP PET pattern, UPSSSC taiyaari",
+    "hiFaq": [
+     [
+      "UPSSSC PET Syllabus Score Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf upsssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for UPSSSC PET Syllabus and Score Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on upsssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Upsssc pet pariksha ke syllabus aur score ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Bharat ka itihas, bhugol, samvidhan, ganit, Hindi aur samanya jankari</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>upsssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Bharat ka itihas, bhugol, samvidhan, ganit, Hindi aur samanya jankari ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/upsssc-pet\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the UPSSSC PET exam syllabus and score is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Indian history, geography, constitution, mathematics, Hindi and general knowledge</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>upsssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide indian history, geography, constitution, mathematics, hindi and general knowledge into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/upsssc-pet\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "ctet-syllabus-paper1-paper2",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "CTET Syllabus Paper 1 Paper 2 Guide Hindi Me",
+   "en": "CTET Syllabus Paper 1 and Paper 2 Guide"
+  },
+  "excerpt": {
+   "hi": "CTET Syllabus Paper 1 Paper 2 Guide Hindi Me me CTET Paper 1 aur Paper 2 ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "CTET Syllabus Paper 1 and Paper 2 Guide gives simple and correct information about the CTET Paper 1 and Paper 2 syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "CTET syllabus",
+   "CTET Paper 1 syllabus",
+   "CTET Paper 2 syllabus",
+   "CTET taiyaari"
+  ],
+  "official": {
+   "name": "ctet.nic.in",
+   "url": "https://ctet.nic.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "CTET Syllabus Paper 1 Paper 2 Guide Hindi Me",
+    "description": "CTET Syllabus Paper 1 Paper 2 Guide Hindi Me me CTET Paper 1 aur Paper 2 ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "CTET syllabus, CTET Paper 1 syllabus, CTET Paper 2 syllabus, CTET taiyaari",
+    "hiFaq": [
+     [
+      "CTET Syllabus Paper 1 Paper 2 Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ctet.nic.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for CTET Syllabus Paper 1 and Paper 2 Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ctet.nic.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ctet paper 1 aur paper 2 ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Bal vikas, bhasha, ganit, paryavaran aur vishay sambandhi jankari</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ctet.nic.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Bal vikas, bhasha, ganit, paryavaran aur vishay sambandhi jankari ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ctet\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the CTET Paper 1 and Paper 2 syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Child development, language, mathematics, environmental studies and subject knowledge</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ctet.nic.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide child development, language, mathematics, environmental studies and subject knowledge into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ctet\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "uptet-syllabus-pattern-guide",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "UPTET Syllabus Pattern Guide Hindi Me",
+   "en": "UPTET Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "UPTET Syllabus Pattern Guide Hindi Me me UPTET pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "UPTET Syllabus and Pattern Guide gives simple and correct information about the UPTET exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "UPTET syllabus",
+   "UPTET pattern",
+   "UP TET taiyaari",
+   "UPTET Paper 1 Paper 2"
+  ],
+  "official": {
+   "name": "updeled.gov.in",
+   "url": "https://updeled.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "UPTET Syllabus Pattern Guide Hindi Me",
+    "description": "UPTET Syllabus Pattern Guide Hindi Me me UPTET pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "UPTET syllabus, UPTET pattern, UP TET taiyaari, UPTET Paper 1 Paper 2",
+    "hiFaq": [
+     [
+      "UPTET Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf updeled.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for UPTET Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on updeled.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Uptet pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Bal manovigyan, bhasha, ganit, paryavaran aur vishay jankari</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>updeled.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Bal manovigyan, bhasha, ganit, paryavaran aur vishay jankari ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/uptet-eligibility-primary-junior-guide\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the UPTET exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Child psychology, language, mathematics, environmental studies and subject knowledge</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>updeled.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide child psychology, language, mathematics, environmental studies and subject knowledge into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/uptet-eligibility-primary-junior-guide\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "neet-ug-syllabus-pattern-guide",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "NEET UG Syllabus Pattern Guide Hindi Me",
+   "en": "NEET UG Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "NEET UG Syllabus Pattern Guide Hindi Me me NEET UG pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "NEET UG Syllabus and Pattern Guide gives simple and correct information about the NEET UG exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "NEET UG syllabus",
+   "NEET pattern",
+   "NEET taiyaari",
+   "NEET UG guide"
+  ],
+  "official": {
+   "name": "nta.ac.in",
+   "url": "https://www.nta.ac.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "NEET UG Syllabus Pattern Guide Hindi Me",
+    "description": "NEET UG Syllabus Pattern Guide Hindi Me me NEET UG pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "NEET UG syllabus, NEET pattern, NEET taiyaari, NEET UG guide",
+    "hiFaq": [
+     [
+      "NEET UG Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf nta.ac.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for NEET UG Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on nta.ac.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Neet ug pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Bhautik, rasayan aur jeev vigyan ke mukhya vishay</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>nta.ac.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Bhautik, rasayan aur jeev vigyan ke mukhya vishay ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/neet-ug-pariksha\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the NEET UG exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Physics, chemistry and biology main topics</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>nta.ac.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide physics, chemistry and biology main topics into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/neet-ug-pariksha\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "jee-main-syllabus-pattern-guide",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "JEE Main Syllabus Pattern Guide Hindi Me",
+   "en": "JEE Main Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "JEE Main Syllabus Pattern Guide Hindi Me me JEE Main pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "JEE Main Syllabus and Pattern Guide gives simple and correct information about the JEE Main exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "JEE Main syllabus",
+   "JEE Main pattern",
+   "JEE taiyaari",
+   "JEE Main guide"
+  ],
+  "official": {
+   "name": "jeemain.nta.nic.in",
+   "url": "https://jeemain.nta.nic.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "JEE Main Syllabus Pattern Guide Hindi Me",
+    "description": "JEE Main Syllabus Pattern Guide Hindi Me me JEE Main pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "JEE Main syllabus, JEE Main pattern, JEE taiyaari, JEE Main guide",
+    "hiFaq": [
+     [
+      "JEE Main Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf jeemain.nta.nic.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for JEE Main Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on jeemain.nta.nic.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Jee main pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Bhautik, rasayan aur ganit ke mukhya vishay</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>jeemain.nta.nic.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Bhautik, rasayan aur ganit ke mukhya vishay ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/jee-main-pariksha\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the JEE Main exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Physics, chemistry and mathematics main topics</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>jeemain.nta.nic.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide physics, chemistry and mathematics main topics into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/jee-main-pariksha\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "cuet-ug-syllabus-pattern-guide",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "CUET UG Syllabus Pattern Guide Hindi Me",
+   "en": "CUET UG Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "CUET UG Syllabus Pattern Guide Hindi Me me CUET UG pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "CUET UG Syllabus and Pattern Guide gives simple and correct information about the CUET UG exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "CUET UG syllabus",
+   "CUET pattern",
+   "CUET taiyaari",
+   "CUET admission guide"
+  ],
+  "official": {
+   "name": "cuet.nta.nic.in",
+   "url": "https://cuet.nta.nic.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "CUET UG Syllabus Pattern Guide Hindi Me",
+    "description": "CUET UG Syllabus Pattern Guide Hindi Me me CUET UG pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "CUET UG syllabus, CUET pattern, CUET taiyaari, CUET admission guide",
+    "hiFaq": [
+     [
+      "CUET UG Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf cuet.nta.nic.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for CUET UG Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on cuet.nta.nic.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Cuet ug pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Bhasha, domain vishay aur samanya test se jude vishay</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>cuet.nta.nic.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Bhasha, domain vishay aur samanya test se jude vishay ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/cuet-ug-admission\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the CUET UG exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Language, domain subjects and general test topics</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>cuet.nta.nic.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide language, domain subjects and general test topics into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/cuet-ug-admission\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "gate-syllabus-branch-wise-guide",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "GATE Syllabus Branch Wise Guide Hindi Me",
+   "en": "GATE Syllabus Branch Wise Guide"
+  },
+  "excerpt": {
+   "hi": "GATE Syllabus Branch Wise Guide Hindi Me me GATE pariksha ke branch wise syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "GATE Syllabus Branch Wise Guide gives simple and correct information about the GATE branch wise syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "GATE syllabus",
+   "GATE branch wise syllabus",
+   "GATE pattern",
+   "GATE taiyaari"
+  ],
+  "official": {
+   "name": "iitg.ac.in",
+   "url": "https://www.iitg.ac.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "GATE Syllabus Branch Wise Guide Hindi Me",
+    "description": "GATE Syllabus Branch Wise Guide Hindi Me me GATE pariksha ke branch wise syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "GATE syllabus, GATE branch wise syllabus, GATE pattern, GATE taiyaari",
+    "hiFaq": [
+     [
+      "GATE Syllabus Branch Wise Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf iitg.ac.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for GATE Syllabus Branch Wise Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on iitg.ac.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Gate pariksha ke branch wise syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Samanya yogyata aur chuni hui branch ke takneeki vishay</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>iitg.ac.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Samanya yogyata aur chuni hui branch ke takneeki vishay ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/gate-pariksha\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the GATE branch wise syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>General aptitude and technical subjects of the chosen branch</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>iitg.ac.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide general aptitude and technical subjects of the chosen branch into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/gate-pariksha\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "ugc-net-syllabus-paper1-guide",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "UGC NET Syllabus Paper 1 Guide Hindi Me",
+   "en": "UGC NET Syllabus Paper 1 Guide"
+  },
+  "excerpt": {
+   "hi": "UGC NET Syllabus Paper 1 Guide Hindi Me me UGC NET Paper 1 ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "UGC NET Syllabus Paper 1 Guide gives simple and correct information about the UGC NET Paper 1 syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "UGC NET syllabus",
+   "UGC NET Paper 1",
+   "NET taiyaari",
+   "UGC NET pattern"
+  ],
+  "official": {
+   "name": "ugcnet.nta.ac.in",
+   "url": "https://ugcnet.nta.ac.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "UGC NET Syllabus Paper 1 Guide Hindi Me",
+    "description": "UGC NET Syllabus Paper 1 Guide Hindi Me me UGC NET Paper 1 ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "UGC NET syllabus, UGC NET Paper 1, NET taiyaari, UGC NET pattern",
+    "hiFaq": [
+     [
+      "UGC NET Syllabus Paper 1 Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ugcnet.nta.ac.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for UGC NET Syllabus Paper 1 Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ugcnet.nta.ac.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ugc net paper 1 ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Shikshan yogyata, shodh, sampreshan, tark aur suchna praudyogiki</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ugcnet.nta.ac.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Shikshan yogyata, shodh, sampreshan, tark aur suchna praudyogiki ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ugc-net-pariksha\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the UGC NET Paper 1 syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Teaching aptitude, research, communication, reasoning and information technology</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ugcnet.nta.ac.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide teaching aptitude, research, communication, reasoning and information technology into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ugc-net-pariksha\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "upsc-civil-services-syllabus-guide",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "UPSC Civil Services Syllabus Guide Hindi Me",
+   "en": "UPSC Civil Services Syllabus Guide"
+  },
+  "excerpt": {
+   "hi": "UPSC Civil Services Syllabus Guide Hindi Me me UPSC Civil Services pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "UPSC Civil Services Syllabus Guide gives simple and correct information about the UPSC Civil Services exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "UPSC syllabus",
+   "UPSC Civil Services pattern",
+   "IAS syllabus Hindi",
+   "UPSC taiyaari"
+  ],
+  "official": {
+   "name": "upsc.gov.in",
+   "url": "https://upsc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "UPSC Civil Services Syllabus Guide Hindi Me",
+    "description": "UPSC Civil Services Syllabus Guide Hindi Me me UPSC Civil Services pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "UPSC syllabus, UPSC Civil Services pattern, IAS syllabus Hindi, UPSC taiyaari",
+    "hiFaq": [
+     [
+      "UPSC Civil Services Syllabus Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf upsc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for UPSC Civil Services Syllabus Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on upsc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Upsc civil services pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Itihas, bhugol, rajvyavastha, arthvyavastha, paryavaran aur samasamayik ghatnayein</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>upsc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Itihas, bhugol, rajvyavastha, arthvyavastha, paryavaran aur samasamayik ghatnayein ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/upsc-civil-services\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the UPSC Civil Services exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>History, geography, polity, economy, environment and current affairs</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>upsc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide history, geography, polity, economy, environment and current affairs into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/upsc-civil-services\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "ssc-cgl-syllabus-tier1-tier2",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "SSC CGL Syllabus Tier 1 Tier 2 Guide Hindi Me",
+   "en": "SSC CGL Syllabus Tier 1 and Tier 2 Guide"
+  },
+  "excerpt": {
+   "hi": "SSC CGL Syllabus Tier 1 Tier 2 Guide Hindi Me me SSC CGL Tier 1 aur Tier 2 ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "SSC CGL Syllabus Tier 1 and Tier 2 Guide gives simple and correct information about the SSC CGL Tier 1 and Tier 2 syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "SSC CGL syllabus",
+   "SSC CGL Tier 1 Tier 2",
+   "SSC CGL pattern",
+   "SSC CGL taiyaari"
+  ],
+  "official": {
+   "name": "ssc.gov.in",
+   "url": "https://ssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "SSC CGL Syllabus Tier 1 Tier 2 Guide Hindi Me",
+    "description": "SSC CGL Syllabus Tier 1 Tier 2 Guide Hindi Me me SSC CGL Tier 1 aur Tier 2 ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "SSC CGL syllabus, SSC CGL Tier 1 Tier 2, SSC CGL pattern, SSC CGL taiyaari",
+    "hiFaq": [
+     [
+      "SSC CGL Syllabus Tier 1 Tier 2 Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for SSC CGL Syllabus Tier 1 and Tier 2 Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ssc cgl tier 1 aur tier 2 ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Tark, samanya jagrukta, ganit, English aur computer jankari</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Tark, samanya jagrukta, ganit, English aur computer jankari ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ssc-cgl\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the SSC CGL Tier 1 and Tier 2 syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Reasoning, general awareness, mathematics, English and computer knowledge</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide reasoning, general awareness, mathematics, english and computer knowledge into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ssc-cgl\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "ssc-chsl-syllabus-pattern-guide",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "SSC CHSL Syllabus Pattern Guide Hindi Me",
+   "en": "SSC CHSL Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "SSC CHSL Syllabus Pattern Guide Hindi Me me SSC CHSL pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "SSC CHSL Syllabus and Pattern Guide gives simple and correct information about the SSC CHSL exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "SSC CHSL syllabus",
+   "SSC CHSL pattern",
+   "SSC CHSL taiyaari",
+   "SSC CHSL guide"
+  ],
+  "official": {
+   "name": "ssc.gov.in",
+   "url": "https://ssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "SSC CHSL Syllabus Pattern Guide Hindi Me",
+    "description": "SSC CHSL Syllabus Pattern Guide Hindi Me me SSC CHSL pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "SSC CHSL syllabus, SSC CHSL pattern, SSC CHSL taiyaari, SSC CHSL guide",
+    "hiFaq": [
+     [
+      "SSC CHSL Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for SSC CHSL Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ssc chsl pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>English, samanya buddhi, ganit aur samanya jagrukta</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>English, samanya buddhi, ganit aur samanya jagrukta ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ssc-chsl\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the SSC CHSL exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>English, general intelligence, mathematics and general awareness</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide english, general intelligence, mathematics and general awareness into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ssc-chsl\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "ssc-mts-syllabus-pattern-guide",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "SSC MTS Syllabus Pattern Guide Hindi Me",
+   "en": "SSC MTS Syllabus and Pattern Guide"
+  },
+  "excerpt": {
+   "hi": "SSC MTS Syllabus Pattern Guide Hindi Me me SSC MTS pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "SSC MTS Syllabus and Pattern Guide gives simple and correct information about the SSC MTS exam syllabus. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "SSC MTS syllabus",
+   "SSC MTS pattern",
+   "SSC MTS taiyaari",
+   "SSC MTS Havaldar"
+  ],
+  "official": {
+   "name": "ssc.gov.in",
+   "url": "https://ssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "SSC MTS Syllabus Pattern Guide Hindi Me",
+    "description": "SSC MTS Syllabus Pattern Guide Hindi Me me SSC MTS pariksha ke syllabus ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "SSC MTS syllabus, SSC MTS pattern, SSC MTS taiyaari, SSC MTS Havaldar",
+    "hiFaq": [
+     [
+      "SSC MTS Syllabus Pattern Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for SSC MTS Syllabus and Pattern Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ssc mts pariksha ke syllabus ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Sankhyatmak yogyata, tark, samanya jagrukta aur English</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Sankhyatmak yogyata, tark, samanya jagrukta aur English ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ssc-mts-havaldar\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the SSC MTS exam syllabus is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Numerical ability, reasoning, general awareness and English</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide numerical ability, reasoning, general awareness and english into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ssc-mts-havaldar\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "railway-exam-calendar-rrb-guide",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Railway Exam Calendar RRB Guide Hindi Me",
+   "en": "Railway Exam Calendar RRB Guide"
+  },
+  "excerpt": {
+   "hi": "Railway Exam Calendar RRB Guide Hindi Me me Railway bharti pariksha calendar ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "Railway Exam Calendar RRB Guide gives simple and correct information about the railway recruitment exam calendar. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "Railway exam calendar",
+   "RRB bharti calendar",
+   "Railway bharti guide",
+   "RRB exam date check"
+  ],
+  "official": {
+   "name": "rrbcdg.gov.in",
+   "url": "https://www.rrbcdg.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Railway Exam Calendar RRB Guide Hindi Me",
+    "description": "Railway Exam Calendar RRB Guide Hindi Me me Railway bharti pariksha calendar ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "Railway exam calendar, RRB bharti calendar, Railway bharti guide, RRB exam date check",
+    "hiFaq": [
+     [
+      "Railway Exam Calendar RRB Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf rrbcdg.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for Railway Exam Calendar RRB Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on rrbcdg.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Railway bharti pariksha calendar ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Alag alag RRB bhartiyon ki prakriya aur charan</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>rrbcdg.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Alag alag RRB bhartiyon ki prakriya aur charan ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/rrb-ntpc\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding the railway recruitment exam calendar is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Stages and process of different RRB recruitments</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>rrbcdg.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide stages and process of different rrb recruitments into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/rrb-ntpc\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "sarkari-naukri-form-photo-signature-size",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Sarkari Naukri Form Photo Signature Size Guide Hindi Me",
+   "en": "Government Job Form Photo and Signature Size Guide"
+  },
+  "excerpt": {
+   "hi": "Sarkari Naukri Form Photo Signature Size Guide Hindi Me me sarkari form me photo aur signature upload karne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "Government Job Form Photo and Signature Size Guide gives simple and correct information about uploading photo and signature in a government form. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "photo signature size",
+   "sarkari form photo size",
+   "signature upload guide",
+   "online form photo"
+  ],
+  "official": {
+   "name": "ssc.gov.in",
+   "url": "https://ssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Sarkari Naukri Form Photo Signature Size Guide Hindi Me",
+    "description": "Sarkari Naukri Form Photo Signature Size Guide Hindi Me me sarkari form me photo aur signature upload karne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "photo signature size, sarkari form photo size, signature upload guide, online form photo",
+    "hiFaq": [
+     [
+      "Sarkari Naukri Form Photo Signature Size Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for Government Job Form Photo and Signature Size Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Sarkari form me photo aur signature upload karne ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Photo, signature, file size aur format se jude niyam</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Photo, signature, file size aur format se jude niyam ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/sarkari-typing-course-hindi-english\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding uploading photo and signature in a government form is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Rules related to photo, signature, file size and format</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide rules related to photo, signature, file size and format into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/sarkari-typing-course-hindi-english\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "sarkari-form-me-galti-sudhar-guide",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Sarkari Form Me Galti Sudhar Guide Hindi Me",
+   "en": "Government Form Correction Guide"
+  },
+  "excerpt": {
+   "hi": "Sarkari Form Me Galti Sudhar Guide Hindi Me me sarkari form me hui galti sudharne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "Government Form Correction Guide gives simple and correct information about correcting mistakes in a government form. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "sarkari form correction",
+   "form me galti sudhar",
+   "online form sudhar",
+   "form correction window"
+  ],
+  "official": {
+   "name": "upsssc.gov.in",
+   "url": "https://upsssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Sarkari Form Me Galti Sudhar Guide Hindi Me",
+    "description": "Sarkari Form Me Galti Sudhar Guide Hindi Me me sarkari form me hui galti sudharne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "sarkari form correction, form me galti sudhar, online form sudhar, form correction window",
+    "hiFaq": [
+     [
+      "Sarkari Form Me Galti Sudhar Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf upsssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for Government Form Correction Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on upsssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Sarkari form me hui galti sudharne ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Naam, janm tithi, shreni, photo aur dastavej me sudhar ke vikalp</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>upsssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Naam, janm tithi, shreni, photo aur dastavej me sudhar ke vikalp ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/upsssc-pet\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding correcting mistakes in a government form is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Correction options for name, date of birth, category, photo and documents</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>upsssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide correction options for name, date of birth, category, photo and documents into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/upsssc-pet\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "admit-card-download-kaise-karein",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Admit Card Download Kaise Karein Guide Hindi Me",
+   "en": "How to Download Admit Card Guide"
+  },
+  "excerpt": {
+   "hi": "Admit Card Download Kaise Karein Guide Hindi Me me admit card download karne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "How to Download Admit Card Guide gives simple and correct information about downloading an admit card. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "admit card download",
+   "admit card kaise nikalein",
+   "hall ticket download",
+   "sarkari admit card"
+  ],
+  "official": {
+   "name": "ssc.gov.in",
+   "url": "https://ssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Admit Card Download Kaise Karein Guide Hindi Me",
+    "description": "Admit Card Download Kaise Karein Guide Hindi Me me admit card download karne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "admit card download, admit card kaise nikalein, hall ticket download, sarkari admit card",
+    "hiFaq": [
+     [
+      "Admit Card Download Kaise Karein Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for How to Download Admit Card Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Admit card download karne ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Registration number, janm tithi aur login vivaran ka upyog</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Registration number, janm tithi aur login vivaran ka upyog ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ssc-gd-constable\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding downloading an admit card is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Use of registration number, date of birth and login details</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide use of registration number, date of birth and login details into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ssc-gd-constable\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "sarkari-exam-result-check-kaise-karein",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Sarkari Exam Result Check Kaise Karein Guide Hindi Me",
+   "en": "How to Check Government Exam Result Guide"
+  },
+  "excerpt": {
+   "hi": "Sarkari Exam Result Check Kaise Karein Guide Hindi Me me sarkari pariksha ka result dekhne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "How to Check Government Exam Result Guide gives simple and correct information about checking a government exam result. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "sarkari result check",
+   "exam result kaise dekhein",
+   "merit list check",
+   "result download guide"
+  ],
+  "official": {
+   "name": "ssc.gov.in",
+   "url": "https://ssc.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Sarkari Exam Result Check Kaise Karein Guide Hindi Me",
+    "description": "Sarkari Exam Result Check Kaise Karein Guide Hindi Me me sarkari pariksha ka result dekhne ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "sarkari result check, exam result kaise dekhein, merit list check, result download guide",
+    "hiFaq": [
+     [
+      "Sarkari Exam Result Check Kaise Karein Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf ssc.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for How to Check Government Exam Result Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on ssc.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Sarkari pariksha ka result dekhne ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Roll number, registration vivaran aur merit list ki jaanch</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>ssc.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Roll number, registration vivaran aur merit list ki jaanch ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/ssc-cgl\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding checking a government exam result is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Checking roll number, registration details and merit list</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>ssc.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide checking roll number, registration details and merit list into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/ssc-cgl\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "document-verification-me-kya-le-jayein",
+  "category": "naukri",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Document Verification Me Kya Le Jayein Guide Hindi Me",
+   "en": "What to Carry for Document Verification Guide"
+  },
+  "excerpt": {
+   "hi": "Document Verification Me Kya Le Jayein Guide Hindi Me me document verification me le jane wale dastavej ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein.",
+   "en": "What to Carry for Document Verification Guide gives simple and correct information about documents to carry for document verification. Always read the official notification before starting preparation."
+  },
+  "tags": [
+   "document verification",
+   "DV me kya le jayein",
+   "dastavej jaanch guide",
+   "sarkari DV documents"
+  ],
+  "official": {
+   "name": "uppbpb.gov.in",
+   "url": "https://uppbpb.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Document Verification Me Kya Le Jayein Guide Hindi Me",
+    "description": "Document Verification Me Kya Le Jayein Guide Hindi Me me document verification me le jane wale dastavej ki aasan aur sahi jaankari di gayi hai. Taiyaari shuru karne se pehle aadhikarik notification zaroor padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "document verification, DV me kya le jayein, dastavej jaanch guide, sarkari DV documents",
+    "hiFaq": [
+     [
+      "Document Verification Me Kya Le Jayein Guide Hindi Me ke liye sabse pehle kya padhein?",
+      "Sabse pehle aadhikarik notification padhein, usi me yogyata, pattern aur niyam diye hote hain."
+     ],
+     [
+      "Kya exact marks aur prashn sankhya yahi rahegi?",
+      "Nahi, exact marks aur prashn sankhya ke liye notification me dekhein, pattern badal sakta hai."
+     ],
+     [
+      "Aadhikarik jaankari kahan milegi?",
+      "Aadhikarik jaankari sirf uppbpb.gov.in par dekhein aur wahi se form ya admit card sambandhi kaam karein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What should you read first for What to Carry for Document Verification Guide?",
+      "Read the official notification first, as it contains eligibility, pattern and rules."
+     ],
+     [
+      "Will the exact marks and number of questions remain the same?",
+      "No, check the notification for exact marks and number of questions, as the pattern may change."
+     ],
+     [
+      "Where will official information be available?",
+      "Check official information only on uppbpb.gov.in and do form or admit card related work from there."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Document verification me le jane wale dastavej ko samajhna har ummeedwar ke liye zaroori hai, kyunki sahi disha me ki gayi taiyaari samay bachati hai aur galtiyon ko kam karti hai. Is guide me humne aam jaankari ke hisaab se mukhya vishay, prakriya ke charan aur taiyaari ka vyavharik tarika saral bhasha me samjhaya hai. Kisi bhi ank, prashn sankhya, tithi ya niyam ko antim na manein, kyunki har bharti ya pariksha ka notification alag ho sakta hai. Apni yogyata, umar, shreni aur dastavej se judi shartein pehle jaanch lein, phir roz ka padhai ya abhyas ka samay tay karein. Pichhle varsh ke prashn aur mock test se apni kamzori pehchanein aur unhi vishayon par zyada dhyaan dein jahan galti baar baar hoti hai.</p><h3>Mukhya jaankari</h3><table><tr><th>Vishay</th><th>Jaankari</th></tr><tr><td>Mukhya vishay / jaanch</td><td>Pehchan patra, shiksha praman patra, shreni praman patra aur photo</td></tr><tr><td>Pattern aur ank</td><td>Exact marks aur prashn sankhya ke liye notification me dekhein</td></tr><tr><td>Aadhikarik website</td><td>uppbpb.gov.in</td></tr><tr><td>Zaroori savdhani</td><td>Sirf aadhikarik website se jaankari lein, afwah par bharosa na karein</td></tr></table><h3>Taiyaari / Kaise karein</h3><ol><li>Sabse pehle aadhikarik notification poora padhein aur mahatvapurn shartein note kar lein.</li><li>Pehchan patra, shiksha praman patra, shreni praman patra aur photo ko chhote hisson me baantkar roz thoda thoda abhyas karein.</li><li>Har hafte ek mock test ya abhyas satra rakhein aur galtiyon ki suchi banayein.</li><li>Kamzor vishay ke liye mool avdharna dobara padhein, phir usi par prashn lagayein.</li><li>Pariksha ya jaanch se pehle admit card, pehchan patra aur zaroori dastavej taiyaar rakhein.</li></ol><p>Sambandhit: <a href=\"/post/up-police-si-bharti\">Sambandhit post padhein</a></p><p><b>Dhyaan dein:</b> Syllabus/pattern notification ke hisaab se badal sakta hai, official notification zaroor padhein.</p>",
+   "en": "<p>Understanding documents to carry for document verification is important for every candidate, because preparation in the right direction saves time and reduces mistakes. In this guide we have explained the main topics, stages of the process and a practical method of preparation in simple language based on general information. Do not treat any marks, number of questions, date or rule as final, because the notification of every recruitment or examination can be different. First check the conditions related to your eligibility, age, category and documents, then fix a daily time for study or practice. Identify your weaknesses through previous year questions and mock tests and give more attention to the topics where mistakes happen again and again.</p><h3>Key information</h3><table><tr><th>Topic</th><th>Information</th></tr><tr><td>Main subjects / checks</td><td>Identity proof, education certificates, category certificate and photos</td></tr><tr><td>Pattern and marks</td><td>Check the notification for exact marks and number of questions</td></tr><tr><td>Official website</td><td>uppbpb.gov.in</td></tr><tr><td>Important caution</td><td>Take information only from the official website, do not trust rumours</td></tr></table><h3>Preparation / How to do it</h3><ol><li>First read the complete official notification and note down the important conditions.</li><li>Divide identity proof, education certificates, category certificate and photos into small parts and practise a little every day.</li><li>Keep one mock test or practice session every week and prepare a list of mistakes.</li><li>For a weak topic, read the basic concept again and then solve questions on it.</li><li>Before the examination or check, keep the admit card, identity proof and necessary documents ready.</li></ol><p>Related: <a href=\"/post/up-police-si-bharti\">Read the related post</a></p><p><b>Note:</b> The syllabus or pattern may change as per the notification, so do read the official notification.</p>"
+  }
+ },
+ {
+  "id": "pm-kisan-registration-number-kaise-pata-karein",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM Kisan Registration Number Kaise Pata Karein Online",
+   "en": "How to Find PM Kisan Registration Number Online"
+  },
+  "excerpt": {
+   "hi": "PM Kisan registration number bhool gaye hain to official portal se apni jaankari ke dwara use dhoondha ja sakta hai. Is post me asaan tarika, zaroori detail aur galti se bachne ke upay diye gaye hain.",
+   "en": "If you have forgotten your PM Kisan registration number, you can find it on the official portal using your details. This post explains the easy method, required details and ways to avoid mistakes."
+  },
+  "tags": [
+   "pm kisan registration number",
+   "pm kisan number kaise pata karein",
+   "pmkisan.gov.in",
+   "pm kisan status"
+  ],
+  "official": {
+   "name": "pmkisan.gov.in",
+   "url": "https://pmkisan.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM Kisan Registration Number Kaise Pata Karein Online",
+    "description": "PM Kisan registration number bhool gaye hain to official portal se apni jaankari ke dwara use dhoondha ja sakta hai. Is post me asaan tarika, zaroori detail aur galti se bachne ke upay diye gaye hain. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm kisan registration number, pm kisan number kaise pata karein, pmkisan.gov.in, pm kisan status",
+    "hiFaq": [
+     [
+      "PM Kisan Registration Number Kaise Pata Karein Online ke liye official website kaun si hai?",
+      "Iske liye official website pmkisan.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to find pm kisan registration number online?",
+      "The official website for this is pmkisan.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PM Kisan me kist ki sthiti, eKYC aur bhugtan ki jaanch ke liye registration number sabse zaroori pehchan hota hai. Agar number kho gaya hai ya SMS delete ho gaya hai to ghabrane ki zaroorat nahi hai, kyunki aadhikarik portal par mobile number ya Aadhaar se jude vikalp ke dwara number dobara pata kiya ja sakta hai. Dhyaan rahe ki koi bhi jaankari sirf official website par hi bharein. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmkisan.gov.in</td></tr><tr><td>Zaroori detail</td><td>Mobile number ya Aadhaar se judi jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Registration number milne ke baad use surakshit jagah note kar lein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmkisan.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Mobile number ya Aadhaar se judi jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, panjikrit mobile number aur bank khate se judi jaankari paas rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/pm-kisan-samman-nidhi\">Pm Kisan Samman Nidhi</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In PM Kisan, the registration number is the key identity for checking instalment status, eKYC and payment. If the number is lost or the SMS was deleted, there is no need to worry because the official portal lets you find it again through options linked with your mobile number or Aadhaar. Always enter your details only on the official website. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmkisan.gov.in</td></tr><tr><td>Required detail</td><td>Details linked with mobile number or Aadhaar</td></tr><tr><td>Important point</td><td>Note the registration number safely after finding it</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmkisan.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter details linked with mobile number or aadhaar correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep your Aadhaar card, registered mobile number and bank account details ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/pm-kisan-samman-nidhi\">Pm Kisan Samman Nidhi</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "pm-kisan-ekyc-kaise-karein",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM Kisan eKYC Kaise Karein Online Ghar Baithe",
+   "en": "How to Do PM Kisan eKYC Online from Home"
+  },
+  "excerpt": {
+   "hi": "PM Kisan eKYC adhura hai to kist ruk sakti hai, isliye samay par eKYC poora karna zaroori hai. Yahan OTP wala tarika, dastavej aur samasya aane par kya karein, sab bataya gaya hai.",
+   "en": "If PM Kisan eKYC is incomplete, the instalment may stop, so completing eKYC on time is important. Here you will find the OTP method, documents and what to do if a problem occurs."
+  },
+  "tags": [
+   "pm kisan ekyc",
+   "pm kisan ekyc kaise karein",
+   "pmkisan ekyc otp",
+   "pm kisan kist"
+  ],
+  "official": {
+   "name": "pmkisan.gov.in",
+   "url": "https://pmkisan.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM Kisan eKYC Kaise Karein Online Ghar Baithe",
+    "description": "PM Kisan eKYC adhura hai to kist ruk sakti hai, isliye samay par eKYC poora karna zaroori hai. Yahan OTP wala tarika, dastavej aur samasya aane par kya karein, sab bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm kisan ekyc, pm kisan ekyc kaise karein, pmkisan ekyc otp, pm kisan kist",
+    "hiFaq": [
+     [
+      "PM Kisan eKYC Kaise Karein Online Ghar Baithe ke liye official website kaun si hai?",
+      "Iske liye official website pmkisan.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to do pm kisan ekyc online from home?",
+      "The official website for this is pmkisan.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PM Kisan Samman Nidhi ke labharthiyon ke liye eKYC ek zaroori prakriya hai jisse pehchan ki pushti hoti hai. Aadhaar se jude mobile number par OTP aane par ghar baithe eKYC kiya ja sakta hai. Agar mobile number Aadhaar se juda nahi hai ya OTP nahi aa raha hai to najdeeki seva kendra ki madad lena behtar rehta hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmkisan.gov.in</td></tr><tr><td>Zaroori detail</td><td>Aadhaar number aur usse juda mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>eKYC ke baad status dobara check karke pushti karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmkisan.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Aadhaar number aur usse juda mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card aur Aadhaar se juda chalu mobile number zaroori hai. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/pm-kisan-samman-nidhi\">Pm Kisan Samman Nidhi</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>eKYC is an important process for PM Kisan Samman Nidhi beneficiaries as it confirms identity. If an OTP arrives on the Aadhaar-linked mobile number, eKYC can be done from home. If the mobile number is not linked with Aadhaar or the OTP does not arrive, taking help from a nearby service centre is better. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmkisan.gov.in</td></tr><tr><td>Required detail</td><td>Aadhaar number and its linked mobile number</td></tr><tr><td>Important point</td><td>Check the status again after eKYC to confirm</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmkisan.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter aadhaar number and its linked mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Aadhaar card and an active Aadhaar-linked mobile number are required. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/pm-kisan-samman-nidhi\">Pm Kisan Samman Nidhi</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "ayushman-card-hospital-list-check",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Ayushman Card Hospital List Check Kaise Karein",
+   "en": "How to Check Ayushman Card Hospital List"
+  },
+  "excerpt": {
+   "hi": "Ayushman card se ilaaj karane se pehle apne jile ke empanelled hospital ki list check karna zaroori hai. Is post me official portal par hospital khojne ka tarika step by step diya gaya hai.",
+   "en": "Before treatment with the Ayushman card, it is important to check the list of empanelled hospitals in your district. This post gives the step-by-step method to search hospitals on the official portal."
+  },
+  "tags": [
+   "ayushman hospital list",
+   "ayushman card hospital check",
+   "pmjay hospital list",
+   "ayushman empanelled hospital"
+  ],
+  "official": {
+   "name": "pmjay.gov.in",
+   "url": "https://pmjay.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Ayushman Card Hospital List Check Kaise Karein",
+    "description": "Ayushman card se ilaaj karane se pehle apne jile ke empanelled hospital ki list check karna zaroori hai. Is post me official portal par hospital khojne ka tarika step by step diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "ayushman hospital list, ayushman card hospital check, pmjay hospital list, ayushman empanelled hospital",
+    "hiFaq": [
+     [
+      "Ayushman Card Hospital List Check Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website pmjay.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check ayushman card hospital list?",
+      "The official website for this is pmjay.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ayushman Bharat ke antargat ilaaj sirf unhi hospitalon me milta hai jo yojana se jude hue hain, isliye hospital jaane se pehle list ki jaanch kar lena samay aur pareshani dono bachata hai. Official portal par rajya, jila aur hospital ke naam se khoj karke aap ye bhi dekh sakte hain ki hospital kis prakar ki seva ke liye juda hai. Ilaaj se pehle hospital me card ki pushti zaroor kar lein. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmjay.gov.in</td></tr><tr><td>Zaroori detail</td><td>Rajya, jila aur hospital ka naam</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Hospital ki empanelment sthiti ilaaj se pehle pusht karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmjay.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Rajya, jila aur hospital ka naam sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Ayushman card ya Aadhaar card aur mareez ki pehchan se juda dastavej rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/ayushman-bharat-card\">Ayushman Bharat Card</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Under Ayushman Bharat, treatment is available only at hospitals empanelled with the scheme, so checking the list before going saves time and trouble. On the official portal you can search by state, district and hospital name and also see the type of service the hospital is empanelled for. Always confirm card acceptance at the hospital before treatment. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmjay.gov.in</td></tr><tr><td>Required detail</td><td>State, district and hospital name</td></tr><tr><td>Important point</td><td>Confirm the hospital empanelment status before treatment</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmjay.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter state, district and hospital name correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep the Ayushman card or Aadhaar card and a patient identity document ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/ayushman-bharat-card\">Ayushman Bharat Card</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "ayushman-card-eligibility-check",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Ayushman Card Eligibility Check Kaise Karein Online",
+   "en": "How to Check Ayushman Card Eligibility Online"
+  },
+  "excerpt": {
+   "hi": "Aapka parivar Ayushman card ke liye patra hai ya nahi, ye official portal par mobile number se check kiya ja sakta hai. Yahan patraata jaanch ka tarika aur naam na milne par kya karein, bataya gaya hai.",
+   "en": "Whether your family is eligible for the Ayushman card can be checked on the official portal using a mobile number. Here is the eligibility check method and what to do if your name is not found."
+  },
+  "tags": [
+   "ayushman card eligibility check",
+   "ayushman patraata check",
+   "pmjay eligibility",
+   "ayushman card kaise banega"
+  ],
+  "official": {
+   "name": "pmjay.gov.in",
+   "url": "https://pmjay.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Ayushman Card Eligibility Check Kaise Karein Online",
+    "description": "Aapka parivar Ayushman card ke liye patra hai ya nahi, ye official portal par mobile number se check kiya ja sakta hai. Yahan patraata jaanch ka tarika aur naam na milne par kya karein, bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "ayushman card eligibility check, ayushman patraata check, pmjay eligibility, ayushman card kaise banega",
+    "hiFaq": [
+     [
+      "Ayushman Card Eligibility Check Kaise Karein Online ke liye official website kaun si hai?",
+      "Iske liye official website pmjay.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check ayushman card eligibility online?",
+      "The official website for this is pmjay.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ayushman card har parivar ko nahi milta, iski patraata sarkari record ke aadhaar par tay hoti hai. Isliye card banwane se pehle official portal par apni patraata jaanch lena sabse sahi kadam hai. Agar naam list me milta hai to aage card banwane ki prakriya shuru ki ja sakti hai, aur naam na mile to record sudhaar ya sambandhit karyalay se jaankari leni chahiye. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmjay.gov.in</td></tr><tr><td>Zaroori detail</td><td>Mobile number aur parivar ke sadasya ki jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Naam milne par hi card banwane ki prakriya aage badhayein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmjay.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Mobile number aur parivar ke sadasya ki jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, ration card aur parivar ke sadasyon ki jaankari paas rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/ayushman-bharat-card\">Ayushman Bharat Card</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>The Ayushman card is not for every family; eligibility is decided on the basis of government records. So checking your eligibility on the official portal before applying for the card is the right first step. If your name is in the list, the card process can begin, and if not, you should seek record correction or information from the concerned office. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmjay.gov.in</td></tr><tr><td>Required detail</td><td>Mobile number and family member details</td></tr><tr><td>Important point</td><td>Proceed with the card process only if the name is found</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmjay.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter mobile number and family member details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, ration card and family member details ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/ayushman-bharat-card\">Ayushman Bharat Card</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "pm-awas-beneficiary-list-check",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM Awas Beneficiary List Check Kaise Karein",
+   "en": "How to Check PM Awas Beneficiary List"
+  },
+  "excerpt": {
+   "hi": "PM Awas Yojana me aapka naam labharthi list me hai ya nahi, ye official portal par ghar baithe check ho sakta hai. Is post me gramin aur shahari dono ke liye list dekhne ka tarika diya gaya hai.",
+   "en": "Whether your name is in the PM Awas Yojana beneficiary list can be checked from home on the official portal. This post explains how to view the list for both rural and urban areas."
+  },
+  "tags": [
+   "pm awas beneficiary list",
+   "pm awas list check",
+   "pmayg beneficiary list",
+   "awas yojana naam check"
+  ],
+  "official": {
+   "name": "pmayg.nic.in",
+   "url": "https://pmayg.nic.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM Awas Beneficiary List Check Kaise Karein",
+    "description": "PM Awas Yojana me aapka naam labharthi list me hai ya nahi, ye official portal par ghar baithe check ho sakta hai. Is post me gramin aur shahari dono ke liye list dekhne ka tarika diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm awas beneficiary list, pm awas list check, pmayg beneficiary list, awas yojana naam check",
+    "hiFaq": [
+     [
+      "PM Awas Beneficiary List Check Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website pmayg.nic.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check pm awas beneficiary list?",
+      "The official website for this is pmayg.nic.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Pradhan Mantri Awas Yojana me ghar ke liye chayan labharthi list ke dwara hota hai, isliye apna naam list me dekhna har aavedak ke liye zaroori hai. Gramin kshetra ke liye PMAY-Gramin portal aur shahari kshetra ke liye PMAY-Shahari portal par jaankari milti hai. Naam khojte samay rajya, jila, block aur gaon sahi chunna bahut zaroori hai, varna result galat dikh sakta hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmayg.nic.in</td></tr><tr><td>Zaroori detail</td><td>Rajya, jila, block aur gaon ya registration number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Naam milne par aage ki prakriya ke liye sthaniya karyalay se sampark karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmayg.nic.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Rajya, jila, block aur gaon ya registration number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, registration number aur aavedan se judi jaankari rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/pm-awas-yojana\">Pm Awas Yojana</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In Pradhan Mantri Awas Yojana, selection for a house happens through the beneficiary list, so checking your name is important for every applicant. Information is available on the PMAY-Gramin portal for rural areas and the PMAY-Urban portal for urban areas. While searching, choosing the correct state, district, block and village is very important, otherwise the result may appear wrong. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmayg.nic.in</td></tr><tr><td>Required detail</td><td>State, district, block and village or registration number</td></tr><tr><td>Important point</td><td>If the name is found, contact the local office for the next process</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmayg.nic.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter state, district, block and village or registration number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, registration number and application details ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/pm-awas-yojana\">Pm Awas Yojana</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "ujjwala-yojana-status-check",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Ujjwala Yojana Status Check Kaise Karein Online",
+   "en": "How to Check Ujjwala Yojana Status Online"
+  },
+  "excerpt": {
+   "hi": "Ujjwala Yojana me aavedan ke baad connection ka status official portal par check kiya ja sakta hai. Yahan status dekhne ka tarika, zaroori detail aur deri hone par kya karein, sab diya gaya hai.",
+   "en": "After applying under Ujjwala Yojana, the connection status can be checked on the official portal. Here you will find the status check method, required details and what to do in case of delay."
+  },
+  "tags": [
+   "ujjwala yojana status check",
+   "pmuy status",
+   "ujjwala connection status",
+   "gas connection status check"
+  ],
+  "official": {
+   "name": "pmuy.gov.in",
+   "url": "https://pmuy.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Ujjwala Yojana Status Check Kaise Karein Online",
+    "description": "Ujjwala Yojana me aavedan ke baad connection ka status official portal par check kiya ja sakta hai. Yahan status dekhne ka tarika, zaroori detail aur deri hone par kya karein, sab diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "ujjwala yojana status check, pmuy status, ujjwala connection status, gas connection status check",
+    "hiFaq": [
+     [
+      "Ujjwala Yojana Status Check Kaise Karein Online ke liye official website kaun si hai?",
+      "Iske liye official website pmuy.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check ujjwala yojana status online?",
+      "The official website for this is pmuy.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Pradhan Mantri Ujjwala Yojana ke antargat mahilaon ko LPG connection diya jata hai. Aavedan karne ke baad kai mahilaen ye jaanna chahti hain ki unka aavedan swikar hua ya nahi aur connection kab milega. Official portal par aavedan se judi jaankari bhar kar status dekha ja sakta hai, jisse baar-baar gas agency ke chakkar nahi lagane padte. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmuy.gov.in</td></tr><tr><td>Zaroori detail</td><td>Aavedan number ya mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Status me kami dikhe to gas agency se dastavej ki pushti karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmuy.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Aavedan number ya mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, ration card, bank khata jaankari aur aavedan ki raseed rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/ujjwala-yojana\">Ujjwala Yojana</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Under Pradhan Mantri Ujjwala Yojana, LPG connections are given to women. After applying, many women want to know whether their application is accepted and when the connection will be given. The status can be checked on the official portal by entering application details, which avoids repeated visits to the gas agency. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmuy.gov.in</td></tr><tr><td>Required detail</td><td>Application number or mobile number</td></tr><tr><td>Important point</td><td>If the status shows a deficiency, confirm documents with the gas agency</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmuy.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter application number or mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, ration card, bank account details and the application receipt ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/ujjwala-yojana\">Ujjwala Yojana</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "jan-dhan-overdraft-kaise-milega",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Jan Dhan Overdraft Kaise Milega, Poori Jaankari",
+   "en": "How to Get Jan Dhan Overdraft, Complete Information"
+  },
+  "excerpt": {
+   "hi": "Jan Dhan khate me overdraft ki suvidha khata ke upyog aur bank ke niyamon par nirbhar karti hai. Is post me overdraft ke liye patraata, aavedan ka tarika aur savdhani batayi gayi hai.",
+   "en": "The overdraft facility in a Jan Dhan account depends on account usage and bank rules. This post explains eligibility for overdraft, the application method and precautions."
+  },
+  "tags": [
+   "jan dhan overdraft",
+   "jan dhan khata overdraft kaise milega",
+   "pmjdy overdraft",
+   "jan dhan loan"
+  ],
+  "official": {
+   "name": "pmjdy.gov.in",
+   "url": "https://pmjdy.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Jan Dhan Overdraft Kaise Milega, Poori Jaankari",
+    "description": "Jan Dhan khate me overdraft ki suvidha khata ke upyog aur bank ke niyamon par nirbhar karti hai. Is post me overdraft ke liye patraata, aavedan ka tarika aur savdhani batayi gayi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "jan dhan overdraft, jan dhan khata overdraft kaise milega, pmjdy overdraft, jan dhan loan",
+    "hiFaq": [
+     [
+      "Jan Dhan Overdraft Kaise Milega, Poori Jaankari ke liye official website kaun si hai?",
+      "Iske liye official website pmjdy.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to get jan dhan overdraft, complete information?",
+      "The official website for this is pmjdy.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Pradhan Mantri Jan Dhan Yojana ke khate me overdraft ek suvidha hai jisme khatedhar apne khate me maujood rakam se zyada rakam nikaal sakta hai, lekin ye suvidha har khate par apne aap nahi milti. Bank khate ke len-den, khata kitna purana hai aur niyamon ke aadhaar par iska nirnay karta hai. Isliye overdraft ke liye apni bank shakha se sahi jaankari lena sabse zaroori hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmjdy.gov.in</td></tr><tr><td>Zaroori detail</td><td>Jan Dhan khata number aur bank shakha ki jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Overdraft rakam aur shartein bank se likhit me samjhein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmjdy.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Jan Dhan khata number aur bank shakha ki jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Jan Dhan passbook, Aadhaar card aur bank dwara manga gaya form rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In a Pradhan Mantri Jan Dhan Yojana account, overdraft is a facility where the account holder can withdraw more than the balance, but this facility is not automatic for every account. The bank decides based on transactions, account age and rules. So taking correct information from your bank branch is most important for overdraft. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmjdy.gov.in</td></tr><tr><td>Required detail</td><td>Jan Dhan account number and bank branch details</td></tr><tr><td>Important point</td><td>Understand the overdraft amount and conditions from the bank in writing</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmjdy.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter jan dhan account number and bank branch details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep the Jan Dhan passbook, Aadhaar card and the form asked by the bank ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "mudra-loan-status-check-online",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Mudra Loan Status Check Online Kaise Karein",
+   "en": "How to Check Mudra Loan Status Online"
+  },
+  "excerpt": {
+   "hi": "Mudra loan ke aavedan ka status bank ya sambandhit portal ke dwara check kiya ja sakta hai. Yahan status jaanch ka sahi tarika aur aavedan atke to kya karein, bataya gaya hai.",
+   "en": "The status of a Mudra loan application can be checked through the bank or the concerned portal. Here is the correct way to check status and what to do if the application is stuck."
+  },
+  "tags": [
+   "mudra loan status check",
+   "pm mudra loan status",
+   "mudra loan application status",
+   "mudra loan online"
+  ],
+  "official": {
+   "name": "mudra.org.in",
+   "url": "https://www.mudra.org.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Mudra Loan Status Check Online Kaise Karein",
+    "description": "Mudra loan ke aavedan ka status bank ya sambandhit portal ke dwara check kiya ja sakta hai. Yahan status jaanch ka sahi tarika aur aavedan atke to kya karein, bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "mudra loan status check, pm mudra loan status, mudra loan application status, mudra loan online",
+    "hiFaq": [
+     [
+      "Mudra Loan Status Check Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website mudra.org.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check mudra loan status online?",
+      "The official website for this is mudra.org.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Pradhan Mantri Mudra Yojana chhote vyavsay ke liye loan lene ka ek mahatvapurna madhyam hai. Aavedan ke baad loan swikar hua, jaanch me hai ya koi dastavej baki hai, ye jaanna har aavedak ke liye zaroori hota hai. Status ki sahi jaankari usi bank ya sanstha se milti hai jahan aavedan diya gaya tha, isliye aavedan ki raseed aur reference number sambhal kar rakhein. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>mudra.org.in</td></tr><tr><td>Zaroori detail</td><td>Aavedan reference number aur bank ka naam</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Dastavej ki kami ho to bank ko samay par poora karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website mudra.org.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Aavedan reference number aur bank ka naam sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aavedan raseed, pehchan patra, vyavsay se jude dastavej aur bank jaankari rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/pm-mudra-loan\">Pm Mudra Loan</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Pradhan Mantri Mudra Yojana is an important medium for loans for small businesses. After applying, every applicant needs to know whether the loan is approved, under review or some document is pending. Correct status information comes from the same bank or institution where the application was submitted, so keep the application receipt and reference number safe. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>mudra.org.in</td></tr><tr><td>Required detail</td><td>Application reference number and bank name</td></tr><tr><td>Important point</td><td>Complete any document deficiency with the bank on time</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website mudra.org.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter application reference number and bank name correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep the application receipt, identity proof, business documents and bank details ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/pm-mudra-loan\">Pm Mudra Loan</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "pm-svanidhi-status-check-online",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM SVANidhi Status Check Online Kaise Karein",
+   "en": "How to Check PM SVANidhi Status Online"
+  },
+  "excerpt": {
+   "hi": "PM SVANidhi loan ke aavedan ka status official portal par mobile number se check ho sakta hai. Is post me status dekhne ke steps aur samasya aane par samadhan diya gaya hai.",
+   "en": "The status of a PM SVANidhi loan application can be checked on the official portal using a mobile number. This post gives the steps to view status and solutions if a problem occurs."
+  },
+  "tags": [
+   "pm svanidhi status check",
+   "svanidhi loan status",
+   "pmsvanidhi status online",
+   "rehdi patri loan status"
+  ],
+  "official": {
+   "name": "pmsvanidhi.mohua.gov.in",
+   "url": "https://pmsvanidhi.mohua.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM SVANidhi Status Check Online Kaise Karein",
+    "description": "PM SVANidhi loan ke aavedan ka status official portal par mobile number se check ho sakta hai. Is post me status dekhne ke steps aur samasya aane par samadhan diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm svanidhi status check, svanidhi loan status, pmsvanidhi status online, rehdi patri loan status",
+    "hiFaq": [
+     [
+      "PM SVANidhi Status Check Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website pmsvanidhi.mohua.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check pm svanidhi status online?",
+      "The official website for this is pmsvanidhi.mohua.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PM SVANidhi Yojana sadak kinare vyavsay karne wale vikretaon ko kaamkaji poonji ke liye loan dene ke liye banayi gayi hai. Aavedan ke baad vikreta ye jaanna chahta hai ki loan ki prakriya kahan tak pahunchi. Official portal par panjikrit mobile number se login karke aavedan ki sthiti aasani se dekhi ja sakti hai aur koi kami ho to use bhi samjha ja sakta hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmsvanidhi.mohua.gov.in</td></tr><tr><td>Zaroori detail</td><td>Panjikrit mobile number aur aavedan jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Status me sudhaar manga jaye to portal par hi theek karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmsvanidhi.mohua.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Panjikrit mobile number aur aavedan jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, vikreta pehchan patra, bank khata jaankari aur mobile number rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/pm-svanidhi\">Pm Svanidhi</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>PM SVANidhi Yojana is made to give working capital loans to street vendors. After applying, a vendor wants to know how far the loan process has reached. By logging in on the official portal with the registered mobile number, the application status can be seen easily and any deficiency can also be understood. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmsvanidhi.mohua.gov.in</td></tr><tr><td>Required detail</td><td>Registered mobile number and application details</td></tr><tr><td>Important point</td><td>If correction is asked in the status, fix it on the portal itself</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmsvanidhi.mohua.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registered mobile number and application details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, vendor identity card, bank account details and mobile number ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/pm-svanidhi\">Pm Svanidhi</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "pm-vishwakarma-status-check-online",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM Vishwakarma Status Check Online Kaise Karein",
+   "en": "How to Check PM Vishwakarma Status Online"
+  },
+  "excerpt": {
+   "hi": "PM Vishwakarma Yojana me aavedan ke baad status official portal par check kiya ja sakta hai. Yahan status dekhne ka tarika, zaroori jaankari aur aage ke steps bataye gaye hain.",
+   "en": "After applying under PM Vishwakarma Yojana, the status can be checked on the official portal. Here you will find the status check method, required information and next steps."
+  },
+  "tags": [
+   "pm vishwakarma status check",
+   "vishwakarma yojana status",
+   "pmvishwakarma status online",
+   "karigar yojana status"
+  ],
+  "official": {
+   "name": "pmvishwakarma.gov.in",
+   "url": "https://pmvishwakarma.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM Vishwakarma Status Check Online Kaise Karein",
+    "description": "PM Vishwakarma Yojana me aavedan ke baad status official portal par check kiya ja sakta hai. Yahan status dekhne ka tarika, zaroori jaankari aur aage ke steps bataye gaye hain. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm vishwakarma status check, vishwakarma yojana status, pmvishwakarma status online, karigar yojana status",
+    "hiFaq": [
+     [
+      "PM Vishwakarma Status Check Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website pmvishwakarma.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check pm vishwakarma status online?",
+      "The official website for this is pmvishwakarma.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PM Vishwakarma Yojana paramparik karigaron aur shilpkaron ko sahayata dene ke liye hai. Aavedan ke baad jaanch kai charanon me hoti hai, isliye status dekhte rehna zaroori hai taaki koi sudhaar ya pushti baki ho to samay par poori ki ja sake. Official portal par mobile number se login karke apne aavedan ki vartaman sthiti jaani ja sakti hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmvishwakarma.gov.in</td></tr><tr><td>Zaroori detail</td><td>Panjikrit mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Jaanch me deri ho to sambandhit karyalay se jaankari lein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmvishwakarma.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Panjikrit mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, bank khata jaankari, mobile number aur vyavsay se judi jaankari rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/pm-vishwakarma\">Pm Vishwakarma</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>PM Vishwakarma Yojana is meant to support traditional artisans and craftspeople. After application, verification happens in several stages, so checking the status regularly is important so that any correction or confirmation can be completed on time. By logging in on the official portal with a mobile number, the current status of your application can be known. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmvishwakarma.gov.in</td></tr><tr><td>Required detail</td><td>Registered mobile number</td></tr><tr><td>Important point</td><td>If verification is delayed, take information from the concerned office</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmvishwakarma.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registered mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, bank account details, mobile number and trade-related information ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/pm-vishwakarma\">Pm Vishwakarma</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "pm-surya-ghar-application-status-check",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM Surya Ghar Application Status Check Kaise Karein",
+   "en": "How to Check PM Surya Ghar Application Status"
+  },
+  "excerpt": {
+   "hi": "PM Surya Ghar me rooftop solar ke aavedan ka status official portal par login karke dekha ja sakta hai. Is post me status check, vendor chayan aur subsidy prakriya ki jaankari di gayi hai.",
+   "en": "The status of a rooftop solar application under PM Surya Ghar can be seen by logging in on the official portal. This post gives information on status check, vendor selection and the subsidy process."
+  },
+  "tags": [
+   "pm surya ghar status check",
+   "surya ghar application status",
+   "rooftop solar status",
+   "pmsuryaghar status"
+  ],
+  "official": {
+   "name": "pmsuryaghar.gov.in",
+   "url": "https://pmsuryaghar.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM Surya Ghar Application Status Check Kaise Karein",
+    "description": "PM Surya Ghar me rooftop solar ke aavedan ka status official portal par login karke dekha ja sakta hai. Is post me status check, vendor chayan aur subsidy prakriya ki jaankari di gayi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm surya ghar status check, surya ghar application status, rooftop solar status, pmsuryaghar status",
+    "hiFaq": [
+     [
+      "PM Surya Ghar Application Status Check Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website pmsuryaghar.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check pm surya ghar application status?",
+      "The official website for this is pmsuryaghar.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PM Surya Ghar Muft Bijli Yojana ke antargat gharon ki chhat par solar panel lagane ke liye aavedan kiya jata hai. Aavedan ke baad bijli vitaran company ki manzoori, vendor chayan, sthapna aur jaanch jaise kai charan hote hain. Official portal par login karke har charan ki sthiti dekhi ja sakti hai, jisse pata chalta hai ki aavedan kahan atka hai aur aage kya karna hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>pmsuryaghar.gov.in</td></tr><tr><td>Zaroori detail</td><td>Panjikrit mobile number aur bijli khata jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Vendor chayan se pehle uski jaankari portal par pusht karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmsuryaghar.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Panjikrit mobile number aur bijli khata jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Bijli bill, Aadhaar card, bank khata jaankari aur chhat se judi jaankari rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/pm-surya-ghar\">Pm Surya Ghar</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Under PM Surya Ghar Muft Bijli Yojana, applications are made for installing solar panels on house roofs. After application there are several stages such as electricity distribution company approval, vendor selection, installation and inspection. By logging in on the official portal, the status of each stage can be seen, showing where the application is stuck and what to do next. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>pmsuryaghar.gov.in</td></tr><tr><td>Required detail</td><td>Registered mobile number and electricity account details</td></tr><tr><td>Important point</td><td>Confirm vendor details on the portal before selection</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website pmsuryaghar.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registered mobile number and electricity account details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep electricity bill, Aadhaar card, bank account details and roof-related information ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/pm-surya-ghar\">Pm Surya Ghar</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "ladli-behna-status-check-mp",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Ladli Behna Status Check MP Online Kaise Karein",
+   "en": "How to Check Ladli Behna Status Online in MP"
+  },
+  "excerpt": {
+   "hi": "Madhya Pradesh Ladli Behna Yojana me aavedan aur bhugtan ka status official portal par check ho sakta hai. Yahan status dekhne ka tarika aur naam na milne par kya karein, bataya gaya hai.",
+   "en": "In Madhya Pradesh Ladli Behna Yojana, application and payment status can be checked on the official portal. Here is the status check method and what to do if your name is not found."
+  },
+  "tags": [
+   "ladli behna status check",
+   "ladli behna mp status",
+   "ladlibehna status online",
+   "ladli behna bhugtan status"
+  ],
+  "official": {
+   "name": "ladlibehna.mp.gov.in",
+   "url": "https://ladlibehna.mp.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Ladli Behna Status Check MP Online Kaise Karein",
+    "description": "Madhya Pradesh Ladli Behna Yojana me aavedan aur bhugtan ka status official portal par check ho sakta hai. Yahan status dekhne ka tarika aur naam na milne par kya karein, bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "ladli behna status check, ladli behna mp status, ladlibehna status online, ladli behna bhugtan status",
+    "hiFaq": [
+     [
+      "Ladli Behna Status Check MP Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website ladlibehna.mp.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check ladli behna status online in mp?",
+      "The official website for this is ladlibehna.mp.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ladli Behna Yojana Madhya Pradesh ki mahilaon ke liye ek mahatvapurna yojana hai. Aavedan ke baad mahilaen ye jaanna chahti hain ki unka naam antim list me hai ya nahi aur bhugtan ki sthiti kya hai. Official portal par aavedan number ya sadasya jaankari se status dekha ja sakta hai. Bank khate me DBT aur eKYC ki sthiti bhi bhugtan ke liye mahatvapurna hoti hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>ladlibehna.mp.gov.in</td></tr><tr><td>Zaroori detail</td><td>Aavedan number ya sadasya jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Bhugtan ruke to bank DBT aur eKYC sthiti jaanchein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website ladlibehna.mp.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Aavedan number ya sadasya jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, samagra jaankari, bank khata aur panjikrit mobile number rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/ladli-behna-mp\">Ladli Behna Mp</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Ladli Behna Yojana is an important scheme for women of Madhya Pradesh. After applying, women want to know whether their name is in the final list and what the payment status is. On the official portal, status can be checked with the application number or member details. DBT and eKYC status in the bank account are also important for payment. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>ladlibehna.mp.gov.in</td></tr><tr><td>Required detail</td><td>Application number or member details</td></tr><tr><td>Important point</td><td>If payment stops, check bank DBT and eKYC status</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website ladlibehna.mp.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter application number or member details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, Samagra details, bank account and registered mobile number ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/ladli-behna-mp\">Ladli Behna Mp</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "maiya-samman-status-check-jharkhand",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Maiya Samman Status Check Jharkhand Online Kaise Karein",
+   "en": "How to Check Maiya Samman Status Online in Jharkhand"
+  },
+  "excerpt": {
+   "hi": "Jharkhand Maiya Samman Yojana me aavedan ka status official portal par check kiya ja sakta hai. Is post me status dekhne ke steps, zaroori detail aur samasya ka samadhan diya gaya hai.",
+   "en": "In Jharkhand Maiya Samman Yojana, the application status can be checked on the official portal. This post gives the steps to view status, required details and problem solutions."
+  },
+  "tags": [
+   "maiya samman status check",
+   "mmmsy status jharkhand",
+   "maiya samman yojana status",
+   "jharkhand mahila yojana status"
+  ],
+  "official": {
+   "name": "mmmsy.jharkhand.gov.in",
+   "url": "https://mmmsy.jharkhand.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Maiya Samman Status Check Jharkhand Online Kaise Karein",
+    "description": "Jharkhand Maiya Samman Yojana me aavedan ka status official portal par check kiya ja sakta hai. Is post me status dekhne ke steps, zaroori detail aur samasya ka samadhan diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "maiya samman status check, mmmsy status jharkhand, maiya samman yojana status, jharkhand mahila yojana status",
+    "hiFaq": [
+     [
+      "Maiya Samman Status Check Jharkhand Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website mmmsy.jharkhand.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check maiya samman status online in jharkhand?",
+      "The official website for this is mmmsy.jharkhand.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Jharkhand ki Maiya Samman Yojana mahilaon ko aarthik sahayata dene ke liye chalayi ja rahi hai. Aavedan ke baad status jaanna isliye zaroori hai taaki pata chale ki aavedan swikar hua, jaanch me hai ya koi dastavej baki hai. Official portal par aavedan se judi jaankari bhar kar sthiti dekhi ja sakti hai aur koi kami ho to sambandhit karyalay se sudhaar karaya ja sakta hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>mmmsy.jharkhand.gov.in</td></tr><tr><td>Zaroori detail</td><td>Aavedan number ya mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Naam ya bank jaankari me galti ho to turant sudhaar karayein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website mmmsy.jharkhand.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Aavedan number ya mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, bank khata jaankari, ration card aur panjikrit mobile number rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/maiya-samman-jharkhand\">Maiya Samman Jharkhand</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Jharkhand's Maiya Samman Yojana is run to give financial assistance to women. Knowing the status after application is important to understand whether the application is accepted, under verification or some document is pending. On the official portal, the status can be seen by entering application details and any deficiency can be corrected through the concerned office. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>mmmsy.jharkhand.gov.in</td></tr><tr><td>Required detail</td><td>Application number or mobile number</td></tr><tr><td>Important point</td><td>Get name or bank detail mistakes corrected immediately</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website mmmsy.jharkhand.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter application number or mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, bank account details, ration card and registered mobile number ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/maiya-samman-jharkhand\">Maiya Samman Jharkhand</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "kanya-sumangala-status-check-up",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Kanya Sumangala Status Check UP Online Kaise Karein",
+   "en": "How to Check Kanya Sumangala Status Online in UP"
+  },
+  "excerpt": {
+   "hi": "UP Kanya Sumangala Yojana me aavedan ka status official portal par registration number se check ho sakta hai. Yahan status dekhne ka tarika aur aavedan atke to kya karein, bataya gaya hai.",
+   "en": "In UP Kanya Sumangala Yojana, the application status can be checked on the official portal using the registration number. Here is the status check method and what to do if the application is stuck."
+  },
+  "tags": [
+   "kanya sumangala status check",
+   "kanya sumangala up status",
+   "kanyasumangala status online",
+   "beti yojana status up"
+  ],
+  "official": {
+   "name": "kanyasumangala.up.gov.in",
+   "url": "https://kanyasumangala.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Kanya Sumangala Status Check UP Online Kaise Karein",
+    "description": "UP Kanya Sumangala Yojana me aavedan ka status official portal par registration number se check ho sakta hai. Yahan status dekhne ka tarika aur aavedan atke to kya karein, bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "kanya sumangala status check, kanya sumangala up status, kanyasumangala status online, beti yojana status up",
+    "hiFaq": [
+     [
+      "Kanya Sumangala Status Check UP Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website kanyasumangala.up.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check kanya sumangala status online in up?",
+      "The official website for this is kanyasumangala.up.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Mukhyamantri Kanya Sumangala Yojana Uttar Pradesh me betiyon ke liye chalayi jaane wali yojana hai. Aavedan ke baad abhibhavak ye jaanna chahte hain ki aavedan swikar hua ya jaanch me hai. Official portal par registration number aur mobile number se status dekha ja sakta hai. Agar koi dastavej adhura dikhe to use samay par poora karna chahiye taaki labh me deri na ho. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>kanyasumangala.up.gov.in</td></tr><tr><td>Zaroori detail</td><td>Registration number aur mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Dastavej ki kami dikhe to portal ya karyalay se sudhaar karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website kanyasumangala.up.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Registration number aur mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Beti ka janm praman patra, Aadhaar card, bank khata jaankari aur parivar ke dastavej rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala Up</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Mukhyamantri Kanya Sumangala Yojana is a scheme for daughters in Uttar Pradesh. After applying, parents want to know whether the application is accepted or under verification. On the official portal, status can be checked with the registration number and mobile number. If any document appears incomplete, it should be completed on time so that the benefit is not delayed. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>kanyasumangala.up.gov.in</td></tr><tr><td>Required detail</td><td>Registration number and mobile number</td></tr><tr><td>Important point</td><td>If a document deficiency appears, correct it via the portal or office</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website kanyasumangala.up.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registration number and mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep the daughter's birth certificate, Aadhaar card, bank account details and family documents ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala Up</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "sukanya-samriddhi-account-open-kaise-karein",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Sukanya Samriddhi Account Open Kaise Karein, Poori Jaankari",
+   "en": "How to Open Sukanya Samriddhi Account, Complete Information"
+  },
+  "excerpt": {
+   "hi": "Sukanya Samriddhi khata beti ke bhavishya ke liye dakghar ya bank me khola ja sakta hai. Is post me khata kholne ka tarika, zaroori dastavej aur niyam aasan bhasha me diye gaye hain.",
+   "en": "A Sukanya Samriddhi account for a daughter's future can be opened at a post office or bank. This post gives the account opening method, required documents and rules in simple language."
+  },
+  "tags": [
+   "sukanya samriddhi account open",
+   "sukanya khata kaise kholein",
+   "ssy account open",
+   "beti bachat yojana"
+  ],
+  "official": {
+   "name": "indiapost.gov.in",
+   "url": "https://www.indiapost.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Sukanya Samriddhi Account Open Kaise Karein, Poori Jaankari",
+    "description": "Sukanya Samriddhi khata beti ke bhavishya ke liye dakghar ya bank me khola ja sakta hai. Is post me khata kholne ka tarika, zaroori dastavej aur niyam aasan bhasha me diye gaye hain. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "sukanya samriddhi account open, sukanya khata kaise kholein, ssy account open, beti bachat yojana",
+    "hiFaq": [
+     [
+      "Sukanya Samriddhi Account Open Kaise Karein, Poori Jaankari ke liye official website kaun si hai?",
+      "Iske liye official website indiapost.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to open sukanya samriddhi account, complete information?",
+      "The official website for this is indiapost.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Sukanya Samriddhi Yojana betiyon ki shiksha aur bhavishya ke liye bachat ko badhava dene wali yojana hai. Ye khata abhibhavak dwara beti ke naam par dakghar ya adhikrit bank shakha me khola jata hai. Khata kholne se pehle byaj dar, jama ki seema aur nikasi ke niyam official jaankari se samajh lena chahiye, kyunki ye lambe samay ki bachat yojana hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>indiapost.gov.in</td></tr><tr><td>Zaroori detail</td><td>Beti aur abhibhavak ki pehchan jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Khata kholne ke baad passbook aur jama ki raseed sambhal kar rakhein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website indiapost.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Beti aur abhibhavak ki pehchan jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Beti ka janm praman patra, abhibhavak ka Aadhaar aur PAN, photo aur pata praman rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Sukanya Samriddhi Yojana encourages savings for daughters' education and future. This account is opened by a guardian in the daughter's name at a post office or authorised bank branch. Before opening the account, the interest rate, deposit limits and withdrawal rules should be understood from official information, because this is a long-term savings scheme. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>indiapost.gov.in</td></tr><tr><td>Required detail</td><td>Identity details of the daughter and guardian</td></tr><tr><td>Important point</td><td>Keep the passbook and deposit receipts safe after opening the account</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website indiapost.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter identity details of the daughter and guardian correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep the daughter's birth certificate, guardian's Aadhaar and PAN, photo and address proof ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "atal-pension-account-open-kaise-karein",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Atal Pension Account Open Kaise Karein Online",
+   "en": "How to Open Atal Pension Account Online"
+  },
+  "excerpt": {
+   "hi": "Atal Pension Yojana me khata bank ya online madhyam se khola ja sakta hai. Yahan khata kholne ke steps, zaroori dastavej aur pension chunne se pehle ki savdhani batayi gayi hai.",
+   "en": "An account under Atal Pension Yojana can be opened through a bank or online medium. Here are the account opening steps, required documents and precautions before choosing the pension."
+  },
+  "tags": [
+   "atal pension account open",
+   "atal pension yojana kaise kholein",
+   "apy account open online",
+   "pension yojana"
+  ],
+  "official": {
+   "name": "npscra.nsdl.co.in",
+   "url": "https://npscra.nsdl.co.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Atal Pension Account Open Kaise Karein Online",
+    "description": "Atal Pension Yojana me khata bank ya online madhyam se khola ja sakta hai. Yahan khata kholne ke steps, zaroori dastavej aur pension chunne se pehle ki savdhani batayi gayi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "atal pension account open, atal pension yojana kaise kholein, apy account open online, pension yojana",
+    "hiFaq": [
+     [
+      "Atal Pension Account Open Kaise Karein Online ke liye official website kaun si hai?",
+      "Iske liye official website npscra.nsdl.co.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to open atal pension account online?",
+      "The official website for this is npscra.nsdl.co.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Atal Pension Yojana asangathit kshetra ke logon ko budhape me niyamit pension dene ke uddeshya se chalayi ja rahi hai. Isme khatedhar apni umar aur chuni gayi pension ke anusaar har mahine yogdaan deta hai. Khata kholne se pehle yogdaan ki rakam, pension ki shartein aur khata band karne ke niyam official jaankari se achhi tarah samajh lene chahiye. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>npscra.nsdl.co.in</td></tr><tr><td>Zaroori detail</td><td>Bank khata aur Aadhaar se judi jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Har mahine yogdaan ke liye khate me paryapt balance rakhein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website npscra.nsdl.co.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Bank khata aur Aadhaar se judi jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, bank passbook, mobile number aur nominee ki jaankari rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/atal-pension\">Atal Pension</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Atal Pension Yojana is run with the aim of giving regular pension in old age to people in the unorganised sector. In this, the account holder contributes every month according to age and the chosen pension. Before opening the account, the contribution amount, pension conditions and account closure rules should be understood well from official information. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>npscra.nsdl.co.in</td></tr><tr><td>Required detail</td><td>Bank account and Aadhaar-linked details</td></tr><tr><td>Important point</td><td>Keep sufficient balance in the account for the monthly contribution</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website npscra.nsdl.co.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter bank account and aadhaar-linked details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, bank passbook, mobile number and nominee details ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/atal-pension\">Atal Pension</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "ppf-account-open-online-kaise-karein",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PPF Account Open Online Kaise Karein, Poori Jaankari",
+   "en": "How to Open PPF Account Online, Complete Information"
+  },
+  "excerpt": {
+   "hi": "PPF khata dakghar ya bank me khola ja sakta hai aur kai jagah online suvidha bhi milti hai. Is post me khata kholne ka tarika, dastavej aur lambe samay ki bachat ke niyam diye gaye hain.",
+   "en": "A PPF account can be opened at a post office or bank and online facility is also available at many places. This post gives the account opening method, documents and long-term savings rules."
+  },
+  "tags": [
+   "ppf account open online",
+   "ppf khata kaise kholein",
+   "public provident fund account",
+   "ppf online apply"
+  ],
+  "official": {
+   "name": "indiapost.gov.in",
+   "url": "https://www.indiapost.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "PPF Account Open Online Kaise Karein, Poori Jaankari",
+    "description": "PPF khata dakghar ya bank me khola ja sakta hai aur kai jagah online suvidha bhi milti hai. Is post me khata kholne ka tarika, dastavej aur lambe samay ki bachat ke niyam diye gaye hain. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "ppf account open online, ppf khata kaise kholein, public provident fund account, ppf online apply",
+    "hiFaq": [
+     [
+      "PPF Account Open Online Kaise Karein, Poori Jaankari ke liye official website kaun si hai?",
+      "Iske liye official website indiapost.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to open ppf account online, complete information?",
+      "The official website for this is indiapost.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Public Provident Fund arthaat PPF lambe samay ki surakshit bachat ke liye ek lokpriya vikalp hai. Ye khata dakghar ya adhikrit bank shakha me khola jata hai aur kuch bank online khata kholne ki suvidha bhi dete hain. Khata kholne se pehle byaj dar, varshik jama ki seema, paripakvata aur nikasi ke niyam official jaankari se samajhna zaroori hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>indiapost.gov.in</td></tr><tr><td>Zaroori detail</td><td>Pehchan aur pate ki jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Ek vyakti ke naam par niyamon ke anusaar hi khata rakhein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website indiapost.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Pehchan aur pate ki jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, PAN card, photo, pata praman aur nominee ki jaankari rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/ppf-khata\">Ppf Khata</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Public Provident Fund or PPF is a popular option for long-term safe savings. This account is opened at a post office or authorised bank branch and some banks also give the facility to open it online. Before opening the account, understanding the interest rate, annual deposit limits, maturity and withdrawal rules from official information is important. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>indiapost.gov.in</td></tr><tr><td>Required detail</td><td>Identity and address details</td></tr><tr><td>Important point</td><td>Keep the account in one person's name as per rules only</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website indiapost.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter identity and address details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, PAN card, photo, address proof and nominee details ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/ppf-khata\">Ppf Khata</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "nps-account-open-online-kaise-karein",
+  "category": "finance",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "NPS Account Open Online Kaise Karein, Poori Jaankari",
+   "en": "How to Open NPS Account Online, Complete Information"
+  },
+  "excerpt": {
+   "hi": "NPS khata online aadhikarik portal se khola ja sakta hai jisse seva-nivritti ke liye bachat hoti hai. Yahan khata kholne ke steps, dastavej aur nivesh chunne ki savdhani batayi gayi hai.",
+   "en": "An NPS account can be opened online from the official portal for retirement savings. Here are the account opening steps, documents and precautions while choosing investments."
+  },
+  "tags": [
+   "nps account open online",
+   "nps khata kaise kholein",
+   "enps account open",
+   "national pension system"
+  ],
+  "official": {
+   "name": "enps.nsdl.com",
+   "url": "https://enps.nsdl.com"
+  },
+  "meta": {
+   "seo": {
+    "title": "NPS Account Open Online Kaise Karein, Poori Jaankari",
+    "description": "NPS khata online aadhikarik portal se khola ja sakta hai jisse seva-nivritti ke liye bachat hoti hai. Yahan khata kholne ke steps, dastavej aur nivesh chunne ki savdhani batayi gayi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "nps account open online, nps khata kaise kholein, enps account open, national pension system",
+    "hiFaq": [
+     [
+      "NPS Account Open Online Kaise Karein, Poori Jaankari ke liye official website kaun si hai?",
+      "Iske liye official website enps.nsdl.com hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to open nps account online, complete information?",
+      "The official website for this is enps.nsdl.com. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>National Pension System arthaat NPS seva-nivritti ke baad aay ke liye lambe samay ka nivesh madhyam hai. Iska khata online aadhikarik portal ke dwara khola ja sakta hai jisme PRAN number milta hai. Khata kholte samay nivesh vikalp, jokhim aur nikasi ke niyam dhyaan se samajhne chahiye, kyunki ye bazaar se juda nivesh hai aur return nishchit nahi hota. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>enps.nsdl.com</td></tr><tr><td>Zaroori detail</td><td>Aadhaar, PAN aur bank khata jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>PRAN number aur login jaankari surakshit rakhein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website enps.nsdl.com kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Aadhaar, PAN aur bank khata jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, PAN card, bank khata jaankari, photo aur nominee detail rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/nps-pension\">Nps Pension</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>The National Pension System or NPS is a long-term investment medium for income after retirement. Its account can be opened online through the official portal, where a PRAN number is given. While opening the account, investment options, risk and withdrawal rules should be understood carefully, because this is a market-linked investment and returns are not fixed. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>enps.nsdl.com</td></tr><tr><td>Required detail</td><td>Aadhaar, PAN and bank account details</td></tr><tr><td>Important point</td><td>Keep the PRAN number and login details safe</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website enps.nsdl.com and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter aadhaar, pan and bank account details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, PAN card, bank account details, photo and nominee details ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/nps-pension\">Nps Pension</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "eshram-card-download-online",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "eShram Card Download Online Kaise Karein",
+   "en": "How to Download eShram Card Online"
+  },
+  "excerpt": {
+   "hi": "eShram card kho gaya hai ya print chahiye to official portal se dobara download kiya ja sakta hai. Is post me card download ke steps aur mobile number badalne par kya karein, bataya gaya hai.",
+   "en": "If the eShram card is lost or a print is needed, it can be downloaded again from the official portal. This post explains the card download steps and what to do if the mobile number has changed."
+  },
+  "tags": [
+   "eshram card download",
+   "eshram card download online",
+   "uan card download",
+   "eshram.gov.in download"
+  ],
+  "official": {
+   "name": "eshram.gov.in",
+   "url": "https://eshram.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "eShram Card Download Online Kaise Karein",
+    "description": "eShram card kho gaya hai ya print chahiye to official portal se dobara download kiya ja sakta hai. Is post me card download ke steps aur mobile number badalne par kya karein, bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "eshram card download, eshram card download online, uan card download, eshram.gov.in download",
+    "hiFaq": [
+     [
+      "eShram Card Download Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website eshram.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to download eshram card online?",
+      "The official website for this is eshram.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>eShram portal asangathit kshetra ke shramikon ke panjikaran ke liye banaya gaya hai aur panjikaran ke baad UAN card milta hai. Kai shramikon ko card dobara print karne ya mobile me rakhne ki zaroorat padti hai. Official portal par panjikrit mobile number se login karke card download kiya ja sakta hai. Card par di gayi jaankari me galti ho to use sudharna bhi zaroori hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>eshram.gov.in</td></tr><tr><td>Zaroori detail</td><td>Panjikrit mobile number aur Aadhaar jaankari</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Download ke baad card ki jaankari milan karke dekhein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website eshram.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Panjikrit mobile number aur Aadhaar jaankari sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card aur Aadhaar se juda mobile number rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/eshram-card\">Eshram Card</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>The eShram portal is made for registration of unorganised sector workers and a UAN card is given after registration. Many workers need to print the card again or keep it on mobile. By logging in on the official portal with the registered mobile number, the card can be downloaded. If there is a mistake in the information on the card, correcting it is also important. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>eshram.gov.in</td></tr><tr><td>Required detail</td><td>Registered mobile number and Aadhaar details</td></tr><tr><td>Important point</td><td>After downloading, match and check the card information</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website eshram.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registered mobile number and aadhaar details correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card and the Aadhaar-linked mobile number ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/eshram-card\">Eshram Card</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "bocw-registration-status-check-up",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "BOCW Registration Status Check UP Online Kaise Karein",
+   "en": "How to Check BOCW Registration Status Online in UP"
+  },
+  "excerpt": {
+   "hi": "UP BOCW me majdoor panjikaran ka status official portal par check kiya ja sakta hai. Yahan status dekhne ka tarika, navinikaran aur labh ke liye zaroori jaankari di gayi hai.",
+   "en": "In UP BOCW, labour registration status can be checked on the official portal. Here you will find the status check method, renewal and information needed for benefits."
+  },
+  "tags": [
+   "bocw registration status check up",
+   "up bocw status",
+   "majdoor panjikaran status",
+   "upbocw.in status"
+  ],
+  "official": {
+   "name": "upbocw.in",
+   "url": "https://upbocw.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "BOCW Registration Status Check UP Online Kaise Karein",
+    "description": "UP BOCW me majdoor panjikaran ka status official portal par check kiya ja sakta hai. Yahan status dekhne ka tarika, navinikaran aur labh ke liye zaroori jaankari di gayi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "bocw registration status check up, up bocw status, majdoor panjikaran status, upbocw.in status",
+    "hiFaq": [
+     [
+      "BOCW Registration Status Check UP Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website upbocw.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check bocw registration status online in up?",
+      "The official website for this is upbocw.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Uttar Pradesh Bhavan evam Anya Sannirman Karmkar Kalyan Board ke antargat nirmaan shramikon ka panjikaran hota hai jisse ve vibhinn kalyan yojanaon ka labh le sakte hain. Panjikaran ke baad status jaanna aur samay par navinikaran karna bahut zaroori hai, kyunki panjikaran sakriya na ho to labh ruk sakta hai. Official portal par panjikaran jaankari se sthiti dekhi ja sakti hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>upbocw.in</td></tr><tr><td>Zaroori detail</td><td>Panjikaran number ya mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Panjikaran ki vaidhata khatm hone se pehle navinikaran karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website upbocw.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Panjikaran number ya mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, bank khata jaankari, shramik se jude dastavej aur mobile number rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/up-bocw-majdoor-panjikaran\">Up Bocw Majdoor Panjikaran</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Under the Uttar Pradesh Building and Other Construction Workers Welfare Board, construction workers are registered so that they can take benefits of various welfare schemes. After registration, knowing the status and renewing on time is very important, because if registration is not active, benefits may stop. On the official portal, the status can be checked with registration details. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>upbocw.in</td></tr><tr><td>Required detail</td><td>Registration number or mobile number</td></tr><tr><td>Important point</td><td>Renew before the registration validity ends</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website upbocw.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registration number or mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, bank account details, worker-related documents and mobile number ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/up-bocw-majdoor-panjikaran\">Up Bocw Majdoor Panjikaran</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "ration-card-eligibility-check-up",
+  "category": "documents",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Ration Card Eligibility Check UP Online Kaise Karein",
+   "en": "How to Check Ration Card Eligibility Online in UP"
+  },
+  "excerpt": {
+   "hi": "UP me ration card ke liye patraata aur naam ki sthiti official portal par check ki ja sakti hai. Is post me patraata ke niyam, naam khojne ka tarika aur sudhaar ki jaankari di gayi hai.",
+   "en": "In UP, eligibility for a ration card and name status can be checked on the official portal. This post gives eligibility rules, the method to search names and correction information."
+  },
+  "tags": [
+   "ration card eligibility check up",
+   "ration card patraata up",
+   "fcs up ration card list",
+   "ration card naam check"
+  ],
+  "official": {
+   "name": "fcs.up.gov.in",
+   "url": "https://fcs.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Ration Card Eligibility Check UP Online Kaise Karein",
+    "description": "UP me ration card ke liye patraata aur naam ki sthiti official portal par check ki ja sakti hai. Is post me patraata ke niyam, naam khojne ka tarika aur sudhaar ki jaankari di gayi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "ration card eligibility check up, ration card patraata up, fcs up ration card list, ration card naam check",
+    "hiFaq": [
+     [
+      "Ration Card Eligibility Check UP Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website fcs.up.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check ration card eligibility online in up?",
+      "The official website for this is fcs.up.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Ration card garib aur patra parivaron ko sasta anaaj paane ka mahatvapurna dastavej hai. Uttar Pradesh me patraata ke niyam aay, parivar ki sthiti aur sarkari sharton par nirbhar karte hain, isliye aavedan se pehle official jaankari padhna zaroori hai. Official portal par labharthi list me naam khoj kar ye bhi jaana ja sakta hai ki parivar ka naam suchi me hai ya nahi. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>fcs.up.gov.in</td></tr><tr><td>Zaroori detail</td><td>Jila, block, gaon ya ration card number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Naam na mile to aavedan ya sudhaar ki prakriya jaanein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website fcs.up.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Jila, block, gaon ya ration card number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, parivar ke sadasyon ki jaankari, pata praman aur aay se juda dastavej rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/ration-card-up\">Ration Card Up</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>A ration card is an important document for poor and eligible families to get subsidised food grains. In Uttar Pradesh, eligibility rules depend on income, family condition and government conditions, so reading official information before applying is important. On the official portal, by searching the name in the beneficiary list, it can also be known whether the family name is in the list or not. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>fcs.up.gov.in</td></tr><tr><td>Required detail</td><td>District, block, village or ration card number</td></tr><tr><td>Important point</td><td>If the name is not found, learn the application or correction process</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website fcs.up.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter district, block, village or ration card number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, family member details, address proof and income-related documents ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/ration-card-up\">Ration Card Up</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "vidhva-pension-status-check-up",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Vidhva Pension Status Check UP Online Kaise Karein",
+   "en": "How to Check Widow Pension Status Online in UP"
+  },
+  "excerpt": {
+   "hi": "UP vidhva pension ke aavedan aur bhugtan ka status official SSPY portal par check ho sakta hai. Yahan status dekhne ke steps aur bhugtan rukne par kya karein, bataya gaya hai.",
+   "en": "In UP, widow pension application and payment status can be checked on the official SSPY portal. Here are the steps to view status and what to do if payment stops."
+  },
+  "tags": [
+   "vidhva pension status check up",
+   "up vidhva pension status",
+   "sspy pension status",
+   "nirashrit mahila pension status"
+  ],
+  "official": {
+   "name": "sspy-up.gov.in",
+   "url": "https://sspy-up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Vidhva Pension Status Check UP Online Kaise Karein",
+    "description": "UP vidhva pension ke aavedan aur bhugtan ka status official SSPY portal par check ho sakta hai. Yahan status dekhne ke steps aur bhugtan rukne par kya karein, bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "vidhva pension status check up, up vidhva pension status, sspy pension status, nirashrit mahila pension status",
+    "hiFaq": [
+     [
+      "Vidhva Pension Status Check UP Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website sspy-up.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check widow pension status online in up?",
+      "The official website for this is sspy-up.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Uttar Pradesh me nirashrit mahila pension un mahilaon ko sahayata deti hai jinke pati ka nidhan ho gaya hai aur jo niyamon ke anusaar patra hain. Aavedan ke baad status jaanna zaroori hai taaki pata chale ki aavedan swikar hua ya koi dastavej baki hai. Official SSPY portal par registration number se aavedan aur bhugtan dono ki sthiti dekhi ja sakti hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>sspy-up.gov.in</td></tr><tr><td>Zaroori detail</td><td>Registration number aur mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Bank khate me Aadhaar seeding aur DBT sthiti jaanchein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website sspy-up.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Registration number aur mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, pati ka mrityu praman patra, bank khata jaankari aur aay praman rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/up-vidhva-pension\">Up Vidhva Pension</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In Uttar Pradesh, destitute women pension supports women whose husband has passed away and who are eligible as per rules. Knowing the status after application is important to understand whether the application is accepted or some document is pending. On the official SSPY portal, both application and payment status can be checked with the registration number. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>sspy-up.gov.in</td></tr><tr><td>Required detail</td><td>Registration number and mobile number</td></tr><tr><td>Important point</td><td>Check Aadhaar seeding and DBT status in the bank account</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website sspy-up.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registration number and mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, husband's death certificate, bank account details and income certificate ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/up-vidhva-pension\">Up Vidhva Pension</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "vriddha-pension-status-check-up",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Vriddha Pension Status Check UP Online Kaise Karein",
+   "en": "How to Check Old Age Pension Status Online in UP"
+  },
+  "excerpt": {
+   "hi": "UP vriddha pension ka status official SSPY portal par registration number se check kiya ja sakta hai. Is post me status dekhne ka tarika aur bhugtan na aane par samadhan diya gaya hai.",
+   "en": "UP old age pension status can be checked on the official SSPY portal using the registration number. This post gives the status check method and solutions if payment does not come."
+  },
+  "tags": [
+   "vriddha pension status check up",
+   "up old age pension status",
+   "sspy vriddha pension",
+   "budhapa pension status"
+  ],
+  "official": {
+   "name": "sspy-up.gov.in",
+   "url": "https://sspy-up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Vriddha Pension Status Check UP Online Kaise Karein",
+    "description": "UP vriddha pension ka status official SSPY portal par registration number se check kiya ja sakta hai. Is post me status dekhne ka tarika aur bhugtan na aane par samadhan diya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "vriddha pension status check up, up old age pension status, sspy vriddha pension, budhapa pension status",
+    "hiFaq": [
+     [
+      "Vriddha Pension Status Check UP Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website sspy-up.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check old age pension status online in up?",
+      "The official website for this is sspy-up.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Uttar Pradesh vriddhavastha pension varishth nagrikon ko aarthik sahayata dene ke liye chalayi ja rahi hai. Aavedan ke baad bujurgon aur unke parivar ke liye status jaanna zaroori hota hai, khaaskar jab bhugtan me deri ho. Official SSPY portal par registration number se aavedan ki sthiti, jaanch aur bhugtan ki jaankari ghar baithe dekhi ja sakti hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>sspy-up.gov.in</td></tr><tr><td>Zaroori detail</td><td>Registration number aur mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Jeevan praman ya satyapan manga jaye to samay par karein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website sspy-up.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Registration number aur mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, umar se juda praman, bank khata jaankari aur aay praman rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/up-vriddha-pension-yojana\">Up Vriddha Pension Yojana</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Uttar Pradesh old age pension is run to give financial assistance to senior citizens. After application, knowing the status is important for elders and their families, especially when payment is delayed. On the official SSPY portal, application status, verification and payment information can be seen from home using the registration number. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>sspy-up.gov.in</td></tr><tr><td>Required detail</td><td>Registration number and mobile number</td></tr><tr><td>Important point</td><td>If life certificate or verification is asked, do it on time</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website sspy-up.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registration number and mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, age-related proof, bank account details and income certificate ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/up-vriddha-pension-yojana\">Up Vriddha Pension Yojana</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "divyang-pension-status-check-up",
+  "category": "yojana",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Divyang Pension Status Check UP Online Kaise Karein",
+   "en": "How to Check Divyang Pension Status Online in UP"
+  },
+  "excerpt": {
+   "hi": "UP divyang pension ke aavedan ka status official SSPY portal par online check ho sakta hai. Yahan status dekhne ke steps, zaroori dastavej aur samasya ka hal bataya gaya hai.",
+   "en": "UP divyang pension application status can be checked online on the official SSPY portal. Here are the steps to view status, required documents and problem solutions."
+  },
+  "tags": [
+   "divyang pension status check up",
+   "up divyang pension status",
+   "sspy divyang pension",
+   "viklang pension status up"
+  ],
+  "official": {
+   "name": "sspy-up.gov.in",
+   "url": "https://sspy-up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "Divyang Pension Status Check UP Online Kaise Karein",
+    "description": "UP divyang pension ke aavedan ka status official SSPY portal par online check ho sakta hai. Yahan status dekhne ke steps, zaroori dastavej aur samasya ka hal bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "divyang pension status check up, up divyang pension status, sspy divyang pension, viklang pension status up",
+    "hiFaq": [
+     [
+      "Divyang Pension Status Check UP Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website sspy-up.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check divyang pension status online in up?",
+      "The official website for this is sspy-up.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Uttar Pradesh divyang pension divyangjanon ko aarthik sahayata dene ke uddeshya se chalayi ja rahi hai. Aavedan ke baad status dekhna isliye zaroori hai taaki jaanch, dastavej ki kami ya bhugtan ki sthiti samay par pata chal sake. Official SSPY portal par registration number ke dwara aavedan aur bhugtan dono ki jaankari aasani se mil jaati hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>sspy-up.gov.in</td></tr><tr><td>Zaroori detail</td><td>Registration number aur mobile number</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Praman patra ki vaidhata aur bank jaankari sahi rakhein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website sspy-up.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Registration number aur mobile number sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, divyangta praman patra, bank khata jaankari aur aay praman rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/up-divyang-pension-yojana\">Up Divyang Pension Yojana</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Uttar Pradesh divyang pension is run with the aim of giving financial assistance to persons with disabilities. Checking status after application is important so that verification, document deficiency or payment status is known on time. On the official SSPY portal, both application and payment information is easily available through the registration number. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>sspy-up.gov.in</td></tr><tr><td>Required detail</td><td>Registration number and mobile number</td></tr><tr><td>Important point</td><td>Keep certificate validity and bank details correct</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website sspy-up.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registration number and mobile number correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, disability certificate, bank account details and income certificate ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/up-divyang-pension-yojana\">Up Divyang Pension Yojana</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "up-scholarship-payment-status-check",
+  "category": "shiksha",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "UP Scholarship Payment Status Check Online Kaise Karein",
+   "en": "How to Check UP Scholarship Payment Status Online"
+  },
+  "excerpt": {
+   "hi": "UP scholarship ka bhugtan status official portal par registration number se check kiya ja sakta hai. Is post me status dekhne ka tarika aur paisa na aane par kya karein, bataya gaya hai.",
+   "en": "UP scholarship payment status can be checked on the official portal using the registration number. This post explains the status check method and what to do if money does not come."
+  },
+  "tags": [
+   "up scholarship payment status",
+   "up scholarship status check",
+   "scholarship.up.gov.in status",
+   "chhatravritti bhugtan status"
+  ],
+  "official": {
+   "name": "scholarship.up.gov.in",
+   "url": "https://scholarship.up.gov.in"
+  },
+  "meta": {
+   "seo": {
+    "title": "UP Scholarship Payment Status Check Online Kaise Karein",
+    "description": "UP scholarship ka bhugtan status official portal par registration number se check kiya ja sakta hai. Is post me status dekhne ka tarika aur paisa na aane par kya karein, bataya gaya hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "up scholarship payment status, up scholarship status check, scholarship.up.gov.in status, chhatravritti bhugtan status",
+    "hiFaq": [
+     [
+      "UP Scholarship Payment Status Check Online Kaise Karein ke liye official website kaun si hai?",
+      "Iske liye official website scholarship.up.gov.in hai. Hamesha yahi aadhikarik portal istemal karein aur kisi nakli website par jaankari na bharein."
+     ],
+     [
+      "Status ya result nahi dikh raha hai to kya karein?",
+      "Pehle bhari gayi jaankari dobara jaanchein, phir kuch samay baad official portal par phir se prayas karein. Samasya bani rahe to sambandhit karyalay ya portal par diye gaye sampark se jaankari lein."
+     ],
+     [
+      "Kya is kaam ke liye kisi ko fees ya OTP dena chahiye?",
+      "Nahi, OTP kabhi kisi ke saath saajha na karein aur kisi anjaan vyakti ko fees na dein. Kaam sirf official portal ya adhikrit kendra se hi karayein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "What is the official website for how to check up scholarship payment status online?",
+      "The official website for this is scholarship.up.gov.in. Always use this official portal and do not enter information on any fake website."
+     ],
+     [
+      "What should I do if the status or result is not showing?",
+      "First check the entered information again, then try again on the official portal after some time. If the problem continues, take information from the concerned office or the contact given on the portal."
+     ],
+     [
+      "Should I give fees or OTP to anyone for this work?",
+      "No, never share your OTP with anyone and do not pay fees to any unknown person. Get the work done only through the official portal or an authorised centre."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Uttar Pradesh chhatravritti yojana ke antargat patra chhatron ko shiksha ke liye aarthik sahayata di jaati hai. Aavedan aur satyapan ke baad chhatra ye jaanna chahta hai ki bhugtan kab aayega. Official scholarship portal par registration number aur janm tithi se status dekha ja sakta hai, jisme sansthan satyapan, jila star ki jaanch aur bhugtan ki sthiti dikhai deti hai. Is lekh me humne poori prakriya ko saral shabdon me samjhaya hai taaki aap bina kisi dalal ke, khud official portal par sahi jaankari bhar kar apna kaam kar sakein. Har kadam par screen par diye gaye nirdesh dhyaan se padhein aur galat jaankari bilkul na bharein.</p><h3>Mukhya jaankari</h3><table><tr><th>Bindu</th><th>Jaankari</th></tr><tr><td>Official portal</td><td>scholarship.up.gov.in</td></tr><tr><td>Zaroori detail</td><td>Registration number aur janm tithi</td></tr><tr><td>Dhyaan dene yogya baat</td><td>Bank khate me Aadhaar seeding ki sthiti zaroor jaanchein</td></tr><tr><td>Madad</td><td>Samasiya ho to official portal par diye gaye sampark par jaankari lein</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website scholarship.up.gov.in kholein aur website ka naam dhyaan se jaanchein.</li><li>Portal par sambandhit seva ya status check wale vikalp ko chunein.</li><li>Registration number aur janm tithi sahi-sahi bharein aur captcha ya OTP aaye to use khud bharein, kisi ke saath saajha na karein.</li><li>Submit karne ke baad dikhai dene wala result dhyaan se padhein aur uska screenshot ya print surakshit rakhein.</li><li>Agar koi kami ya galti dikhe to nirdesh ke anusaar sudhaar karein ya sambandhit karyalay se sampark karein.</li></ol><h3>Zaroori dastavej</h3><p>Aadhaar card, bank khata jaankari, shikshan sansthan ke dastavej aur aavedan print rakhein. Dastavejon me naam, janm tithi aur bank jaankari ek jaise hone chahiye, kyunki chhoti si galti se bhi jaanch ya bhugtan ruk sakta hai. Koi bhi dastavej kisi anjaan vyakti ko WhatsApp ya social media par na bhejein.</p><p>Sambandhit: <a href=\"/post/up-scholarship\">Up Scholarship</a></p><p><b>Dhyaan dein:</b> Niyam badal sakte hain, official link par check karein, OTP/fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Under the Uttar Pradesh scholarship scheme, eligible students are given financial assistance for education. After application and verification, a student wants to know when the payment will come. On the official scholarship portal, status can be checked with the registration number and date of birth, showing institute verification, district-level checking and payment status. In this article we have explained the complete process in simple words so that you can do your work yourself on the official portal by entering correct information, without any middleman. At every step, read the instructions shown on the screen carefully and do not enter wrong information.</p><h3>Main information</h3><table><tr><th>Point</th><th>Information</th></tr><tr><td>Official portal</td><td>scholarship.up.gov.in</td></tr><tr><td>Required detail</td><td>Registration number and date of birth</td></tr><tr><td>Important point</td><td>Do check Aadhaar seeding status in the bank account</td></tr><tr><td>Help</td><td>If there is a problem, take information from the contact given on the official portal</td></tr></table><h3>How to do it</h3><ol><li>First open the official website scholarship.up.gov.in and check the website name carefully.</li><li>Choose the related service or status check option on the portal.</li><li>Enter registration number and date of birth correctly and if a captcha or OTP appears, enter it yourself and do not share it with anyone.</li><li>After submitting, read the result shown carefully and keep its screenshot or print safely.</li><li>If any deficiency or mistake appears, correct it as instructed or contact the concerned office.</li></ol><h3>Required documents</h3><p>Keep Aadhaar card, bank account details, educational institute documents and application print ready. Name, date of birth and bank details should match across documents, because even a small mistake can stop verification or payment. Do not send any document to an unknown person on WhatsApp or social media.</p><p>Related: <a href=\"/post/up-scholarship\">Up Scholarship</a></p><p><b>Note:</b> Rules can change, check on the official link, do not give OTP or fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "kisan-credit-card-apply-online-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Kisan Credit Card Apply Online: Ghar Baithe Aavedan Kaise Karein",
+   "en": "Kisan Credit Card Apply Online: How to Apply from Home"
+  },
+  "excerpt": {
+   "hi": "Kisan Credit Card ke liye online aavedan, yogyata aur bank process ki poori jaankari yahan milegi. KCC se kheti ke liye samay par rin lena aasan hota hai.",
+   "en": "Complete information on online application, eligibility and bank process for Kisan Credit Card. KCC makes timely crop loans easier for farmers."
+  },
+  "tags": [
+   "kisan credit card apply online",
+   "kcc online aavedan",
+   "kisan credit card yogyata",
+   "kcc loan kaise milega"
+  ],
+  "official": {
+   "name": "pmkisan.gov.in",
+   "url": "https://pmkisan.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Kisan Credit Card Apply Online: Ghar Baithe Aavedan Kaise Karein",
+    "description": "Kisan Credit Card ke liye online aavedan, yogyata aur bank process ki poori jaankari yahan milegi. KCC se kheti ke liye samay par rin lena aasan hota hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "kisan credit card apply online, kcc online aavedan, kisan credit card yogyata, kcc loan kaise milega",
+    "hiFaq": [
+     [
+      "kisan credit card apply online ke liye aavedan kahan karein?",
+      "Aavedan official website pmkisan.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for kisan credit card apply online?",
+      "Apply through official website pmkisan.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Kisan Credit Card chhote aur seemant kisano ke liye fasal, beej, khad aur roz ke kheti kharch ke liye upyogi suvidha hai. Is guide me kisan credit card apply online se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Kisan Credit Card Apply Online</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>pmkisan.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmkisan.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/kisan-credit-card\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Kisan Credit Card is a useful facility for small and marginal farmers for crop, seed, fertiliser and daily farm expenses. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Kisan Credit Card Apply Online</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>pmkisan.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website pmkisan.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/kisan-credit-card\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "pm-fasal-bima-status-check-online",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM Fasal Bima Status Check Online: Aavedan Ki Sthiti Kaise Dekhein",
+   "en": "PM Fasal Bima Status Check Online: How to Check Application Status"
+  },
+  "excerpt": {
+   "hi": "PM Fasal Bima Yojana me aavedan ki sthiti, policy aur claim status online check karne ka aasan tarika jaanein. Mobile number se sthiti dekhi ja sakti hai.",
+   "en": "Learn the easy way to check application, policy and claim status online under PM Fasal Bima Yojana. Status can be seen with mobile number."
+  },
+  "tags": [
+   "pm fasal bima status check",
+   "fasal bima status online",
+   "pmfby status check",
+   "fasal bima claim status"
+  ],
+  "official": {
+   "name": "pmfby.gov.in",
+   "url": "https://pmfby.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM Fasal Bima Status Check Online: Aavedan Ki Sthiti Kaise Dekhein",
+    "description": "PM Fasal Bima Yojana me aavedan ki sthiti, policy aur claim status online check karne ka aasan tarika jaanein. Mobile number se sthiti dekhi ja sakti hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm fasal bima status check, fasal bima status online, pmfby status check, fasal bima claim status",
+    "hiFaq": [
+     [
+      "pm fasal bima status check ke liye aavedan kahan karein?",
+      "Aavedan official website pmfby.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for pm fasal bima status check?",
+      "Apply through official website pmfby.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PM Fasal Bima me naam judne ke baad har kisan ko apni policy aur aavedan ki sthiti samay samay par check karni chahiye. Is guide me pm fasal bima status check se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>PM Fasal Bima Status Check Online</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>pmfby.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmfby.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/pm-fasal-bima\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>After enrolment in PM Fasal Bima every farmer should check policy and application status from time to time. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>PM Fasal Bima Status Check Online</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>pmfby.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website pmfby.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/pm-fasal-bima\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "fasal-bima-premium-kaise-pata-karein",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Fasal Bima Premium Kaise Pata Karein: Calculator Se Hisab Samjhein",
+   "en": "How to Know Crop Insurance Premium: Understand Calculation"
+  },
+  "excerpt": {
+   "hi": "Fasal bima premium kitna lagega, ye fasal, jila aur bimit rakam par nirbhar karta hai. Official calculator se sahi hisab kaise nikalein, yahan samjhein.",
+   "en": "Crop insurance premium depends on crop, district and sum insured. Understand here how to calculate correctly using the official calculator."
+  },
+  "tags": [
+   "fasal bima premium",
+   "pmfby premium calculator",
+   "fasal bima premium kaise pata karein",
+   "crop insurance premium india"
+  ],
+  "official": {
+   "name": "pmfby.gov.in",
+   "url": "https://pmfby.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Fasal Bima Premium Kaise Pata Karein: Calculator Se Hisab Samjhein",
+    "description": "Fasal bima premium kitna lagega, ye fasal, jila aur bimit rakam par nirbhar karta hai. Official calculator se sahi hisab kaise nikalein, yahan samjhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "fasal bima premium, pmfby premium calculator, fasal bima premium kaise pata karein, crop insurance premium india",
+    "hiFaq": [
+     [
+      "fasal bima premium ke liye aavedan kahan karein?",
+      "Aavedan official website pmfby.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for fasal bima premium?",
+      "Apply through official website pmfby.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Fasal bima premium pehle se jaan lene se kisan apna budget bana sakta hai aur bank ya CSC par sahi rakam jama kar sakta hai. Is guide me fasal bima premium se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Fasal Bima Premium Kaise Pata Karein</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>pmfby.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmfby.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/pmfby-fasal-bima-claim-process\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Knowing crop insurance premium in advance helps a farmer plan budget and deposit the correct amount at bank or CSC. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>How to Know Crop Insurance Premium</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>pmfby.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website pmfby.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/pmfby-fasal-bima-claim-process\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "gehu-msp-rate-check-kaise-karein",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Gehu MSP Rate Check Kaise Karein: Aaj Ka Samarthan Mulya Dekhein",
+   "en": "How to Check Wheat MSP Rate: See Current Support Price"
+  },
+  "excerpt": {
+   "hi": "Gehu ka MSP rate, mandi bhav aur kharid kendra ki jaankari official portal par kaise check karein. Bechne se pehle bhav jaanna faydemand hai.",
+   "en": "How to check wheat MSP rate, mandi price and procurement centre information on official portals. Knowing price before selling is beneficial."
+  },
+  "tags": [
+   "gehu msp rate",
+   "wheat msp check",
+   "gehu samarthan mulya",
+   "mandi bhav gehu"
+  ],
+  "official": {
+   "name": "agmarknet.gov.in",
+   "url": "https://agmarknet.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Gehu MSP Rate Check Kaise Karein: Aaj Ka Samarthan Mulya Dekhein",
+    "description": "Gehu ka MSP rate, mandi bhav aur kharid kendra ki jaankari official portal par kaise check karein. Bechne se pehle bhav jaanna faydemand hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "gehu msp rate, wheat msp check, gehu samarthan mulya, mandi bhav gehu",
+    "hiFaq": [
+     [
+      "gehu msp rate ke liye aavedan kahan karein?",
+      "Aavedan official website agmarknet.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for gehu msp rate?",
+      "Apply through official website agmarknet.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Gehu bechne se pehle MSP aur najdeeki mandi ka bhav jaan lene se kisan ko sahi daam par faisla lene me madad milti hai. Is guide me gehu msp rate se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Gehu MSP Rate Check Kaise Karein</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>agmarknet.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website agmarknet.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/msp-fasal-bhav-jaankari-kaise-check-karein\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Knowing MSP and nearby mandi price before selling wheat helps farmers decide at the right price. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>How to Check Wheat MSP Rate</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>agmarknet.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website agmarknet.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/msp-fasal-bhav-jaankari-kaise-check-karein\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "soil-health-card-download-online",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Soil Health Card Download Online: Mitti Parikshan Report Kaise Nikalein",
+   "en": "Soil Health Card Download Online: How to Get Soil Test Report"
+  },
+  "excerpt": {
+   "hi": "Soil Health Card online download karne aur mitti ki report samajhne ka tarika yahan diya hai. Isse khad ka sahi upyog karne me madad milti hai.",
+   "en": "Here is the method to download Soil Health Card online and understand soil report. It helps in correct use of fertilisers."
+  },
+  "tags": [
+   "soil health card download",
+   "mitti parikshan report",
+   "soil health card online",
+   "mrida swasthya card"
+  ],
+  "official": {
+   "name": "soilhealth.dac.gov.in",
+   "url": "https://soilhealth.dac.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Soil Health Card Download Online: Mitti Parikshan Report Kaise Nikalein",
+    "description": "Soil Health Card online download karne aur mitti ki report samajhne ka tarika yahan diya hai. Isse khad ka sahi upyog karne me madad milti hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "soil health card download, mitti parikshan report, soil health card online, mrida swasthya card",
+    "hiFaq": [
+     [
+      "soil health card download ke liye aavedan kahan karein?",
+      "Aavedan official website soilhealth.dac.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for soil health card download?",
+      "Apply through official website soilhealth.dac.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Soil Health Card se khet ki mitti me poshak tatvon ki sthiti pata chalti hai aur bina jarurat khad dalne se bacha ja sakta hai. Is guide me soil health card download se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Soil Health Card Download Online</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>soilhealth.dac.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website soilhealth.dac.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/soil-health-card\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Soil Health Card shows nutrient status of farm soil and helps avoid unnecessary fertiliser use. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Soil Health Card Download Online</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>soilhealth.dac.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website soilhealth.dac.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/soil-health-card\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "pm-kusum-application-status-check",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "PM KUSUM Application Status Check: Solar Pump Aavedan Ki Sthiti Dekhein",
+   "en": "PM KUSUM Application Status Check: See Solar Pump Application Status"
+  },
+  "excerpt": {
+   "hi": "PM KUSUM yojana me solar pump ya solar plant ke aavedan ki sthiti online kaise check karein. Registration number se status dekha ja sakta hai.",
+   "en": "How to check status of solar pump or solar plant application online under PM KUSUM scheme. Status can be seen with registration number."
+  },
+  "tags": [
+   "pm kusum status check",
+   "pm kusum application status",
+   "solar pump status check",
+   "kusum yojana status"
+  ],
+  "official": {
+   "name": "pmkusum.mnre.gov.in",
+   "url": "https://pmkusum.mnre.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "PM KUSUM Application Status Check: Solar Pump Aavedan Ki Sthiti Dekhein",
+    "description": "PM KUSUM yojana me solar pump ya solar plant ke aavedan ki sthiti online kaise check karein. Registration number se status dekha ja sakta hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "pm kusum status check, pm kusum application status, solar pump status check, kusum yojana status",
+    "hiFaq": [
+     [
+      "pm kusum status check ke liye aavedan kahan karein?",
+      "Aavedan official website pmkusum.mnre.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for pm kusum status check?",
+      "Apply through official website pmkusum.mnre.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>PM KUSUM me aavedan karne ke baad status check karte rehne se chayan, survey aur installation ki jaankari samay par milti hai. Is guide me pm kusum status check se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>PM KUSUM Application Status Check</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>pmkusum.mnre.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmkusum.mnre.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/pm-kusum\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Checking status after applying under PM KUSUM gives timely information about selection, survey and installation. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>PM KUSUM Application Status Check</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>pmkusum.mnre.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website pmkusum.mnre.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/pm-kusum\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "tractor-subsidy-status-check-up",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Tractor Subsidy Status Check UP: Aavedan Aur DBT Sthiti Kaise Dekhein",
+   "en": "Tractor Subsidy Status Check UP: How to See Application and DBT Status"
+  },
+  "excerpt": {
+   "hi": "UP tractor subsidy ke aavedan, lottery aur DBT bhugtan ki sthiti online check karne ka tarika jaanein. Registration vivaran se status milega.",
+   "en": "Learn how to check UP tractor subsidy application, lottery and DBT payment status online. Status is available with registration details."
+  },
+  "tags": [
+   "tractor subsidy status check up",
+   "up tractor anudan status",
+   "tractor subsidy dbt status",
+   "krishi yantra subsidy up"
+  ],
+  "official": {
+   "name": "agriculture.up.gov.in",
+   "url": "https://agriculture.up.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Tractor Subsidy Status Check UP: Aavedan Aur DBT Sthiti Kaise Dekhein",
+    "description": "UP tractor subsidy ke aavedan, lottery aur DBT bhugtan ki sthiti online check karne ka tarika jaanein. Registration vivaran se status milega. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "tractor subsidy status check up, up tractor anudan status, tractor subsidy dbt status, krishi yantra subsidy up",
+    "hiFaq": [
+     [
+      "tractor subsidy status check up ke liye aavedan kahan karein?",
+      "Aavedan official website agriculture.up.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for tractor subsidy status check up?",
+      "Apply through official website agriculture.up.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Uttar Pradesh me tractor aur krishi yantra anudan ke liye aavedan karne wale kisano ko apni sthiti niyamit roop se dekhni chahiye. Is guide me tractor subsidy status check up se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Tractor Subsidy Status Check UP</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website agriculture.up.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/tractor-subsidy-up-aavedan-dbtt\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Farmers applying for tractor and farm machinery subsidy in Uttar Pradesh should check their status regularly. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Tractor Subsidy Status Check UP</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website agriculture.up.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/tractor-subsidy-up-aavedan-dbtt\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "drip-irrigation-subsidy-apply-up",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Drip Irrigation Subsidy Apply UP: Tapak Sinchai Par Anudan Kaise Lein",
+   "en": "Drip Irrigation Subsidy Apply UP: How to Get Drip Irrigation Subsidy"
+  },
+  "excerpt": {
+   "hi": "UP me drip irrigation subsidy ke liye aavedan, yogyata aur dastavej ki jaankari yahan milegi. Tapak sinchai se pani ki bachat hoti hai.",
+   "en": "Information on application, eligibility and documents for drip irrigation subsidy in UP is given here. Drip irrigation saves water."
+  },
+  "tags": [
+   "drip irrigation subsidy up",
+   "tapak sinchai anudan",
+   "drip subsidy apply online",
+   "micro irrigation subsidy up"
+  ],
+  "official": {
+   "name": "agriculture.up.gov.in",
+   "url": "https://agriculture.up.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Drip Irrigation Subsidy Apply UP: Tapak Sinchai Par Anudan Kaise Lein",
+    "description": "UP me drip irrigation subsidy ke liye aavedan, yogyata aur dastavej ki jaankari yahan milegi. Tapak sinchai se pani ki bachat hoti hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "drip irrigation subsidy up, tapak sinchai anudan, drip subsidy apply online, micro irrigation subsidy up",
+    "hiFaq": [
+     [
+      "drip irrigation subsidy up ke liye aavedan kahan karein?",
+      "Aavedan official website agriculture.up.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for drip irrigation subsidy up?",
+      "Apply through official website agriculture.up.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Tapak sinchai se kam pani me fasal ko jarurat ke hisaab se pani milta hai aur upaj me sudhar ki sambhavna badhti hai. Is guide me drip irrigation subsidy up se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Drip Irrigation Subsidy Apply UP</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website agriculture.up.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/pm-krishi-sinchai-yojana-per-drop-more-crop\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Drip irrigation gives water as per crop need with less water and improves chances of better yield. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Drip Irrigation Subsidy Apply UP</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website agriculture.up.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/pm-krishi-sinchai-yojana-per-drop-more-crop\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "dairy-subsidy-apply-kaise-karein",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Dairy Subsidy Apply Kaise Karein: Dugdh Vyavasay Ke Liye Anudan Guide",
+   "en": "How to Apply for Dairy Subsidy: Grant Guide for Dairy Business"
+  },
+  "excerpt": {
+   "hi": "Dairy subsidy ke liye aavedan, project report aur bank loan process ki jaankari yahan di gayi hai. Chhoti dairy shuru karne walon ke liye upyogi guide hai.",
+   "en": "Information on application, project report and bank loan process for dairy subsidy is given here. Useful guide for starting a small dairy."
+  },
+  "tags": [
+   "dairy subsidy apply",
+   "dairy anudan kaise lein",
+   "dugdh yojana subsidy",
+   "dairy loan subsidy"
+  ],
+  "official": {
+   "name": "dahd.gov.in",
+   "url": "https://dahd.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Dairy Subsidy Apply Kaise Karein: Dugdh Vyavasay Ke Liye Anudan Guide",
+    "description": "Dairy subsidy ke liye aavedan, project report aur bank loan process ki jaankari yahan di gayi hai. Chhoti dairy shuru karne walon ke liye upyogi guide hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "dairy subsidy apply, dairy anudan kaise lein, dugdh yojana subsidy, dairy loan subsidy",
+    "hiFaq": [
+     [
+      "dairy subsidy apply ke liye aavedan kahan karein?",
+      "Aavedan official website dahd.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for dairy subsidy apply?",
+      "Apply through official website dahd.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Dairy vyavasay gaon me rozgar ka majboot sadhan ban sakta hai agar pashu, chara aur doodh bikri ki vyavastha pehle se sochi jaye. Is guide me dairy subsidy apply se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Dairy Subsidy Apply Kaise Karein</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>dahd.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website dahd.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/dairy-loan-bank-project-report-kaise-banayein\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Dairy business can become a strong source of village employment if animals, fodder and milk sale are planned in advance. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>How to Apply for Dairy Subsidy</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>dahd.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website dahd.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/dairy-loan-bank-project-report-kaise-banayein\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "bakri-palan-subsidy-status-check",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Bakri Palan Subsidy Status Check: Aavedan Ki Sthiti Online Kaise Dekhein",
+   "en": "Goat Farming Subsidy Status Check: How to See Application Status Online"
+  },
+  "excerpt": {
+   "hi": "Bakri palan subsidy ke aavedan ki sthiti, chayan aur bhugtan ki jaankari kaise check karein. Rajya portal aur vibhag se sahi sthiti milegi.",
+   "en": "How to check goat farming subsidy application status, selection and payment information. Correct status is available from state portal and department."
+  },
+  "tags": [
+   "bakri palan subsidy status",
+   "goat farming subsidy status check",
+   "bakri palan anudan status",
+   "pashupalan subsidy status"
+  ],
+  "official": {
+   "name": "dahd.gov.in",
+   "url": "https://dahd.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Bakri Palan Subsidy Status Check: Aavedan Ki Sthiti Online Kaise Dekhein",
+    "description": "Bakri palan subsidy ke aavedan ki sthiti, chayan aur bhugtan ki jaankari kaise check karein. Rajya portal aur vibhag se sahi sthiti milegi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "bakri palan subsidy status, goat farming subsidy status check, bakri palan anudan status, pashupalan subsidy status",
+    "hiFaq": [
+     [
+      "bakri palan subsidy status ke liye aavedan kahan karein?",
+      "Aavedan official website dahd.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for bakri palan subsidy status?",
+      "Apply through official website dahd.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Bakri palan kam lagat me shuru hone wala vyavasay hai lekin anudan ke liye aavedan ki sthiti samay par check karna jaruri hai. Is guide me bakri palan subsidy status se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Bakri Palan Subsidy Status Check</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>dahd.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website dahd.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/bakri-palan-subsidy-aavedan-kaise-karein\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Goat farming is a low cost business but checking subsidy application status on time is important. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Goat Farming Subsidy Status Check</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>dahd.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website dahd.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/bakri-palan-subsidy-aavedan-kaise-karein\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "poultry-farm-subsidy-apply-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Poultry Farm Subsidy Apply Guide: Murgi Palan Ke Liye Anudan Kaise Lein",
+   "en": "Poultry Farm Subsidy Apply Guide: How to Get Subsidy for Poultry"
+  },
+  "excerpt": {
+   "hi": "Poultry farm subsidy ke liye aavedan, project cost aur bank process ki poori jaankari yahan milegi. Murgi palan shuru karne se pehle ye guide padhein.",
+   "en": "Complete information on application, project cost and bank process for poultry farm subsidy is given here. Read this guide before starting poultry farming."
+  },
+  "tags": [
+   "poultry farm subsidy",
+   "murgi palan subsidy apply",
+   "poultry loan subsidy",
+   "murgi farm anudan"
+  ],
+  "official": {
+   "name": "dahd.gov.in",
+   "url": "https://dahd.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Poultry Farm Subsidy Apply Guide: Murgi Palan Ke Liye Anudan Kaise Lein",
+    "description": "Poultry farm subsidy ke liye aavedan, project cost aur bank process ki poori jaankari yahan milegi. Murgi palan shuru karne se pehle ye guide padhein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "poultry farm subsidy, murgi palan subsidy apply, poultry loan subsidy, murgi farm anudan",
+    "hiFaq": [
+     [
+      "poultry farm subsidy ke liye aavedan kahan karein?",
+      "Aavedan official website dahd.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for poultry farm subsidy?",
+      "Apply through official website dahd.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Murgi palan me anda aur maans ki mang rehti hai lekin shed, dana aur bimari se bachav ki taiyari pehle karni padti hai. Is guide me poultry farm subsidy se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Poultry Farm Subsidy Apply Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>dahd.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website dahd.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/poultry-farm-loan-subsidy-aavedan\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Poultry farming has demand for eggs and meat but shed, feed and disease prevention preparation is needed first. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Poultry Farm Subsidy Apply Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>dahd.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website dahd.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/poultry-farm-loan-subsidy-aavedan\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "machli-palan-subsidy-apply-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Machli Palan Subsidy Apply Guide: Matsya Palan Par Anudan Kaise Lein",
+   "en": "Fish Farming Subsidy Apply Guide: How to Get Fisheries Subsidy"
+  },
+  "excerpt": {
+   "hi": "Machli palan subsidy ke liye aavedan, talab aur biofloc par sahayata ki jaankari yahan di gayi hai. Matsya vibhag se sahi margdarshan milega.",
+   "en": "Information on application and assistance for pond and biofloc fish farming subsidy is given here. Fisheries department gives correct guidance."
+  },
+  "tags": [
+   "machli palan subsidy",
+   "fish farming subsidy apply",
+   "pm matsya sampada subsidy",
+   "biofloc subsidy"
+  ],
+  "official": {
+   "name": "nfdb.gov.in",
+   "url": "https://nfdb.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Machli Palan Subsidy Apply Guide: Matsya Palan Par Anudan Kaise Lein",
+    "description": "Machli palan subsidy ke liye aavedan, talab aur biofloc par sahayata ki jaankari yahan di gayi hai. Matsya vibhag se sahi margdarshan milega. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "machli palan subsidy, fish farming subsidy apply, pm matsya sampada subsidy, biofloc subsidy",
+    "hiFaq": [
+     [
+      "machli palan subsidy ke liye aavedan kahan karein?",
+      "Aavedan official website nfdb.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for machli palan subsidy?",
+      "Apply through official website nfdb.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Machli palan talab, pokhar aur biofloc tank se kiya ja sakta hai aur sahi takneek se aamdani ka achha sadhan ban sakta hai. Is guide me machli palan subsidy se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Machli Palan Subsidy Apply Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>nfdb.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website nfdb.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/pm-matsya-sampada\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Fish farming can be done in pond and biofloc tank and with right technique can become good income source. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Fish Farming Subsidy Apply Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>nfdb.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website nfdb.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/pm-matsya-sampada\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "beej-subsidy-status-check-up",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Beej Subsidy Status Check UP: DBT Aur Aavedan Sthiti Kaise Dekhein",
+   "en": "Seed Subsidy Status Check UP: How to See DBT and Application Status"
+  },
+  "excerpt": {
+   "hi": "UP beej subsidy ke aavedan aur DBT bhugtan ki sthiti online check karne ka tarika jaanein. Kisan registration vivaran se status milega.",
+   "en": "Learn how to check UP seed subsidy application and DBT payment status online. Status is available with farmer registration details."
+  },
+  "tags": [
+   "beej subsidy status up",
+   "seed subsidy dbt status",
+   "beej anudan status check",
+   "up beej subsidy"
+  ],
+  "official": {
+   "name": "agriculture.up.gov.in",
+   "url": "https://agriculture.up.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Beej Subsidy Status Check UP: DBT Aur Aavedan Sthiti Kaise Dekhein",
+    "description": "UP beej subsidy ke aavedan aur DBT bhugtan ki sthiti online check karne ka tarika jaanein. Kisan registration vivaran se status milega. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "beej subsidy status up, seed subsidy dbt status, beej anudan status check, up beej subsidy",
+    "hiFaq": [
+     [
+      "beej subsidy status up ke liye aavedan kahan karein?",
+      "Aavedan official website agriculture.up.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for beej subsidy status up?",
+      "Apply through official website agriculture.up.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Pramanit beej par anudan lene wale kisano ko DBT ki sthiti check karte rehna chahiye taaki bhugtan me deri ka karan pata chale. Is guide me beej subsidy status up se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Beej Subsidy Status Check UP</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website agriculture.up.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/beej-subsidy-dbt-up-aavedan\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Farmers taking subsidy on certified seed should keep checking DBT status to know reason for payment delay. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Seed Subsidy Status Check UP</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website agriculture.up.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/beej-subsidy-dbt-up-aavedan\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "khad-subsidy-status-check-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Khad Subsidy Status Check Guide: Urea DAP Bhav Aur DBT Jaankari",
+   "en": "Fertiliser Subsidy Status Check Guide: Urea DAP Price and DBT Info"
+  },
+  "excerpt": {
+   "hi": "Khad subsidy, urea DAP ke bhav aur POS machine se kharid ki jaankari kaise check karein. Sahi bhav jaanne se thagi se bacha ja sakta hai.",
+   "en": "How to check fertiliser subsidy, urea DAP prices and purchase through POS machine. Knowing correct price helps avoid cheating."
+  },
+  "tags": [
+   "khad subsidy status",
+   "urea dap bhav",
+   "fertiliser subsidy dbt",
+   "khad bhav check"
+  ],
+  "official": {
+   "name": "agriculture.up.gov.in",
+   "url": "https://agriculture.up.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Khad Subsidy Status Check Guide: Urea DAP Bhav Aur DBT Jaankari",
+    "description": "Khad subsidy, urea DAP ke bhav aur POS machine se kharid ki jaankari kaise check karein. Sahi bhav jaanne se thagi se bacha ja sakta hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "khad subsidy status, urea dap bhav, fertiliser subsidy dbt, khad bhav check",
+    "hiFaq": [
+     [
+      "khad subsidy status ke liye aavedan kahan karein?",
+      "Aavedan official website agriculture.up.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for khad subsidy status?",
+      "Apply through official website agriculture.up.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Khad kharidte samay bori par chhapa mulya aur POS raseed jarur check karein taaki adhik paisa na dena pade. Is guide me khad subsidy status se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Khad Subsidy Status Check Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website agriculture.up.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/khad-subsidy-dbt-urea-dap-bhav-jaankari\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>While buying fertiliser always check printed price on bag and POS receipt so extra money is not paid. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Fertiliser Subsidy Status Check Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website agriculture.up.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/khad-subsidy-dbt-urea-dap-bhav-jaankari\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "mahila-samooh-loan-apply-kaise-karein",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Mahila Samooh Loan Apply Kaise Karein: SHG Bank Rin Ki Poori Jaankari",
+   "en": "How to Apply for Women Group Loan: Complete SHG Bank Loan Info"
+  },
+  "excerpt": {
+   "hi": "Mahila samooh loan ke liye bank linkage, aavedan aur dastavej ki jaankari yahan milegi. Swayam sahayata samooh se mahilayein rin le sakti hain.",
+   "en": "Information on bank linkage, application and documents for women group loan is given here. Women can take loan through self help group."
+  },
+  "tags": [
+   "mahila samooh loan apply",
+   "shg bank loan",
+   "swayam sahayata samooh loan",
+   "mahila samooh rin"
+  ],
+  "official": {
+   "name": "aajeevika.gov.in",
+   "url": "https://aajeevika.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Mahila Samooh Loan Apply Kaise Karein: SHG Bank Rin Ki Poori Jaankari",
+    "description": "Mahila samooh loan ke liye bank linkage, aavedan aur dastavej ki jaankari yahan milegi. Swayam sahayata samooh se mahilayein rin le sakti hain. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "mahila samooh loan apply, shg bank loan, swayam sahayata samooh loan, mahila samooh rin",
+    "hiFaq": [
+     [
+      "mahila samooh loan apply ke liye aavedan kahan karein?",
+      "Aavedan official website aajeevika.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for mahila samooh loan apply?",
+      "Apply through official website aajeevika.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Mahila swayam sahayata samooh se judkar mahilayein bachat, bank khata aur chhote vyavasay ke liye rin ki suvidha le sakti hain. Is guide me mahila samooh loan apply se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Mahila Samooh Loan Apply Kaise Karein</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website aajeevika.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/mahila-samooh-bank-loan-linkage\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>By joining women self help group women can avail savings, bank account and loan facility for small business. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>How to Apply for Women Group Loan</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website aajeevika.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/mahila-samooh-bank-loan-linkage\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "mahila-swayam-rozgar-loan-guide",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Mahila Swayam Rozgar Loan Guide: Apna Kaam Shuru Karne Ke Liye Rin",
+   "en": "Women Self Employment Loan Guide: Loan to Start Own Work"
+  },
+  "excerpt": {
+   "hi": "Mahila swayam rozgar loan se silai, dukaan ya chhota vyavasay shuru karne ki jaankari yahan di gayi hai. Samooh aur bank se margdarshan milega.",
+   "en": "Information to start tailoring, shop or small business through women self employment loan is given here. Group and bank provide guidance."
+  },
+  "tags": [
+   "mahila swayam rozgar loan",
+   "mahila rozgar rin",
+   "women self employment loan",
+   "mahila vyavasay loan"
+  ],
+  "official": {
+   "name": "aajeevika.gov.in",
+   "url": "https://aajeevika.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Mahila Swayam Rozgar Loan Guide: Apna Kaam Shuru Karne Ke Liye Rin",
+    "description": "Mahila swayam rozgar loan se silai, dukaan ya chhota vyavasay shuru karne ki jaankari yahan di gayi hai. Samooh aur bank se margdarshan milega. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "mahila swayam rozgar loan, mahila rozgar rin, women self employment loan, mahila vyavasay loan",
+    "hiFaq": [
+     [
+      "mahila swayam rozgar loan ke liye aavedan kahan karein?",
+      "Aavedan official website aajeevika.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for mahila swayam rozgar loan?",
+      "Apply through official website aajeevika.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Apna kaam shuru karne ki ichha rakhne wali mahilaon ke liye samooh se judna aur chhota rin lena pehla kadam ho sakta hai. Is guide me mahila swayam rozgar loan se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Mahila Swayam Rozgar Loan Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website aajeevika.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/day-nrlm-mahila-swayam-sahayata-samooh\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>For women wanting to start own work joining a group and taking small loan can be the first step. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Women Self Employment Loan Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website aajeevika.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/day-nrlm-mahila-swayam-sahayata-samooh\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "kanya-vivah-sahayata-status-up",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Kanya Vivah Sahayata Status UP: Shadi Anudan Aavedan Ki Sthiti Dekhein",
+   "en": "Kanya Vivah Sahayata Status UP: See Marriage Grant Application Status"
+  },
+  "excerpt": {
+   "hi": "UP kanya vivah sahayata ya shadi anudan ke aavedan ki sthiti online kaise check karein. Aavedan sankhya se status dekha ja sakta hai.",
+   "en": "How to check UP kanya vivah sahayata or marriage grant application status online. Status can be seen with application number."
+  },
+  "tags": [
+   "kanya vivah sahayata status up",
+   "shadi anudan status up",
+   "vivah sahayata status check",
+   "up shadi anudan"
+  ],
+  "official": {
+   "name": "agriculture.up.gov.in",
+   "url": "https://agriculture.up.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Kanya Vivah Sahayata Status UP: Shadi Anudan Aavedan Ki Sthiti Dekhein",
+    "description": "UP kanya vivah sahayata ya shadi anudan ke aavedan ki sthiti online kaise check karein. Aavedan sankhya se status dekha ja sakta hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "kanya vivah sahayata status up, shadi anudan status up, vivah sahayata status check, up shadi anudan",
+    "hiFaq": [
+     [
+      "kanya vivah sahayata status up ke liye aavedan kahan karein?",
+      "Aavedan official website agriculture.up.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for kanya vivah sahayata status up?",
+      "Apply through official website agriculture.up.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Garib parivaron ki betiyon ke vivah me sahayata ke liye diye gaye aavedan ki sthiti samay par check karna jaruri hai. Is guide me kanya vivah sahayata status up se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Kanya Vivah Sahayata Status UP</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website agriculture.up.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/up-shadi-anudan-yojana\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Checking status on time is important for application given for marriage assistance of daughters of poor families. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Kanya Vivah Sahayata Status UP</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website agriculture.up.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/up-shadi-anudan-yojana\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "janani-suraksha-status-check-guide",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Janani Suraksha Status Check Guide: Prasav Sahayata Bhugtan Kaise Dekhein",
+   "en": "Janani Suraksha Status Check Guide: How to See Delivery Assistance Payment"
+  },
+  "excerpt": {
+   "hi": "Janani Suraksha Yojana me bhugtan ki sthiti aur labh ki jaankari kaise check karein. ASHA aur swasthya kendra se sahi jaankari milegi.",
+   "en": "How to check payment status and benefit information under Janani Suraksha Yojana. ASHA and health centre provide correct information."
+  },
+  "tags": [
+   "janani suraksha status check",
+   "janani suraksha bhugtan",
+   "prasav sahayata status",
+   "jsy payment status"
+  ],
+  "official": {
+   "name": "aajeevika.gov.in",
+   "url": "https://aajeevika.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Janani Suraksha Status Check Guide: Prasav Sahayata Bhugtan Kaise Dekhein",
+    "description": "Janani Suraksha Yojana me bhugtan ki sthiti aur labh ki jaankari kaise check karein. ASHA aur swasthya kendra se sahi jaankari milegi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "janani suraksha status check, janani suraksha bhugtan, prasav sahayata status, jsy payment status",
+    "hiFaq": [
+     [
+      "janani suraksha status check ke liye aavedan kahan karein?",
+      "Aavedan official website aajeevika.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for janani suraksha status check?",
+      "Apply through official website aajeevika.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Janani Suraksha Yojana garbhavati mahilaon ko sansthagat prasav ke liye protsahit karti hai aur aarthik sahayata deti hai. Is guide me janani suraksha status check se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Janani Suraksha Status Check Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website aajeevika.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/janani-suraksha-yojana\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Janani Suraksha Yojana encourages pregnant women for institutional delivery and gives financial assistance. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Janani Suraksha Status Check Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website aajeevika.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/janani-suraksha-yojana\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "anganwadi-poshan-status-check-guide",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Anganwadi Poshan Status Check Guide: Labh Aur Poshan Tracker Jaankari",
+   "en": "Anganwadi Poshan Status Check Guide: Benefit and Poshan Tracker Info"
+  },
+  "excerpt": {
+   "hi": "Anganwadi poshan labh, take home ration aur Poshan Tracker se judi jaankari kaise check karein. Kendra karyakarti se sahi sthiti milegi.",
+   "en": "How to check anganwadi nutrition benefit, take home ration and Poshan Tracker related information. Centre worker gives correct status."
+  },
+  "tags": [
+   "anganwadi poshan status",
+   "poshan tracker check",
+   "anganwadi labh status",
+   "poshan aahar status"
+  ],
+  "official": {
+   "name": "aajeevika.gov.in",
+   "url": "https://aajeevika.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Anganwadi Poshan Status Check Guide: Labh Aur Poshan Tracker Jaankari",
+    "description": "Anganwadi poshan labh, take home ration aur Poshan Tracker se judi jaankari kaise check karein. Kendra karyakarti se sahi sthiti milegi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "anganwadi poshan status, poshan tracker check, anganwadi labh status, poshan aahar status",
+    "hiFaq": [
+     [
+      "anganwadi poshan status ke liye aavedan kahan karein?",
+      "Aavedan official website aajeevika.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for anganwadi poshan status?",
+      "Apply through official website aajeevika.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Anganwadi kendra se bachcho, garbhavati aur dhatri mahilaon ko poshan aahar aur swasthya seva se joda jata hai. Is guide me anganwadi poshan status se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Anganwadi Poshan Status Check Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website aajeevika.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/poshan-tracker-anganwadi-labh-check\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Anganwadi centre connects children, pregnant and lactating women with nutrition food and health services. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Anganwadi Poshan Status Check Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website aajeevika.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/poshan-tracker-anganwadi-labh-check\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "self-help-group-registration-kaise-karein",
+  "category": "mahila",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Self Help Group Registration Kaise Karein: Mahila Samooh Banane Ka Tarika",
+   "en": "How to Register Self Help Group: Way to Form Women Group"
+  },
+  "excerpt": {
+   "hi": "Self Help Group registration aur mahila samooh banane ka tarika, bachat aur bank khata kholne ki jaankari yahan milegi.",
+   "en": "Method of Self Help Group registration and forming women group, savings and opening bank account information is given here."
+  },
+  "tags": [
+   "self help group registration",
+   "mahila samooh kaise banayein",
+   "shg registration process",
+   "swayam sahayata samooh"
+  ],
+  "official": {
+   "name": "aajeevika.gov.in",
+   "url": "https://aajeevika.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Self Help Group Registration Kaise Karein: Mahila Samooh Banane Ka Tarika",
+    "description": "Self Help Group registration aur mahila samooh banane ka tarika, bachat aur bank khata kholne ki jaankari yahan milegi. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "self help group registration, mahila samooh kaise banayein, shg registration process, swayam sahayata samooh",
+    "hiFaq": [
+     [
+      "self help group registration ke liye aavedan kahan karein?",
+      "Aavedan official website aajeevika.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for self help group registration?",
+      "Apply through official website aajeevika.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Swayam sahayata samooh mahilaon ko ek saath bachat karne, bank se judne aur aajeevika badhane ka mauka deta hai. Is guide me self help group registration se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Self Help Group Registration Kaise Karein</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website aajeevika.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/day-nrlm-mahila-swayam-sahayata-samooh\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Self help group gives women opportunity to save together, connect with bank and increase livelihood. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>How to Register Self Help Group</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>aajeevika.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website aajeevika.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/day-nrlm-mahila-swayam-sahayata-samooh\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "fpo-registration-kaise-karein-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "FPO Registration Kaise Karein Guide: Kisan Utpadak Sangathan Banayein",
+   "en": "How to Register FPO Guide: Form Farmer Producer Organisation"
+  },
+  "excerpt": {
+   "hi": "FPO registration, kisan samooh jodna aur company ya society ke roop me panjikaran ki jaankari yahan di gayi hai.",
+   "en": "Information on FPO registration, joining farmer group and registration as company or society is given here."
+  },
+  "tags": [
+   "fpo registration kaise karein",
+   "kisan fpo gathan",
+   "farmer producer organisation registration",
+   "fpo banane ka tarika"
+  ],
+  "official": {
+   "name": "sfacindia.com",
+   "url": "https://sfacindia.com/"
+  },
+  "meta": {
+   "seo": {
+    "title": "FPO Registration Kaise Karein Guide: Kisan Utpadak Sangathan Banayein",
+    "description": "FPO registration, kisan samooh jodna aur company ya society ke roop me panjikaran ki jaankari yahan di gayi hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "fpo registration kaise karein, kisan fpo gathan, farmer producer organisation registration, fpo banane ka tarika",
+    "hiFaq": [
+     [
+      "fpo registration kaise karein ke liye aavedan kahan karein?",
+      "Aavedan official website sfacindia.com ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for fpo registration kaise karein?",
+      "Apply through official website sfacindia.com or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Kisan Utpadak Sangathan banane se kisano ko beej khad saste me aur upaj bechne me behtar bhav milne ki sambhavna badhti hai. Is guide me fpo registration kaise karein se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>FPO Registration Kaise Karein Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>sfacindia.com</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website sfacindia.com par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/kisan-fpo-gathan-yojana\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Forming Farmer Producer Organisation increases chances of cheaper inputs and better price for produce. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>How to Register FPO Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>sfacindia.com</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website sfacindia.com and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/kisan-fpo-gathan-yojana\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "organic-farming-certification-kaise-karein",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Organic Farming Certification Kaise Karein: Jaivik Kheti Praman Patra Guide",
+   "en": "How to Get Organic Farming Certification: Organic Certificate Guide"
+  },
+  "excerpt": {
+   "hi": "Organic farming certification, PGS aur jaivik kheti ke praman patra ki prakriya yahan samjhayi gayi hai. Samooh me judna aasan hota hai.",
+   "en": "Process of organic farming certification, PGS and organic certificate is explained here. Joining in group is easier."
+  },
+  "tags": [
+   "organic farming certification",
+   "jaivik kheti praman patra",
+   "pgs certification india",
+   "organic certificate kaise lein"
+  ],
+  "official": {
+   "name": "pgsindia-ncof.gov.in",
+   "url": "https://pgsindia-ncof.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Organic Farming Certification Kaise Karein: Jaivik Kheti Praman Patra Guide",
+    "description": "Organic farming certification, PGS aur jaivik kheti ke praman patra ki prakriya yahan samjhayi gayi hai. Samooh me judna aasan hota hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "organic farming certification, jaivik kheti praman patra, pgs certification india, organic certificate kaise lein",
+    "hiFaq": [
+     [
+      "organic farming certification ke liye aavedan kahan karein?",
+      "Aavedan official website pgsindia-ncof.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for organic farming certification?",
+      "Apply through official website pgsindia-ncof.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Jaivik kheti me rasayanik khad aur keetnashak ke bina fasal ugayi jati hai aur praman patra se behtar bhav mil sakta hai. Is guide me organic farming certification se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Organic Farming Certification Kaise Karein</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>pgsindia-ncof.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pgsindia-ncof.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/paramparagat-krishi-vikas-yojana-jaivik-kheti\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In organic farming crop is grown without chemical fertiliser and pesticide and certificate can help get better price. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>How to Get Organic Farming Certification</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>pgsindia-ncof.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website pgsindia-ncof.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/paramparagat-krishi-vikas-yojana-jaivik-kheti\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "vermicompost-subsidy-apply-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Vermicompost Subsidy Apply Guide: Kenchua Khad Unit Par Anudan Kaise Lein",
+   "en": "Vermicompost Subsidy Apply Guide: How to Get Subsidy for Vermicompost Unit"
+  },
+  "excerpt": {
+   "hi": "Vermicompost subsidy ke liye aavedan, unit lagane aur jaivik khad bechne ki jaankari yahan milegi. Rajya yojana me dar check karein.",
+   "en": "Information on application for vermicompost subsidy, setting unit and selling organic manure is given here. Check rate in state scheme."
+  },
+  "tags": [
+   "vermicompost subsidy apply",
+   "kenchua khad anudan",
+   "vermicompost unit subsidy",
+   "jaivik khad subsidy"
+  ],
+  "official": {
+   "name": "agriculture.up.gov.in",
+   "url": "https://agriculture.up.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Vermicompost Subsidy Apply Guide: Kenchua Khad Unit Par Anudan Kaise Lein",
+    "description": "Vermicompost subsidy ke liye aavedan, unit lagane aur jaivik khad bechne ki jaankari yahan milegi. Rajya yojana me dar check karein. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "vermicompost subsidy apply, kenchua khad anudan, vermicompost unit subsidy, jaivik khad subsidy",
+    "hiFaq": [
+     [
+      "vermicompost subsidy apply ke liye aavedan kahan karein?",
+      "Aavedan official website agriculture.up.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for vermicompost subsidy apply?",
+      "Apply through official website agriculture.up.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Kenchua khad se khet ki mitti sudharti hai aur gobar ka sahi upyog hokar kisano ko atirikt aamdani bhi ho sakti hai. Is guide me vermicompost subsidy apply se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Vermicompost Subsidy Apply Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website agriculture.up.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/national-mission-natural-farming\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Vermicompost improves farm soil and proper use of dung can also give farmers additional income. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Vermicompost Subsidy Apply Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>agriculture.up.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website agriculture.up.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/national-mission-natural-farming\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "solar-pump-subsidy-apply-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Solar Pump Subsidy Apply Guide: Khet Ke Liye Solar Pump Kaise Lein",
+   "en": "Solar Pump Subsidy Apply Guide: How to Get Solar Pump for Farm"
+  },
+  "excerpt": {
+   "hi": "Solar pump subsidy ke liye aavedan, pump chayan aur installation process ki jaankari yahan di gayi hai. Bijli bill se rahat milti hai.",
+   "en": "Information on application, pump selection and installation process for solar pump subsidy is given here. It gives relief from electricity bill."
+  },
+  "tags": [
+   "solar pump subsidy apply",
+   "solar pump anudan",
+   "khet solar pump yojana",
+   "pm kusum solar pump apply"
+  ],
+  "official": {
+   "name": "pmkusum.mnre.gov.in",
+   "url": "https://pmkusum.mnre.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Solar Pump Subsidy Apply Guide: Khet Ke Liye Solar Pump Kaise Lein",
+    "description": "Solar pump subsidy ke liye aavedan, pump chayan aur installation process ki jaankari yahan di gayi hai. Bijli bill se rahat milti hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "solar pump subsidy apply, solar pump anudan, khet solar pump yojana, pm kusum solar pump apply",
+    "hiFaq": [
+     [
+      "solar pump subsidy apply ke liye aavedan kahan karein?",
+      "Aavedan official website pmkusum.mnre.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for solar pump subsidy apply?",
+      "Apply through official website pmkusum.mnre.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Solar pump se din me sinchai ho jati hai aur diesel ya bijli par nirbharta kam hoti hai, khaaskar door ke kheton me. Is guide me solar pump subsidy apply se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Solar Pump Subsidy Apply Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>pmkusum.mnre.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website pmkusum.mnre.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/pm-kusum-solar-pump-status-shikayat\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>Solar pump allows daytime irrigation and reduces dependence on diesel or electricity, especially in distant fields. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Solar Pump Subsidy Apply Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>pmkusum.mnre.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website pmkusum.mnre.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/pm-kusum-solar-pump-status-shikayat\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ },
+ {
+  "id": "biogas-plant-subsidy-apply-guide",
+  "category": "kisan",
+  "column": "govt",
+  "state": "all",
+  "date": "2026-12-26",
+  "title": {
+   "hi": "Biogas Plant Subsidy Apply Guide: Gobar Gas Plant Par Anudan Kaise Lein",
+   "en": "Biogas Plant Subsidy Apply Guide: How to Get Subsidy for Biogas Plant"
+  },
+  "excerpt": {
+   "hi": "Biogas plant subsidy ke liye aavedan, plant size chayan aur labh ki jaankari yahan milegi. Ghar ke liye saaf indhan milta hai.",
+   "en": "Information on application, plant size selection and benefits for biogas plant subsidy is given here. Clean fuel is available for home."
+  },
+  "tags": [
+   "biogas plant subsidy apply",
+   "gobar gas plant anudan",
+   "biogas subsidy guide",
+   "gobardhan yojana apply"
+  ],
+  "official": {
+   "name": "mnre.gov.in",
+   "url": "https://mnre.gov.in/"
+  },
+  "meta": {
+   "seo": {
+    "title": "Biogas Plant Subsidy Apply Guide: Gobar Gas Plant Par Anudan Kaise Lein",
+    "description": "Biogas plant subsidy ke liye aavedan, plant size chayan aur labh ki jaankari yahan milegi. Ghar ke liye saaf indhan milta hai. Yogyata, dastavej, aavedan ka tarika aur aadhikarik link Hindi me.",
+    "keywords": "biogas plant subsidy apply, gobar gas plant anudan, biogas subsidy guide, gobardhan yojana apply",
+    "hiFaq": [
+     [
+      "biogas plant subsidy apply ke liye aavedan kahan karein?",
+      "Aavedan official website mnre.gov.in ya sambandhit vibhag / bank ke madhyam se karein, kisi anjaan website par jaankari na dein."
+     ],
+     [
+      "Subsidy ya labh kitna milega?",
+      "Rakam aur pratishat rajya aur samay ke hisaab se badalta hai, official portal par vartaman dar check karein."
+     ],
+     [
+      "Aavedan ki sthiti kaise check karein?",
+      "Registration ya aavedan sankhya aur mobile number se official portal par status dekhein, raseed surakshit rakhein."
+     ]
+    ],
+    "enFaq": [
+     [
+      "Where to apply for biogas plant subsidy apply?",
+      "Apply through official website mnre.gov.in or concerned department / bank, do not give details on unknown websites."
+     ],
+     [
+      "How much subsidy or benefit will be given?",
+      "Amount and percentage change by state and time, check current rate on official portal."
+     ],
+     [
+      "How to check application status?",
+      "See status on official portal with registration or application number and mobile number, keep receipt safe."
+     ]
+    ]
+   }
+  },
+  "body": {
+   "hi": "<p>Biogas plant me gobar aur jaivik kachre se gas banti hai jo khana banane me kaam aati hai aur slurry khad ban jati hai. Is guide me biogas plant subsidy apply se judi yogyata, aavedan ka tarika, dastavej aur status check karne ki jaankari saral bhasha me di gayi hai taaki aavedak ko daftar ke chakkar kam lagane padein aur galti ki sambhavna ghate. Koi bhi kadam uthane se pehle official portal par vartaman niyam aur antim tithi jarur dekh lein kyunki yojana ke pravdhan samay samay par badalte rehte hain.</p><h3>Mukhya jaankari</h3><table><tr><th>Vivaran</th><th>Jaankari</th></tr><tr><td>Yojana / Vishay</td><td>Biogas Plant Subsidy Apply Guide</td></tr><tr><td>Aavedan ka madhyam</td><td>Online portal, bank, CSC ya sambandhit vibhag, jaisa official suchna me diya ho</td></tr><tr><td>Subsidy / labh dar</td><td>Official portal par vartaman dar check karein</td></tr><tr><td>Status check</td><td>Registration / aavedan sankhya aur mobile number se</td></tr><tr><td>Official website</td><td>mnre.gov.in</td></tr></table><h3>Kaise karein</h3><ol><li>Sabse pehle official website mnre.gov.in par jayein aur sambandhit yojana ka page kholein.</li><li>Yogyata, shartein aur antim tithi dhyaan se padhein, phir naya registration ya login karein.</li><li>Naam, pata, bank vivaran aur jameen ya samooh se juda vivaran sahi sahi bharein, galat jaankari se aavedan ruk sakta hai.</li><li>Mange gaye dastavej saaf scan karke upload karein aur form submit karke aavedan sankhya surakshit rakhein.</li><li>Samay samay par status check karein, koi kami nikle to sudhaar ka mauka mile to turant poora karein.</li></ol><h3>Zaroori dastavej</h3><p>Aam taur par Aadhaar card, bank passbook ya radd cheque, mobile number, photo, pata praman aur yojana se jude kagaz jaise jameen ke kagaz, samooh passbook ya project report ki jarurat pad sakti hai. Kaun se dastavej anivarya hain ye official suchna me dekhein. Sabhi kagaz par naam aur janm tithi ek jaise hon, bank khata Aadhaar se juda aur sakriya ho, isse DBT ya rin prakriya me deri kam hoti hai.</p><p>Sambandhit: <a href=\"/post/gobardhan-cbg-yojana\">Is vishay par pehle ki vistarit jaankari padhein</a></p><p><b>Dhyaan dein:</b> Subsidy/niyam rajya aur samay ke hisaab se badalte hain, official link par check karein, fees kisi anjaan ko na dein.</p>",
+   "en": "<p>In biogas plant gas is made from dung and organic waste which is used for cooking and slurry becomes manure. This guide gives information about eligibility, application method, documents and status checking in simple language so that applicants face fewer office visits and fewer mistakes. Before taking any step, always check current rules and last date on the official portal because scheme provisions change from time to time and state conditions may differ.</p><h3>Key information</h3><table><tr><th>Detail</th><th>Information</th></tr><tr><td>Scheme / Topic</td><td>Biogas Plant Subsidy Apply Guide</td></tr><tr><td>Application mode</td><td>Online portal, bank, CSC or concerned department, as given in official notice</td></tr><tr><td>Subsidy / benefit rate</td><td>Check current rate on official portal</td></tr><tr><td>Status check</td><td>With registration / application number and mobile number</td></tr><tr><td>Official website</td><td>mnre.gov.in</td></tr></table><h3>How to apply</h3><ol><li>First visit the official website mnre.gov.in and open the related scheme page.</li><li>Read eligibility, conditions and last date carefully, then do new registration or login.</li><li>Fill name, address, bank details and land or group related details correctly, wrong information can stop the application.</li><li>Upload clear scans of required documents, submit the form and keep the application number safe.</li><li>Check status from time to time and complete correction quickly if any shortcoming is shown.</li></ol><h3>Required documents</h3><p>Usually Aadhaar card, bank passbook or cancelled cheque, mobile number, photo, address proof and scheme related papers such as land records, group passbook or project report may be required. See official notice for which documents are mandatory. Name and date of birth should match on all papers and bank account should be Aadhaar linked and active, this reduces delay in DBT or loan process.</p><p>Related: <a href=\"/post/gobardhan-cbg-yojana\">Read earlier detailed information on this topic</a></p><p><b>Please note:</b> Subsidy and rules change according to state and time, check on official link, do not pay fees to any unknown person.</p>"
+  }
+ }
+];
+  NEW.forEach(function (p) { if (!byId[p.id]) window.SITE_POSTS.push(p); });
+})();
