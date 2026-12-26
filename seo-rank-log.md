@@ -264,3 +264,17 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test local PASS: node --check posts.js/posts2.js/posts3.js/app.js/api/render.js, 7186 posts/7186 unique id/7186 unique title, sitemap XML parse 7195, render handler se nayi posts (aadhaar-card-online-aavedan, pm-ujjwala-yojana-patraata-shartein-guide, upi-fraud-saavdhani-bhugtan-aam-galtiyan) 200 + FAQPage + FAQ section, category kisan 200, unknown slug shell 200, vercel.json valid.
 - Speed note: kul post data ab ~41 MB JS hai — homepage load bhaari hoga, aage lazy-load/category split ka kaam zaroori hai.
 - Upload: files taiyaar karke parent ko di gayin — posts2.js, posts3.js (nayi), index.html, app.js, sitemap.xml, api/render.js, vercel.json, seo-rank-log.md browser se GitHub upload karne hain, phir live verify (homepage 7186+, nayi post FAQ). posts.js badla nahi, upload zaroori nahi.
+
+## Run 19 — 27 Dec 2026, ~03:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified + sitemap Success 24 Dec ko ho chuka hai; prerender 26 Dec se live hai, index me samay lag raha hai, jhootha rank daava nahi.
+- Posts kul: 7186 (posts.js 2186 + posts2.js 2500 + posts3.js 2500). Kul post data ~41 MB JS — pehla page khulne se pehle teeno file download+parse hoti thi, mobile par bhaari.
+- Kiya gaya (priority 5 speed — lazy load):
+  1. index.html se posts2.js + posts3.js (~29 MB) ke blocking script tag hataye. Pehla render ab sirf posts.js (2186 post, ~13 MB) se hota hai.
+  2. app.js background lazy loader: pehle render ke baad idle me posts2.js phir posts3.js load hote hain; poora hote hi current page taaza hota hai (count 2186+ se 7186+, search/category poore) — scroll jagah bani rehti hai, input/admin form me likh rahe user ka page nahi badalta.
+  3. Seedha posts2/posts3 wali post khule to prerender content dikhta rehta hai (mitaya nahi jaata), data aate hi asli post render hoti hai; galat slug load ke baad home par jaata hai (pehle jaisa).
+  4. Save-data ya 2G connection par auto-load band — category/search/post/admin khulne par hi baaki post load hote hain, taaki data barbaad na ho.
+  5. Prerender (crawler) pehle jaisa: api/render.js server par teeno file padhta hai, Google ko poora content milta hai. Admin powers/search/chat/tools same.
+  6. Sitemap homepage lastmod 2026-12-27. Cache version 20261227-seo24 -> seo25 (index.html + app.js tools/lazy loader). Script: seo-fix-run19.js (local).
+- Test (local): node --check app.js + api/render.js pass, sitemap XML parse 7195 URL; fake-DOM test pass — homepage pehle 2186+ phir lazy ke baad 7186+, posts2 wali post par prerender bana raha phir SPA post render, galat slug home gaya; render handler se posts2 post 200 + FAQPage, category kisan 200 (729 post link), unknown slug shell 200.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (index.html, app.js, sitemap.xml, seo-rank-log.md), phir live verify.
+- Agla kadam: posts.js (~13 MB) ka split/lazy ya FAQ bachi ~796 purani posts par; 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.

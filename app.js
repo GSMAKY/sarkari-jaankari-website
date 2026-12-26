@@ -402,6 +402,40 @@ function renderState(code) {
 }
 
 
+/* posts2.js + posts3.js (~29 MB, 5000 post) pehle render ke baad
+   background me load hote hain, taaki pehla page sirf posts.js se
+   jaldi khul jaaye. Load poora hote hi current page taaza hota hai —
+   lekin admin form/input me likh rahe user ka kaam nahi bigadta aur
+   scroll jagah bani rehti hai. Cache version index.html ke ?v= ke
+   saath badalna hai. */
+let extraPostsLoaded = false;
+let extraPostsLoading = false;
+function loadExtraPosts() {
+  if (extraPostsLoaded || extraPostsLoading) return;
+  extraPostsLoading = true;
+  const files = ["/posts2.js?v=20261227-seo25", "/posts3.js?v=20261227-seo25"];
+  const next = i => {
+    if (i >= files.length) {
+      extraPostsLoading = false;
+      extraPostsLoaded = true;
+      const ae = document.activeElement;
+      const typing = ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName);
+      if (typing || editingPost) return;
+      const y = window.scrollY || 0;
+      route();
+      if (y > 0) window.scrollTo(0, y);
+      return;
+    }
+    const s = document.createElement("script");
+    s.src = files[i];
+    s.onload = () => next(i + 1);
+    s.onerror = () => { extraPostsLoading = false; };
+    document.head.appendChild(s);
+  };
+  next(0);
+}
+function ensureExtraPosts() { loadExtraPosts(); }
+
 /* tools.js (60 KB) sirf tools page par lazy load hota hai — baaki pages tez.
    Cache version index.html ke ?v= ke saath badalna hai. */
 let toolsLoading = false;
@@ -409,7 +443,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261227-seo24";
+  s.src = "/tools.js?v=20261227-seo25";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -583,6 +617,7 @@ function setPageLd(obj) {
 }
 
 function renderCategory(id) {
+  ensureExtraPosts();
   const c = catById(id);
   if (!c) { history.pushState(null,"","/"); route(); return; }
   const posts = allPosts().filter(p => p.category === id);
@@ -637,6 +672,7 @@ function renderCategory(id) {
 }
 
 function renderSearch(q) {
+  ensureExtraPosts();
   const results = searchPosts(q);
   $("#app").innerHTML = `
     <a class="back-link" href="/">${esc(t().back)}</a>
@@ -658,7 +694,21 @@ function renderSaved() {
 
 function renderPost(id) {
   const p = postById(id);
-  if (!p) { history.pushState(null,"","/"); route(); return; }
+  if (!p) {
+    if (!extraPostsLoaded) {
+      /* Post posts2/posts3 me ho sakti hai — load karke dobara render
+         hoga. Seedha khule prerender page par server wala content
+         tab tak dikhta rahe, use mitao mat. */
+      ensureExtraPosts();
+      const pre = document.querySelector("#app > article:not(.post-page)");
+      if (!pre) {
+        $("#app").innerHTML = '<div class="empty-box">' +
+          (lang === "hi" ? "जानकारी लोड हो रही है…" : "Loading information…") + "</div>";
+      }
+      return;
+    }
+    history.pushState(null,"","/"); route(); return;
+  }
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
   const myTags = new Set((p.tags || []).map(x => String(x).toLowerCase()));
@@ -1415,6 +1465,7 @@ function ccModulePosts(id, posts) {
   return posts.filter(p => p.category === id && postStatus(p) !== "trash");
 }
 async function renderAdminPage() {
+  ensureExtraPosts();
   document.title = at("ccTitle") + " — Sarkari Jankari";
   const app = $("#app");
   if (!supaConfigured) {
@@ -1929,5 +1980,11 @@ route();
 // Database ki post aate hi page taaza ho jayega; na mile to
 // posts.js wali post hi dikhti rahengi. Login session bhi check hoga.
 fetchDbPosts().then(ok => { if (ok) route(); });
+(function scheduleExtraPosts() {
+  const conn = navigator.connection || {};
+  if (conn.saveData || /^(slow-)?2g$/.test(conn.effectiveType || "")) return;
+  if (window.requestIdleCallback) requestIdleCallback(loadExtraPosts, { timeout: 3000 });
+  else setTimeout(loadExtraPosts, 800);
+})();
 fetchSiteSettings();
 checkSession().then(() => { if ((location.hash || "").startsWith("#/admin")) renderAdminPage(); });
