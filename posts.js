@@ -97719,3 +97719,271 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     if (p.id === 'pm-awas-yojana') p.official = { name: 'pmayg.dord.gov.in', url: 'https://pmayg.dord.gov.in' };
   });
 })();
+
+/* DEEPEN-RUN23 (27 Dec 2026): top-100 flagship deepening batch 2 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, kuch excerpt taaza. Tathya official portal/notice se 27 Dec 2026 ko verify. */
+(function () {
+  var D = {
+  "ssc-gd-constable": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>SSC ne 24 December 2026 ko PET/PST ka parinaam jaari kiya. Kul <b>47,295 ummeedvaar</b> (3,638 mahila + 43,657 purush) Detailed Medical Examination (DME) aur Document Verification (DV) ke liye chune gaye hain. DME/DV ka karyakram aur call letter nodal force <b>CRPF</b> apni site crpf.gov.in par jaari karegi — SSC ki site par result PDF me apna roll number dekhein.</p>\n<h3>Chayan ke charan</h3><ol><li>Computer pariksha (CBE) — 10th star ke prashn.</li><li>PET/PST — daud aur sharirik mapdand (lambai, chhati, vajan).</li><li>DME aur DV — medical jaanch aur mool dastavej satyapan.</li></ol>\n<h3>Dastavej taiyaar rakhein</h3><ul><li>10th marksheet/certificate, pehchan patra, photo.</li><li>Aarakshan/niwas praman patra jahan laagu ho.</li><li>Call letter par di gayi suchi hi antim hai — wahi lekar jayein.</li></ul>\n<h3>Aam galtiyaan</h3><ul><li>PET/PST pass hone ko final selection samajhna — DME/DV aur final merit baaki hai.</li><li>Medical/DV ki tareekh ke liye sirf social media dekhna — crpf.gov.in aur ssc.gov.in hi official hain.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/agniveer-army\">Agniveer Army</a>, <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/up-police-si-bharti\">UP Police SI</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko SSC ke 24 December 2026 ke PET/PST parinaam notice se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>SSC declared the PET/PST result on 24 December 2026. A total of <b>47,295 candidates</b> (3,638 female + 43,657 male) are shortlisted for the Detailed Medical Examination (DME) and Document Verification (DV). The nodal force <b>CRPF</b> will publish the DME/DV schedule and call letters on crpf.gov.in — check your roll number in the result PDF on the SSC site.</p>\n<h3>Selection stages</h3><ol><li>Computer Based Examination (CBE) at Class 10 level.</li><li>PET/PST — race and physical standards (height, chest, weight).</li><li>DME and DV — medical examination and verification of original documents.</li></ol>\n<h3>Keep documents ready</h3><ul><li>Class 10 marksheet/certificate, photo ID, photographs.</li><li>Reservation/domicile certificates where applicable.</li><li>The list on your call letter is final — carry exactly that.</li></ul>\n<h3>Common mistakes</h3><ul><li>Treating PET/PST qualification as final selection — DME/DV and final merit remain.</li><li>Relying on social media for medical/DV dates — only crpf.gov.in and ssc.gov.in are official.</li></ul>\n<p>Related: <a href=\"/post/agniveer-army\">Agniveer Army</a>, <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/up-police-si-bharti\">UP Police SI</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against SSC's PET/PST result notice of 24 December 2026.</p>",
+    "excerptHi": "SSC GD 2026 PET/PST result 24 Dec ko aaya: 47,295 ummeedvaar DME/DV ke liye chune gaye. Agla charan CRPF medical aur document verification hai.",
+    "excerptEn": "SSC GD 2026 PET/PST result came on 24 Dec: 47,295 candidates shortlisted for DME/DV. Next stage is CRPF medical and document verification.",
+    "faqHi": [
+      [
+        "SSC GD PET/PST result ke baad agla charan kya hai?",
+        "DME (medical) aur DV (dastavej satyapan). Karyakram aur call letter CRPF ki site crpf.gov.in par aayega."
+      ],
+      [
+        "SSC GD me kitne ummeedvaar DME/DV ke liye chune gaye?",
+        "24 December 2026 ke parinaam me kul 47,295 — 3,638 mahila aur 43,657 purush."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What is the next stage after the SSC GD PET/PST result?",
+        "DME (medical) and DV (document verification). The schedule and call letters will be on CRPF's site crpf.gov.in."
+      ],
+      [
+        "How many candidates are shortlisted for SSC GD DME/DV?",
+        "47,295 in total in the 24 December 2026 result — 3,638 female and 43,657 male."
+      ]
+    ]
+  },
+  "ssc-cgl": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>CGL 2026 ki Tier-I pariksha ho chuki hai, lekin <b>Tier-I ka parinaam aur Tier-II ki tareekh abhi ghoshit nahi hui hai</b>. Vigyapan me Tier-II December 2026 me prastavit tha — ye sirf tentative tha. Koi coaching/site pakki tareekh bataye to use tab tak na maanein jab tak ssc.gov.in par notice na aaye.</p>\n<h3>Tier-II me kya hota hai?</h3><ul><li>Paper-I sabke liye anivarya hai.</li><li>Paper-II Junior Statistical Officer (JSO) padon ke liye, Paper-III Assistant Audit/Accounts Officer padon ke liye hota hai.</li><li>Sirf Tier-I pass karne wale hi Tier-II me baithte hain; final chayan mukhya roop se Tier-II ke ankon par hota hai.</li></ul>\n<h3>Abhi kya karein?</h3><ol><li>ssc.gov.in par apna login aur registered mobile number chalu rakhein.</li><li>Tier-I parinaam aate hi cut-off aur Tier-II notice wahi dekhein.</li><li>Pad-preference aur dastavej (graduation marksheet, aarakshan praman) taiyaar rakhein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Tentative calendar ko pakki tareekh samajhkar yatra/chhutti ki yojana banana.</li><li>Graduation antim varsh ki shart vigyapan se na milana — pad-wise yogyata alag hoti hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/upsssc-pet\">UPSSSC PET</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko SSC ke CGL 2026 vigyapan aur notice board ki sthiti se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The CGL 2026 Tier-I exam is over, but the <b>Tier-I result and Tier-II dates have not been announced yet</b>. The notice had placed Tier-II tentatively in December 2026 — that was only tentative. Do not trust any fixed date from coaching sites until a notice appears on ssc.gov.in.</p>\n<h3>What is in Tier-II?</h3><ul><li>Paper-I is compulsory for everyone.</li><li>Paper-II is for Junior Statistical Officer (JSO) posts and Paper-III for Assistant Audit/Accounts Officer posts.</li><li>Only Tier-I qualifiers sit in Tier-II; final selection rests mainly on Tier-II marks.</li></ul>\n<h3>What to do now</h3><ol><li>Keep your ssc.gov.in login and registered mobile number active.</li><li>When the Tier-I result comes, check the cut-off and Tier-II notice there itself.</li><li>Keep post preferences and documents (graduation marksheets, reservation certificates) ready.</li></ol>\n<h3>Common mistakes</h3><ul><li>Planning travel/leave treating the tentative calendar as a fixed date.</li><li>Not matching the final-year graduation condition with the notice — eligibility differs by post.</li></ul>\n<p>Related: <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/upsssc-pet\">UPSSSC PET</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against SSC's CGL 2026 notice and notice-board status.</p>",
+    "excerptHi": "SSC CGL 2026 Tier-I ho chuki hai, parinaam aur Tier-II tareekh abhi ghoshit nahi. Graduate padon ki yogyata, fees aur chayan yahan samjhein.",
+    "excerptEn": "SSC CGL 2026 Tier-I is over; the result and Tier-II dates are not announced yet. Understand eligibility, fee and selection for graduate posts here.",
+    "faqHi": [
+      [
+        "SSC CGL Tier-II ki tareekh kya hai?",
+        "27 December 2026 tak SSC ne Tier-II ki tareekh ghoshit nahi ki hai. Vigyapan me December 2026 tentative tha; pakki tareekh ssc.gov.in ke notice se hi maanein."
+      ],
+      [
+        "SSC CGL me final chayan kis par hota hai?",
+        "Mukhya roop se Tier-II ke ankon par. Tier-I sirf shortlist karta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What is the SSC CGL Tier-II date?",
+        "As of 27 December 2026 SSC has not announced Tier-II dates. December 2026 in the notice was tentative; trust only the notice on ssc.gov.in."
+      ],
+      [
+        "What decides final selection in SSC CGL?",
+        "Mainly Tier-II marks. Tier-I only shortlists candidates."
+      ]
+    ]
+  },
+  "rrb-ntpc": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>NTPC Undergraduate (CEN 07/2026) ki CBT-1 pariksha <b>2, 4, 5, 6, 7, 8, 9 aur 11 January 2027</b> ko prastavit hai (RRB ka 8 December 2026 ka tentative schedule notice). Exam city slip pariksha se lagbhag 10 din pehle aur e-call letter lagbhag 4 din pehle rrb.indianrailways.gov.in par apne RRB zone se milega.</p>\n<h3>Pariksha ke din ke niyam</h3><ul><li>e-call letter ke saath mool photo pehchan patra le jayein; Aadhaar biometric satyapan ho sakta hai, isliye Aadhaar saath rakhein.</li><li>Reporting time call letter par hota hai — der se aane par pravesh nahi milta.</li><li>Mobile, smart watch aur electronic upkaran pariksha kendra me varjit hain.</li></ul>\n<h3>Aage ke charan</h3><p>CBT-1 ke baad CBT-2, fir pad ke hisaab se typing skill test / computer based aptitude test jahan laagu ho, dastavej satyapan aur medical hota hai. Graduate star ki bharti alag CEN se aati hai.</p>\n<h3>Aam galtiyaan</h3><ul><li>Ek se zyada RRB zone me form bharna — aavedan radd ho sakta hai.</li><li>City slip ko admit card samajhna — dono alag hain, e-call letter hi pravesh patra hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/upsssc-pet\">UPSSSC PET</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko RRB ke 8 December 2026 ke CBT-1 schedule notice se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The NTPC Undergraduate (CEN 07/2026) CBT-1 is tentatively scheduled on <b>2, 4, 5, 6, 7, 8, 9 and 11 January 2027</b> (RRB's tentative schedule notice of 8 December 2026). The exam city slip comes about 10 days before your exam and the e-call letter about 4 days before, from your RRB zone on rrb.indianrailways.gov.in.</p>\n<h3>Exam-day rules</h3><ul><li>Carry the e-call letter with an original photo ID; Aadhaar biometric verification may be done, so carry Aadhaar.</li><li>Reporting time is on the call letter — late entry is not allowed.</li><li>Mobiles, smart watches and electronic gadgets are banned in the exam centre.</li></ul>\n<h3>Later stages</h3><p>After CBT-1 comes CBT-2, then typing skill test / computer based aptitude test where applicable by post, document verification and medical. Graduate-level recruitment comes under a separate CEN.</p>\n<h3>Common mistakes</h3><ul><li>Applying to more than one RRB zone — applications can be rejected.</li><li>Mistaking the city slip for the admit card — they are different; the e-call letter is the entry pass.</li></ul>\n<p>Related: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/upsssc-pet\">UPSSSC PET</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against RRB's CBT-1 schedule notice of 8 December 2026.</p>",
+    "excerptHi": "RRB NTPC Undergraduate (CEN 07/2026) CBT-1 2 se 11 January 2027 ke beech 8 din hogi. City slip aur e-call letter ki jaankari yahan hai.",
+    "excerptEn": "RRB NTPC Undergraduate (CEN 07/2026) CBT-1 will be held on 8 days between 2 and 11 January 2027. City slip and e-call letter details here.",
+    "faqHi": [
+      [
+        "RRB NTPC CBT-1 ki tareekhein kya hain?",
+        "Undergraduate (CEN 07/2026) CBT-1 2, 4, 5, 6, 7, 8, 9 aur 11 January 2027 ko prastavit hai. Apni tareekh city slip/e-call letter par dekhein."
+      ],
+      [
+        "City slip aur admit card me kya antar hai?",
+        "City slip sirf pariksha shahar batati hai; pravesh e-call letter (admit card) se milta hai jo pariksha se lagbhag 4 din pehle aata hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What are the RRB NTPC CBT-1 dates?",
+        "Undergraduate (CEN 07/2026) CBT-1 is tentatively on 2, 4, 5, 6, 7, 8, 9 and 11 January 2027. Your own date is on the city slip/e-call letter."
+      ],
+      [
+        "What is the difference between the city slip and admit card?",
+        "The city slip only tells the exam city; entry is through the e-call letter (admit card), which comes about 4 days before the exam."
+      ]
+    ]
+  },
+  "ibps-clerk": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>IBPS ne 23 December 2026 ke corrigendum se CRP CSA-XVI ke sanketik (indicative) pad <b>11,663 se badhakar 14,353</b> kar diye hain. Mains pariksha <b>aaj 27 December 2026</b> ko hai — 160 prashn, 200 ank, 125 minute, chaar section alag-alag samay ke saath. Prelims ke ank final chayan me nahi judte; sirf mains ke ank par bank allotment hota hai, jo asthayi roop se March 2027 me prastavit hai. Prelims score 30 December 2026 tak ibps.in par dekha ja sakta hai.</p>\n<h3>Mains ke baad kya?</h3><ol><li>Mains parinaam ibps.in par aayega — tareekh abhi ghoshit nahi hai.</li><li>Provisional allotment bankon dwara antim roop se batayi gayi riktion par hoga; 14,353 sanketik sankhya hai, pakki nahi.</li><li>Allotment ke baad dastavej satyapan aur bhasha pariksha (jahan laagu) bank ke star par hoti hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Prelims ank ko final merit me jodna — niyam ke hisaab se sirf mains ank maanya hai.</li><li>Pad badhne ki khabar par kisi ko paise dena — allotment sirf merit aur riktion par hota hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/rrb-ntpc\">RRB NTPC</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan savdhani</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko IBPS ke 23 December 2026 ke corrigendum aur CRP CSA-XVI notice se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>By its corrigendum of 23 December 2026, IBPS raised the indicative CRP CSA-XVI vacancies from <b>11,663 to 14,353</b>. The mains exam is <b>today, 27 December 2026</b> — 160 questions, 200 marks, 125 minutes, four separately timed sections. Prelims marks do not count for final selection; bank allotment is on mains marks only and is tentatively planned for March 2027. Prelims scores can be seen on ibps.in till 30 December 2026.</p>\n<h3>What after mains?</h3><ol><li>The mains result will come on ibps.in — no date announced yet.</li><li>Provisional allotment will follow the actual vacancies finally reported by banks; 14,353 is indicative, not final.</li><li>After allotment, document verification and the language test (where applicable) happen at the bank level.</li></ol>\n<h3>Common mistakes</h3><ul><li>Adding prelims marks to final merit — by rule only mains marks count.</li><li>Paying anyone after the vacancy-increase news — allotment is only on merit and vacancies.</li></ul>\n<p>Related: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/rrb-ntpc\">RRB NTPC</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan caution</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against IBPS's corrigendum of 23 December 2026 and the CRP CSA-XVI notice.</p>",
+    "excerptHi": "IBPS Clerk 2026 ke pad 11,663 se badhkar 14,353 hue, mains pariksha 27 Dec 2026 ko hai. Sirf mains ank par allotment hoga.",
+    "excerptEn": "IBPS Clerk 2026 vacancies rose from 11,663 to 14,353; mains is on 27 Dec 2026. Allotment will be on mains marks only.",
+    "faqHi": [
+      [
+        "IBPS Clerk 2026 me kul kitne pad hain?",
+        "23 December 2026 ke corrigendum ke baad sanketik pad 14,353 hain. Antim allotment bankon ki asal riktion par hoga."
+      ],
+      [
+        "Kya prelims ke ank final chayan me judte hain?",
+        "Nahi. Prelims sirf shortlist karta hai; final allotment sirf mains ke ankon par hota hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How many IBPS Clerk 2026 posts are there?",
+        "Indicative vacancies are 14,353 after the 23 December 2026 corrigendum. Final allotment follows banks' actual vacancies."
+      ],
+      [
+        "Do prelims marks count in final selection?",
+        "No. Prelims only shortlists; final allotment is on mains marks only."
+      ]
+    ]
+  },
+  "upsssc-pet": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PET 2026 ki pariksha 25, 30 October aur 1 November 2026 ko ho chuki hai. <b>Parinaam/scorecard abhi ghoshit nahi hua hai</b> aur aayog ne parinaam ki tareekh bhi nahi di hai — scorecard upsssc.gov.in par registration number aur janm tithi se milega.</p>\n<h3>Score ka upyog kaise hota hai?</h3><ul><li>PET score parinaam ghoshna se <b>3 saal tak maanya</b> rehta hai (28 April 2025 ke shasanadesh ke anusaar).</li><li>Ek se adhik maanya score hon to sabse adhik normalized score liya jata hai.</li><li>Har pad-bharti ke liye alag aavedan karna hota hai; PET score ke aadhar par mukhya pariksha ke liye shortlist hota hai — PET khud koi naukri nahi deta.</li></ul>\n<h3>Abhi kya karein?</h3><ol><li>OTR vivaran aur registered mobile/email taaza rakhein.</li><li>upsssc.gov.in ke notice board par parinaam aur nayi bhartiyan dekhte rahein.</li><li>Score aane par apni shreni ke hisaab se pad-bhartiyon ki yogyata pehle se jaanch lein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>PET pass ko sarkari naukri pakki samajhna.</li><li>Scorecard ki nakli PDF/link par paise ya OTP dena — score sirf official site par milta hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/up-police-si-bharti\">UP Police SI</a>, <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UPSSSC ke PET 2026 vigyapan (16-Exam/2026) aur notice board ki sthiti se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The PET 2026 exam was held on 25 and 30 October and 1 November 2026. The <b>result/scorecard has not been declared yet</b> and the Commission has given no result date — the scorecard will be on upsssc.gov.in with registration number and date of birth.</p>\n<h3>How is the score used?</h3><ul><li>The PET score stays valid for <b>3 years from the result declaration</b> (as per the government order of 28 April 2025).</li><li>If you hold more than one valid score, the highest normalised score is taken.</li><li>You must apply separately for each post recruitment; the PET score shortlists you for the main exam — PET itself gives no job.</li></ul>\n<h3>What to do now</h3><ol><li>Keep OTR details and registered mobile/email updated.</li><li>Watch the notice board on upsssc.gov.in for the result and new recruitments.</li><li>When the score comes, check post-wise eligibility for your category in advance.</li></ol>\n<h3>Common mistakes</h3><ul><li>Treating PET qualification as a confirmed government job.</li><li>Giving money or OTP for a fake scorecard PDF/link — the score is only on the official site.</li></ul>\n<p>Related: <a href=\"/post/up-police-si-bharti\">UP Police SI</a>, <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against UPSSSC's PET 2026 advertisement (16-Exam/2026) and notice-board status.</p>",
+    "excerptHi": "UPSSSC PET 2026 pariksha ho chuki hai, parinaam abhi nahi aaya. Score parinaam se 3 saal maanya rahega; upyog ka tareeka yahan samjhein.",
+    "excerptEn": "UPSSSC PET 2026 exam is over and the result is awaited. The score will be valid for 3 years from the result; understand how it is used here.",
+    "faqHi": [
+      [
+        "UPSSSC PET 2026 ka parinaam kab aayega?",
+        "27 December 2026 tak aayog ne parinaam ki tareekh ghoshit nahi ki hai. Scorecard upsssc.gov.in par milega."
+      ],
+      [
+        "PET score kitne saal maanya rehta hai?",
+        "Parinaam ghoshna ki tareekh se 3 saal tak. Ek se adhik score hon to sabse adhik normalized score liya jata hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the UPSSSC PET 2026 result come?",
+        "As of 27 December 2026 the Commission has announced no result date. The scorecard will be on upsssc.gov.in."
+      ],
+      [
+        "For how many years is the PET score valid?",
+        "Three years from the result declaration date. With multiple scores, the highest normalised score is taken."
+      ]
+    ]
+  },
+  "agniveer-army": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>2026 cycle ki final merit suchiyan zone/ARO ke hisaab se joinindianarmy.nic.in par jaari ho rahi hain — har ARO ki suchi alag PDF me aati hai, isliye sirf apne ARO ki suchi me roll number dekhein. Reporting/enrolment ke nirdesh sambandhit bharti karyalaya dega.</p>\n<h3>Seva ki shartein saaf samjhein</h3><ul><li>Agniveer seva <b>4 saal</b> ki hoti hai; ye sthayi naukri ka vaada nahi hai.</li><li>4 saal baad har batch ke adhiktam <b>25% tak</b> Agniveer merit aur sangathan ki zaroorat par niyamit seva me liye ja sakte hain.</li><li>Package pehle saal ₹30,000 mahina se shuru hokar chauthe saal ₹40,000 tak jata hai; iska ek hissa Seva Nidhi kosh me jama hota hai jo seva poori hone par milta hai.</li></ul>\n<h3>Chayan ke charan</h3><ol><li>Online Common Entrance Exam (CEE).</li><li>Bharti rally — sharirik fitness (PFT), sharirik map (PMT), dastavej aur medical.</li><li>Final merit suchi ARO-wise.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>CEE shortlist ko final selection samajhna.</li><li>Bharti ke naam par kisi ko paise dena — chayan sirf merit par hota hai, shikayat official portal par karein.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/up-police-si-bharti\">UP Police SI</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko joinindianarmy.nic.in par jaari final merit suchiyon aur Agnipath niyamon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Final merit lists for the 2026 cycle are being published zone/ARO-wise on joinindianarmy.nic.in — each ARO's list is a separate PDF, so check your roll number only in your own ARO's list. Reporting/enrolment instructions will come from your recruiting office.</p>\n<h3>Understand the service terms clearly</h3><ul><li>Agniveer service is for <b>4 years</b>; it is not a promise of a permanent job.</li><li>After 4 years, up to <b>25% of each batch</b> may be taken into regular service on merit and organisational need.</li><li>The package starts at ₹30,000 a month in the first year and rises to ₹40,000 in the fourth; part of it goes into the Seva Nidhi corpus paid on completion of service.</li></ul>\n<h3>Selection stages</h3><ol><li>Online Common Entrance Exam (CEE).</li><li>Recruitment rally — physical fitness (PFT), physical measurement (PMT), documents and medical.</li><li>Final merit list, ARO-wise.</li></ol>\n<h3>Common mistakes</h3><ul><li>Treating the CEE shortlist as final selection.</li><li>Paying anyone for recruitment — selection is on merit only; complain on the official portal.</li></ul>\n<p>Related: <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/up-police-si-bharti\">UP Police SI</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the final merit lists on joinindianarmy.nic.in and Agnipath rules.</p>",
+    "excerptHi": "Agniveer Army 2026 final merit suchiyan ARO-wise jaari ho rahi hain. 4 saal seva, 25% tak niyamit chayan aur package ki shartein yahan samjhein.",
+    "excerptEn": "Agniveer Army 2026 final merit lists are being released ARO-wise. Understand the 4-year service, up to 25% regular retention and package here.",
+    "faqHi": [
+      [
+        "Agniveer seva kitne saal ki hoti hai?",
+        "4 saal ki. Uske baad har batch ke adhiktam 25% tak Agniveer merit par niyamit seva me liye ja sakte hain."
+      ],
+      [
+        "Final merit suchi kahan dekhein?",
+        "joinindianarmy.nic.in par apne zone/ARO ki PDF suchi me roll number khojein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How long is Agniveer service?",
+        "Four years. After that, up to 25% of each batch may be taken into regular service on merit."
+      ],
+      [
+        "Where do I check the final merit list?",
+        "Search your roll number in your zone/ARO PDF list on joinindianarmy.nic.in."
+      ]
+    ]
+  },
+  "ctet": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>CTET ka 22va sanskaran 12–13 December 2026 ko ho gaya hai. <b>Answer key aur parinaam ki tareekh CBSE ne abhi ghoshit nahi ki hai</b> — dono ctet.nic.in par aayenge, kisi aur site ki tareekh par bharosa na karein.</p>\n<h3>Pass hone ke niyam</h3><ul><li>Har paper 150 ank ka hota hai; <b>60% ya adhik (90/150)</b> par TET pass maana jata hai.</li><li>CTET certificate ki vaidhata <b>aajeevan (lifetime)</b> hai, sabhi shreniyon ke liye.</li><li>Prayas (attempt) ki koi seema nahi hai — ank sudharne ke liye dobara de sakte hain.</li><li>Marksheet aur certificate DigiLocker me milte hain.</li></ul>\n<h3>Certificate kahan kaam aata hai?</h3><p>Kendriya Vidyalaya, Navodaya Vidyalaya aur kendra shasit pradeshon ke schoolon samet kai teacher bhartiyon me CTET maanga jata hai. Rajya ki bharti me rajya ka TET bhi laagu ho sakta hai — vigyapan padhein.</p>\n<h3>Aam galtiyaan</h3><ul><li>CTET pass ko naukri pakki samajhna — ye sirf patraata hai, bharti alag se hoti hai.</li><li>Paper I (kaksha 1–5) aur Paper II (kaksha 6–8) ki yogyata ulta bharna.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/digilocker\">DigiLocker</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko CBSE ke CTET suchna-pustika (22va sanskaran) aur ctet.nic.in ki sthiti se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The 22nd edition of CTET was held on 12–13 December 2026. <b>CBSE has not announced answer-key or result dates yet</b> — both will come on ctet.nic.in; do not trust dates on other sites.</p>\n<h3>Passing rules</h3><ul><li>Each paper is of 150 marks; <b>60% or more (90/150)</b> is treated as TET pass.</li><li>The CTET certificate is valid for <b>life</b>, for all categories.</li><li>There is no limit on attempts — you may reappear to improve your score.</li><li>Marksheet and certificate are issued in DigiLocker.</li></ul>\n<h3>Where does the certificate count?</h3><p>CTET is asked for in many teacher recruitments including Kendriya Vidyalayas, Navodaya Vidyalayas and UT schools. State recruitments may also apply the state TET — read the notification.</p>\n<h3>Common mistakes</h3><ul><li>Treating CTET qualification as a confirmed job — it is only eligibility; recruitment is separate.</li><li>Mixing up Paper I (Classes 1–5) and Paper II (Classes 6–8) eligibility.</li></ul>\n<p>Related: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/digilocker\">DigiLocker</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against CBSE's CTET information bulletin (22nd edition) and ctet.nic.in status.</p>",
+    "excerptHi": "CTET 22va sanskaran 12–13 Dec 2026 ko hua, answer key/parinaam tareekh abhi ghoshit nahi. 90/150 pass ank aur lifetime certificate samjhein.",
+    "excerptEn": "CTET 22nd edition was held on 12–13 Dec 2026; answer-key/result dates are not announced. Understand the 90/150 pass mark and lifetime certificate.",
+    "faqHi": [
+      [
+        "CTET me pass hone ke liye kitne ank chahiye?",
+        "Har paper me 60% ya adhik, arthaat 150 me se 90 ank."
+      ],
+      [
+        "CTET certificate kitne saal maanya hai?",
+        "Aajeevan (lifetime), sabhi shreniyon ke liye. Prayas ki bhi koi seema nahi hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How many marks are needed to pass CTET?",
+        "60% or more in each paper, that is 90 out of 150 marks."
+      ],
+      [
+        "For how long is the CTET certificate valid?",
+        "For life, for all categories. There is also no limit on attempts."
+      ]
+    ]
+  },
+  "sukanya-samriddhi": {
+    "hi": "<h3>Byaj dar ki taaza sthiti</h3><p>Vitt Mantralaya ke 30 September 2026 ke aadesh se October–December 2026 timahi me Sukanya Samriddhi dar <b>8.2% saalana</b> bani hui hai. Dar har timahi badal sakti hai — January–March 2027 ki dar aate hi is post ko taaza kiya jayega; jama se pehle post office/bank me vartamaan dar confirm karein.</p>\n<h3>Khata ke mukhya niyam</h3><ul><li>Saal me kam se kam <b>₹250</b> aur adhiktam <b>₹1,50,000</b> jama; jama khata khulne se 15 saal tak hota hai.</li><li>Khata 21 saal me paripakv hota hai; beti ke 18 saal ya 10th pass hone par padhai ke liye jama rakam ka 50% tak nikala ja sakta hai.</li><li>Kisi saal ₹250 na jama ho to khata nishkriya ho jata hai — jurmana dekar use dobara chalu kiya ja sakta hai.</li><li>Jama, byaj aur paripakvata rakam par aaykar chhoot ke niyam laagu hote hain (80C seema ke andar).</li></ul>\n<h3>Aam galtiyaan</h3><ul><li>Ek parivar me do se adhik betiyon ke khate kholne ki koshish (judwa/triplet ki sthiti me niyam alag hai).</li><li>Byaj dar ko hamesha ke liye pakka samajhna — dar timahi ke hisaab se badalti hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala Yojana</a>, <a href=\"/post/ppf-khata\">PPF Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Vitt Mantralaya ke 30 September 2026 ke chhoti bachat dar aadesh se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest interest-rate status</h3><p>By the Finance Ministry order of 30 September 2026, the Sukanya Samriddhi rate stays <b>8.2% per year</b> for the October–December 2026 quarter. The rate can change every quarter — confirm the current rate at the post office/bank before depositing.</p>\n<h3>Main account rules</h3><ul><li>Deposit at least <b>₹250</b> and at most <b>₹1,50,000</b> a year; deposits run for 15 years from opening.</li><li>The account matures in 21 years; up to 50% of the balance can be withdrawn for education after the girl turns 18 or passes Class 10.</li><li>If ₹250 is not deposited in a year, the account becomes inactive — it can be revived with a penalty.</li><li>Income-tax exemption rules apply to deposits, interest and maturity (within the 80C limit).</li></ul>\n<h3>Common mistakes</h3><ul><li>Trying to open accounts for more than two girls in one family (twins/triplets have separate rules).</li><li>Treating the interest rate as fixed forever — it changes quarterly.</li></ul>\n<p>Related: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala Yojana</a>, <a href=\"/post/ppf-khata\">PPF Account</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Finance Ministry small-savings rate order of 30 September 2026.</p>",
+    "faqHi": [
+      [
+        "Sukanya Samriddhi me abhi byaj dar kitni hai?",
+        "October–December 2026 timahi me 8.2% saalana. Dar har timahi sarkar tay karti hai, isliye jama se pehle confirm karein."
+      ],
+      [
+        "Ek saal ₹250 jama na ho to kya hoga?",
+        "Khata nishkriya ho jata hai. Jurmana aur baki nyoonatam jama dekar use dobara chalu kiya ja sakta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What is the current Sukanya Samriddhi interest rate?",
+        "8.2% per year for the October–December 2026 quarter. The government sets it quarterly, so confirm before depositing."
+      ],
+      [
+        "What if ₹250 is not deposited in a year?",
+        "The account becomes inactive. It can be revived by paying the penalty and the pending minimum deposit."
+      ]
+    ]
+  },
+  "pm-matru-vandana": {
+    "hi": "<h3>Kist ki shartein saaf samjhein</h3><ul><li><b>Pehla bachcha:</b> ₹3,000 garbhavastha panjikaran aur jaanch (ANC) par, ₹2,000 janm panjikaran aur 14 hafte tak ke teekakaran ke baad — kul ₹5,000.</li><li><b>Dusra bachcha beti ho to:</b> ₹6,000 ek kist me, jab garbhavastha panjikaran, beti ka janm panjikaran aur 14 hafte tak ka teekakaran poora ho. Ye labh 1 April 2022 ke baad janmi dusri beti par laagu hai.</li><li>Paisa maa ke apne Aadhaar-seeded bank/post office khate me DBT se aata hai.</li></ul>\n<h3>Panjikaran kab tak?</h3><p>Garbhavastha ka panjikaran jald karayein; aavedan janm ke <b>270 din ke andar</b> tak kiya ja sakta hai. Aavedan Anganwadi/ASHA ke maadhyam se ya official portal pmmvy.wcd.gov.in par hota hai.</p>\n<h3>Kaun apatra hai?</h3><p>Kendra/rajya sarkar ya PSU me niyamit naukri wali mahila, ya kisi kanoon ke tahat aisa hi labh paane wali mahila is yojana ke liye patra nahi hoti. Yojana Odisha aur Telangana me kendra ke roop me laagu nahi hai kyunki wahan rajya ki apni yojana hai.</p>\n<h3>Aam galtiyaan</h3><ul><li>Bank khate me Aadhaar seed/DBT band hona — kist atak jaati hai.</li><li>MCP card aur teekakaran record adhoora rakhna.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala Yojana</a>, <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Mahila evam Baal Vikas Mantralaya/PIB aur Sansad me diye sarkari uttaron se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Understand the instalment conditions</h3><ul><li><b>First child:</b> ₹3,000 on pregnancy registration and antenatal check-up (ANC), ₹2,000 after birth registration and immunisation up to 14 weeks — ₹5,000 in total.</li><li><b>Second child is a girl:</b> ₹6,000 in one instalment once pregnancy registration, the girl's birth registration and immunisation up to 14 weeks are complete. This applies to second girls born on or after 1 April 2022.</li><li>Money comes by DBT into the mother's own Aadhaar-seeded bank/post office account.</li></ul>\n<h3>By when to register?</h3><p>Register the pregnancy early; the application can be made up to <b>270 days after childbirth</b>. Apply through the Anganwadi/ASHA worker or on the official portal pmmvy.wcd.gov.in.</p>\n<h3>Who is ineligible?</h3><p>Women in regular Central/State government or PSU employment, or receiving a similar benefit under any law, are not eligible. The scheme is not implemented centrally in Odisha and Telangana as they run their own schemes.</p>\n<h3>Common mistakes</h3><ul><li>Aadhaar seeding/DBT inactive in the bank account — the instalment gets stuck.</li><li>Incomplete MCP card and immunisation records.</li></ul>\n<p>Related: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala Yojana</a>, <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Ministry of Women and Child Development/PIB and government answers in Parliament.</p>",
+    "faqHi": [
+      [
+        "Matru Vandana me dusri beti par kitna milta hai?",
+        "₹6,000 ek kist me, jab panjikaran, janm panjikaran aur 14 hafte tak ka teekakaran poora ho. Ye 1 April 2022 ke baad janmi dusri beti par laagu hai."
+      ],
+      [
+        "Aavedan kab tak kar sakte hain?",
+        "Janm ke 270 din ke andar tak. Garbhavastha panjikaran jald karana behtar hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much is given for a second girl in Matru Vandana?",
+        "₹6,000 in one instalment once registration, birth registration and immunisation up to 14 weeks are complete. It applies to second girls born on or after 1 April 2022."
+      ],
+      [
+        "By when can one apply?",
+        "Up to 270 days after childbirth. Early pregnancy registration is better."
+      ]
+    ]
+  },
+  "kanya-sumangala-up": {
+    "hi": "<h3>Har charan ka samay dhyaan dein</h3><ul><li>Charan 1 (janm, ₹5,000): beti ke 1 saal ki hone se pehle aavedan karein.</li><li>Charan 2 (poora teekakaran, ₹2,000): 1 se 2 saal ki umr me.</li><li>Charan 3/4/5 (kaksha 1/6/9, ₹3,000/₹3,000/₹5,000): pravesh wale satra me hi aavedan karein.</li><li>Charan 6 (₹7,000): 10th/12th ke baad degree ya kam se kam 2 saal ke diploma me pravesh par.</li></ul>\n<h3>2026 ka naya niyam</h3><p>Ab <b>har charan me aay praman patra anivarya</b> hai — uska number online e-District record se jaancha jata hai. Parivar ki saalana aay ₹3 lakh tak, UP ka sthayi nivas aur ek parivar me adhiktam 2 betiyon ko labh — ye shartein bani hui hain.</p>\n<h3>Aavedan steps</h3><ol><li>mksy.up.gov.in par Citizen Services Portal kholein.</li><li>Registration karke sahi charan chunein aur dastavej upload karein.</li><li>Aay praman patra number sahi bharein; sthiti portal par dekhte rahein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Charan ki umr/satra nikal jaane ke baad aavedan karna.</li><li>Purani jaankari par ₹15,000 kul samajhna — 2024-25 se kul ₹25,000 hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a>, <a href=\"/post/pm-matru-vandana\">PM Matru Vandana</a>, <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko official portal mksy.up.gov.in ke niyamon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Mind the timing of each stage</h3><ul><li>Stage 1 (birth, ₹5,000): apply before the girl turns 1.</li><li>Stage 2 (full immunisation, ₹2,000): at age 1 to 2 years.</li><li>Stages 3/4/5 (Class 1/6/9, ₹3,000/₹3,000/₹5,000): apply in the admission session itself.</li><li>Stage 6 (₹7,000): on admission to a degree or a diploma of at least 2 years after Class 10/12.</li></ul>\n<h3>New 2026 rule</h3><p>An <b>income certificate is now compulsory for every stage</b> — its number is checked online against e-District records. Family income up to ₹3 lakh a year, UP domicile and a maximum of 2 girls per family remain the conditions.</p>\n<h3>Application steps</h3><ol><li>Open the Citizen Services Portal on mksy.up.gov.in.</li><li>Register, choose the correct stage and upload documents.</li><li>Enter the income certificate number correctly; keep checking status on the portal.</li></ol>\n<h3>Common mistakes</h3><ul><li>Applying after the stage's age/session window has passed.</li><li>Assuming the old ₹15,000 total — it is ₹25,000 in total since 2024-25.</li></ul>\n<p>Related: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a>, <a href=\"/post/pm-matru-vandana\">PM Matru Vandana</a>, <a href=\"/post/aay-praman-patra-up\">Income Certificate UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the rules on the official portal mksy.up.gov.in.</p>",
+    "faqHi": [
+      [
+        "Kanya Sumangala me aay praman patra zaroori hai kya?",
+        "Haan, ab har charan me aay praman patra anivarya hai aur uska number e-District record se online jaancha jata hai."
+      ],
+      [
+        "Janm wale charan ka aavedan kab tak karein?",
+        "Beti ke 1 saal ki hone se pehle. Har charan ka apna samay hai, isliye pravesh wale satra me hi aavedan karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is an income certificate required in Kanya Sumangala?",
+        "Yes, it is now compulsory for every stage and its number is checked online against e-District records."
+      ],
+      [
+        "By when should the birth-stage application be made?",
+        "Before the girl turns 1. Every stage has its own window, so apply in the admission session itself."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
