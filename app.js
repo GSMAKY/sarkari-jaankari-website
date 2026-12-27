@@ -430,7 +430,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261227-seo26", "/posts3.js?v=20261227-seo26"];
+  const files = ["/posts2.js?v=20261227-seo27", "/posts3.js?v=20261227-seo27"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -460,7 +460,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261227-seo26";
+  s.src = "/tools.js?v=20261227-seo27";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -687,16 +687,17 @@ function renderCategory(id) {
   document.title = c[lang] + " — Sarkari Jankari";
   const catUrl = "https://sarkarijaankari.vercel.app/category/" + c.id;
   const mdC = document.querySelector('meta[name="description"]');
-  if (mdC) mdC.setAttribute("content", (lang === "hi" ? c.hiDesc : c.enDesc) || c[lang]);
+  const catDesc = ((lang === "hi" ? c.hiDesc : c.enDesc) || c[lang]) + (lang === "hi" ? " — kul " + posts.length + " post, har post me official link ke saath." : " — " + posts.length + " posts, each with the official link.");
+  if (mdC) mdC.setAttribute("content", catDesc);
   const canonC = document.querySelector('link[rel="canonical"]');
   if (canonC) canonC.setAttribute("href", catUrl);
   const ogC = document.querySelector('meta[property="og:url"]');
   if (ogC) ogC.setAttribute("content", catUrl);
   const setMetaC = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
   setMetaC('meta[property="og:title"]', c[lang] + " — Sarkari Jankari");
-  setMetaC('meta[property="og:description"]', (lang === "hi" ? c.hiDesc : c.enDesc) || c[lang]);
+  setMetaC('meta[property="og:description"]', catDesc);
   setMetaC('meta[name="twitter:title"]', c[lang] + " — Sarkari Jankari");
-  setMetaC('meta[name="twitter:description"]', (lang === "hi" ? c.hiDesc : c.enDesc) || c[lang]);
+  setMetaC('meta[name="twitter:description"]', catDesc);
   setPageLd({
     "@context": "https://schema.org",
     "@graph": [

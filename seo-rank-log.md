@@ -278,3 +278,17 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check app.js + api/render.js pass, sitemap XML parse 7195 URL; fake-DOM test pass — homepage pehle 2186+ phir lazy ke baad 7186+, posts2 wali post par prerender bana raha phir SPA post render, galat slug home gaya; render handler se posts2 post 200 + FAQPage, category kisan 200 (729 post link), unknown slug shell 200.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (index.html, app.js, sitemap.xml, seo-rank-log.md), phir live verify.
 - Agla kadam: posts.js (~13 MB) ka split/lazy ya FAQ bachi ~796 purani posts par; 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
+- Upload commit: 620dce6. Live verify PASS (27 Dec ~03:37 IST): homepage 7186+ posts, /post/aadhaar-card-online-aavedan (posts2 wali post) poora body+FAQ ke saath, live app.js me loadExtraPosts lazy loader + seo25 cache version. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## Run 20 — 27 Dec 2026, ~07:31 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified + sitemap Success 24 Dec ko ho chuka hai; prerender 26 Dec se live hai, index me samay lag raha hai, jhootha rank daava nahi.
+- Posts kul: 7186 (posts.js 2186 + posts2.js 2500 + posts3.js 2500), FAQ wali 6390, bina FAQ purani 796.
+- Kamzori mili: category page ka prerender (crawler wala HTML) patla tha — sirf chhota description + post list; app.js wala keyword intro, 3 FAQ aur FAQPage schema crawler ko nahi milta tha (Run 2 ka kaam sirf JS render me tha).
+- Kiya gaya (priority 1/2/6 — category prerender parity):
+  1. api/render.js me CAT_SEO Hindi intro+FAQ (app.js se hi liya, ek source) — 7 category prerender me ab intro paragraph, kul post count, visible 3 FAQ, FAQPage JSON-LD, CollectionPage description=intro, meta description me post count.
+  2. Post Article schema me image (og-image) + articleSection joda.
+  3. app.js category meta/OG/Twitter description me bhi post count (prerender se parity).
+  4. Sitemap homepage + 7 category lastmod 2026-12-27. Cache version 20261227-seo26 -> seo27 (index.html + app.js loader). Script: seo-fix-run20.js (local).
+- Test (local): node --check app.js + api/render.js pass, sitemap XML parse 7195 URL; render handler se 7 category 200 + FAQPage + 3 visible FAQ + saare post link, PM Kisan + posts2 post 200 + FAQPage + image/section, tools/unknown/bad category 200.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (app.js, index.html, sitemap.xml, seo-rank-log.md, api/render.js), phir live verify.
+- Agla kadam: FAQ bina wali 796 purani posts ka agla 25 batch, ya posts.js (~13 MB) split/lazy; 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
