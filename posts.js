@@ -99049,3 +99049,277 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.verified = '2026-12-27';
   });
 })();
+
+/* DEEPEN-RUN28 (27 Dec 2026): top-100 flagship deepening batch 7 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, excerpt taaza. Tathya official portal/Sansad/budget se 27 Dec 2026 ko verify. */
+(function () {
+  var D = {
+  "up-vidhva-pension": {
+    "excerptHi": "UP Nirashrit Mahila (Vidhva) Pension ab bhi ₹1,000 mahina hai — teen mahine me ₹3,000 DBT se aata hai. ₹1,500 ki khabron par abhi koi sarkari aadesh nahi mila hai; aavedan saal bhar sspy-up.gov.in par muft hota hai.",
+    "excerptEn": "UP Nirashrit Mahila (Widow) Pension is still ₹1,000 a month, paid as ₹3,000 every quarter by DBT. No government order raising it to ₹1,500 was found; applications are free all year at sspy-up.gov.in.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Pension dar ab bhi <b>₹1,000 mahina</b> hai. Kuchh khabron me ₹1,500 ki baat aayi, lekin 27 December 2026 tak vidhva pension badhane ka koi sarkari aadesh nahi mila — divyang pension badhane ki ghoshna alag hai, use vidhva pension se na jodein. Rajya budget 2026-27 me is yojana ke liye ₹3,500 crore rakhe gaye hain aur 2025-26 me lagbhag 38.59 lakh mahilayein isse judi theen.</p>\n<h3>Aavedan ke baad kya hota hai</h3><ol><li>sspy-up.gov.in par online form bharne ke baad print par hastakshar karke zaroori kagaz ke saath jile ke <b>Jila Probation Adhikari</b> karyalaya me samay par jama karein — sirf online form bhar dena kaafi nahi maana jaata.</li><li>Gaon/mohalle me jaanch hoti hai, phir adhikari star par anumodan hota hai. Galat jaankari mile to aavedan radd ho sakta hai.</li><li>Manzoori ke baad paisa mahila ke apne Aadhaar-jude bank khate me DBT se aata hai; koi nishchit tareekh ghoshit nahi hoti, passbook me ₹3,000 ki entry dekhein.</li></ol>\n<h3>Paisa ruke to pehle ye check karein</h3><ul><li>Bank khata band/dormant to nahi, Aadhaar se juda hai ya nahi.</li><li>Naam, umar ya aay praman patra me antar to nahi.</li><li>Punarvivah ya dusri sarkari pension shuru hone par patraata khatm ho jaati hai — chhupane par vasuli ho sakti hai.</li><li>Portal par suraksha chetaavni (certificate warning) dikhe to Aadhaar/bank jaankari na bharein; kuchh din baad ya karyalaya se sthiti pakki karein.</li></ul>\n<p>Sambandhit: <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>, <a href=\"/post/mrityu-praman-patra-up\">Mrityu Praman Patra</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UP budget dastavej aur vibhagiya jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The pension is still <b>₹1,000 a month</b>. Reports of ₹1,500 have no government order behind them so far — the announced rise was for disability pension, a different scheme. The 2026-27 state budget provides ₹3,500 crore and about 38.59 lakh women were covered in 2025-26.</p>\n<h3>After applying</h3><ol><li>After the online form at sspy-up.gov.in, submit the signed printout with documents to the district Probation Officer office in time — the online form alone is not enough.</li><li>A village/ward enquiry and officer-level approval follow.</li><li>Money then comes by DBT to the woman's own Aadhaar-linked account; no fixed date is announced, so watch the passbook for the ₹3,000 credit.</li></ol>\n<h3>If payment stops</h3><ul><li>Check the account is active and Aadhaar-linked.</li><li>Check name/age/income-certificate mismatches.</li><li>Remarriage or another government pension ends eligibility; hiding it can lead to recovery.</li><li>If the portal shows a certificate warning, do not enter Aadhaar or bank details.</li></ul>\n<p>Related: <a href=\"/post/aay-praman-patra-up\">Income Certificate UP</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against UP budget and department information.</p>",
+    "faqHi": [
+      [
+        "Kya UP Vidhva Pension ₹1,500 ho gayi hai?",
+        "Nahi. 27 December 2026 tak dar ₹1,000 mahina hi hai; ₹1,500 ka koi sarkari aadesh nahi mila. Aadesh aane par hi badi rakam maanein."
+      ],
+      [
+        "Online form ke baad kya karna hota hai?",
+        "Print par hastakshar karke kagaz ke saath Jila Probation Adhikari karyalaya me jama karein, phir jaanch aur anumodan hota hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Has UP Widow Pension risen to ₹1,500?",
+        "No. As of 27 December 2026 it is still ₹1,000 a month; no order for ₹1,500 was found."
+      ],
+      [
+        "What after the online form?",
+        "Submit the signed printout with documents to the District Probation Officer office; enquiry and approval follow."
+      ]
+    ]
+  },
+  "ibps-po": {
+    "excerptHi": "IBPS PO CRP PO/MT-XVI me mains parinaam ke baad personality test aur sakshatkar chal rahe hain; asthayi aabantan January 2027 me sambhavit hai. Naya form abhi band hai — agla vigyapan ibps.in par hi dekhein.",
+    "excerptEn": "In IBPS PO CRP PO/MT-XVI, personality test and interviews follow the mains result; provisional allotment is expected in January 2027. No new form is open — watch ibps.in.",
+    "hi": "<h3>Taaza sthiti — CRP PO/MT-XVI (27 December 2026)</h3><p>Is chakr ki prarambhik pariksha 22-23 August 2026 aur mukhya pariksha 4 October 2026 ko hui. Mains parinaam November 2026 me aaya, personality test 30 November se aur sakshatkar 8 December 2026 se shuru hue. Bankon me <b>asthayi aabantan January 2027 me sambhavit (tentative)</b> hai. Padon ki sankhya suchak (indicative) hoti hai aur bankon ki asal zaroorat se badal sakti hai — antim sankhya aabantan suchna me hi pakki hogi.</p>\n<h3>Chayan ka asal hisaab</h3><ul><li>Prarambhik pariksha sirf chhantni hai; uske ank antim merit me nahi judte.</li><li>Antim merit mukhya pariksha aur sakshatkar ke sanyukt ankon se banti hai, isliye mains ka varnanatmak (descriptive) paper bhi utna hi zaroori hai.</li><li>Har charan me shreni-wise nyuntam ank laana zaroori hai; ek section kamzor raha to kul ank achhe hone par bhi bahar ho sakte hain.</li></ul>\n<h3>Sakshatkar/dastavej me aam galtiyaan</h3><ul><li>Graduation ka parinaam vigyapan ki antim tareekh tak ghoshit na hona.</li><li>Shreni praman patra purana ya galat format me hona.</li><li>Form me bhari jaankari aur dastavej me naam/tareekh ka antar.</li><li>Kisi agent ke bharose paisa dena — IBPS me chayan sirf pariksha aur sakshatkar se hota hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/sbi-clerk\">SBI Clerk</a>, <a href=\"/post/ibps-rrb-office-assistant-officer\">IBPS RRB</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko IBPS suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — CRP PO/MT-XVI (27 December 2026)</h3><p>Prelims were on 22-23 August 2026 and mains on 4 October 2026. The mains result came in November, personality test from 30 November and interviews from 8 December 2026. <b>Provisional allotment is expected in January 2027 (tentative)</b>. Vacancies are indicative and can change with banks' actual needs.</p>\n<h3>How merit works</h3><ul><li>Prelims is only screening; its marks do not count in final merit.</li><li>Final merit combines mains and interview, so the descriptive paper matters.</li><li>Category-wise minimum marks apply at each stage and section.</li></ul>\n<h3>Common document mistakes</h3><ul><li>Graduation result not declared by the notification deadline.</li><li>Old or wrong-format category certificate.</li><li>Name/date mismatch between form and documents.</li><li>Paying any agent — selection is only by exam and interview.</li></ul>\n<p>Related: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/sbi-clerk\">SBI Clerk</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against IBPS notices.</p>",
+    "faqHi": [
+      [
+        "IBPS PO ka aabantan kab hoga?",
+        "CRP PO/MT-XVI ka asthayi aabantan January 2027 me sambhavit hai; pakki tareekh ibps.in par aayegi."
+      ],
+      [
+        "Kya prelims ke ank merit me judte hain?",
+        "Nahi, prelims sirf chhantni hai. Antim merit mains aur sakshatkar ke ankon se banti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When is IBPS PO allotment?",
+        "Provisional allotment for CRP PO/MT-XVI is expected in January 2027; confirm on ibps.in."
+      ],
+      [
+        "Do prelims marks count in merit?",
+        "No. Prelims is screening only; final merit is mains plus interview."
+      ]
+    ]
+  },
+  "sbi-clerk": {
+    "excerptHi": "SBI Clerk 2026 chakr (vigyapan CRPD/CR/2026-27/17, 7,680 niyamit pad) me prelims parinaam ke baad mains ho chuka hai, antim parinaam baaki hai. December me naye form ki khabrein official vigyapan se pakki nahi hain.",
+    "excerptEn": "In the SBI Clerk 2026 cycle (advertisement CRPD/CR/2026-27/17, 7,680 regular posts) mains followed the prelims result and the final result is awaited. December new-form claims are not confirmed by an official advertisement.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>2026 chakr ka vigyapan <b>CRPD/CR/2026-27/17</b> tha — aavedan 11 se 31 August 2026 tak hue, <b>7,680 niyamit pad</b> 24 rajyon/UT me the (pad asthayi hain, bank ki zaroorat se badal sakte hain). Prelims September 2026 me hua, uska parinaam aa gaya aur mains November 2026 ke aakhir me hua. Antim parinaam aur sthaniya bhasha pariksha ki tareekh abhi ghoshit nahi hai. Iske alawa SC/ST/OBC backlog ke vishesh abhiyan ka mains parinaam 25 November 2026 ko aaya tha — use niyamit chakr se alag samjhein.</p>\n<h3>Chetaavni — naye form ki afwaah</h3><ul><li>December 2026 me kuchh website naye SBI Clerk form ki tareekhein bata rahi hain, lekin SBI ke career page par aisa koi naya vigyapan pakka nahi mila. Bina vigyapan sankhya dekhe kisi site par form ya shulk na bharein.</li><li>Asli vigyapan sirf sbi.bank.in ke Careers &gt; Current Openings me aata hai.</li></ul>\n<h3>Taiyaari ke kaam ki baatein</h3><ol><li>Aavedan sirf ek rajya/UT ke liye hota hai aur wahan ki sthaniya bhasha padhna-likhna aana chahiye — bhasha pariksha me fail to chayan radd.</li><li>Prelims ke ank antim merit me nahi judte; merit mains se banti hai.</li><li>Graduation 31 December 2026 tak poora hona chahiye tha (antim varsh ke chhatra asthayi roop se aavedan kar sakte the).</li></ol>\n<p>Sambandhit: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/ibps-po\">IBPS PO</a>, <a href=\"/post/cibil-score-free-check\">CIBIL Score Muft Check</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko SBI vigyapan aur career page suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The 2026 cycle advertisement <b>CRPD/CR/2026-27/17</b> took applications from 11 to 31 August 2026 for <b>7,680 regular posts</b> in 24 states/UTs (provisional). Prelims were in September, the result is out and mains were held in late November 2026. The final result and local-language test dates are not yet announced. The SC/ST/OBC backlog special drive mains result of 25 November 2026 is a separate drive.</p>\n<h3>Warning — new-form rumours</h3><ul><li>Some websites claim a fresh SBI Clerk form in December 2026, but no such advertisement was confirmed on SBI's careers page. Do not pay any fee without seeing the advertisement number.</li><li>Real advertisements appear only under Careers &gt; Current Openings at sbi.bank.in.</li></ul>\n<h3>Useful points</h3><ol><li>You apply for one state/UT and must read/write its local language; failing that test cancels selection.</li><li>Prelims marks do not count; merit is from mains.</li><li>Graduation had to be complete by 31 December 2026.</li></ol>\n<p>Related: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/ibps-po\">IBPS PO</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the SBI advertisement and careers notices.</p>",
+    "faqHi": [
+      [
+        "Kya SBI Clerk ka naya form December 2026 me khula hai?",
+        "SBI career page par aisa naya vigyapan pakka nahi mila. 2026 chakr ka mains ho chuka hai; naye form ke liye sirf sbi.bank.in dekhein."
+      ],
+      [
+        "SBI Clerk me merit kis se banti hai?",
+        "Merit mains pariksha se banti hai; prelims sirf chhantni hai. Uske baad sthaniya bhasha pariksha hoti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is a new SBI Clerk form open in December 2026?",
+        "No such advertisement was confirmed on SBI's careers page. The 2026 cycle mains are done; watch sbi.bank.in only."
+      ],
+      [
+        "What decides SBI Clerk merit?",
+        "The mains exam; prelims is screening. A local-language test follows."
+      ]
+    ]
+  },
+  "rrb-alp": {
+    "excerptHi": "RRB ALP CEN 01/2025 ka CBAT parinaam 16-18 December 2026 ko aa gaya hai — 10,970 padon ke liye dastavej jaanch aur medical agla charan hai. Scorecard seemit samay ke liye hi khula hai, turant download karein.",
+    "excerptEn": "RRB ALP CEN 01/2025 CBAT result came on 16-18 December 2026 — document verification and medical are next for 10,970 posts. The scorecard is open only for a limited time; download it now.",
+    "hi": "<h3>Taaza sthiti — CBAT parinaam aa gaya (27 December 2026)</h3><p>CEN 01/2025 ke <b>10,970 padon</b> (shuruaat me 9,970, baad me badhe) ke liye computer aptitude test (CBAT) 30 October aur 12 November 2026 ko hua. Parinaam aur dastavej jaanch (DV) ki suchi 16-18 December 2026 ko kshetriya RRB website par aa gayi hai. Scorecard 17 December se lagbhag 15 din ke liye hi uplabdh hai — ummeedwar use turant download karke surakshit rakhein.</p>\n<h3>Merit kaise bani</h3><ul><li>Antim chhantni me CBT-2 Part-A ke ankon ka 70% aur CBAT ka 30% bhaar hai.</li><li>CBAT ke har test battery me kam se kam T-score 42 laana zaroori tha; ek me kam to bahar.</li><li>Suchi me naam asthayi hai — DV aur A-1 medical me galti mili to ummeedwari radd ho sakti hai.</li></ul>\n<h3>DV ke liye taiyaari</h3><ol><li>Apne RRB ki website se e-call letter, DV tareekh aur jagah pakki karein; SMS/email bhi dekhein.</li><li>10th, ITI/diploma, shreni aur pehchan ke mool dastavej aur photocopy le jayein.</li><li>Aankhon ki jaanch A-1 standard ki hai — chashme wale pehle se niyam padh lein, medical me chhoot nahi milti.</li></ol>\n<p>Sambandhit: <a href=\"/post/rrb-technician\">RRB Technician</a>, <a href=\"/post/rrb-ntpc\">RRB NTPC</a>, <a href=\"/post/rrb-group-d\">RRB Group D</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko RRB CEN 01/2025 parinaam suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — CBAT result out (27 December 2026)</h3><p>For <b>10,970 posts</b> under CEN 01/2025 (raised from 9,970), the CBAT was held on 30 October and 12 November 2026. Results and DV lists came on regional RRB websites on 16-18 December 2026. The scorecard is available only about 15 days from 17 December — download and save it now.</p>\n<h3>How merit was made</h3><ul><li>70% weightage to CBT-2 Part-A marks and 30% to CBAT.</li><li>A minimum T-score of 42 in each CBAT battery was compulsory.</li><li>Shortlisting is provisional; DV and A-1 medical can still cancel candidature.</li></ul>\n<h3>DV preparation</h3><ol><li>Confirm e-call letter, date and venue on your RRB website; also check SMS/email.</li><li>Carry originals and copies of 10th, ITI/diploma, category and ID documents.</li><li>Eye test is A-1 standard — spectacle users should read the rules beforehand.</li></ol>\n<p>Related: <a href=\"/post/rrb-technician\">RRB Technician</a>, <a href=\"/post/rrb-group-d\">RRB Group D</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against RRB CEN 01/2025 result notices.</p>",
+    "faqHi": [
+      [
+        "RRB ALP scorecard kab tak milega?",
+        "Scorecard 17 December 2026 se lagbhag 15 din ke liye khula hai. Turant download karke surakshit rakhein."
+      ],
+      [
+        "ALP merit me CBAT ka kitna bhaar hai?",
+        "CBT-2 Part-A ka 70% aur CBAT ka 30% bhaar hai, aur har battery me T-score 42 zaroori tha."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Till when is the RRB ALP scorecard available?",
+        "About 15 days from 17 December 2026. Download and save it now."
+      ],
+      [
+        "What is CBAT weightage in ALP merit?",
+        "70% CBT-2 Part-A and 30% CBAT, with T-score 42 needed in each battery."
+      ]
+    ]
+  },
+  "rrb-technician": {
+    "excerptHi": "RRB Technician CEN 02/2025 (6,238 pad) me CBT ke baad dastavej jaanch aur panel ka charan December 2026 me chal raha hai. Agle chakr ki pakki jaankari sirf kshetriya RRB website par dekhein.",
+    "excerptEn": "In RRB Technician CEN 02/2025 (6,238 posts), document verification and panel stages are under way in December 2026 after the CBT. Confirm the next cycle only on regional RRB websites.",
+    "hi": "<h3>Taaza sthiti — CEN 02/2025 (27 December 2026)</h3><p>Is chakr me kul <b>6,238 pad</b> the — Technician Grade I Signal 183 aur Grade III 6,055. CBT 6, 9, 10 aur 13 March 2026 ko hua. December 2026 me alag-alag RRB me atirikt dastavej jaanch (ADV) aur part-panel jaari ho rahe hain, isliye apne RRB ki website roz dekhein — ek RRB ki tareekh dusre par lagu nahi hoti.</p>\n<h3>Grade I aur Grade III ka antar samjhein</h3><ul><li>Grade I Signal Pay Level-5 ka pad hai, yogyata B.Sc./engineering; Grade III Pay Level-2, yogyata 10th + ITI.</li><li>Trade ka milan vigyapan ki table se hona chahiye; galat trade chuna to DV me bahar.</li><li>Medical standard pad ke hisaab se alag hota hai, khaaskar signal aur workshop padon par.</li></ul>\n<h3>Aam galtiyaan</h3><ul><li>Agli bharti ke padon ki sankhya afwaah se maan lena — alag-alag website alag aankde bata rahi hain, pakka aankda CEN vigyapan me hi hoga.</li><li>DV e-call letter ki tareekh chookna; atirikt DV me mauka seemit hota hai.</li><li>ITI praman patra par trade ka naam vigyapan wale naam se na milna.</li></ul>\n<p>Sambandhit: <a href=\"/post/rrb-alp\">RRB ALP</a>, <a href=\"/post/rrb-group-d\">RRB Group D</a>, <a href=\"/post/ssc-je-junior-engineer\">SSC JE</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko RRB CEN 02/2025 suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — CEN 02/2025 (27 December 2026)</h3><p>This cycle had <b>6,238 posts</b> — 183 Technician Grade I Signal and 6,055 Grade III. The CBT was on 6, 9, 10 and 13 March 2026. In December 2026, additional document verification and part-panels are being issued RRB-wise, so check your own RRB website daily.</p>\n<h3>Grade I vs Grade III</h3><ul><li>Grade I Signal is Pay Level-5 (B.Sc./engineering); Grade III is Pay Level-2 (10th + ITI).</li><li>Your trade must match the notification table, or DV will reject you.</li><li>Medical standards differ by post.</li></ul>\n<h3>Common mistakes</h3><ul><li>Believing rumoured vacancy counts for the next cycle — only the CEN notice is final.</li><li>Missing the DV e-call letter date.</li><li>ITI trade name not matching the notified trade name.</li></ul>\n<p>Related: <a href=\"/post/rrb-alp\">RRB ALP</a>, <a href=\"/post/rrb-group-d\">RRB Group D</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against RRB CEN 02/2025 notices.</p>",
+    "faqHi": [
+      [
+        "RRB Technician CEN 02/2025 me kitne pad the?",
+        "Kul 6,238 pad — Grade I Signal 183 aur Grade III 6,055."
+      ],
+      [
+        "DV ki tareekh kahan milegi?",
+        "Apne kshetriya RRB ki website par e-call letter ke saath. Har RRB ki tareekh alag hoti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How many posts in CEN 02/2025?",
+        "6,238 in total — 183 Grade I Signal and 6,055 Grade III."
+      ],
+      [
+        "Where is the DV date?",
+        "On your regional RRB website with the e-call letter; dates differ by RRB."
+      ]
+    ]
+  },
+  "delhi-police-constable": {
+    "excerptHi": "Delhi Police Constable (Executive) 2025 ka antim parinaam 21 December 2026 ko aa gaya — 7,201 padon par 6,907 ummeedwar asthayi roop se chune gaye. Agla charan Delhi Police ka vistrit medical (DME) hai.",
+    "excerptEn": "Delhi Police Constable (Executive) 2025 final result came on 21 December 2026 — 6,907 candidates provisionally selected against 7,201 vacancies. Detailed medical (DME) by Delhi Police is next.",
+    "hi": "<h3>Taaza sthiti — antim parinaam (27 December 2026)</h3><p>SSC ne 21 December 2026 ko antim parinaam jaari kiya: <b>7,201 padon par 6,907 ummeedwar</b> asthayi roop se chune gaye, 231 ka parinaam roka gaya (withheld) hai. UR cut-off purush 87.62 aur mahila 71.42 ank raha. Chune gaye ummeedwaron ka ab Delhi Police dwara <b>vistrit medical pariksha (DME)</b> hoga; uski tareekh SSC suchna me nahi di gayi hai.</p>\n<h3>Parinaam par sawaal ho to</h3><ul><li>Chayan/na-chayan me galti lage to parinaam ghoshna ke ek mahine ke andar SSC ko pratinidhitva (representation) bheja ja sakta hai — saboot ke saath.</li><li>SSC ne 23 December 2026 ko parinaam par uthhe sawaalon par spashtikaran bhi jaari kiya hai; afwaah ki jagah wahi suchna padhein.</li><li>Reserve panel bhi rakha gaya hai, isliye waiting wale ummeedwar ssc.gov.in dekhte rahein.</li></ul>\n<h3>Agli bharti ke liye taiyaari</h3><ol><li>12th pass ke saath purush ummeedwar ke paas sharirik pariksha tak valid LMV driving licence zaroori hai — licence pehle banwayein, aakhiri samay par nahi banta.</li><li>Merit computer pariksha ke normalise ankon se banti hai; sharirik pariksha qualifying hai lekin fail to bahar.</li><li>Daud aur sharirik mapdand ki taiyaari form se pehle shuru karein.</li></ol>\n<p>Sambandhit: <a href=\"/post/up-police-constable-2026\">UP Police Constable 2026</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/driving-licence\">Driving Licence</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko SSC ke 21 December 2026 parinaam suchna se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — final result (27 December 2026)</h3><p>SSC declared the final result on 21 December 2026: <b>6,907 candidates provisionally selected against 7,201 vacancies</b>, with 231 results withheld. UR cut-off was 87.62 for men and 71.42 for women. Selected candidates now face the <b>detailed medical examination (DME)</b> by Delhi Police; no DME date was given in the SSC notice.</p>\n<h3>If you doubt the result</h3><ul><li>Representations about selection/non-selection can be sent to SSC within one month of the result, with evidence.</li><li>SSC issued a clarification on 23 December 2026 — read that instead of rumours.</li><li>A reserve panel exists, so waitlisted candidates should watch ssc.gov.in.</li></ul>\n<h3>For the next cycle</h3><ol><li>Male candidates need a valid LMV driving licence by the physical test — get it early.</li><li>Merit is from normalised computer-exam marks; the physical test is qualifying but compulsory.</li><li>Start running/physical preparation before the form.</li></ol>\n<p>Related: <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/driving-licence\">Driving Licence</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against SSC's 21 December 2026 result notice.</p>",
+    "faqHi": [
+      [
+        "Delhi Police Constable antim parinaam kab aaya?",
+        "21 December 2026 ko. 7,201 padon par 6,907 ummeedwar chune gaye; agla charan DME medical hai."
+      ],
+      [
+        "Parinaam me galti lage to kya karein?",
+        "Ek mahine ke andar saboot ke saath SSC ko representation bhejein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When did the final result come?",
+        "21 December 2026. 6,907 selected against 7,201 vacancies; DME medical is next."
+      ],
+      [
+        "What if the result looks wrong?",
+        "Send a representation to SSC within one month, with evidence."
+      ]
+    ]
+  },
+  "agniveer-vayu": {
+    "excerptHi": "Agniveervayu Intake 02/2027 ka Phase-I parinaam 18 December 2026 ko aa gaya hai — parinaam sirf candidate login me dikhta hai, PDF suchi nahi hai. Chune gaye ummeedwaron ko Phase-II ka call letter milega.",
+    "excerptEn": "Agniveervayu Intake 02/2027 Phase-I result came on 18 December 2026 — it shows only in candidate login, there is no PDF list. Shortlisted candidates will get Phase-II call letters.",
+    "hi": "<h3>Taaza sthiti — Intake 02/2027 (27 December 2026)</h3><p>Phase-I online pariksha 22-23 September 2026 ko hui thi aur parinaam <b>18 December 2026</b> ko jaari ho gaya. Parinaam ki koi sarvajanik PDF suchi nahi hai — har ummeedwar apni sthiti iafrecruitment.edcil.co.in par candidate login me dekhe. Chune gaye ummeedwaron ko Phase-II (sharirik yogyata pariksha aur adaptability test) ka call letter milega; rajya-wise asthayi chayan suchi (PSL) May 2027 ke aakhiri saptah me sambhavit hai.</p>\n<h3>Phase-II ki taiyaari</h3><ul><li>Sharirik pariksha aur medical standard vigyapan me diye hain — daud aur sharirik abhyaas abhi se jaari rakhein.</li><li>Dastavej mool roop me le jane hote hain; naam/janm tithi ka antar pehle sudhar lein.</li><li>Phase-I pass hona antim chayan nahi hai; antim suchi PSL aur enrolment list se banti hai.</li></ul>\n<h3>Seva ki shartein phir samjhein</h3><ul><li>Seva 4 saal ki hai; uske baad adhiktam 25% tak ko niyamit cadre me liya ja sakta hai, guarantee nahi.</li><li>Package ka 30% Corpus Fund me jata hai aur 4 saal baad Seva Nidhi milti hai.</li><li>Seva ke dauraan avivahit rehna zaroori hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/agniveer-army\">Agniveer Army</a>, <a href=\"/post/indian-navy-agniveer-ssr-mr\">Navy Agniveer SSR/MR</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko IAF bharti portal suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — Intake 02/2027 (27 December 2026)</h3><p>The Phase-I online exam was on 22-23 September 2026 and the result came on <b>18 December 2026</b>. There is no public PDF list — check your status in candidate login at iafrecruitment.edcil.co.in. Shortlisted candidates get Phase-II (physical fitness and adaptability tests) call letters; the state-wise provisional select list is expected in the last week of May 2027.</p>\n<h3>Phase-II preparation</h3><ul><li>Physical and medical standards are in the advertisement — keep training.</li><li>Original documents are required; fix name/date mismatches early.</li><li>Passing Phase-I is not final selection.</li></ul>\n<h3>Service terms, again</h3><ul><li>Four years' service; up to 25% may be taken into the regular cadre, with no guarantee.</li><li>30% of the package goes to the Corpus Fund, paid as Seva Nidhi after four years.</li><li>You must remain unmarried during service.</li></ul>\n<p>Related: <a href=\"/post/agniveer-army\">Agniveer Army</a>, <a href=\"/post/indian-navy-agniveer-ssr-mr\">Navy Agniveer SSR/MR</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against IAF recruitment portal notices.</p>",
+    "faqHi": [
+      [
+        "Agniveervayu Phase-I parinaam kahan dekhein?",
+        "iafrecruitment.edcil.co.in par candidate login me. Koi PDF suchi jaari nahi hoti."
+      ],
+      [
+        "Phase-I pass ke baad kya hoga?",
+        "Phase-II ka call letter milega — sharirik pariksha aur adaptability test. Antim suchi PSL se banti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Where is the Phase-I result?",
+        "In candidate login at iafrecruitment.edcil.co.in. No PDF list is issued."
+      ],
+      [
+        "What after Phase-I?",
+        "A Phase-II call letter for physical fitness and adaptability tests. Final selection is through the PSL."
+      ]
+    ]
+  },
+  "ladli-behna-mp": {
+    "excerptHi": "Ladli Behna ki 43vi kist ₹1,500 ki 13 December 2026 ko 1.24 crore se zyada mahilaon ko bheji gayi. Naya panjikaran ab bhi band hai — form bharne ke naam par paisa maangne walon se savdhaan rahein.",
+    "excerptEn": "Ladli Behna's 43rd instalment of ₹1,500 was sent on 13 December 2026 to over 1.24 crore women. New registration is still closed — beware anyone charging money for forms.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p><b>43vi kist 13 December 2026</b> ko Singrauli se jaari hui — ₹1,831.86 crore, 1,24,78,937 mahilaon ko ₹1,500 prati mahila. Rakam November 2025 se ₹1,500 hai. ₹3,000 mahina 2028 tak ka lakshya bataya gaya hai, vartaman rakam nahi — koi website aaj ₹3,000 ka daava kare to galat hai.</p>\n<h3>Naya panjikaran — saaf baat</h3><ul><li>Naya panjikaran 2023 ke baad se band hai aur 27 December 2026 tak khulne ki koi tareekh ghoshit nahi hai.</li><li>Form bharne ke naam par paisa maangne wala agent/website nakli hai; panjikaran khulega to ghoshna rajya sarkar aur cmladlibahna.mp.gov.in se hogi aur form muft hoga.</li></ul>\n<h3>Kist na aaye to</h3><ol><li>cmladlibahna.mp.gov.in par aavedan/bhugtan sthiti aavedan sankhya ya Samagra sadasya ID aur OTP se dekhein.</li><li>Samagra me eKYC aur Aadhaar-juda DBT khata sahi hai ya nahi, ye pakka karein — kist rukne ki sabse aam wajah yahi hai.</li><li>Madad ke liye helpline 0755-2700800 par sampark karein.</li></ol>\n<p>Sambandhit: <a href=\"/post/maiya-samman-jharkhand\">Maiya Samman Jharkhand</a>, <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala UP</a>, <a href=\"/post/lakhpati-didi\">Lakhpati Didi</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko MP sarkar ke 43vi kist karyakram aur official portal se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The <b>43rd instalment was released on 13 December 2026</b> from Singrauli — ₹1,831.86 crore to 1,24,78,937 women at ₹1,500 each. The amount has been ₹1,500 since November 2025. ₹3,000 a month is a target by 2028, not the current amount.</p>\n<h3>New registration — plainly</h3><ul><li>Registration has been closed since 2023 with no reopening date announced as of 27 December 2026.</li><li>Anyone charging money for a form is fake; reopening will be announced by the state government and cmladlibahna.mp.gov.in, and the form will be free.</li></ul>\n<h3>If the instalment does not come</h3><ol><li>Check application/payment status on cmladlibahna.mp.gov.in with application number or Samagra member ID and OTP.</li><li>Confirm Samagra eKYC and the Aadhaar-linked DBT account — the commonest reason for stoppage.</li><li>Helpline: 0755-2700800.</li></ol>\n<p>Related: <a href=\"/post/maiya-samman-jharkhand\">Maiya Samman Jharkhand</a>, <a href=\"/post/lakhpati-didi\">Lakhpati Didi</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the MP government's 43rd instalment programme and official portal.</p>",
+    "faqHi": [
+      [
+        "43vi kist kab aayi?",
+        "13 December 2026 ko, ₹1,500 prati mahila, 1.24 crore se zyada mahilaon ko."
+      ],
+      [
+        "Kya ₹3,000 milne laga hai?",
+        "Nahi. Vartaman rakam ₹1,500 hai; ₹3,000 2028 tak ka lakshya bataya gaya hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When did the 43rd instalment come?",
+        "13 December 2026, ₹1,500 each to over 1.24 crore women."
+      ],
+      [
+        "Is ₹3,000 being paid now?",
+        "No. The current amount is ₹1,500; ₹3,000 is a target by 2028."
+      ]
+    ]
+  },
+  "maiya-samman-jharkhand": {
+    "excerptHi": "Maiya Samman me ₹2,500 mahina jaari hai; December 2026 ki 28vi kist ki official tareekh 19 December tak ghoshit nahi thi. Portal par sarvajanik sthiti khoj nahi hai — passbook aur block karyalaya hi sahi raasta hai.",
+    "excerptEn": "Maiya Samman pays ₹2,500 a month; no official date for the December 2026 28th instalment had been announced by 19 December. There is no public status search — passbook and block office are the right route.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Rakam <b>₹2,500 mahina</b> hai. November 2026 ki kist 17 November ke aas-paas aani shuru hui thi; December ki <b>28vi kist ki official tareekh 19 December 2026 tak ghoshit nahi thi</b> — Christmas se pehle aane ki khabrein anumaan hain, sarkari ghoshna nahi. Rajya budget 2026-27 me 56 lakh mahilaon ke lakshya ke saath ₹14,065.58 crore ka pravdhaan hai.</p>\n<h3>Sthiti kaise pakki karein</h3><ul><li>mmmsy.jharkhand.gov.in par labharthi ke liye sarvajanik sthiti khoj nahi hai; wahan sirf operator/adhikari login hai. Aadhaar maangkar sthiti batane wali website se savdhaan rahein.</li><li>Passbook/mini statement aur bank SMS dekhein.</li><li>Raseed sankhya lekar block/circle karyalaya ya CDPO karyalaya jayein; toll-free helpline <b>1800-890-0215</b> hai.</li></ul>\n<h3>Bhugtan rukne ki aam wajah</h3><ol><li>Khata ekal (single) na hona ya Aadhaar/NPCI seeding na hona — bank shakha me seeding karwayein.</li><li>Satyaapan (verification) adhoora rehna.</li><li>Naam/ration card jaankari me antar, ya umar 50 poori ho jana.</li><li>Galat ghoshna par liya paisa byaaj sahit vasool hota hai — patraata badle to karyalaya ko batayein.</li></ol>\n<p>Sambandhit: <a href=\"/post/ladli-behna-mp\">Ladli Behna MP</a>, <a href=\"/post/one-nation-one-ration-card\">One Nation One Ration Card</a>, <a href=\"/post/lakhpati-didi\">Lakhpati Didi</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Jharkhand official portal aur budget dastavej se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The amount is <b>₹2,500 a month</b>. The November 2026 instalment began around 17 November; <b>no official date for the December 28th instalment had been announced by 19 December 2026</b> — pre-Christmas reports are speculation. The 2026-27 budget provides ₹14,065.58 crore for a target of 56 lakh women.</p>\n<h3>How to confirm status</h3><ul><li>mmmsy.jharkhand.gov.in has no public beneficiary status search, only operator/official logins. Beware sites asking for Aadhaar to show status.</li><li>Check passbook/mini statement and bank SMS.</li><li>Take your receipt number to the block/circle or CDPO office; toll-free helpline <b>1800-890-0215</b>.</li></ul>\n<h3>Common reasons payment stops</h3><ol><li>Joint account or missing Aadhaar/NPCI seeding — get seeding done at the bank.</li><li>Incomplete verification.</li><li>Name/ration-card mismatch, or crossing age 50.</li><li>Money taken on a false declaration is recovered with interest.</li></ol>\n<p>Related: <a href=\"/post/ladli-behna-mp\">Ladli Behna MP</a>, <a href=\"/post/lakhpati-didi\">Lakhpati Didi</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Jharkhand official portal and budget document.</p>",
+    "faqHi": [
+      [
+        "December 2026 ki kist kab aayegi?",
+        "28vi kist ki official tareekh 19 December 2026 tak ghoshit nahi thi. Ghoshna vibhag se hi maanein, afwaah par nahi."
+      ],
+      [
+        "Sthiti online kahan dekhein?",
+        "Portal par sarvajanik sthiti khoj nahi hai. Passbook, block karyalaya ya helpline 1800-890-0215 se pakki karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the December 2026 instalment come?",
+        "No official date for the 28th instalment had been announced by 19 December 2026."
+      ],
+      [
+        "Where can status be checked online?",
+        "There is no public status search. Use passbook, block office or helpline 1800-890-0215."
+      ]
+    ]
+  },
+  "one-stop-centre-sakhi": {
+    "excerptHi": "Desh me 991 One Stop Centre (Sakhi) chal rahe hain jahan hinsa peedit mahila ko ilaaj, police, kanooni madad, paramarsh aur asthayi aashray muft milta hai. Turant khatra ho to 112, madad ke liye 181 par call karein.",
+    "excerptEn": "991 One Stop Centres (Sakhi) are operational, giving women facing violence free medical, police, legal, counselling and temporary shelter support. Call 112 in danger, 181 for help.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Sansad me diye gaye jawab ke anusar August 2026 tak desh me <b>991 One Stop Centre</b> chal rahe the aur 30 June 2026 tak 15.20 lakh se zyada mahilaon ko in kendron se madad mili. Mahila Helpline <b>181</b> 24 ghante muft hai aur 112 aapat seva se judi hai. Kendra aam taur par jila aspatal parisar ke paas hota hai aur asthayi aashray seemit dinon ke liye milta hai.</p>\n<h3>Madad lene ke steps</h3><ol><li>Turant khatra ho to pehle <b>112</b> par call karein.</li><li>Surakshit jagah se <b>181</b> par call karke najdeeki kendra se juden, ya seedha kendra chali jayein — koi dastavej, appointment ya pehle police shikayat zaroori nahi.</li><li>Kendra par chikitsa jaanch, police sahayata, muft kanooni madad, manovaigyanik paramarsh aur asthayi aashray ek hi jagah milta hai.</li><li>Bachche ke liye 1098 aur muft kanooni madad ke liye 15100 bhi upyogi number hain.</li></ol>\n<h3>Galatfahmi door karein</h3><ul><li>Madad ke liye paisa, pehchan patra ya parivar ki anumati zaroori nahi hai.</li><li>Koi bhi mahila/ladki, chahe umar ya aay kuch bhi ho, madad le sakti hai; dusra vyakti bhi 181 par call karke suchna de sakta hai.</li><li>Kaam ki jagah par yaun utpeedan ki shikayat ke liye SHe-Box portal alag hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/pm-matru-vandana\">PM Matru Vandana</a>, <a href=\"/post/lakhpati-didi\">Lakhpati Didi</a>, <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Sansad jawab (Q.2070) aur Mission Shakti jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>As told to Parliament, <b>991 One Stop Centres</b> were operational by August 2026 and over 15.20 lakh women had been assisted through them by 30 June 2026. Women Helpline <b>181</b> is free, 24 hours, and linked to 112. Centres are usually near the district hospital and temporary shelter is for a limited number of days.</p>\n<h3>Steps to get help</h3><ol><li>In immediate danger, call <b>112</b> first.</li><li>From a safe place call <b>181</b> to connect to the nearest centre, or walk in — no document, appointment or prior police complaint is needed.</li><li>Medical aid, police assistance, free legal help, counselling and temporary shelter are under one roof.</li><li>1098 for children and 15100 for free legal aid are also useful.</li></ol>\n<h3>Clearing misconceptions</h3><ul><li>No money, ID proof or family permission is needed.</li><li>Any woman/girl can seek help; someone else can also call 181 for her.</li><li>Workplace sexual harassment complaints go through the separate SHe-Box portal.</li></ul>\n<p>Related: <a href=\"/post/pm-matru-vandana\">PM Matru Vandana</a>, <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Parliament reply (Q.2070) and Mission Shakti information.</p>",
+    "faqHi": [
+      [
+        "Desh me kitne One Stop Centre chal rahe hain?",
+        "August 2026 tak 991 kendra chal rahe the. Najdeeki kendra ke liye 181 par call karein."
+      ],
+      [
+        "Kya madad ke liye pehle police shikayat zaroori hai?",
+        "Nahi. Bina shikayat aur bina dastavej ke bhi kendra par muft madad milti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How many One Stop Centres are running?",
+        "991 were operational by August 2026. Call 181 for the nearest centre."
+      ],
+      [
+        "Is a police complaint needed first?",
+        "No. Free help is available without a complaint or documents."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
