@@ -98789,3 +98789,263 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.verified = '2026-12-27';
   });
 })();
+
+/* DEEPEN-RUN27 (27 Dec 2026): top-100 flagship deepening batch 6 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, kuch excerpt taaza. Tathya official portal/PIB/Sansad se 27 Dec 2026 ko verify. */
+(function () {
+  var D = {
+  "ssc-stenographer": {
+    "excerptHi": "SSC Stenographer Grade C/D ka computer pariksha (CBE) parinaam 23 December 2026 ko aa gaya hai — 24,410 ummeedwar skill test ke liye chune gaye hain. Skill test January 2027 ke aakhiri saptah me sambhavit hai; shorthand 80–100 shabd prati minute ki gati hi asal kasauti hai.",
+    "excerptEn": "SSC Stenographer Grade C/D computer exam (CBE) result came on 23 December 2026 — 24,410 candidates are shortlisted for the skill test, expected in the last week of January 2027. Shorthand speed of 80–100 words per minute is the real test.",
+    "hi": "<h3>Taaza sthiti — CBE parinaam aa gaya, ab skill test (27 December 2026)</h3><p>SSC Stenographer Grade C aur D bharti 2026 ka computer aadharit pariksha (CBE) parinaam <b>23 December 2026</b> ko jaari ho gaya hai. Grade C ke liye 5,744 aur Grade D ke liye 18,666 — kul <b>24,410 ummeedwar</b> skill test ke liye asthayi roop se chune gaye hain. Skill test <b>January 2027 ke aakhiri saptah</b> me sambhavit (tentative) hai; pakki tareekh ssc.gov.in par aayegi. Final answer key aur ank bhi abhi aane baaki hain.</p>\n<h3>Pad kitne hain — taaza aankda</h3><ul><li>Shuruaati vigyapan me lagbhag 731 asthayi pad the, lekin 4 June 2026 ki taaza suchi me kul <b>1,170 pad</b> hain — Grade C 149 aur Grade D 1,021.</li><li>Grade D Pay Level-4 aur Grade C Pay Level-6/7 ka pad hai.</li></ul>\n<h3>Skill test me kya hoga</h3><ol><li>10 minute ki dictation — Grade C ke liye 100 aur Grade D ke liye 80 shabd prati minute, form me chuni bhasha (Hindi/English) me.</li><li>Uske baad computer par transcription: Grade C — English 40 minute / Hindi 55 minute; Grade D — English 50 minute / Hindi 65 minute.</li><li>Hindi madhyam walo ke liye transcription me <b>Mangal font</b> hi chalega (SSC ka 23 September 2026 ka nirdesh) — ghar par usi font me abhyaas karein.</li><li>Skill test sirf qualifying hai; antim merit CBE ke ankon se banti hai. Lekin skill test fail to chayan bhi khatm.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Purani 731 pad wali jaankari par bharosa karna — taaza suchi 1,170 ki hai.</li><li>Dictation ki bhasha badalne ki koshish — form me chuni bhasha hi chalegi.</li><li>Sirf CBE ki taiyaari aur shorthand chhod dena; gati ek mahine me nahi banti, roz abhyaas karein.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-chsl\">SSC CHSL</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko SSC ke vigyapan aur 23 December 2026 ke parinaam vivaran se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — CBE result out, skill test next (27 December 2026)</h3><p>The SSC Stenographer Grade C and D 2026 computer-based exam (CBE) result was declared on <b>23 December 2026</b>. A total of <b>24,410 candidates</b> — 5,744 for Grade C and 18,666 for Grade D — are provisionally shortlisted for the skill test, tentatively in the <b>last week of January 2027</b>; the firm date will appear on ssc.gov.in. Final answer key and marks are still awaited.</p>\n<h3>Vacancies — updated figure</h3><ul><li>The original notice had about 731 tentative vacancies, but the updated list of 4 June 2026 has <b>1,170 posts</b> — Grade C 149 and Grade D 1,021.</li><li>Grade D is Pay Level-4 and Grade C is Pay Level-6/7.</li></ul>\n<h3>What the skill test involves</h3><ol><li>10-minute dictation — 100 words per minute for Grade C, 80 for Grade D, in the language chosen in the form (Hindi/English).</li><li>Then computer transcription: Grade C — English 40 minutes / Hindi 55 minutes; Grade D — English 50 minutes / Hindi 65 minutes.</li><li>Hindi-medium candidates must transcribe in the <b>Mangal font</b> only (SSC direction of 23 September 2026) — practise in that font at home.</li><li>The skill test is only qualifying; final merit is from CBE marks. But failing the skill test ends selection.</li></ol>\n<h3>Common mistakes</h3><ul><li>Relying on the old 731-vacancy figure — the updated list is 1,170.</li><li>Trying to change the dictation language — the form choice stands.</li><li>Preparing only for the CBE and neglecting shorthand; speed does not come in a month, practise daily.</li></ul>\n<p>Related: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-chsl\">SSC CHSL</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the SSC notice and the 23 December 2026 result write-up.</p>",
+    "faqHi": [
+      [
+        "SSC Stenographer skill test kab hoga?",
+        "CBE parinaam 23 December 2026 ko aa gaya hai aur skill test January 2027 ke aakhiri saptah me sambhavit hai. Pakki tareekh aur pravesh patra ssc.gov.in par aayega."
+      ],
+      [
+        "Skill test ke ank merit me judte hain kya?",
+        "Nahi. Skill test sirf qualifying hai — paas karna zaroori hai, lekin antim merit computer pariksha (CBE) ke ankon se banti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When is the SSC Stenographer skill test?",
+        "The CBE result came on 23 December 2026 and the skill test is tentatively in the last week of January 2027. The firm date and admit card will be on ssc.gov.in."
+      ],
+      [
+        "Do skill test marks count in merit?",
+        "No. The skill test is only qualifying — you must pass it, but final merit is based on computer exam (CBE) marks."
+      ]
+    ]
+  },
+  "pm-shram-yogi-maandhan": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PM Shram Yogi Maan-dhan (PM-SYM) me panjikaran saal bhar khula hai, koi antim tareekh nahi hai. Sansad me diye sarkari jawab ke anusar 12 March 2026 tak <b>52,54,217 shramik</b> jud chuke the, jinme akele Uttar Pradesh se 7,05,551 hain. Yojana ka fund LIC sambhalta hai.</p>\n<h3>Yojana chhodne ya mrityu par kya hota hai</h3><ul><li><b>10 saal se pehle chhodein:</b> sirf apna yogdan bachat khate ke byaj ke saath wapas milta hai; sarkar ka hissa wapas nahi milta.</li><li><b>10 saal ke baad, 60 se pehle chhodein:</b> apna yogdan fund ki kamai ya bachat byaj — jo adhik ho — ke saath milta hai.</li><li><b>60 se pehle mrityu ya sthayi divyangta:</b> jeevansathi yogdan jaari rakhkar yojana chala sakta hai ya jama rashi nikal sakta hai.</li><li><b>Pension shuru hone ke baad mrityu:</b> jeevansathi ko 50% yani <b>₹1,500 mahina</b> parivar pension milti hai — sirf jeevansathi ko, bachchon ko nahi. Dono ki mrityu par rashi fund me wapas chali jati hai.</li></ul>\n<h3>Khata band ho jaye to</h3><ol><li>Auto-debit rukne se khata dormant ho jata hai; use dobara chalu (revival) karne ki avadhi ab <b>3 saal</b> hai.</li><li>maandhan.in portal par Voluntary Exit, Revival, Claim Status aur Account Statement ki suvidha hai.</li><li>Madad ke liye helpline <b>1800-267-6888</b> hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Bank khate me paisa na rakhna aur auto-debit band karwana — yogdan rukte hi pension ka adhikar khatre me padta hai.</li><li>EPFO/ESIC sadasya ya aaykar dene wale hote hue judna — aise khate baad me radd ho sakte hain.</li><li>40 saal ke baad judne ki koshish — umar seema 18–40 hi hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/eshram-card\">e-Shram Card</a>, <a href=\"/post/atal-pension\">Atal Pension Yojana</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Sansad jawab (23 March 2026) aur Shram Mantralaya/PIB vivaran se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Enrolment in PM Shram Yogi Maan-dhan (PM-SYM) is open round the year; there is no last date. As per the government's reply in Parliament, <b>52,54,217 workers</b> had joined by 12 March 2026, including 7,05,551 from Uttar Pradesh alone. LIC manages the fund.</p>\n<h3>What happens on exit or death</h3><ul><li><b>Exit before 10 years:</b> only your own contribution is returned with savings-bank interest; the government share is not refunded.</li><li><b>Exit after 10 years, before 60:</b> your contribution is returned with fund earnings or savings interest, whichever is higher.</li><li><b>Death or permanent disability before 60:</b> the spouse may continue the scheme by paying contributions, or withdraw the accumulated amount.</li><li><b>Death after pension starts:</b> the spouse gets 50%, i.e. <b>₹1,500 a month</b>, as family pension — only the spouse, not children. On the death of both, the corpus returns to the fund.</li></ul>\n<h3>If the account goes dormant</h3><ol><li>Missed auto-debits make the account dormant; the revival window is now <b>3 years</b>.</li><li>The maandhan.in portal has Voluntary Exit, Revival, Claim Status and Account Statement facilities.</li><li>Helpline: <b>1800-267-6888</b>.</li></ol>\n<h3>Common mistakes</h3><ul><li>Not keeping money in the bank account, so auto-debit fails — stopped contributions put the pension at risk.</li><li>Joining while being an EPFO/ESIC member or income-tax payer — such accounts can be cancelled later.</li><li>Trying to join after age 40 — the age limit is 18–40.</li></ul>\n<p>Related: <a href=\"/post/eshram-card\">e-Shram Card</a>, <a href=\"/post/atal-pension\">Atal Pension Yojana</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Parliament reply (23 March 2026) and Labour Ministry/PIB details.</p>",
+    "faqHi": [
+      [
+        "PM-SYM beech me chhod dein to sarkar ka paisa milega?",
+        "Nahi. 10 saal se pehle chhodne par sirf apna yogdan bachat byaj ke saath milta hai; sarkar ka hissa wapas nahi hota. 10 saal ke baad fund ki kamai ya bachat byaj, jo adhik ho, milta hai."
+      ],
+      [
+        "Pensioner ki mrityu ke baad parivar ko kya milta hai?",
+        "Jeevansathi ko ₹1,500 mahina (50%) parivar pension milti hai. Bachchon ko pension nahi milti, aur dono ki mrityu par rashi fund me wapas chali jati hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "If I exit PM-SYM midway, do I get the government share?",
+        "No. On exit before 10 years only your own contribution is returned with savings interest; the government share is not refunded. After 10 years you get fund earnings or savings interest, whichever is higher."
+      ],
+      [
+        "What does the family get after the pensioner's death?",
+        "The spouse gets ₹1,500 a month (50%) as family pension. Children get no pension, and on the death of both the corpus returns to the fund."
+      ]
+    ]
+  },
+  "stand-up-india-loan": {
+    "excerptHi": "Stand-Up India yojana 31 March 2031 tak badha di gayi hai. Mahila ya SC/ST udyami apne pehle (greenfield) karobar ke liye bank se ₹10 lakh se ₹1 crore tak ka loan le sakte hain — ye loan hai, subsidy nahi, byaj ke saath wapas karna hota hai.",
+    "excerptEn": "Stand-Up India has been extended to 31 March 2031. Women or SC/ST entrepreneurs can get a bank loan of ₹10 lakh to ₹1 crore for their first (greenfield) enterprise — it is a loan, not a subsidy, and must be repaid with interest.",
+    "hi": "<h3>Taaza sthiti — yojana 2031 tak badhi (27 December 2026)</h3><p>Kendra Cabinet ne <b>11 November 2026</b> ko Stand-Up India yojana ko <b>31 March 2031</b> tak jaari rakhne ki manjuri di hai. Iske liye ₹4,111 crore ka credit guarantee fund rakha gaya hai aur agle 5 saal me kam se kam 2.5 lakh aur udyamiyon ko loan dene ka lakshya hai. April 2016 se ab tak 2.75 lakh se adhik mahila/SC/ST udyamiyon ko is yojana me loan mil chuka hai.</p>\n<h3>Loan ki shartein saaf samjhein</h3><ul><li>Loan <b>₹10 lakh se adhik aur ₹1 crore tak</b>, project cost ke 85% tak mil sakta hai. Term loan ke saath working capital bhi jud sakta hai (composite loan).</li><li>Credit guarantee cover 85% tak hai, guarantee shulk 0.50% hai — isse bank ko bina badi guarantee ke loan dene me aasani hoti hai, lekin loan maaf nahi hota.</li><li>Apna paisa (margin) bhi lagana padta hai — aam taur par kam se kam 10% apna hissa hota hai. Byaj dar bank ke niyam anusar lagti hai, koi pakki dar ghoshit nahi hai; shakha se likhit me lein.</li><li>Karobar naya (greenfield) hona chahiye — purane karobar ke vistaar ke liye ye loan nahi hai. Company/firm ho to 51% hissedari aur niyantran mahila/SC/ST udyami ke paas hona chahiye.</li></ul>\n<h3>Aam galtiyaan</h3><ol><li>Ise subsidy samajhna — ye poora loan hai, byaj ke saath wapas karna hai.</li><li>Budget ghoshna wali ₹2 crore ki baat ko is yojana se jodna — Cabinet ne seema ₹1 crore hi rakhi hai.</li><li>Bina project report ke bank jana — kharch, apna hissa aur kamai ka hisaab pehle taiyar karein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pmegp-yojana\">PMEGP Yojana</a>, <a href=\"/post/udyam-registration\">Udyam Registration</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke 11 November 2026 ke Cabinet nirnay vivaran se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — scheme extended to 2031 (27 December 2026)</h3><p>On <b>11 November 2026</b> the Union Cabinet approved continuing Stand-Up India till <b>31 March 2031</b>, with a ₹4,111 crore credit guarantee corpus and a target of loans to at least 2.5 lakh more entrepreneurs in the next 5 years. Since April 2016, over 2.75 lakh women/SC/ST entrepreneurs have received loans under the scheme.</p>\n<h3>Understand the loan terms clearly</h3><ul><li>Loan of <b>more than ₹10 lakh and up to ₹1 crore</b>, up to 85% of project cost. Working capital can be combined with the term loan (composite loan).</li><li>Credit guarantee cover is up to 85% with a 0.50% guarantee fee — this helps banks lend without large collateral, but the loan is not waived.</li><li>Your own money (margin) is also needed — generally at least 10%. Interest is as per bank rules; no fixed rate is announced, so take it in writing from the branch.</li><li>The enterprise must be new (greenfield) — not for expanding an old business. For a company/firm, 51% shareholding and control must be with the woman/SC/ST entrepreneur.</li></ul>\n<h3>Common mistakes</h3><ol><li>Treating it as a subsidy — it is a full loan, repayable with interest.</li><li>Linking the Budget's ₹2 crore announcement to this scheme — the Cabinet kept the ceiling at ₹1 crore.</li><li>Going to the bank without a project report — prepare costs, your share and expected earnings first.</li></ol>\n<p>Related: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pmegp-yojana\">PMEGP Yojana</a>, <a href=\"/post/udyam-registration\">Udyam Registration</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the PIB Cabinet decision release of 11 November 2026.</p>",
+    "faqHi": [
+      [
+        "Stand-Up India yojana kab tak chalu hai?",
+        "Cabinet ne 11 November 2026 ko yojana 31 March 2031 tak jaari rakhne ki manjuri di hai. Loan seema ₹10 lakh se ₹1 crore tak hi hai."
+      ],
+      [
+        "Kya purane karobar ko badhane ke liye ye loan milega?",
+        "Nahi. Ye sirf pehle naye (greenfield) karobar ke liye hai. Purane karobar ke vistaar ke liye Mudra ya aam bank loan dekhein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Till when is Stand-Up India open?",
+        "The Cabinet approved on 11 November 2026 to continue it till 31 March 2031. The loan limit remains ₹10 lakh to ₹1 crore."
+      ],
+      [
+        "Can I get this loan to expand an existing business?",
+        "No. It is only for a first new (greenfield) enterprise. For expansion, look at Mudra or a regular bank loan."
+      ]
+    ]
+  },
+  "niwas-praman-patra-up": {
+    "hi": "<h3>Validity aur dobara banwana (27 December 2026)</h3><p>Niwas praman patra par koi expiry tareekh nahi chhapti — aam taur par ye lambe samay tak chalta hai. Lekin kuch bharti, pravesh aur scholarship ke vigyapan me haal me bana (jaise pichhle 6 mahine–3 saal ke andar ka) praman patra maanga jata hai. Aisi sthiti me renewal nahi hota; e-District par <b>naya aavedan</b> karke naya praman patra banta hai. Form bharne se pehle vigyapan ki shart zaroor padhein.</p>\n<h3>Kaun banwa sakta hai, kaun nahi</h3><ul><li>UP me sthayi roop se rehne wala vyakti hi niwas praman patra banwa sakta hai.</li><li>Padhai ya naukri ke liye asthayi roop se UP me rehne (hostel, coaching, posting) par ye nahi banta.</li><li>Ek saath do rajyon ka niwasi hone ka daava galat hai; galat jaankari par praman patra radd ho sakta hai.</li></ul>\n<h3>Shulk aur samay — savdhani</h3><ol><li>Khud online aavedan par user charge <b>₹15</b> hai. Jan Seva Kendra par kul charge adhik ho sakta hai — paisa dene se pehle kul charge poochhein aur raseed zaroor lein.</li><li>Nirdharit samay seema 20 din batayi jati hai; jaanch Lekhpal star par hoti hai, isliye tehsil/gaon ka vivaran sahi bharein — galat tehsil bharne par aavedan atak jata hai.</li><li>Form ka pata ration card/bijli bill ke pate se milta rakhein, dastavej saaf scan karke lagayein. Notary affidavit ki aam taur par zaroorat nahi hoti — iske naam par dalal ko paisa na dein.</li><li>Madad ke liye e-District helpdesk: <b>0522-2304706</b>.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>, <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko e-District UP ki seva suchi se milakar taaza ki gayi hai; shulk/samay portal par aavedan ke samay bhi pushti kar lein.</p>",
+    "en": "<h3>Validity and getting a fresh one (27 December 2026)</h3><p>No expiry date is printed on a domicile certificate — it generally remains valid for a long time. But some recruitment, admission and scholarship notices ask for a recently issued certificate (for example, within the last 6 months–3 years). There is no renewal then; you apply afresh on e-District for a new certificate. Read the notice condition before filling the form.</p>\n<h3>Who can and cannot get it</h3><ul><li>Only a person permanently residing in UP can get a domicile certificate.</li><li>Temporary stay in UP for studies or a job (hostel, coaching, posting) does not qualify.</li><li>Claiming domicile of two states at once is wrong; false information can get the certificate cancelled.</li></ul>\n<h3>Fee and time — take care</h3><ol><li>Self-applying online costs a <b>₹15</b> user charge. At a Jan Seva Kendra the total may be higher — ask the total charge first and always take a receipt.</li><li>The prescribed time limit is stated as 20 days; verification is at lekhpal level, so fill tehsil/village details correctly — a wrong tehsil stalls the application.</li><li>Keep the form address matching the ration card/electricity bill and upload clear scans. A notary affidavit is generally not needed — do not pay a middleman for it.</li><li>e-District helpdesk: <b>0522-2304706</b>.</li></ol>\n<p>Related: <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>, <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the e-District UP service list; confirm fee/time on the portal while applying too.</p>",
+    "faqHi": [
+      [
+        "Niwas praman patra kitne saal chalta hai?",
+        "Is par expiry tareekh nahi hoti aur ye aam taur par lambe samay tak chalta hai. Lekin vigyapan me haal ka praman patra maanga jaye to e-District par naya aavedan karke naya banana padta hai."
+      ],
+      [
+        "Hostel me rehkar UP ka niwas praman patra ban jayega?",
+        "Nahi. Asthayi niwas (hostel, coaching, posting) par niwas praman patra nahi banta; UP ka sthayi niwasi hona zaroori hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How long is a domicile certificate valid?",
+        "It carries no expiry date and generally stays valid for a long time. But if a notice asks for a recent certificate, you must apply afresh on e-District for a new one."
+      ],
+      [
+        "Can I get a UP domicile certificate while living in a hostel?",
+        "No. Temporary stay (hostel, coaching, posting) does not qualify; permanent residence in UP is required."
+      ]
+    ]
+  },
+  "pmkvy-kaushal-vikas": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PMKVY 4.0 ke tahat 30 June 2026 tak <b>28.17 lakh</b> yuvaon ko prashikshan mil chuka hai (PIB), jinme lagbhag 5.44 lakh naye zamane ke (new-age) course me the — 600 se adhik aise course chal rahe hain. Batch seemit hote hain, isliye dakhile se pehle Skill India Digital Hub (skillindiadigital.gov.in) par apne jile ka <b>chalu batch</b> zaroor dekhein.</p>\n<h3>Paisa aur naukri ko lekar sach</h3><ul><li>Prashikshan, pariksha aur certificate <b>muft</b> hai — sarkar kendra ko paisa deti hai. Koi kendra ya agent fees maange to savdhaan rahein.</li><li>PMKVY me chhatra ko <b>koi stipend ya nakad inaam nahi</b> milta. ₹8,000 ya stipend ke vaade par bharosa na karein; apprenticeship (NAPS) ka stipend alag yojana hai.</li><li>Certificate naukri ki guarantee nahi hai. PMKVY 4.0 me placement ka hisaab nahi rakha jata; hunar aur certificate naukri khojne me madad karte hain, naukri khud khojni padti hai.</li></ul>\n<h3>Certificate ke liye shartein</h3><ol><li>Pariksha (assessment) me baithne ke liye <b>70% se adhik biometric upasthiti</b> zaroori hai — batch join karke gayab rehne par certificate nahi milega.</li><li>Short-Term Training ke liye umar 15–45 saal, aur pehle se seekhe kaam ke certificate (RPL) ke liye 18–59 saal hai. RPL me tajurbe ka saboot lagta hai.</li><li>Aadhaar aur course ke hisaab se padhai/category ke dastavej kendra par le jayein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/eshram-card\">e-Shram Card</a>, <a href=\"/post/pm-internship-scheme\">PM Internship Scheme</a>, <a href=\"/post/pm-vishwakarma\">PM Vishwakarma Yojana</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke 30 June 2026 tak ke aankdon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Under PMKVY 4.0, <b>28.17 lakh</b> youth had been trained by 30 June 2026 (PIB), including about 5.44 lakh in new-age courses — over 600 such courses are running. Batches are limited, so before enrolling check the <b>running batch</b> in your district on the Skill India Digital Hub (skillindiadigital.gov.in).</p>\n<h3>The truth about money and jobs</h3><ul><li>Training, assessment and certificate are <b>free</b> — the government pays the centre. Be careful if any centre or agent asks for fees.</li><li>PMKVY gives the candidate <b>no stipend or cash reward</b>. Do not trust promises of ₹8,000 or a stipend; apprenticeship (NAPS) stipend is a separate scheme.</li><li>The certificate is not a job guarantee. PMKVY 4.0 does not track placement; the skill and certificate help in finding work, but you must find the job yourself.</li></ul>\n<h3>Conditions for the certificate</h3><ol><li>Over <b>70% biometric attendance</b> is required to sit in the assessment — joining a batch and staying away means no certificate.</li><li>Age is 15–45 years for Short-Term Training and 18–59 years for Recognition of Prior Learning (RPL). RPL needs proof of experience.</li><li>Take Aadhaar and education/category documents, as per the course, to the centre.</li></ol>\n<p>Related: <a href=\"/post/eshram-card\">e-Shram Card</a>, <a href=\"/post/pm-internship-scheme\">PM Internship Scheme</a>, <a href=\"/post/pm-vishwakarma\">PM Vishwakarma Yojana</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB figures as on 30 June 2026.</p>",
+    "faqHi": [
+      [
+        "PMKVY me stipend ya paisa milta hai kya?",
+        "Nahi. Prashikshan, pariksha aur certificate muft hai, lekin chhatra ko stipend ya nakad inaam nahi milta. Aise vaade karne walo se savdhaan rahein."
+      ],
+      [
+        "PMKVY certificate se naukri pakki ho jayegi?",
+        "Nahi, naukri ki guarantee nahi hai. Certificate aur hunar naukri khojne me madad karte hain; certificate ke liye 70% se adhik upasthiti aur pariksha paas karna zaroori hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Does PMKVY give a stipend or money?",
+        "No. Training, assessment and certificate are free, but the candidate gets no stipend or cash reward. Beware of anyone promising that."
+      ],
+      [
+        "Will a PMKVY certificate guarantee a job?",
+        "No, there is no job guarantee. The certificate and skill help in finding work; for the certificate you need over 70% attendance and to pass the assessment."
+      ]
+    ]
+  },
+  "rrb-group-d": {
+    "excerptHi": "RRB Group D (Level 1) ki taaza bharti CEN 09/2025 me 22,195 pad the; computer pariksha ke baad 12 November 2026 ko sharirik pariksha (PET) ke liye chayan suchi aa gayi hai. Yogyata 10th pass ya ITI hai aur shuruaati basic vetan ₹18,000 hai.",
+    "excerptEn": "The latest RRB Group D (Level 1) recruitment, CEN 09/2025, had 22,195 posts; after the computer exam, the physical test (PET) shortlist came on 12 November 2026. Qualification is 10th pass or ITI and starting basic pay is ₹18,000.",
+    "hi": "<h3>Taaza sthiti — PET ki suchi aa gayi (27 December 2026)</h3><p>Railway Group D (Level 1) ki taaza bharti <b>CEN 09/2025</b> hai — kul <b>22,195 pad</b>, form 31 January se 9 March 2026 tak bhare gaye the. Computer pariksha (CBT) August 2026 me hui aur <b>12 November 2026</b> ko parinaam ke saath sharirik pariksha (PET) ke liye padon ke 3 guna ummeedwar chune gaye hain. PET, dastavej jaanch aur medical kshetriya RRC karega; PET ki tareekh abhi ghoshit nahi hai, apne kshetra ki RRC website dekhte rahein.</p>\n<h3>Sharirik pariksha (PET) ki taiyaari</h3><ul><li><b>Purush:</b> 35 kg wazan 100 meter tak 2 minute me uthakar le jana, aur 1,000 meter daud 4 minute 15 second me.</li><li><b>Mahila:</b> 20 kg wazan 100 meter tak 2 minute me, aur 1,000 meter daud 5 minute 40 second me.</li><li>Wazan wala test pehle hota hai — usme fail to daud ka mauka nahi milta. PET me sirf ek mauka milta hai, isliye abhyaas abhi se karein.</li></ul>\n<h3>Savdhani</h3><ol><li>Internet par \"2027 me 35,600 pad\" ki khabrein chal rahi hain, lekin 27 December 2026 tak RRB/PIB ki official website par iska vigyapan nahi aaya hai aur form khula nahi hai. Aisi khabar ke naam par kisi ko paisa na dein.</li><li>Ek ummeedwar sirf ek RRB chun sakta hai; kshetra baad me nahi badalta.</li><li>Shulk wapsi ke liye bank vivaran (IFSC/khata) sahi dein — galat vivaran par ₹400/₹250 ki wapsi atak jati hai.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/rrb-ntpc\">RRB NTPC</a>, <a href=\"/post/rrb-alp\">RRB ALP</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko RRB CEN 09/2025 vigyapan aur parinaam vivaran se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — PET shortlist is out (27 December 2026)</h3><p>The latest Railway Group D (Level 1) recruitment is <b>CEN 09/2025</b> — <b>22,195 posts</b> in all, forms filled from 31 January to 9 March 2026. The computer exam (CBT) was held in August 2026 and on <b>12 November 2026</b> candidates three times the vacancies were shortlisted for the physical test (PET). PET, document verification and medical will be done by the zonal RRC; PET dates are not announced yet, so keep checking your zone's RRC website.</p>\n<h3>Preparing for the physical test (PET)</h3><ul><li><b>Men:</b> carry 35 kg for 100 metres in 2 minutes, and run 1,000 metres in 4 minutes 15 seconds.</li><li><b>Women:</b> carry 20 kg for 100 metres in 2 minutes, and run 1,000 metres in 5 minutes 40 seconds.</li><li>The weight test comes first — fail it and there is no run. PET allows only one chance, so start practising now.</li></ul>\n<h3>Take care</h3><ol><li>Reports of \"35,600 posts in 2027\" are circulating online, but as of 27 December 2026 no such notification is on the official RRB/PIB website and no form is open. Do not pay anyone on the basis of such reports.</li><li>A candidate can choose only one RRB; the zone cannot be changed later.</li><li>Give correct bank details (IFSC/account) for the fee refund — wrong details stall the ₹400/₹250 refund.</li></ol>\n<p>Related: <a href=\"/post/rrb-ntpc\">RRB NTPC</a>, <a href=\"/post/rrb-alp\">RRB ALP</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the RRB CEN 09/2025 notification and result details.</p>",
+    "faqHi": [
+      [
+        "RRB Group D ka PET kab hoga?",
+        "CBT parinaam 12 November 2026 ko aa gaya hai aur PET ke liye 3 guna ummeedwar chune gaye hain. PET ki tareekh abhi ghoshit nahi hai; kshetriya RRC ki website par aayegi."
+      ],
+      [
+        "2027 me 35,600 Group D pad ki khabar sach hai?",
+        "27 December 2026 tak RRB/PIB ki official website par aisa vigyapan nahi aaya hai aur form khula nahi hai. Official vigyapan aane tak aisi khabar par paisa na dein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the RRB Group D PET be held?",
+        "The CBT result came on 12 November 2026 with three times the vacancies shortlisted for PET. PET dates are not announced yet; they will appear on the zonal RRC website."
+      ],
+      [
+        "Is the news of 35,600 Group D posts in 2027 true?",
+        "As of 27 December 2026 no such notification is on the official RRB/PIB website and no form is open. Do not pay anyone until an official notification appears."
+      ]
+    ]
+  },
+  "vb-gram-g-rozgar": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>VB-G RAM G kanoon 1 July 2026 se poore desh me lagu hai aur purana MGNREGA kanoon usi din khatm ho gaya. 1 July 2026 se 31 March 2027 ke liye kendra sarkar ne iske liye ₹95,692.31 crore ka pravdhan rakha hai. Kharch ka bojh aam taur par kendra aur rajya 60:40 me baantte hain (poorvottar/pahadi rajyon aur J&K me 90:10).</p>\n<h3>Majdoori aur bhatta saaf samjhein</h3><ul><li>Kisi bhi rajya me majdoori <b>₹300 roz se kam nahi</b> hai; rajya ke hisaab se dar ₹300 se ₹450 tak hai. UP me dar ₹300 roz hai.</li><li>Kaam ki maang ke <b>15 din</b> ke andar kaam dena hai. Kaam na mile to berojgari bhatta rajya deta hai — pehle 30 din majdoori ka kam se kam chautha hissa (₹300 par ₹75 roz), uske baad aadha (₹150 roz).</li><li>Majdoori saptahik ya muster roll band hone ke 15 din ke andar bank/dakghar khate me aani chahiye; deri par roz 0.05% muavza ka pravdhan hai.</li><li>Buaai/kataai ke vyast samay me rajya 60 din tak kaam rok sakta hai; 125 din ki guarantee saal ke bache dinon me milti hai.</li></ul>\n<h3>Card aur maang ka sahi tarika</h3><ol><li>eKYC poora wala purana job card <b>naya Gramin Rozgar Guarantee Card milne tak</b> chalega — purana card phenkein nahi, eKYC poora rakhein. Naya card muft banta hai, kisi ko paisa na dein.</li><li>Kaam ki maang munh-zabani, likhit ya digital — teeno se ho sakti hai, lekin <b>tareekh wali raseed</b> zaroor lein; berojgari bhatte ki ginati usi se shuru hoti hai.</li><li>24 December 2026 ke nirnay se Karnataka, Andhra Pradesh, Rajasthan, Telangana aur Maharashtra ke sookha-prabhavit ilaakon me 2026-27 ke liye 50 din aur (kul 175 din) milenge — ye poore desh ke liye nahi hai.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan Samman Nidhi</a>, <a href=\"/post/eshram-card\">e-Shram Card</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke VB-G RAM G vivaran (1 July aur 24 December 2026) se milakar taaza ki gayi hai. Portal: vbgramg.dord.gov.in.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The VB-G RAM G Act has been in force across the country since 1 July 2026, and the old MGNREGA Act was repealed the same day. For 1 July 2026 to 31 March 2027 the central government has provided ₹95,692.31 crore. Costs are generally shared 60:40 between Centre and state (90:10 for north-eastern/hill states and J&K).</p>\n<h3>Understand wages and allowance clearly</h3><ul><li>Wages in no state are below <b>₹300 a day</b>; state rates range from ₹300 to ₹450. In UP the rate is ₹300 a day.</li><li>Work must be given within <b>15 days</b> of demand. If not, the state pays unemployment allowance — at least one-fourth of the wage for the first 30 days (₹75 a day on ₹300), then half (₹150 a day).</li><li>Wages should reach the bank/post office account weekly or within 15 days of the muster roll closing; delay carries 0.05% per day compensation.</li><li>States may pause work for up to 60 days in peak sowing/harvesting season; the 125-day guarantee applies in the remaining days of the year.</li></ul>\n<h3>Card and the right way to demand work</h3><ol><li>The old eKYC-completed job card remains valid <b>till the new Gramin Rozgar Guarantee Card is issued</b> — do not throw away the old card, keep eKYC complete. The new card is free; pay no one.</li><li>Work can be demanded orally, in writing or digitally — but always take a <b>dated receipt</b>; the unemployment allowance count starts from it.</li><li>By the 24 December 2026 decision, drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra get 50 extra days (175 total) for 2026-27 — this is not for the whole country.</li></ol>\n<p>Related: <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan Samman Nidhi</a>, <a href=\"/post/eshram-card\">e-Shram Card</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB VB-G RAM G releases (1 July and 24 December 2026). Portal: vbgramg.dord.gov.in.</p>",
+    "faqHi": [
+      [
+        "Purana NREGA job card kab tak chalega?",
+        "eKYC poora wala purana job card naya Gramin Rozgar Guarantee Card milne tak chalega. Naya card muft hai; purana card sambhal kar rakhein aur eKYC poora rakhein."
+      ],
+      [
+        "Kaam na mile to bhatta kitna milega?",
+        "Maang ke 15 din me kaam na mile to pehle 30 din majdoori ka kam se kam chautha hissa aur uske baad aadha bhatta milta hai. Iske liye tareekh wali raseed zaroor lein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Till when will the old NREGA job card work?",
+        "The eKYC-completed old job card works till the new Gramin Rozgar Guarantee Card is issued. The new card is free; keep the old card safe and eKYC complete."
+      ],
+      [
+        "How much allowance if work is not given?",
+        "If work is not given within 15 days of demand, allowance is at least one-fourth of the wage for the first 30 days and half after that. Always take a dated receipt for this."
+      ]
+    ]
+  },
+  "up-police-constable-2026": {
+    "hi": "<h3>Taaza sthiti — form khula hai (27 December 2026)</h3><p>UP Police Constable bharti 2026 ka form <b>11 December 2026 se 10 January 2027</b> tak uppbpb.gov.in par bhara ja raha hai; shulk bhi 10 January 2027 tak hi jama hoga. Shulk me gadbad sudharne (fee reconciliation) ki tareekh 13 January 2027 hai — use form ki antim tareekh na samjhein. Pariksha ki tareekh abhi ghoshit nahi hai; board ki website par hi aayegi, kisi aur tareekh par bharosa na karein. Padon ki sankhya pariksha se pehle badal bhi sakti hai, board ne ye saaf kiya hai.</p>\n<h3>Chayan aur sharirik maap</h3><ul><li>Likhit pariksha offline (OMR) hogi — 150 prashn, 300 ank, 2 ghante: Samanya Gyan, Samanya Hindi, Sankhyatmak/Mansik Yogyata aur Mansik Abhiruchi/Buddhi/Tark.</li><li>Sharirik maap: purush lambai 168 cm (ST 160), mahila 152 cm (ST 147); purush seena 79–84 cm (ST 77–82), kam se kam 5 cm phulav; mahila wazan kam se kam 40 kg.</li><li>Daud (qualifying): purush 4.8 km 25 minute me, mahila 2.4 km 14 minute me.</li></ul>\n<h3>Form bharte samay aam galtiyaan</h3><ol><li>OTR me naam, janm tithi aur varg galat bharna — aayu 1 July 2026 se gini jayegi, pehle hisaab laga lein.</li><li>Special Security Force ke 894 pad sirf purushon ke liye hain; mahilayein Civil Police ke padon ke liye aavedan karein.</li><li>Lambai/seena bina naape form bharna — maap me kam nikle to chayan ruk jayega.</li><li>Aarakshan ka labh UP ke niwasiyon ko hi milega; jaati/niwas praman patra pehle se taiyar rakhein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/up-police-si-bharti\">UP Police SI Bharti</a>, <a href=\"/post/niwas-praman-patra-up\">Niwas Praman Patra UP</a>, <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UPPRPB ke 10 December 2026 ke vigyapan (PRPB-B-18/2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — form is open (27 December 2026)</h3><p>The UP Police Constable 2026 form is being filled on uppbpb.gov.in from <b>11 December 2026 to 10 January 2027</b>; the fee too must be paid by 10 January 2027. The fee reconciliation date is 13 January 2027 — do not treat it as the form's last date. The exam date is not announced yet; it will come only on the board's website, trust no other date. Vacancies may also change before the exam, as the board has stated.</p>\n<h3>Selection and physical standards</h3><ul><li>Written exam will be offline (OMR) — 150 questions, 300 marks, 2 hours: General Knowledge, General Hindi, Numerical/Mental Ability and Mental Aptitude/IQ/Reasoning.</li><li>Physical measurement: men height 168 cm (ST 160), women 152 cm (ST 147); men chest 79–84 cm (ST 77–82) with at least 5 cm expansion; women weight at least 40 kg.</li><li>Run (qualifying): men 4.8 km in 25 minutes, women 2.4 km in 14 minutes.</li></ul>\n<h3>Common mistakes while applying</h3><ol><li>Wrong name, date of birth or category in OTR — age is counted as on 1 July 2026, calculate first.</li><li>The 894 Special Security Force posts are for men only; women should apply for Civil Police posts.</li><li>Applying without measuring height/chest — falling short stops selection.</li><li>Reservation benefit is for UP residents only; keep caste/domicile certificates ready beforehand.</li></ol>\n<p>Related: <a href=\"/post/up-police-si-bharti\">UP Police SI Bharti</a>, <a href=\"/post/niwas-praman-patra-up\">Niwas Praman Patra UP</a>, <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the UPPRPB notification of 10 December 2026 (PRPB-B-18/2026).</p>",
+    "faqHi": [
+      [
+        "UP Police Constable 2026 ka form kab tak bharega?",
+        "Form 11 December 2026 se 10 January 2027 tak uppbpb.gov.in par bharega aur shulk bhi 10 January tak jama hoga. 13 January sirf shulk sudhaar ki tareekh hai."
+      ],
+      [
+        "Pariksha kab hogi?",
+        "Pariksha ki tareekh abhi ghoshit nahi hai. Tareekh sirf UPPRPB ki official website uppbpb.gov.in par aayegi; kisi aur jagah di tareekh par bharosa na karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Till when can the UP Police Constable 2026 form be filled?",
+        "The form is open on uppbpb.gov.in from 11 December 2026 to 10 January 2027, and the fee must also be paid by 10 January. 13 January is only the fee reconciliation date."
+      ],
+      [
+        "When will the exam be held?",
+        "The exam date is not announced yet. It will appear only on the UPPRPB official website uppbpb.gov.in; do not trust dates given elsewhere."
+      ]
+    ]
+  },
+  "ppf-khata": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PPF par October–December 2026 me byaj dar <b>7.1% saalana</b> hai — Vitt Mantralaya ke 30 September 2026 ke aadesh se dar bina badle rakhi gayi hai. Dar har teen mahine me tay hoti hai, 15 saal ke liye pakki nahi hai. January–March 2027 ki dar December ke ant ke aas-paas ghoshit hogi.</p>\n<h3>Loan aur beech me paisa nikalna</h3><ul><li><b>Loan:</b> khata khulne ke teesre se chhathe vitt varsh me mil sakta hai — adhiktam us rashi ka 25% jo 2 saal pehle ke vitt varsh ke ant me khate me thi. Samay par (36 mahine me) wapas karein to byaj 1% saalana, varna 6% lagta hai. Ek samay me ek hi loan chalega.</li><li><b>Anshik nikasi:</b> saatve vitt varsh se saal me ek baar, adhiktam 50% tak — hisaab 4 saal pehle ya pichhle vitt varsh ke ant ki rashi, jo kam ho, us par lagta hai. Pehle bakaaya loan chukana hoga.</li><li><b>Samay se pehle band karna:</b> saatve varsh se sirf gambhir bimari, uchch shiksha ya niwas badalne par; poori avadhi ka byaj 1% kam karke dobara ginna padta hai.</li></ul>\n<h3>Aam galtiyaan</h3><ol><li>Mahine ki <b>5 tareekh ke baad</b> badi rakam jama karna — byaj 5 tareekh se mahine ke ant tak ke sabse kam balance par milta hai, isliye jama 5 tareekh se pehle karein.</li><li>Saal me ₹1.5 lakh se adhik jama karna — adhik rashi par byaj nahi milta.</li><li>Kisi saal ₹500 bhi na jama karna — khata band (discontinued) ho jata hai; byaj milta rehta hai lekin loan/nikasi ruk jati hai. Dobara chalu karne me ₹50 shulk aur har chooke saal ke ₹500 jama karne padte hain (shulk ki sahi sthiti shakha se pushti kar lein).</li><li>Do PPF khate kholna — ek vyakti ka poore desh me ek hi khata ho sakta hai, sanyukt khata bhi nahi hota.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi Yojana</a>, <a href=\"/post/atal-pension\">Atal Pension Yojana</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan Savdhani</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Vitt Mantralaya ke 30 September 2026 ke aadesh aur PPF Yojana 2019 ke niyamon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The PPF interest rate for October–December 2026 is <b>7.1% per annum</b> — kept unchanged by the Finance Ministry order of 30 September 2026. The rate is set every quarter; it is not fixed for 15 years. The January–March 2027 rate will be announced around the end of December.</p>\n<h3>Loan and partial withdrawal</h3><ul><li><b>Loan:</b> available from the third to the sixth financial year — up to 25% of the balance at the end of the financial year two years earlier. Repay within 36 months and interest is 1% a year, otherwise 6%. Only one loan at a time.</li><li><b>Partial withdrawal:</b> from the seventh financial year, once a year, up to 50% — calculated on the balance at the end of four years earlier or the previous financial year, whichever is lower. Any outstanding loan must be cleared first.</li><li><b>Premature closure:</b> from the seventh year only for life-threatening illness, higher education or change of residency; interest for the whole period is recalculated 1% lower.</li></ul>\n<h3>Common mistakes</h3><ol><li>Depositing a large amount <b>after the 5th</b> of the month — interest is on the lowest balance between the 5th and month-end, so deposit before the 5th.</li><li>Depositing over ₹1.5 lakh in a year — the excess earns no interest.</li><li>Not depositing even ₹500 in a year — the account becomes discontinued; interest continues but loan/withdrawal stop. Revival needs a ₹50 fee plus ₹500 for each missed year (confirm the exact fee position at the branch).</li><li>Opening two PPF accounts — one person can have only one account in the whole country, and joint accounts are not allowed.</li></ol>\n<p>Related: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi Yojana</a>, <a href=\"/post/atal-pension\">Atal Pension Yojana</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan Savdhani</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Finance Ministry order of 30 September 2026 and the PPF Scheme 2019 rules.</p>",
+    "faqHi": [
+      [
+        "PPF me paisa kab jama karna sabse faydemand hai?",
+        "Har mahine ki 5 tareekh se pehle. Byaj 5 tareekh se mahine ke ant tak ke sabse kam balance par milta hai, isliye 5 ke baad jama rakam par us mahine ka byaj nahi milta."
+      ],
+      [
+        "PPF khata band (discontinued) ho jaye to kya karein?",
+        "Paripakvata se pehle ₹50 shulk aur har chooke saal ke ₹500 jama karke khata dobara chalu ho sakta hai. Band khate par byaj milta hai, lekin loan aur nikasi nahi milti."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When is it best to deposit in PPF?",
+        "Before the 5th of every month. Interest is on the lowest balance between the 5th and month-end, so a deposit after the 5th earns no interest for that month."
+      ],
+      [
+        "What if the PPF account becomes discontinued?",
+        "Before maturity it can be revived with a ₹50 fee plus ₹500 for each missed year. A discontinued account still earns interest, but loan and withdrawal are not allowed."
+      ]
+    ]
+  },
+  "udyam-registration": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Sansad me diye sarkari jawab ke anusar 31 December 2025 tak Udyam aur Udyam Assist milakar <b>7,41,95,939</b> karobar panjikrit ho chuke the. Panjikaran aaj bhi udyamregistration.gov.in par bilkul muft hai — portal khud chetaavni deta hai ki iske alawa koi website ya app official nahi hai.</p>\n<h3>MSME ki nayi seemayein (1 April 2025 se)</h3><ul><li><b>Sukshm (Micro):</b> nivesh ₹2.5 crore tak aur turnover ₹10 crore tak.</li><li><b>Laghu (Small):</b> nivesh ₹25 crore tak aur turnover ₹100 crore tak.</li><li><b>Madhyam (Medium):</b> nivesh ₹125 crore tak aur turnover ₹500 crore tak.</li><li>Dono shartein (nivesh aur turnover) ek saath dekhi jati hain. Purani seema se hisaab lagakar apne ko chhota/bada na samjhein.</li></ul>\n<h3>PAN na ho to — Udyam Assist</h3><ol><li>Jin chhote karobaron ke paas PAN/GST nahi hai, unke liye alag <b>Udyam Assist Platform</b> (udyamassist.gov.in) hai; bank, NBFC, CSC ya DIC ki madad se panjikaran hota hai.</li><li>Isse bhi prathmikta kshetra ke loan aur sarkari yojanaon ka labh mil sakta hai.</li><li>Ek karobar ka ek hi panjikaran hota hai — Udyam aur Udyam Assist dono me dohra panjikaran na karein; karobar ki gatividhiyan ek hi panjikaran me jodi ja sakti hain.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Nakli website par ₹500–₹2,000 shulk dena — official portal par panjikaran muft hai, URL khud type karke kholein.</li><li>Galat gatividhi (NIC code) chunna ya PAN-Aadhaar me naam ka antar — pehle naam milan theek karein.</li><li>Pata, bank ya gatividhi badalne par certificate update na karna.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pmegp-yojana\">PMEGP Yojana</a>, <a href=\"/post/stand-up-india-loan\">Stand-Up India Loan</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko MSME Mantralaya ki adhisoochna (S.O. 1364(E)) aur Sansad jawab se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>As per the government's reply in Parliament, <b>7,41,95,939</b> enterprises were registered under Udyam and Udyam Assist together by 31 December 2025. Registration is still completely free on udyamregistration.gov.in — the portal itself warns that no other website or app is official.</p>\n<h3>New MSME limits (from 1 April 2025)</h3><ul><li><b>Micro:</b> investment up to ₹2.5 crore and turnover up to ₹10 crore.</li><li><b>Small:</b> investment up to ₹25 crore and turnover up to ₹100 crore.</li><li><b>Medium:</b> investment up to ₹125 crore and turnover up to ₹500 crore.</li><li>Both tests (investment and turnover) apply together. Do not judge your category by the old limits.</li></ul>\n<h3>No PAN? — Udyam Assist</h3><ol><li>Small enterprises without PAN/GST have a separate <b>Udyam Assist Platform</b> (udyamassist.gov.in); registration is done with help from a bank, NBFC, CSC or DIC.</li><li>This too can open priority-sector loans and government scheme benefits.</li><li>One enterprise, one registration — do not register in both Udyam and Udyam Assist; activities can be added to the same registration.</li></ol>\n<h3>Common mistakes</h3><ul><li>Paying ₹500–₹2,000 on a fake website — registration on the official portal is free; type the URL yourself.</li><li>Choosing the wrong activity (NIC code) or a PAN-Aadhaar name mismatch — fix the name match first.</li><li>Not updating the certificate when address, bank or activity changes.</li></ul>\n<p>Related: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pmegp-yojana\">PMEGP Yojana</a>, <a href=\"/post/stand-up-india-loan\">Stand-Up India Loan</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the MSME Ministry notification (S.O. 1364(E)) and the Parliament reply.</p>",
+    "faqHi": [
+      [
+        "MSME ki nayi seema kya hai?",
+        "1 April 2025 se Micro: nivesh ₹2.5 crore/turnover ₹10 crore tak; Small: ₹25 crore/₹100 crore tak; Medium: ₹125 crore/₹500 crore tak. Dono shartein ek saath lagti hain."
+      ],
+      [
+        "PAN na ho to Udyam panjikaran kaise hoga?",
+        "Udyam Assist Platform (udyamassist.gov.in) se bank, NBFC, CSC ya DIC ki madad se panjikaran ho sakta hai. Ye bhi muft hai; kisi ko shulk na dein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What are the new MSME limits?",
+        "From 1 April 2025 — Micro: investment ₹2.5 crore/turnover ₹10 crore; Small: ₹25 crore/₹100 crore; Medium: ₹125 crore/₹500 crore. Both tests apply together."
+      ],
+      [
+        "How to register without a PAN?",
+        "Through the Udyam Assist Platform (udyamassist.gov.in) with help from a bank, NBFC, CSC or DIC. This is also free; pay no one."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
