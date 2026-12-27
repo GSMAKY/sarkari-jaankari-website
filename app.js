@@ -34,6 +34,12 @@ const I18N = {
     whatsapp: "WhatsApp पर भेजें", copyLink: "लिंक कॉपी करें", copied: "लिंक कॉपी हो गया ✓",
     print: "प्रिंट करें", save: "सेव करें", savedBtn: "सेव है ✓",
     showMore: "और जानकारी दिखाएँ", showingOf: "दिख रही हैं", backTop: "ऊपर जाएँ",
+    listen: "सुनें", stopListen: "रोकें", listenNote: "आवाज़ आपके फ़ोन/ब्राउज़र से आएगी",
+    recentSearches: "हाल की खोज", clearRecent: "साफ़ करें", popularSearches: "लोकप्रिय खोज",
+    savedCount: "सेव की हुई जानकारी", clearSaved: "सभी हटाएँ",
+    clearSavedConfirm: "सभी सेव की हुई जानकारी हटा दें?",
+    savedEmpty: "अभी कुछ सेव नहीं है। किसी जानकारी पर ☆ सेव करें दबाएँ, वह यहाँ दिखेगी।",
+    searchAgain: "दूसरा शब्द खोजें",
     related: "इसी श्रेणी की और जानकारी",
     notice: "महत्वपूर्ण: यह जानकारी केवल समझाने के लिए है। आवेदन, शुल्क और अंतिम तारीख की पुष्टि हमेशा आधिकारिक वेबसाइट पर करें। किसी को OTP, PIN या बैंक जानकारी न दें।",
     disclaimer: "यह वेबसाइट सरकारी वेबसाइट नहीं है। यहाँ दी गई जानकारी सामान्य मार्गदर्शन के लिए है; हर योजना/भर्ती के नियम बदल सकते हैं, इसलिए आवेदन से पहले आधिकारिक पोर्टल पर ज़रूर जाँचें।",
@@ -96,6 +102,12 @@ const I18N = {
     whatsapp: "Send on WhatsApp", copyLink: "Copy link", copied: "Link copied ✓",
     print: "Print", save: "Save", savedBtn: "Saved ✓",
     showMore: "Show more", showingOf: "showing", backTop: "Back to top",
+    listen: "Listen", stopListen: "Stop", listenNote: "Voice comes from your phone/browser",
+    recentSearches: "Recent searches", clearRecent: "Clear", popularSearches: "Popular searches",
+    savedCount: "saved items", clearSaved: "Remove all",
+    clearSavedConfirm: "Remove all saved items?",
+    savedEmpty: "Nothing saved yet. Tap ☆ Save on any post and it will appear here.",
+    searchAgain: "Search another word",
     related: "More in this category",
     notice: "Important: This information is for guidance only. Always confirm applications, fees and last dates on the official website. Never share OTP, PIN or bank details with anyone.",
     disclaimer: "This is not a government website. Information here is general guidance; scheme and recruitment rules can change, so always verify on the official portal before applying.",
@@ -217,6 +229,35 @@ function searchPosts(q) {
   }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).map(x => x.p);
 }
 
+/* ---------- Recent / popular searches (sirf is device par) ---------- */
+const POPULAR_SEARCHES = {
+  hi: ["PM Kisan स्थिति", "Ayushman कार्ड", "Aadhaar अपडेट", "UP Police SI", "राशन कार्ड", "छात्रवृत्ति"],
+  en: ["PM Kisan status", "Ayushman card", "Aadhaar update", "UP Police SI", "Ration card", "Scholarship"]
+};
+const recentSearches = () => {
+  const r = store.get("recentSearches", []);
+  return Array.isArray(r) ? r.filter(x => typeof x === "string" && x.trim()).slice(0, 6) : [];
+};
+function rememberSearch(q) {
+  const clean = String(q || "").trim().slice(0, 80);
+  if (!clean) return;
+  const rest = recentSearches().filter(x => x.toLowerCase() !== clean.toLowerCase());
+  store.set("recentSearches", [clean].concat(rest).slice(0, 6));
+}
+function searchChipsHtml() {
+  const recent = recentSearches();
+  const chip = q => `<a class="tag-chip" href="#/search/${encodeURIComponent(q)}">${esc(q)}</a>`;
+  return `<div class="search-help">
+    ${recent.length ? `<p class="search-help-row"><b>${esc(t().recentSearches)}:</b> ${recent.map(chip).join(" ")}
+      <button type="button" class="linklike clear-recent" id="clearRecent">${esc(t().clearRecent)}</button></p>` : ""}
+    <p class="search-help-row"><b>${esc(t().popularSearches)}:</b> ${POPULAR_SEARCHES[lang].map(chip).join(" ")}</p>
+  </div>`;
+}
+function bindSearchHelp() {
+  const btn = $("#clearRecent");
+  if (btn) btn.addEventListener("click", () => { store.set("recentSearches", []); route(); });
+}
+
 /* ---------- Rendering ---------- */
 function postCard(p) {
   const c = catById(p.category);
@@ -322,6 +363,7 @@ function renderHome(activeCat) {
       </form>
     </div>
 
+    ${searchChipsHtml()}
     <div class="ticker" aria-label="${lang === "hi" ? "Taaza jaankari" : "Latest updates"}"><div class="ticker-track">
       ${tickerPosts.concat(tickerPosts).map(p => `<a href="/post/${esc(p.id)}">🔔 ${esc(p.title[lang])}</a>`).join("")}
     </div></div>
@@ -376,6 +418,7 @@ function renderHome(activeCat) {
   });
   bindChips();
   bindBookmarks();
+  bindSearchHelp();
 }
 
 function renderJobAlert(kind) {
@@ -430,7 +473,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261227-seo30", "/posts3.js?v=20261227-seo30"];
+  const files = ["/posts2.js?v=20261227-seo31", "/posts3.js?v=20261227-seo31"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -460,7 +503,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261227-seo30";
+  s.src = "/tools.js?v=20261227-seo31";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -718,12 +761,25 @@ function renderCategory(id) {
 
 function renderSearch(q) {
   ensureExtraPosts();
+  rememberSearch(q);
   const results = searchPosts(q);
   $("#app").innerHTML = `
     <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="section-title">🔍 "${esc(q)}" — ${results.length} ${esc(t().resultsFor)}</h2>
+    <form class="search-box search-refine" id="refineSearch" role="search">
+      <input id="refineSearchInput" type="search" value="${esc(q)}" placeholder="${esc(t().searchPh)}"
+        aria-label="${esc(t().searchAgain)}" enterkeyhint="search" autocomplete="off">
+      <button type="submit">🔍 ${esc(t().searchBtn)}</button>
+    </form>
+    ${searchChipsHtml()}
     ${grid(results)}`;
   bindBookmarks();
+  bindSearchHelp();
+  $("#refineSearch").addEventListener("submit", e => {
+    e.preventDefault();
+    const nq = $("#refineSearchInput").value.trim();
+    if (nq && nq !== q) location.hash = "#/search/" + encodeURIComponent(nq);
+  });
   document.title = q + " — Sarkari Jankari";
 }
 
@@ -732,8 +788,15 @@ function renderSaved() {
   $("#app").innerHTML = `
     <a class="back-link" href="/">${esc(t().back)}</a>
     <h2 class="section-title">★ ${esc(t().saved)}</h2>
-    ${grid(posts)}`;
+    <p class="saved-bar"><span aria-live="polite"><b>${posts.length}</b> ${esc(t().savedCount)}</span>
+    ${posts.length ? `<button type="button" class="btn saved-clear" id="clearSaved">${esc(t().clearSaved)}</button>` : ""}</p>
+    ${posts.length ? grid(posts) : `<div class="empty-box">${esc(t().savedEmpty)}
+      <p class="search-help-row">${cats().map(c => `<a class="tag-chip" href="/category/${esc(c.id)}">${esc(c.icon + " " + c[lang])}</a>`).join(" ")}</p></div>`}`;
   bindBookmarks();
+  const clearBtn = $("#clearSaved");
+  if (clearBtn) clearBtn.addEventListener("click", () => {
+    if (window.confirm(t().clearSavedConfirm)) { store.set("bookmarks", []); route(); }
+  });
   document.title = t().saved + " — Sarkari Jankari";
 }
 
@@ -820,12 +883,43 @@ function renderPost(id) {
         <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(p.title[lang] + "\n" + url)}">💬 ${esc(t().whatsapp)}</a>
         <button type="button" class="btn" id="copyBtn">🔗 ${esc(t().copyLink)}</button>
         <button type="button" class="btn" id="printBtn">🖨️ ${esc(t().print)}</button>
+        <button type="button" class="btn" id="listenBtn" aria-pressed="false" title="${esc(t().listenNote)}">🔊 ${esc(t().listen)}</button>
       </div>
       ${(p.tags || []).length ? `<p class="tag-row"><b>${lang === "hi" ? "संबंधित खोज" : "Related searches"}:</b> ${(p.tags || []).slice(0, 8).map(tg => `<a class="tag-chip" href="#/search/${encodeURIComponent(tg)}">${esc(tg)}</a>`).join(" ")}</p>` : ""}
     </article>
     ${related.length ? `<h2 class="section-title">${esc(t().related)}</h2>${grid(related)}` : ""}`;
   bindBookmarks();
   $("#printBtn").addEventListener("click", () => window.print());
+  /* Sunne ka button: browser ki awaaz, koi paid service nahi. Lambi
+     jaankari tukdon me boli jaati hai taaki beech me na ruke. */
+  const listenBtn = $("#listenBtn");
+  if (listenBtn) {
+    if (!("speechSynthesis" in window)) listenBtn.hidden = true;
+    listenBtn.addEventListener("click", () => {
+      if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+        window.speechSynthesis.cancel();
+        listenBtn.setAttribute("aria-pressed", "false");
+        listenBtn.textContent = "🔊 " + t().listen;
+        return;
+      }
+      const plain = (p.title[lang] + ". " + p.excerpt[lang] + ". " +
+        String(p.body[lang] || "").replace(/<[^>]+>/g, " "))
+        .replace(/\s+/g, " ").trim().slice(0, 6000);
+      const chunks = plain.match(/[^.!?।]{1,180}[.!?।]?/g) || [plain];
+      listenBtn.setAttribute("aria-pressed", "true");
+      listenBtn.textContent = "⏹ " + t().stopListen;
+      chunks.forEach((chunk, i) => {
+        const u = new SpeechSynthesisUtterance(chunk.trim());
+        u.lang = lang === "hi" ? "hi-IN" : "en-IN";
+        u.rate = 0.95;
+        if (i === chunks.length - 1) u.onend = u.onerror = () => {
+          listenBtn.setAttribute("aria-pressed", "false");
+          listenBtn.textContent = "🔊 " + t().listen;
+        };
+        window.speechSynthesis.speak(u);
+      });
+    });
+  }
   $("#copyBtn").addEventListener("click", async e => {
     try { await navigator.clipboard.writeText(url); e.target.textContent = "✓ " + t().copied; }
     catch (err) { e.target.textContent = url; }
@@ -1044,6 +1138,7 @@ function renderStaticPage(id) {
 let lastTrackedHash = null;
 /* ---------- Router ---------- */
 function route() {
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   const hash = location.hash || "#/";
   document.title = "Sarkari Jankari — सरकारी योजना, नौकरी, दस्तावेज़ और लोन जानकारी";
   const md0 = document.querySelector('meta[name="description"]');

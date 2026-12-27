@@ -969,3 +969,13 @@ body.dark .cc-bars{background:rgba(18,32,54,.5)}
   a[href^="http"]::after{content:" (" attr(href) ")"; font-size:.82em; word-break:break-all}
   .post-actions a::after,.tag-chip::after{content:""}
 }
+
+/* ---- Website team 27 Dec 2026 (12:07): search help, saved bar ---- */
+.search-help{margin:14px 0 4px}
+.search-help-row{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0}
+.search-refine{max-width:640px; margin:6px 0 10px}
+.clear-recent{font-weight:800; text-decoration:underline; min-height:36px; cursor:pointer}
+.saved-bar{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:4px 0 16px}
+.saved-clear{min-height:44px; cursor:pointer}
+#listenBtn[aria-pressed="true"]{outline:3px solid var(--primary); outline-offset:2px}
+@media print{.search-help,.search-refine,.saved-bar{display:none !important}}
