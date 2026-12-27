@@ -418,6 +418,178 @@ async function renderTools(host) {
   return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
 }
 
+
+// AdSense taiyaari pages (Run 21) — app.js STATIC_PAGES ka prerender roop.
+// Crawler ko Hindi + English dono samagri milti hai, JS par SPA bhasha chunata hai.
+const STATIC_PAGES = {
+  "about": {
+    hiTitle: "हमारे बारे में — Sarkari Jankari",
+    enTitle: "About Us — Sarkari Jankari",
+    hiDesc: "Sarkari Jankari ek swatantra jaankari website hai — sarkari yojana, naukri, dastavej aur finance ki aasan Hindi jaankari, har post me official portal link ke saath.",
+    enDesc: "Sarkari Jankari is an independent information website covering government schemes, jobs, documents and finance in simple Hindi and English, with official portal links in every post.",
+    hiBody: `<p><b>Sarkari Jankari</b> ek swatantra (independent) jaankari website hai. Iska maksad hai ki aam aadmi ko sarkari yojana, naukri-bharti, dastavej (Aadhaar, PAN, ration card, voter ID), shiksha-chhatravritti, mahila aur kisan yojanaon ki jaankari aasan Hindi aur English me ek jagah mil jaye.</p>
+<p>Ye website <b>sarkari website nahi hai</b> aur kisi sarkari vibhag se judi hui nahi hai. Har post me us vishay ke <b>aadhikarik (official) portal ka link</b> diya jata hai, taaki aavedan, shulk aur antim tithi ki pushti aap hamesha official website par kar saken.</p>
+<h3>Hum jaankari kaise taiyaar karte hain</h3>
+<ul>
+<li>Post apne shabdon me likhi jati hai — kisi dusri website se copy nahi ki jati.</li>
+<li>Rakam, tithi aur shulk jaise tathya official srot se milane ki koshish ki jati hai; jahan pushti na ho, wahan saaf likha jata hai ki official portal par check karein.</li>
+<li>Band ho chuki yojana ya bharti ki sthiti chhupai nahi jati, saaf batayi jati hai.</li>
+<li>Galti mile to <a href="/contact">sampark page</a> se batayein — sudhaar kiya jayega.</li>
+</ul>
+<h3>Website par kya-kya hai</h3>
+<ul>
+<li><a href="/category/yojana">Sarkari Yojana</a>, <a href="/category/naukri">Naukri / Bharti</a>, <a href="/category/documents">Dastavej</a>, <a href="/category/finance">Loan / Finance</a>, <a href="/category/shiksha">Shiksha / Chhatravritti</a>, <a href="/category/mahila">Mahila Yojana</a> aur <a href="/category/kisan">Kisan Yojana</a> — saat shreniyan.</li>
+<li><a href="/tools">41 muft online tool</a> — EMI, SIP, GST, PDF, photo aur calculator, bina signup ke.</li>
+<li>Hindi aur English — dono bhashaon me jaankari.</li>
+</ul>
+<p>Website ke sanchaalak: <b>Ankit Yadav</b>. Sampark ke liye <a href="/contact">Contact page</a> dekhein. Adhik jaankari ke liye <a href="/privacy-policy">Privacy Policy</a> aur <a href="/disclaimer">Disclaimer</a> bhi padhein.</p>`,
+    enBody: `<p><b>Sarkari Jankari</b> is an independent information website. Its purpose is to give ordinary readers simple Hindi and English guidance on government schemes, job recruitments, documents (Aadhaar, PAN, ration card, voter ID), education and scholarships, and women and farmer schemes — all in one place.</p>
+<p>This is <b>not a government website</b> and is not affiliated with any government department. Every post links to the <b>official portal</b> for that topic, so you can always confirm applications, fees and last dates on the official website.</p>
+<h3>How we prepare information</h3>
+<ul>
+<li>Posts are written in our own words — nothing is copied from other websites.</li>
+<li>Figures, dates and fees are checked against official sources where possible; where a fact cannot be confirmed, the post clearly says to check the official portal.</li>
+<li>Closed schemes and recruitments are labelled as closed, not hidden.</li>
+<li>Found a mistake? Tell us via the <a href="/contact">contact page</a> and we will correct it.</li>
+</ul>
+<p>Site operator: <b>Ankit Yadav</b>. See our <a href="/privacy-policy">Privacy Policy</a> and <a href="/disclaimer">Disclaimer</a>.</p>`
+  },
+  "contact": {
+    hiTitle: "Sampark Karein — Sarkari Jankari",
+    enTitle: "Contact Us — Sarkari Jankari",
+    hiDesc: "Sarkari Jankari se sampark karein — galti sudhaar, sujhaav ya jaankari ke baare me sawaal ke liye email karein.",
+    enDesc: "Contact Sarkari Jankari — email us about corrections, suggestions or questions about the information on this site.",
+    hiBody: `<p>Kisi post me galti dikhe, jaankari purani lage, ya koi sujhaav ho to hamein email karein. Hum sudhaar ko prathmikta dete hain.</p>
+<p><b>Email:</b> <a href="mailto:akyyadavji420@gmail.com">akyyadavji420@gmail.com</a></p>
+<h3>Email karte samay</h3>
+<ul>
+<li>Post ka link ya shirshak zaroor likhein, taaki hum sahi post tak jaldi pahunchein.</li>
+<li>Galti ho to sahi jaankari ka official srot (link) bhi bhej dein.</li>
+<li><b>Apna Aadhaar number, OTP, PIN, password ya bank jaankari email me kabhi na bhejein</b> — hamein iski zaroorat nahi hai aur hum kabhi maangte bhi nahi.</li>
+</ul>
+<p><b>Dhyaan dein:</b> Hum sarkari vibhag nahi hain. Kisi yojana ya bharti ke aavedan, status ya shikayat ke liye us post me diye gaye official portal par hi sampark karein — hum aavedan bharne ya status badalne ka kaam nahi karte.</p>
+<p>Website ke baare me adhik jaankari: <a href="/about">Hamare Baare Me</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/disclaimer">Disclaimer</a></p>`,
+    enBody: `<p>If you spot a mistake in a post, find outdated information, or have a suggestion, email us. Corrections are our priority.</p>
+<p><b>Email:</b> <a href="mailto:akyyadavji420@gmail.com">akyyadavji420@gmail.com</a></p>
+<ul>
+<li>Include the post link or title so we can find it quickly.</li>
+<li>For a correction, please also send the official source link.</li>
+<li><b>Never email your Aadhaar number, OTP, PIN, password or bank details</b> — we do not need them and will never ask for them.</li>
+</ul>
+<p><b>Please note:</b> We are not a government department. For applications, status or complaints about any scheme or recruitment, contact the official portal linked in that post — we cannot submit applications or change their status.</p>`
+  },
+  "privacy-policy": {
+    hiTitle: "Privacy Policy — Sarkari Jankari",
+    enTitle: "Privacy Policy — Sarkari Jankari",
+    hiDesc: "Sarkari Jankari ki privacy policy — hum kya jaankari lete hain, cookies aur vigyapan ke baare me, aur aapke adhikar.",
+    enDesc: "Privacy policy of Sarkari Jankari — what information we collect, cookies and advertising, and your rights.",
+    hiBody: `<p><i>Antim update: 27 December 2026</i></p>
+<p>Sarkari Jankari (sarkarijaankari.vercel.app) pathakon ki gopniyata ka samman karti hai. Ye policy batati hai ki website istemal karne par kaun si jaankari ikatthi hoti hai aur uska upyog kaise hota hai.</p>
+<h3>Hum kya jaankari lete hain</h3>
+<ul>
+<li><b>Pathak account nahi hai:</b> Jaankari padhne ke liye signup ya login nahi chahiye. Hum pathakon se naam, mobile number, Aadhaar, PAN ya bank jaankari nahi maangte.</li>
+<li><b>Page views:</b> Kaun sa page kitni baar khula, ye ginti (path aur post ka naam) hamare database (Supabase) me darj hoti hai, taaki hum samajh saken ki kaun si jaankari zyada upyogi hai. Isme aapki pehchan nahi hoti.</li>
+<li><b>Browser me save setting:</b> Bhasha (Hindi/English), dark mode, akshar ka aakar aur save ki hui post aapke apne browser ke local storage me rehti hain. Ye jaankari hamare paas nahi aati; browser ki setting se aap ise kabhi bhi mita sakte hain.</li>
+<li><b>Tool:</b> Website ke muft tool (PDF, photo, calculator) aapke browser me hi chalte hain — aapki file hamare server par upload nahi hoti.</li>
+<li><b>Email sampark:</b> Agar aap hamein email karte hain to aapka email pata aur sandesh sirf jawab dene aur sudhaar karne ke liye istemal hota hai.</li>
+</ul>
+<h3>Cookies aur vigyapan (advertising)</h3>
+<p>Website par bhavishya me Google AdSense jaise vigyapan dikhai de sakte hain. Us sthiti me:</p>
+<ul>
+<li>Google sahit teesre-paksh ke vigyapankarta (third-party vendors) cookies ka upyog karke aapki is aur dusri websiteon par ki gayi yatra ke aadhar par vigyapan dikha sakte hain.</li>
+<li>Google ki DART cookie Google ko aapki yatra ke aadhar par vigyapan dikhane me saksham banati hai. Aap <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a> par jaakar personalized vigyapan band kar sakte hain.</li>
+<li>Teesre-paksh ke vigyapankartaon ki cookies ko aap <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a> par jaakar bhi band kar sakte hain.</li>
+<li>Aap apne browser ki setting se cookies band bhi kar sakte hain; isse website ki jaankari padhne me koi rukawat nahi aayegi.</li>
+</ul>
+<h3>Bahari link</h3>
+<p>Post me diye gaye official portal aur dusri websiteon ke link unki apni privacy policy ke adheen hain. Kisi bhi bahari website par jaankari dene se pehle uska pata (URL) dhyaan se jaanchein.</p>
+<h3>Bachchon ki gopniyata</h3>
+<p>Ye website aam pathakon ke liye hai. Hum jaan-bujhkar 13 varsh se kam umr ke bachchon se koi vyaktigat jaankari ikatthi nahi karte.</p>
+<h3>Policy me badlaav</h3>
+<p>Is policy me badlaav ho to naya sanskaran isi page par antim update ki tithi ke saath prakashit hoga.</p>
+<h3>Sampark</h3>
+<p>Privacy se juda sawaal ho to <a href="/contact">sampark page</a> se email karein: <a href="mailto:akyyadavji420@gmail.com">akyyadavji420@gmail.com</a></p>`,
+    enBody: `<p><i>Last updated: 27 December 2026</i></p>
+<p>Sarkari Jankari (sarkarijaankari.vercel.app) respects readers' privacy. This policy explains what information is collected when you use this website and how it is used.</p>
+<h3>What we collect</h3>
+<ul>
+<li><b>No reader accounts:</b> Reading information needs no signup or login. We do not ask readers for name, mobile number, Aadhaar, PAN or bank details.</li>
+<li><b>Page views:</b> We record how often each page is opened (path and post name) in our database (Supabase) to understand which information is most useful. This does not identify you.</li>
+<li><b>Settings in your browser:</b> Language (Hindi/English), dark mode, font size and saved posts stay in your own browser's local storage. This never reaches us, and you can clear it anytime in your browser settings.</li>
+<li><b>Tools:</b> Our free tools (PDF, photo, calculators) run in your browser — your files are not uploaded to our server.</li>
+<li><b>Email contact:</b> If you email us, your address and message are used only to reply and make corrections.</li>
+</ul>
+<h3>Cookies and advertising</h3>
+<p>This website may show advertising such as Google AdSense in the future. In that case:</p>
+<ul>
+<li>Third-party vendors, including Google, may use cookies to serve ads based on your visits to this and other websites.</li>
+<li>Google's DART cookie enables it to serve ads based on your visits. You can opt out of personalised advertising at <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a>.</li>
+<li>You can also opt out of third-party vendor cookies at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>.</li>
+<li>You can disable cookies in your browser settings; reading information on this site will still work.</li>
+</ul>
+<h3>External links</h3>
+<p>Official portals and other websites linked from posts have their own privacy policies. Always check the address (URL) before entering information on any external site.</p>
+<h3>Children's privacy</h3>
+<p>This website is for general readers. We do not knowingly collect personal information from children under 13.</p>
+<h3>Changes to this policy</h3>
+<p>Any change will be published on this page with a new last-updated date.</p>
+<h3>Contact</h3>
+<p>Privacy questions: email us via the <a href="/contact">contact page</a> — <a href="mailto:akyyadavji420@gmail.com">akyyadavji420@gmail.com</a></p>`
+  },
+  "disclaimer": {
+    hiTitle: "Disclaimer — Sarkari Jankari",
+    enTitle: "Disclaimer — Sarkari Jankari",
+    hiDesc: "Sarkari Jankari ka disclaimer — ye sarkari website nahi hai; jaankari samanya margdarshan hai, antim pushti official portal par karein.",
+    enDesc: "Disclaimer of Sarkari Jankari — this is not a government website; information is general guidance, always verify on the official portal.",
+    hiBody: `<p><b>Sarkari Jankari sarkari website nahi hai</b> aur kisi sarkari vibhag, mantralaya ya board se iska koi sambandh nahi hai.</p>
+<ul>
+<li>Website par di gayi jaankari samanya margdarshan ke liye hai. Yojana aur bharti ke niyam, patrata, shulk aur antim tithi samay-samay par badal sakte hain.</li>
+<li>Aavedan karne se pehle har jaankari ki pushti post me diye gaye <b>official portal</b> par zaroor karein. Antim nirnay official notification ke aadhar par hi lein.</li>
+<li>Hum jaankari sahi rakhne ki poori koshish karte hain, phir bhi kisi purani ya galat jaankari se hue nuksan ki zimmedari website ki nahi hogi. Galti dikhe to <a href="/contact">hamein batayein</a>, sudhaar kiya jayega.</li>
+<li>Loan aur finance wali jaankari salah nahi hai. Koi bhi loan lene se pehle byaaj dar, kul chukauti aur shartein khud samjhein aur keval RBI-panjikrit bank ya NBFC se hi len-den karein.</li>
+<li>Kisi ko bhi OTP, PIN, password ya bank jaankari na dein — chahe woh khud ko adhikari hi kyun na bataye. Sarkari kaam ke naam par paise maangne walon se savdhaan rahein.</li>
+<li>Bahari websiteon ke link keval suvidha ke liye diye gaye hain; unki samagri ke liye hum zimmedar nahi hain.</li>
+</ul>
+<p>Adhik jaankari: <a href="/about">Hamare Baare Me</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/contact">Sampark</a></p>`,
+    enBody: `<p><b>Sarkari Jankari is not a government website</b> and has no connection with any government department, ministry or board.</p>
+<ul>
+<li>Information on this website is general guidance. Scheme and recruitment rules, eligibility, fees and last dates can change over time.</li>
+<li>Before applying, always confirm every detail on the <b>official portal</b> linked in the post. Take final decisions only on the basis of the official notification.</li>
+<li>We work hard to keep information correct, but the website is not liable for loss caused by outdated or incorrect information. If you find an error, <a href="/contact">tell us</a> and we will correct it.</li>
+<li>Loan and finance information is not advice. Before taking any loan, understand the interest rate, total repayment and terms yourself, and deal only with RBI-registered banks or NBFCs.</li>
+<li>Never share OTP, PIN, password or bank details with anyone — even if they claim to be an official. Beware of people asking for money in the name of government work.</li>
+<li>External links are provided for convenience only; we are not responsible for their content.</li>
+</ul>
+<p>More: <a href="/about">About Us</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/contact">Contact</a></p>`
+  }
+};
+
+async function renderStaticPage(id, host) {
+  const pg = STATIC_PAGES[id];
+  if (!pg) return null;
+  const { shell } = await load(host);
+  const canonical = SITE + "/" + id;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": id === "about" ? "AboutPage" : id === "contact" ? "ContactPage" : "WebPage",
+        name: pg.hiTitle, description: pg.hiDesc, url: canonical, inLanguage: ["hi", "en"],
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: pg.hiTitle.replace(/ — Sarkari Jankari$/, ""), item: canonical } ] },
+    ],
+  };
+  const mainHtml =
+    `<nav aria-label="breadcrumb"><p><a href="/">Home</a> › ${esc(pg.hiTitle.replace(/ — Sarkari Jankari$/, ""))}</p></nav>` +
+    `<article><h1>${esc(pg.hiTitle.replace(/ — Sarkari Jankari$/, ""))}</h1>` +
+    pg.hiBody +
+    `<hr><h2>${esc(pg.enTitle.replace(/ — Sarkari Jankari$/, ""))} (English)</h2>` +
+    pg.enBody +
+    `</article><p><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/tools">Free Tools</a></p>`;
+  return page(shell, { title: pg.hiTitle, desc: pg.hiDesc, canonical, type: "website", jsonLd, mainHtml });
+}
+
 module.exports = async (req, res) => {
   const host = req.headers && req.headers.host;
   try {
@@ -427,6 +599,7 @@ module.exports = async (req, res) => {
     if (type === "post") html = await renderPost(url.searchParams.get("slug") || "", host);
     else if (type === "category") html = await renderCategory(url.searchParams.get("id") || "", host);
     else if (type === "tools") html = await renderTools(host);
+    else if (type === "page") html = await renderStaticPage(url.searchParams.get("id") || "", host);
     if (!html) html = (await load(host)).shell; // SPA shell — app.js route sambhalega.
     res.setHeader("Content-Type", "text/html; charset=utf-8");
     res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
