@@ -97987,3 +97987,263 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.verified = '2026-12-27';
   });
 })();
+
+/* DEEPEN-RUN24 (27 Dec 2026): top-100 flagship deepening batch 3 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, kuch excerpt taaza. Tathya official portal/PIB se 27 Dec 2026 ko verify. */
+(function () {
+  var D = {
+  "lakhpati-didi": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PIB ke 15 November 2026 ke backgrounder ke anusaar June 2026 tak <b>3.76 crore</b> swayam sahayata samooh (SHG) mahilayein Lakhpati Didi ban chuki thi aur 5.70 crore mahilayein sambhaavit (Potential) Lakhpati Didi ke roop me pehchani gayi thi. Lakshya pehle 2 crore tha, February 2024 me 3 crore hua aur ab <b>March 2029 tak 6 crore</b> ka lakshya hai. Lakhpati Didi ka matlab hai: SHG sadasya ke parivar ki saalana aay kam se kam <b>₹1 lakh</b> ho — ye koi ek baar ki sarkari rakam nahi hai.</p>\n<h3>Judne ke steps</h3><ol><li>Apne gaon ke SHG se juden; samooh na ho to block karyalaya / DAY-NRLM ke sthaniya karmchari se sampark karein.</li><li>Samooh ki bachat aur baithak me niyamit rahein — bank rin samooh ke record par milta hai.</li><li>Prashikshan aur aajeevika yojana (kheti, pashupalan, dukaan, silai aadi) samooh ke madhyam se chunein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>₹1 lakh sarkar se seedha milne ki ummeed — ye aay ka lakshya hai, anudaan nahi.</li><li>Kisi ko form ke naam par paisa dena — judna samooh/block se hota hai, beech wale ko paisa na dein.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala</a>, <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke Lakhpati Didi backgrounder (15 November 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>According to PIB's backgrounder of 15 November 2026, <b>3.76 crore</b> self-help group (SHG) women had become Lakhpati Didis by June 2026 and 5.70 crore women were identified as Potential Lakhpati Didis. The target rose from 2 crore to 3 crore in February 2024 and is now <b>6 crore by March 2029</b>. A Lakhpati Didi is an SHG member whose household earns at least <b>₹1 lakh a year</b> — it is not a one-time government payment.</p>\n<h3>Steps to join</h3><ol><li>Join your village SHG; if none exists, contact the block office / local DAY-NRLM staff.</li><li>Save and attend meetings regularly — bank credit follows the group's record.</li><li>Choose training and a livelihood activity (farming, livestock, shop, tailoring etc.) through the group.</li></ol>\n<h3>Common mistakes</h3><ul><li>Expecting ₹1 lakh directly from the government — it is an income goal, not a grant.</li><li>Paying anyone for a form — joining is through the group/block; do not pay middlemen.</li></ul>\n<p>Related: <a href=\"/post/kanya-sumangala-up\">Kanya Sumangala</a>, <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB's Lakhpati Didi backgrounder of 15 November 2026.</p>",
+    "excerptHi": "June 2026 tak 3.76 crore Lakhpati Didi, March 2029 tak 6 crore ka lakshya. Ye ₹1 lakh ki sarkari rakam nahi, parivar ki saalana aay ka lakshya hai.",
+    "excerptEn": "3.76 crore Lakhpati Didis by June 2026, target 6 crore by March 2029. It is a household income goal of ₹1 lakh a year, not a government payment.",
+    "faqHi": [
+      [
+        "Lakhpati Didi me kya ₹1 lakh sarkar deti hai?",
+        "Nahi. ₹1 lakh parivar ki saalana aay ka lakshya hai. Madad prashikshan, samooh rin aur aajeevika se milti hai."
+      ],
+      [
+        "Lakhpati Didi ka taaza lakshya kya hai?",
+        "March 2029 tak 6 crore. June 2026 tak 3.76 crore mahilayein Lakhpati Didi ban chuki thi (PIB, 15 November 2026)."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Does the government give ₹1 lakh under Lakhpati Didi?",
+        "No. ₹1 lakh is the household's annual income goal. Support comes through training, group credit and livelihood activities."
+      ],
+      [
+        "What is the latest Lakhpati Didi target?",
+        "6 crore by March 2029. By June 2026, 3.76 crore women had become Lakhpati Didis (PIB, 15 November 2026)."
+      ]
+    ]
+  },
+  "pm-fasal-bima": {
+    "hi": "<h3>Rabi 2026-27: abhi kya karein (27 December 2026)</h3><p>Rabi mausam me bima karane ki <b>antim tareekh rajya, jile aur fasal ke hisaab se alag hoti hai</b> — pure desh ki ek tareekh nahi hai. Apni sahi tareekh pmfby.gov.in, apne bank/CSC ya rashtriya fasal bima helpline <b>14447</b> par poochhkar hi maanein. KCC/crop loan hai to bank se poochhein ki is mausam ka premium kata hai ya nahi; loan nahi hai to CSC, bank ya pmfby.gov.in se antim tareekh se pehle bima karein.</p>\n<h3>Nuksan ho to 72 ghante wala niyam</h3><ol><li>Apne khet me sthaniya nuksan (ola, baadh, aag, katai ke baad rakhi fasal ka nuksan) ho to <b>72 ghante ke andar</b> suchna dein — helpline 14447, Crop Insurance app, bima company, bank ya krishi karyalaya.</li><li>Shikayat/docket number sambhal kar rakhein, nuksan ki photo lein.</li><li>Poore kshetra ke upaj nuksan me daava fasal katai prayog (CCE) ke aankdon se banta hai; uske liye alag se suchna nahi deni hoti.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Antim tareekh kisi video/post se maan lena — rajya ki adhisoochna hi antim hai.</li><li>Nuksan ke kai din baad suchna dena — sthaniya nuksan me 72 ghante ke baad daava ruk sakta hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>, <a href=\"/post/soil-health-card\">Soil Health Card</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PMFBY portal/helpline vyavastha se milakar taaza ki gayi hai; antim tareekh apne rajya ki adhisoochna se pushti karein.</p>",
+    "en": "<h3>Rabi 2026-27: what to do now (27 December 2026)</h3><p>The enrolment <b>cut-off differs by state, district and crop</b> — there is no single all-India date. Confirm your exact date on pmfby.gov.in, at your bank/CSC, or on the national crop insurance helpline <b>14447</b>. If you have a KCC/crop loan, ask the bank whether this season's premium was debited; without a loan, enrol through a CSC, bank or pmfby.gov.in before your cut-off.</p>\n<h3>The 72-hour rule after a loss</h3><ol><li>For localised damage to your own field (hail, flood, fire, damage to harvested crop kept in the field), intimate <b>within 72 hours</b> — helpline 14447, the Crop Insurance app, insurer, bank or agriculture office.</li><li>Keep the complaint/docket number and take photos of the damage.</li><li>Area-wide yield loss claims follow crop-cutting experiment (CCE) data; no separate intimation is needed for those.</li></ol>\n<h3>Common mistakes</h3><ul><li>Taking the cut-off from a video or post — your state's notification is final.</li><li>Reporting damage many days later — localised claims can be refused after 72 hours.</li></ul>\n<p>Related: <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>, <a href=\"/post/soil-health-card\">Soil Health Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the PMFBY portal/helpline system; confirm the cut-off from your state's notification.</p>",
+    "excerptHi": "Rabi bima ki antim tareekh rajya/jila/fasal se alag hai — pmfby.gov.in ya helpline 14447 se pushti karein. Khet ka nuksan 72 ghante me batayein.",
+    "excerptEn": "The Rabi enrolment cut-off varies by state, district and crop — confirm on pmfby.gov.in or helpline 14447. Report field damage within 72 hours.",
+    "faqHi": [
+      [
+        "Fasal nuksan ki suchna kitne samay me dein?",
+        "Apne khet ke sthaniya nuksan me 72 ghante ke andar — helpline 14447, Crop Insurance app, bank ya krishi karyalaya ko."
+      ],
+      [
+        "Rabi 2026-27 bima ki antim tareekh kya hai?",
+        "Ek desh-vyapi tareekh nahi hai; rajya, jila aur fasal ke hisaab se alag hai. pmfby.gov.in ya 14447 par apni tareekh pushti karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Within what time should crop damage be reported?",
+        "Within 72 hours for localised damage to your field — via helpline 14447, the Crop Insurance app, bank or agriculture office."
+      ],
+      [
+        "What is the Rabi 2026-27 enrolment cut-off?",
+        "There is no single all-India date; it varies by state, district and crop. Confirm yours on pmfby.gov.in or 14447."
+      ]
+    ]
+  },
+  "kisan-credit-card": {
+    "hi": "<h3>₹3 lakh ya ₹5 lakh — uljhan saaf karein (27 December 2026)</h3><p>Budget 2025-26 me KCC ke byaj-chhoot (MISS) wale rin ki seema <b>₹3 lakh se ₹5 lakh</b> karne ki ghoshna hui aur PIB ke March 2026 backgrounder me ye badhi seema darj hai. Wahi backgrounder ye bhi kehta hai ki alpakaalin fasal rin par byaj <b>7%</b> hai aur samay par bhugtan par 3% chhoot milkar prabhaavi dar <b>lagbhag 4%</b> padti hai. Isliye apne bank se likhit me poochhein ki aapke rin ke kis hisse par 4% wali suvidha lagegi — sirf ghoshna sunkar poori rakam par 4% na maanein. Bina guarantee (collateral-free) rin ki seema <b>₹2 lakh prati rin lene wala</b> hai.</p>\n<h3>Steps</h3><ol><li>Apni bank shakha/sahkari bank me bhumi record (khatauni), Aadhaar, photo ke saath aavedan karein.</li><li>Seema bhumi, fasal aur kharch ke hisaab se bank tay karta hai — maangi rakam hi mile, ye zaroori nahi.</li><li>Fasal bikne par samay par bhugtan karein, tabhi 3% wali chhoot milti hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Der se bhugtan karke bhi 4% ki ummeed — chhoot samay par bhugtan par hi hai.</li><li>Rin kheti ke alawa kharch me lagakar agle mausam ke liye seema band kar lena.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/pm-fasal-bima\">PM Fasal Bima</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan savdhani</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke KCC backgrounder (March 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>₹3 lakh or ₹5 lakh — clear the confusion (27 December 2026)</h3><p>The 2025-26 Budget announced raising the interest-subvention (MISS) KCC loan limit from <b>₹3 lakh to ₹5 lakh</b>, and PIB's March 2026 backgrounder records the enhanced limit. The same backgrounder states interest of <b>7%</b> on short-term crop loans, falling to an effective <b>about 4%</b> with the 3% prompt-repayment incentive. So ask your bank in writing on what portion of your loan the 4% benefit applies — do not assume it covers the full amount. Collateral-free credit is up to <b>₹2 lakh per borrower</b>.</p>\n<h3>Steps</h3><ol><li>Apply at your bank branch/cooperative bank with land records (khatauni), Aadhaar and photo.</li><li>The bank fixes the limit from land, crop and costs — the amount asked for is not guaranteed.</li><li>Repay on time after harvest; the 3% incentive depends on it.</li></ol>\n<h3>Common mistakes</h3><ul><li>Repaying late yet expecting 4% — the incentive is only for timely repayment.</li><li>Spending the loan outside farming and blocking next season's limit.</li></ul>\n<p>Related: <a href=\"/post/pm-fasal-bima\">PM Fasal Bima</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan cautions</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB's KCC backgrounder of March 2026.</p>",
+    "excerptHi": "KCC seema ₹3 lakh se ₹5 lakh ki ghoshna ho chuki hai, byaj 7% aur samay par bhugtan par lagbhag 4%. Apne bank se poochhein 4% kis hisse par lagega.",
+    "excerptEn": "The KCC limit enhancement from ₹3 lakh to ₹5 lakh is announced; interest is 7%, about 4% on timely repayment. Ask your bank which portion gets 4%.",
+    "faqHi": [
+      [
+        "KCC par byaj kitna padta hai?",
+        "Alpakaalin fasal rin par 7%; samay par bhugtan par 3% chhoot milkar prabhaavi dar lagbhag 4% padti hai."
+      ],
+      [
+        "KCC bina guarantee kitna mil sakta hai?",
+        "Collateral-free seema ₹2 lakh prati rin lene wala hai. Kul seema bank bhumi/fasal ke hisaab se tay karta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What interest is charged on KCC?",
+        "7% on short-term crop loans; with the 3% prompt-repayment incentive the effective rate is about 4%."
+      ],
+      [
+        "How much KCC credit is collateral-free?",
+        "Up to ₹2 lakh per borrower. The overall limit is fixed by the bank from land and crop details."
+      ]
+    ]
+  },
+  "pm-kusum": {
+    "hi": "<h3>Subsidy ka hisaab saaf samjhein (27 December 2026)</h3><p>MNRE ke anusaar Component-B me bina grid wale kshetra me <b>7.5 HP tak</b> ke standalone solar pump par kendra ki sahayata benchmark/tender laagat (jo kam ho) ki <b>30%</b> hai, rajya sarkar kam se kam <b>30%</b> deti hai aur kisan ka hissa adhiktam <b>40%</b> rehta hai. Bank rin lene par kisan ko shuru me lagbhag 10% dena pad sakta hai, baaki hissa rin se ho sakta hai. Poorvottar, pahadi aur dweep kshetron me kendra ka hissa 50% hai. MNRE page par yojana avadhi 31 March 2026 tak darj hai, isliye <b>aavedan se pehle apne rajya ki nodal agency/portal par taaza window aur shartein pushti karein</b> — vendor ke kehne par paisa na dein.</p>\n<h3>Steps</h3><ol><li>pmkusum.mnre.gov.in par apne rajya ki nodal agency dekhein aur rajya portal se aavedan karein.</li><li>Bhumi record, Aadhaar, bank jaankari taiyaar rakhein; paani ka srot aur grid sthiti saaf batayein.</li><li>Manzoori aur soochibaddh vendor ke baad hi apna hissa dein; subsidy laagat me samaayojit hoti hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Grid wale khet me Component-B samajhna — ye bina grid wale kshetra ke liye hai.</li><li>Dealer ki quote par subsidy ginna — subsidy benchmark/tender laagat par banti hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-fasal-bima\">PM Fasal Bima</a>, <a href=\"/post/soil-health-card\">Soil Health Card</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko MNRE ke PM-KUSUM page se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Understand the subsidy split (27 December 2026)</h3><p>Under Component-B, for a standalone solar pump up to <b>7.5 HP</b> in off-grid areas, central assistance is <b>30%</b> of the benchmark/tender cost (whichever is lower), the state gives at least <b>30%</b>, and the farmer bears at most <b>40%</b>. With bank finance the farmer may initially pay about 10%, with the rest as a loan. In North-Eastern, hilly and island regions the central share is 50%. The MNRE page lists the scheme period till 31 March 2026, so <b>confirm the current window and terms with your state nodal agency/portal before applying</b> — do not pay a vendor on verbal promises.</p>\n<h3>Steps</h3><ol><li>Find your state nodal agency on pmkusum.mnre.gov.in and apply through the state portal.</li><li>Keep land records, Aadhaar and bank details ready; state the water source and grid position clearly.</li><li>Pay your share only after approval through a listed vendor; subsidy is adjusted in the cost.</li></ol>\n<h3>Common mistakes</h3><ul><li>Expecting Component-B where grid supply exists — it is for off-grid areas.</li><li>Calculating subsidy on a dealer's quote — it is based on benchmark/tender cost.</li></ul>\n<p>Related: <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-fasal-bima\">PM Fasal Bima</a>, <a href=\"/post/soil-health-card\">Soil Health Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against MNRE's PM-KUSUM page.</p>",
+    "faqHi": [
+      [
+        "Solar pump par subsidy kitni milti hai?",
+        "Component-B me kendra 30%, rajya kam se kam 30% aur kisan adhiktam 40% deta hai (benchmark/tender laagat par). Pahadi/poorvottar kshetron me kendra 50% deta hai."
+      ],
+      [
+        "PM-KUSUM ke liye aavedan kahan karein?",
+        "pmkusum.mnre.gov.in se apne rajya ki nodal agency/portal par. Taaza window pehle pushti karein, vendor ko pehle paisa na dein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much subsidy is given on a solar pump?",
+        "Under Component-B the Centre gives 30%, the state at least 30% and the farmer at most 40% of benchmark/tender cost. The central share is 50% in hilly/North-Eastern regions."
+      ],
+      [
+        "Where should one apply for PM-KUSUM?",
+        "Through your state nodal agency/portal listed on pmkusum.mnre.gov.in. Confirm the current window first and do not pay a vendor in advance."
+      ]
+    ]
+  },
+  "soil-health-card": {
+    "hi": "<h3>Card me kya-kya hota hai (27 December 2026)</h3><p>PIB ke anusaar Soil Health Card me mitti ke <b>12 mapdand</b> hote hain: Nitrogen, Phosphorus, Potassium, Sulphur; Zinc, Iron, Copper, Manganese, Boron; aur pH, EC (namak star) aur Organic Carbon. Card <b>soilhealth.dac.gov.in</b> portal se banta/download hota hai aur pramukh bhashaon me milta hai. Card par di khaad sifarish apni fasal ke hisaab se krishi adhikari se samajhkar hi laagu karein — sirf ek ank dekhkar khaad na badhayein.</p>\n<h3>Namuna sahi lene ke steps</h3><ol><li>Khet ke kai sthanon se upari mitti lekar milayein, patthar/jad alag karein.</li><li>Namune par naam, gaon, khasra number aur fasal saaf likhein.</li><li>Najdeeki krishi vibhag/mitti jaanch prayogshala me dein aur raseed rakhein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Ek hi jagah ki mitti bhejkar poore khet ka faisla lena.</li><li>Purane card par saalon tak khaad chalana — mitti badalti hai, samay par nayi jaanch karayein.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/pm-fasal-bima\">PM Fasal Bima</a>, <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke Soil Health Card vivaran se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>What the card contains (27 December 2026)</h3><p>According to PIB, a Soil Health Card reports <b>12 parameters</b>: Nitrogen, Phosphorus, Potassium and Sulphur; Zinc, Iron, Copper, Manganese and Boron; and pH, EC (salt level) and Organic Carbon. Cards are generated/downloaded from <b>soilhealth.dac.gov.in</b> in major languages. Apply the fertiliser recommendation for your crop after discussing it with the agriculture officer — do not increase fertiliser from a single reading.</p>\n<h3>Steps for a correct sample</h3><ol><li>Mix topsoil from several spots in the field; remove stones and roots.</li><li>Label the sample with name, village, khasra number and crop.</li><li>Submit it to the nearest agriculture office/soil testing laboratory and keep the receipt.</li></ol>\n<h3>Common mistakes</h3><ul><li>Deciding for the whole field from soil taken at one spot.</li><li>Following an old card for years — soil changes; get a fresh test in time.</li></ul>\n<p>Related: <a href=\"/post/pm-fasal-bima\">PM Fasal Bima</a>, <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB's Soil Health Card description.</p>",
+    "faqHi": [
+      [
+        "Soil Health Card me kitne mapdand hote hain?",
+        "12 — N, P, K, Sulphur, Zinc, Iron, Copper, Manganese, Boron, pH, EC aur Organic Carbon."
+      ],
+      [
+        "Soil Health Card kahan se milega?",
+        "soilhealth.dac.gov.in portal se download hota hai; jaanch ke liye najdeeki krishi vibhag/mitti prayogshala se sampark karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How many parameters does a Soil Health Card report?",
+        "12 — N, P, K, Sulphur, Zinc, Iron, Copper, Manganese, Boron, pH, EC and Organic Carbon."
+      ],
+      [
+        "Where can one get a Soil Health Card?",
+        "It can be downloaded from soilhealth.dac.gov.in; for testing, contact the nearest agriculture office/soil laboratory."
+      ]
+    ]
+  },
+  "pm-vishwakarma": {
+    "hi": "<h3>Kaun aur kya milta hai (27 December 2026)</h3><p>Ye yojana <b>18 paramparik vyavasayon</b> (badhai, lohar, kumhar, darzi, nai, sunar, rajmistri aadi) ke haath ke kaam wale karigaron ke liye hai. Panjikaran ke baad praman patra/ID card, 5-7 din ka buniyadi prashikshan (<b>₹500 prati din</b> bhatta), <b>₹15,000 tak toolkit e-voucher</b> aur bina guarantee rin — pehle <b>₹1 lakh</b> (18 mahine), samay par chukane par fir <b>₹2 lakh</b> (30 mahine), byaj <b>5%</b>. Parivar me ek hi sadasya ko labh milta hai aur umar 18 saal se upar honi chahiye.</p>\n<h3>Steps</h3><ol><li>Najdeeki CSC (Jan Seva Kendra) par Aadhaar biometric se muft panjikaran karein.</li><li>pmvishwakarma.gov.in par mobile number se login karke apni sthiti (verification charan) dekhein.</li><li>Prashikshan poora karke toolkit voucher aur rin ke liye bank prakriya poori karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Toolkit voucher ko nakad samajhna — ye soochibaddh vikreta se auzaar kharidne ke liye hai.</li><li>Panjikaran ke naam par paisa dena — CSC panjikaran muft hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pm-svanidhi\">PM SVANidhi</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PM Vishwakarma portal/disha-nirdesh saransh se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Who gets what (27 December 2026)</h3><p>The scheme is for artisans working with hands and tools in <b>18 traditional trades</b> (carpenter, blacksmith, potter, tailor, barber, goldsmith, mason etc.). After registration: certificate/ID card, 5-7 days of basic training (<b>₹500 per day</b> stipend), a toolkit e-voucher up to <b>₹15,000</b>, and collateral-free credit — first <b>₹1 lakh</b> (18 months), then <b>₹2 lakh</b> (30 months) on timely repayment, at <b>5%</b> interest. Only one family member can benefit and the applicant must be above 18.</p>\n<h3>Steps</h3><ol><li>Register free at a CSC (Jan Seva Kendra) with Aadhaar biometric authentication.</li><li>Log in at pmvishwakarma.gov.in with your mobile number to see your verification stage.</li><li>Complete training, then the toolkit voucher and bank process for the loan.</li></ol>\n<h3>Common mistakes</h3><ul><li>Treating the toolkit voucher as cash — it is for buying tools from listed vendors.</li><li>Paying for registration — CSC registration is free.</li></ul>\n<p>Related: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pm-svanidhi\">PM SVANidhi</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the PM Vishwakarma portal/guidelines summary.</p>",
+    "faqHi": [
+      [
+        "PM Vishwakarma me rin kitna aur kis byaj par hai?",
+        "Bina guarantee pehle ₹1 lakh (18 mahine), fir ₹2 lakh (30 mahine), byaj 5%. Dusra rin pehla samay par chukane par milta hai."
+      ],
+      [
+        "PM Vishwakarma panjikaran kahan hota hai?",
+        "Najdeeki CSC par Aadhaar biometric se, muft. Sthiti pmvishwakarma.gov.in par mobile login se dekhein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much loan and at what interest under PM Vishwakarma?",
+        "Collateral-free ₹1 lakh first (18 months), then ₹2 lakh (30 months), at 5% interest. The second loan follows timely repayment of the first."
+      ],
+      [
+        "Where is PM Vishwakarma registration done?",
+        "Free at a CSC with Aadhaar biometric authentication. Check status by mobile login at pmvishwakarma.gov.in."
+      ]
+    ]
+  },
+  "pm-svanidhi": {
+    "hi": "<h3>Badli hui shartein (27 December 2026)</h3><p>27 August 2025 ko Cabinet ne yojana ko punargathit karke rin dene ki avadhi <b>31 March 2030</b> tak badha di. Ab pehla rin <b>₹15,000 tak</b> (12 mahine), samay par chukane par dusra <b>₹25,000 tak</b> (18 mahine) aur teesra <b>₹50,000 tak</b> (36 mahine) hai. Samay par bhugtan par <b>7% saalana byaj subsidy</b> khate me aati hai. Lakshya 1.15 crore vikreta hai, jisme 50 lakh naye labharthi shamil hain.</p>\n<h3>Steps</h3><ol><li>pmsvanidhi.mohua.gov.in par ya nagar nikay/bank ke madhyam se aavedan karein.</li><li>Vendor certificate ya nagar nikay suchi me naam ka praman, Aadhaar aur bank jaankari rakhein.</li><li>Har rin samay par chukayein — agla bada rin usi par milta hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Seedha ₹50,000 maangna — ye teesra charan hai, pehle do rin chukane hote hain.</li><li>Byaj subsidy ko muft paisa samajhna — ye samay par bhugtan par milti hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pm-vishwakarma\">PM Vishwakarma</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Cabinet/PIB ke 27 August 2025 ke punargathan nirnay se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Revised terms (27 December 2026)</h3><p>On 27 August 2025 the Cabinet restructured the scheme and extended lending till <b>31 March 2030</b>. The first loan is now up to <b>₹15,000</b> (12 months), the second up to <b>₹25,000</b> (18 months) on timely repayment, and the third up to <b>₹50,000</b> (36 months). Timely repayment earns a <b>7% annual interest subsidy</b> credited to the account. The target is 1.15 crore vendors, including 50 lakh new beneficiaries.</p>\n<h3>Steps</h3><ol><li>Apply at pmsvanidhi.mohua.gov.in or through the urban local body/bank.</li><li>Keep the vendor certificate or proof of name in the municipal list, Aadhaar and bank details ready.</li><li>Repay each loan on time — the next, larger loan depends on it.</li></ol>\n<h3>Common mistakes</h3><ul><li>Asking directly for ₹50,000 — that is the third stage; the first two loans must be repaid.</li><li>Treating the interest subsidy as free money — it is earned by timely repayment.</li></ul>\n<p>Related: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/pm-vishwakarma\">PM Vishwakarma</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Cabinet/PIB restructuring decision of 27 August 2025.</p>",
+    "faqHi": [
+      [
+        "PM SVANidhi me ab kitna rin milta hai?",
+        "Pehla ₹15,000, dusra ₹25,000 aur teesra ₹50,000 tak — har agla rin pichhla samay par chukane par. Rin avadhi 31 March 2030 tak hai."
+      ],
+      [
+        "7% byaj subsidy kab milti hai?",
+        "Rin ki kist samay par chukane par subsidy khate me jama hoti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much loan is given under PM SVANidhi now?",
+        "Up to ₹15,000 first, ₹25,000 second and ₹50,000 third — each next loan after timely repayment of the previous. Lending runs till 31 March 2030."
+      ],
+      [
+        "When is the 7% interest subsidy received?",
+        "It is credited to the account when loan instalments are repaid on time."
+      ]
+    ]
+  },
+  "pm-mudra-loan": {
+    "hi": "<h3>Tarun Plus ki shart saaf samjhein (27 December 2026)</h3><p>24 October 2024 se Mudra seema <b>₹20 lakh</b> hai, lekin <b>Tarun Plus (₹10 lakh se ₹20 lakh) sirf unke liye hai jinhone pehle Tarun rin lekar safaltapurvak chukaya ho</b>. Baaki shreniyan: Shishu ₹50,000 tak, Kishor ₹50,000 se ₹5 lakh, Tarun ₹5 lakh se ₹10 lakh. Rin bina guarantee bank/NBFC/MFI dete hain; byaj dar lender tay karta hai, isliye manzoori patra me dar aur kul bhugtan likhit me lein.</p>\n<h3>Steps</h3><ol><li>Vyavasay ka kharch aur aay ka saaf hisaab taiyaar karein.</li><li>Bank shakha ya JanSamarth/udyamimitra portal se aavedan karein; Aadhaar, PAN, pata praman rakhein.</li><li>Manzoori se pehle byaj, avadhi aur kist ka kul yog poochhein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Bina purana Tarun rin chukaye ₹20 lakh ki ummeed.</li><li>Rin dilane ke naam par kisi ko advance paisa dena.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/pm-svanidhi\">PM SVANidhi</a>, <a href=\"/post/pm-vishwakarma\">PM Vishwakarma</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan savdhani</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke Mudra vivaran (Tarun Plus, 24 October 2024 se) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Understand the Tarun Plus condition (27 December 2026)</h3><p>Since 24 October 2024 the Mudra limit is <b>₹20 lakh</b>, but <b>Tarun Plus (₹10 lakh to ₹20 lakh) is only for those who earlier took and successfully repaid a Tarun loan</b>. Other categories: Shishu up to ₹50,000, Kishor above ₹50,000 to ₹5 lakh, Tarun above ₹5 lakh to ₹10 lakh. Loans are collateral-free through banks/NBFCs/MFIs; the lender sets the interest rate, so take the rate and total repayment in writing in the sanction letter.</p>\n<h3>Steps</h3><ol><li>Prepare a clear statement of business costs and income.</li><li>Apply at a bank branch or through JanSamarth/udyamimitra; keep Aadhaar, PAN and address proof ready.</li><li>Before sanction, ask the interest, tenure and total of instalments.</li></ol>\n<h3>Common mistakes</h3><ul><li>Expecting ₹20 lakh without having repaid an earlier Tarun loan.</li><li>Paying anyone an advance to get the loan arranged.</li></ul>\n<p>Related: <a href=\"/post/pm-svanidhi\">PM SVANidhi</a>, <a href=\"/post/pm-vishwakarma\">PM Vishwakarma</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan cautions</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB's Mudra description (Tarun Plus from 24 October 2024).</p>",
+    "faqHi": [
+      [
+        "Tarun Plus ₹20 lakh kise mil sakta hai?",
+        "Sirf use jisne pehle Tarun rin (₹5-10 lakh) lekar safaltapurvak chukaya ho. Ye shreni 24 October 2024 se hai."
+      ],
+      [
+        "Mudra rin par byaj kitna hota hai?",
+        "Ek nishchit sarkari dar nahi hai; lender tay karta hai. Manzoori patra me dar aur kul bhugtan likhit me lein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Who can get Tarun Plus up to ₹20 lakh?",
+        "Only someone who earlier took and successfully repaid a Tarun loan (₹5-10 lakh). The category began on 24 October 2024."
+      ],
+      [
+        "What interest is charged on Mudra loans?",
+        "There is no single government rate; the lender decides. Take the rate and total repayment in writing in the sanction letter."
+      ]
+    ]
+  },
+  "atal-pension": {
+    "hi": "<h3>Patraata ki sabse badi shart (27 December 2026)</h3><p>Umar <b>18 se 40 saal</b> aur bank/post office bachat khata hona chahiye. <b>1 October 2022 se aaykar (income tax) dene wale naye khate ke patra nahi hain.</b> 60 saal ke baad chuni gayi pension <b>₹1,000 se ₹5,000 prati mahina</b> jeevan bhar milti hai, fir jeevan saathi ko, aur fir jama poonji namit ko wapas milti hai. Kist judne ki umar par nirbhar hai: 18 saal par ₹5,000 pension ke liye lagbhag ₹210 mahina, 40 saal par lagbhag ₹1,454 mahina (PIB chart).</p>\n<h3>Steps</h3><ol><li>Bank shakha/post office me Atal Pension form bharein, pension vikalp chunein.</li><li>Nominee aur jeevan saathi ki jaankari sahi bharein.</li><li>Khate me kist ki rakam samay par rakhein taaki auto-debit na ruke.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>40 saal ke baad judne ki koshish — pravesh umar 40 tak hi hai.</li><li>Khata khaali chhodkar kist rukwana; der par jurmana lag sakta hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>, <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a>, <a href=\"/post/pm-matru-vandana\">PM Matru Vandana</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke Atal Pension vivaran se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>The key eligibility condition (27 December 2026)</h3><p>Age must be <b>18 to 40 years</b> with a bank/post office savings account. <b>From 1 October 2022, income-tax payers are not eligible for a new account.</b> After 60, the chosen pension of <b>₹1,000 to ₹5,000 a month</b> is paid for life, then to the spouse, and the accumulated corpus is then returned to the nominee. Contribution depends on entry age: for a ₹5,000 pension, about ₹210 a month at 18 and about ₹1,454 a month at 40 (PIB chart).</p>\n<h3>Steps</h3><ol><li>Fill the Atal Pension form at your bank branch/post office and choose the pension option.</li><li>Enter nominee and spouse details correctly.</li><li>Keep the instalment amount in the account so auto-debit does not fail.</li></ol>\n<h3>Common mistakes</h3><ul><li>Trying to join after 40 — entry is only up to age 40.</li><li>Leaving the account empty and missing instalments; delay can attract a penalty.</li></ul>\n<p>Related: <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>, <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a>, <a href=\"/post/pm-matru-vandana\">PM Matru Vandana</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB's Atal Pension description.</p>",
+    "faqHi": [
+      [
+        "Atal Pension me kaun nahi jud sakta?",
+        "40 saal se upar ke vyakti aur 1 October 2022 se aaykar dene wale naye khate ke patra nahi hain."
+      ],
+      [
+        "₹5,000 pension ke liye kist kitni hai?",
+        "18 saal par judne par lagbhag ₹210 mahina, 40 saal par lagbhag ₹1,454 mahina. Sahi chart bank se lein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Who cannot join Atal Pension?",
+        "People above 40, and from 1 October 2022 income-tax payers are not eligible for a new account."
+      ],
+      [
+        "What is the contribution for a ₹5,000 pension?",
+        "About ₹210 a month if joining at 18 and about ₹1,454 a month at 40. Take the exact chart from your bank."
+      ]
+    ]
+  },
+  "jan-dhan-khata": {
+    "hi": "<h3>Overdraft aur bima ki shartein (27 December 2026)</h3><p>Jan Dhan khata bina minimum balance ke khulta hai. <b>Overdraft ₹10,000 tak</b> mil sakta hai (18-65 saal, parivar me ek khata-dharak ko; ₹2,000 tak bina shart ka pravdhaan hai, baaki khata achhe se chalne par bank tay karta hai). Muft RuPay card ke saath durghatna bima <b>₹2 lakh</b> hai un khaton par jo <b>28 August 2018 ke baad</b> khule hain; usse pehle ke khaton par ₹1 lakh hai. Card ka niyamit upyog rakhein aur bima shartein apne bank se pushti karein.</p>\n<h3>Steps</h3><ol><li>Najdeeki bank shakha ya bank mitra (BC) par Aadhaar aur photo ke saath form bharein.</li><li>Nominee zaroor bharein aur RuPay card sakriya (activate) karein.</li><li>Khata sakriya rakhein taaki DBT aur bima labh milta rahe; KYC samay par taaza karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Overdraft ko muft paisa samajhna — ye udhaar hai, byaj ke saath chukana hota hai.</li><li>Card band/khata nishkriya chhod dena, fir bima daave me dikkat aana.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/atal-pension\">Atal Pension</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PMJDY/Lok Sabha uttar ke vivaran se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Overdraft and insurance conditions (27 December 2026)</h3><p>A Jan Dhan account opens with no minimum balance. An <b>overdraft up to ₹10,000</b> is available (age 18-65, one account holder per household; up to ₹2,000 without conditions, the rest as the bank decides after satisfactory operation). The free RuPay card carries accident insurance of <b>₹2 lakh</b> for accounts opened <b>after 28 August 2018</b>; older accounts have ₹1 lakh. Use the card regularly and confirm insurance conditions with your bank.</p>\n<h3>Steps</h3><ol><li>Fill the form at the nearest bank branch or bank mitra (BC) with Aadhaar and photo.</li><li>Always add a nominee and activate the RuPay card.</li><li>Keep the account active for DBT and insurance benefits; update KYC in time.</li></ol>\n<h3>Common mistakes</h3><ul><li>Treating the overdraft as free money — it is borrowing, repayable with interest.</li><li>Leaving the card/account inactive and facing trouble in an insurance claim.</li></ul>\n<p>Related: <a href=\"/post/atal-pension\">Atal Pension</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PMJDY/Lok Sabha reply details.</p>",
+    "faqHi": [
+      [
+        "Jan Dhan overdraft kitna mil sakta hai?",
+        "₹10,000 tak, 18-65 saal ke ek khata-dharak ko prati parivar. ₹2,000 tak bina shart hai, baaki bank khata chalne par tay karta hai."
+      ],
+      [
+        "RuPay card par durghatna bima kitna hai?",
+        "28 August 2018 ke baad khule khaton par ₹2 lakh, usse pehle ke khaton par ₹1 lakh. Shartein bank se pushti karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much Jan Dhan overdraft is available?",
+        "Up to ₹10,000 for one account holder aged 18-65 per household. Up to ₹2,000 is without conditions; the rest depends on account operation as decided by the bank."
+      ],
+      [
+        "How much accident insurance is on the RuPay card?",
+        "₹2 lakh for accounts opened after 28 August 2018 and ₹1 lakh for older accounts. Confirm conditions with your bank."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
