@@ -292,3 +292,17 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check app.js + api/render.js pass, sitemap XML parse 7195 URL; render handler se 7 category 200 + FAQPage + 3 visible FAQ + saare post link, PM Kisan + posts2 post 200 + FAQPage + image/section, tools/unknown/bad category 200.
 - Upload: GitHub GSMAKY/sarkari-jaankari-website (app.js, index.html, sitemap.xml, seo-rank-log.md, api/render.js), phir live verify.
 - Agla kadam: FAQ bina wali 796 purani posts ka agla 25 batch, ya posts.js (~13 MB) split/lazy; 31 Dec ke baad PPF/bond/RoDTEP freshness. Search Console me homepage + kuch post URL inspection/request-indexing user kare to index tez hoga.
+- Upload commits: dc993f2 (root files), f1bb43f (api/render.js). Live verify PASS (27 Dec ~07:41 IST): /category/naukri intro+FAQ+list, homepage 7186+, /post/pm-kisan-samman-nidhi poora body+FAQ, sitemap lastmod 2026-12-27. Crawler-text check me bhi category intro + "Kul 1418 post" bina JS ke dikha — prerender kaam kar raha hai. (Ye hash wali line local log me hai; repo wale log me agle upload ke saath chali jayegi.)
+
+## AdSense Run 21 — 27 Dec 2026, ~08:07 IST
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified + sitemap Success 24 Dec ko ho chuka hai; homepage indexed report hua tha, baaki index me samay lagega, jhootha rank/ads daava nahi.
+- AdSense taiyaari me sabse badi kami mili: Privacy Policy, About, Contact, Disclaimer page hi nahi the — AdSense review ke liye ye buniyaadi shart hai.
+- Kiya gaya:
+  1. Chaar naye page: /about, /contact, /privacy-policy, /disclaimer — Hindi + English, original samagri. About me swatantra site + sarkari nahi + sampadakiya tareeka + sanchaalak ka naam; Contact me email (akyyadavji420@gmail.com — user chahe to badal sakta hai) + OTP/Aadhaar na bhejne ki chetaavni; Privacy me asal tathya (pathak account nahi, page-view ginti Supabase me, localStorage setting, tool browser me, file upload nahi) + bhavishya ke AdSense cookies/DART/opt-out (Google Ads Settings + aboutads.info) ka khulasa; Disclaimer me sarkari nahi + official pushti + loan savdhani.
+  2. Prerender: api/render.js renderStaticPage (title/meta/canonical, AboutPage/ContactPage/WebPage + Breadcrumb schema, Hindi+English samagri bina JS ke) + vercel.json rewrites.
+  3. SPA: app.js STATIC_PAGES + renderStaticPage, clean route + hash route + click interceptor, bhasha ke hisaab se page.
+  4. Footer me chaaro page ke crawlable link (har page se). Sitemap 7195 -> 7199 URL. Cache seo27 -> seo28.
+  5. ads.txt abhi nahi lagaya — AdSense publisher ID abhi hai hi nahi, nakli ID invent nahi karna. Approval ke samay asal ID se lagega.
+- Test (local): node --check app.js + api/render.js pass, vercel.json valid, sitemap XML parse 7199; render handler se chaaro page 200 + sahi canonical + footer link + ek H1, privacy me DART/AdSense/email, post PM Kisan FAQPage, category naukri Kul 1418, tools 200, galat page id par shell 200. Admin/post data touch nahi.
+- Upload: GitHub GSMAKY/sarkari-jaankari-website (app.js, index.html, sitemap.xml, vercel.json, seo-rank-log.md, api/render.js), phir live verify.
+- Agla kadam: index aana shuru ho to Search Console me chaaro naye page + flagship post request-indexing; FAQ bina wali 796 purani posts; AdSense aavedan tabhi jab kuch page index + kuch asal traffic dikhe — abhi aavedan jaldi hoga, reject ka khatra.
