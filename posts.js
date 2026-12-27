@@ -98517,3 +98517,275 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.verified = '2026-12-27';
   });
 })();
+
+/* DEEPEN-RUN26 (27 Dec 2026): top-100 flagship deepening batch 5 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, kuch excerpt taaza. Tathya official portal/PIB/Sansad se 27 Dec 2026 ko verify. */
+(function () {
+  var D = {
+  "national-scholarship-portal": {
+    "hi": "<h3>Taaza sthiti — antim tareekh 31 December 2026 (27 December 2026)</h3><p>NSP (scholarships.gov.in) par adhikansh kendriya chhatravrittiyon ke liye chhatra ke aavedan ki antim tareekh <b>31 December 2026</b> hai — PM-USP Central Sector, AICTE Pragati/Saksham/Swanath aadi isi me hain. Kuchh yojanayein pehle band ho chuki hain (jaise Top Class Education SC aur PM-YASASVI Top Class College, 11 December ko band), isliye form se pehle apni yojana ki tareekh portal par zaroor dekhein.</p>\n<h3>Form ke baad ke charan bhi zaroori hain</h3><ul><li><b>Sansthan (school/college) satyaapan:</b> adhikansh yojanaon me 15 January 2027 tak. Form defective mark ho to sudhaar bhi isi tareekh tak hota hai.</li><li><b>Jila/rajya/mantralaya (L2) satyaapan:</b> 31 January 2027 tak.</li><li>Form bhar dena hi kaafi nahi hai — college/school se satyaapan karwana aapki zimmedari hai. Sardi ki chhuttiyon me daftar band rehta hai, isliye samay par sampark karein.</li></ul>\n<h3>OTR aur aam galtiyaan</h3><ol><li>OTR (One Time Registration) 14 ank ka number hai jo ek baar banta hai aur poori padhai me wahi rehta hai. Ye Aadhaar face authentication se banta hai (NSP OTR app).</li><li>Naam, janm tithi aur bank vivaran Aadhaar se milta-julta rakhein; bank khata Aadhaar-seeded hai ya nahi, bank se pushti karein — bhugtan DBT se aata hai.</li><li>Ek chhatra ek hi chhatravritti le sakta hai; do jagah form bharne par dono ruk sakte hain.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>, <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko NSP portal ki yojana-wise tareekhon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — last date 31 December 2026 (27 December 2026)</h3><p>On NSP (scholarships.gov.in), the student application last date for most central scholarships is <b>31 December 2026</b> — including PM-USP Central Sector and AICTE Pragati/Saksham/Swanath. Some schemes have already closed (such as Top Class Education for SC and PM-YASASVI Top Class College, closed 11 December), so check your scheme's date on the portal before applying.</p>\n<h3>Steps after the form also matter</h3><ul><li><b>Institute (school/college) verification:</b> by 15 January 2027 for most schemes. If the form is marked defective, correction is also by this date.</li><li><b>District/state/ministry (L2) verification:</b> by 31 January 2027.</li><li>Submitting the form is not enough — getting it verified by your college/school is your responsibility. Offices close during winter break, so contact them in time.</li></ul>\n<h3>OTR and common mistakes</h3><ol><li>OTR (One Time Registration) is a 14-digit number made once and used throughout your studies. It is created with Aadhaar face authentication (NSP OTR app).</li><li>Keep name, date of birth and bank details matching Aadhaar; confirm with your bank that the account is Aadhaar-seeded — payment comes by DBT.</li><li>A student can take only one scholarship; applying at two places can stop both.</li></ol>\n<p>Related: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/aay-praman-patra-up\">Income Certificate UP</a>, <a href=\"/post/jaati-praman-patra-up\">Caste Certificate UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the NSP portal's scheme-wise dates.</p>",
+    "excerptHi": "Adhikansh kendriya chhatravrittiyon ki antim tareekh 31 December 2026; college satyaapan 15 January 2027 tak. Pehle 14 ank ka OTR banta hai.",
+    "excerptEn": "Most central scholarships close 31 December 2026; institute verification by 15 January 2027. First create the 14-digit OTR.",
+    "faqHi": [
+      [
+        "NSP form ki antim tareekh kya hai?",
+        "Adhikansh kendriya yojanaon ke liye 31 December 2026. Kuchh yojanayein pehle band ho chuki hain, isliye apni yojana ki tareekh scholarships.gov.in par dekhein."
+      ],
+      [
+        "Form bharne ke baad kya karna hai?",
+        "Apne school/college se satyaapan karwayein (adhikansh yojanaon me 15 January 2027 tak). Form defective ho to sudhaar bhi isi samay me karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What is the NSP form last date?",
+        "31 December 2026 for most central schemes. Some schemes closed earlier, so check your scheme's date on scholarships.gov.in."
+      ],
+      [
+        "What must I do after submitting the form?",
+        "Get it verified by your school/college (by 15 January 2027 for most schemes). If marked defective, correct it within the same window."
+      ]
+    ]
+  },
+  "ayushman-vay-vandana": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PIB (22 December 2026) ke anusaar 30 November 2026 tak <b>1.41 crore Ayushman Vay Vandana card</b> ban chuke the aur varishth nagrikon ke <b>25.61 lakh hospital bharti</b> (lagbhag ₹5,881 crore) manzoor hue the. Kul patra varishth lagbhag <b>6 crore</b> (4.5 crore parivar) hain — matlab adhikansh patra logon ka card abhi bana hi nahi hai.</p>\n<h3>Cover kaise kaam karta hai</h3><ul><li>70 saal ya adhik ke har nagrik ko, aay chahe kitni bhi ho, saal me <b>₹5 lakh tak muft cashless ilaaj</b> (bharti wala ilaaj, suchibaddh hospital me).</li><li>Parivar pehle se PM-JAY me hai to 70+ sadasyon ko parivar ke ₹5 lakh ke <b>upar alag se ₹5 lakh top-up</b> milta hai.</li><li>Ek parivar me do ya zyada 70+ varishth hon to ₹5 lakh unke beech sajha hota hai — har vyakti ko alag ₹5 lakh nahi milta.</li><li>Card bante hi ilaaj shuru ho sakta hai, koi waiting period nahi hai. Aam OPD/dawai ki dukaan ka kharch isme nahi aata.</li></ul>\n<h3>Card kaise banayein</h3><ol><li>Ayushman app ya <b>beneficiary.nha.gov.in</b> par mobile OTP se login karke 70+ panjikaran chunein; sirf Aadhaar e-KYC lagta hai.</li><li>Khud na kar payein to suchibaddh hospital ya CSC se banwayein. Helpline: <b>14555</b>.</li><li>Aadhaar me janm tithi 70 saal se kam dikhti ho to card nahi banega — pehle Aadhaar me sudhaar karayein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/abha-health-id\">ABHA Health ID</a>, <a href=\"/post/pm-jan-aushadhi\">Jan Aushadhi Kendra</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB (22 December 2026) ke tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>According to PIB (22 December 2026), <b>1.41 crore Ayushman Vay Vandana cards</b> had been issued by 30 November 2026 and <b>25.61 lakh hospital admissions</b> (about ₹5,881 crore) authorised for senior citizens. Eligible seniors total about <b>6 crore</b> (4.5 crore families) — meaning most eligible people still do not have the card.</p>\n<h3>How the cover works</h3><ul><li>Every citizen aged 70 or above, whatever the income, gets <b>free cashless treatment up to ₹5 lakh a year</b> (hospitalisation at empanelled hospitals).</li><li>If the family is already under PM-JAY, the 70+ members get a <b>separate ₹5 lakh top-up</b> over the family's ₹5 lakh.</li><li>If a family has two or more members aged 70+, the ₹5 lakh is shared among them — it is not ₹5 lakh per person.</li><li>Treatment can start as soon as the card is made; there is no waiting period. Routine OPD/chemist expenses are not covered.</li></ul>\n<h3>How to get the card</h3><ol><li>Log in with mobile OTP on the Ayushman app or <b>beneficiary.nha.gov.in</b> and choose the 70+ enrolment; only Aadhaar e-KYC is needed.</li><li>If you cannot do it yourself, get it made at an empanelled hospital or CSC. Helpline: <b>14555</b>.</li><li>If Aadhaar shows age below 70, the card will not be made — correct Aadhaar first.</li></ol>\n<p>Related: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/abha-health-id\">ABHA Health ID</a>, <a href=\"/post/pm-jan-aushadhi\">Jan Aushadhi Kendra</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB (22 December 2026) figures.</p>",
+    "excerptHi": "70+ har nagrik ko ₹5 lakh cashless ilaaj, aay ki shart nahi. 30 November 2026 tak 1.41 crore card bane (PIB); card Ayushman app se muft banta hai.",
+    "excerptEn": "₹5 lakh cashless treatment for everyone 70+, no income condition. 1.41 crore cards issued by 30 November 2026 (PIB); apply free on the Ayushman app.",
+    "faqHi": [
+      [
+        "Kya do varishth (pati-patni) dono ko alag ₹5 lakh milega?",
+        "Nahi. Ek parivar ke 70+ sadasyon ke beech ₹5 lakh sajha hota hai. Parivar pehle se PM-JAY me ho to ye parivar ke ₹5 lakh ke upar top-up hai."
+      ],
+      [
+        "Card banne ke baad ilaaj kab se milega?",
+        "Turant. Koi waiting period nahi hai; suchibaddh hospital me bharti wala ilaaj cashless hota hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Do both senior spouses get ₹5 lakh each?",
+        "No. The ₹5 lakh is shared among the family's 70+ members. If the family is already under PM-JAY, this is a top-up over the family's ₹5 lakh."
+      ],
+      [
+        "When does treatment start after the card is made?",
+        "Immediately. There is no waiting period; hospitalisation at empanelled hospitals is cashless."
+      ]
+    ]
+  },
+  "pm-jeevan-jyoti-bima": {
+    "hi": "<h3>Taaza sthiti aur niyam (27 December 2026)</h3><p>PMJJBY me saalana premium <b>₹436</b> hai aur kisi bhi karan se mrityu par nominee ko <b>₹2 lakh</b> milte hain. Judne ki aayu <b>18–50 saal</b> hai; 50 tak judkar har saal navinikaran karte rahein to cover <b>55 saal</b> tak chalta hai. April 2026 tak kul panjikaran 27.43 crore se zyada aur 10.75 lakh se zyada daave (₹21,512 crore) bhugtan ho chuke the (PIB).</p>\n<h3>Zaroori shartein</h3><ul><li>Cover varsh <b>1 June se 31 May</b> tak hota hai; premium bank/post office khate se auto-debit hota hai. Navinikaran ke samay khate me paisa na ho to cover band ho jayega.</li><li>Beach me judne par premium kam lagta hai — December–February me judne par <b>₹228</b> (31 May tak ka cover). Navinikaran par poora ₹436 lagta hai.</li><li>Pehli baar judne ke <b>30 din ke andar</b> durghatna ke alawa karan se mrityu par daava nahi milta (lien period).</li><li>Sirf <b>ek khate</b> se jud sakte hain. Do bank se judne par cover ₹2 lakh hi rahega aur adhik premium jabt ho sakta hai.</li></ul>\n<h3>Kaise judein, daava kaise ho</h3><ol><li>Apne bank/post office me form dein ya net-banking/mobile app se chunein; nominee ka naam sahi likhein aur baad me badlav ho to update karein.</li><li>Daava nominee bank ke madhyam se bima company ko bhejta hai — mrityu praman patra aur nominee ke dastavej lagte hain.</li><li>Jan Dhan khate se bhi jud sakte hain.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/pm-suraksha-bima\">PM Suraksha Bima</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>, <a href=\"/post/atal-pension\">Atal Pension</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB/Sansad ke PMJJBY tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status and rules (27 December 2026)</h3><p>PMJJBY costs <b>₹436 a year</b> and pays the nominee <b>₹2 lakh</b> on death from any cause. Entry age is <b>18–50 years</b>; join by 50 and renew every year and cover runs to age <b>55</b>. By April 2026 cumulative enrolments exceeded 27.43 crore and over 10.75 lakh claims (₹21,512 crore) had been paid (PIB).</p>\n<h3>Important conditions</h3><ul><li>The cover year runs <b>1 June to 31 May</b>; premium is auto-debited from the bank/post office account. If the balance is low at renewal, cover stops.</li><li>Joining mid-year costs less — <b>₹228</b> if you join in December–February (cover till 31 May). Renewal is always the full ₹436.</li><li>Death from a non-accident cause within the <b>first 30 days</b> of first joining is not covered (lien period).</li><li>You can join through <b>only one account</b>. Joining through two banks keeps cover at ₹2 lakh and the extra premium can be forfeited.</li></ul>\n<h3>How to join and claim</h3><ol><li>Submit the form at your bank/post office or opt in through net-banking/mobile app; write the nominee's name correctly and update it if it changes.</li><li>The nominee claims through the bank to the insurer — death certificate and nominee documents are needed.</li><li>Jan Dhan account holders can also join.</li></ol>\n<p>Related: <a href=\"/post/pm-suraksha-bima\">PM Suraksha Bima</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>, <a href=\"/post/atal-pension\">Atal Pension</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB/Parliament PMJJBY facts.</p>",
+    "excerptHi": "Saal ke ₹436 me ₹2 lakh jeevan bima, judne ki aayu 18–50, cover 55 tak. December me judne par premium sirf ₹228 (31 May tak).",
+    "excerptEn": "₹2 lakh life cover for ₹436 a year; join at 18–50, cover till 55. Joining in December costs only ₹228 (till 31 May).",
+    "faqHi": [
+      [
+        "December me judoon to premium kitna lagega?",
+        "₹228, aur cover 31 May tak rahega. Agle saal navinikaran par poora ₹436 katega."
+      ],
+      [
+        "Do bank khaaton se judne par ₹4 lakh milega?",
+        "Nahi. Cover ek hi khate se ₹2 lakh rehta hai; adhik premium jabt ho sakta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What premium applies if I join in December?",
+        "₹228, with cover till 31 May. Renewal next year debits the full ₹436."
+      ],
+      [
+        "Will joining through two bank accounts give ₹4 lakh?",
+        "No. Cover stays ₹2 lakh through one account; the extra premium can be forfeited."
+      ]
+    ]
+  },
+  "pm-suraksha-bima": {
+    "hi": "<h3>Taaza sthiti aur niyam (27 December 2026)</h3><p>PMSBY me saalana premium sirf <b>₹20</b> hai: durghatna me mrityu ya poori sthayi viklangta par <b>₹2 lakh</b>, aanshik sthayi viklangta (ek aankh/haath/pair) par <b>₹1 lakh</b>. Judne ki aayu <b>18–70 saal</b> hai. April 2026 tak kul panjikaran 58.09 crore se zyada aur 1.84 lakh se zyada daave (₹3,667 crore) bhugtan ho chuke the (PIB).</p>\n<h3>Zaroori shartein</h3><ul><li>Ye sirf <b>durghatna</b> ka bima hai — beemari se mrityu par isse kuchh nahi milta. Uske liye PMJJBY alag hai; dono ek saath le sakte hain (kul ₹456 saalana).</li><li>Cover varsh <b>1 June se 31 May</b>; ₹20 auto-debit hota hai. Khate me paisa na ho to navinikaran ruk jayega.</li><li>Sirf <b>ek khate</b> se jud sakte hain; do jagah judne se cover nahi badhta.</li><li>Durghatna ke baad parivar ko turant bank ko soochit karna chahiye; sadak durghatna aadi me FIR/post-mortem report daave ke liye lagti hai.</li></ul>\n<h3>Kaise judein</h3><ol><li>Bank/post office me form dein ya net-banking/mobile app se chunein; nominee sahi likhein.</li><li>Jan Dhan khate se bhi jud sakte hain — April 2026 tak 19.30 crore panjikaran Jan Dhan khaaton se the (PIB).</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/pm-jeevan-jyoti-bima\">PM Jeevan Jyoti Bima</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>, <a href=\"/post/eshram-card\">e-Shram Card</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB/Sansad ke PMSBY tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status and rules (27 December 2026)</h3><p>PMSBY costs only <b>₹20 a year</b>: <b>₹2 lakh</b> for accidental death or total permanent disability and <b>₹1 lakh</b> for partial permanent disability (one eye/hand/foot). Entry age is <b>18–70 years</b>. By April 2026 cumulative enrolments exceeded 58.09 crore and over 1.84 lakh claims (₹3,667 crore) had been paid (PIB).</p>\n<h3>Important conditions</h3><ul><li>This is <b>accident-only</b> cover — death from illness pays nothing under it. PMJJBY is the separate life cover; both can be held together (₹456 a year in total).</li><li>Cover year is <b>1 June to 31 May</b>; ₹20 is auto-debited. Low balance at renewal stops the cover.</li><li>Join through <b>only one account</b>; joining twice does not increase cover.</li><li>After an accident the family should inform the bank promptly; in road accidents etc. the FIR/post-mortem report is needed for the claim.</li></ul>\n<h3>How to join</h3><ol><li>Submit the form at your bank/post office or opt in through net-banking/mobile app; write the nominee correctly.</li><li>Jan Dhan account holders can also join — 19.30 crore enrolments were through Jan Dhan accounts by April 2026 (PIB).</li></ol>\n<p>Related: <a href=\"/post/pm-jeevan-jyoti-bima\">PM Jeevan Jyoti Bima</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>, <a href=\"/post/eshram-card\">e-Shram Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB/Parliament PMSBY facts.</p>",
+    "excerptHi": "Saal ke ₹20 me durghatna bima ₹2 lakh, aanshik viklangta par ₹1 lakh; aayu 18–70. Beemari se mrityu isme shamil nahi hai.",
+    "excerptEn": "Accident cover of ₹2 lakh for ₹20 a year, ₹1 lakh for partial disability; age 18–70. Death from illness is not covered.",
+    "faqHi": [
+      [
+        "Kya PMSBY aur PMJJBY dono le sakte hain?",
+        "Haan. Dono milakar saalana ₹456 hai. Durghatna me mrityu par dono se alag-alag ₹2 lakh ka daava ho sakta hai."
+      ],
+      [
+        "Beemari se mrityu ho to PMSBY se milega?",
+        "Nahi. PMSBY sirf durghatna ke liye hai. Beemari samet kisi bhi karan ke liye PMJJBY hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Can I hold both PMSBY and PMJJBY?",
+        "Yes. Together they cost ₹456 a year. On accidental death, ₹2 lakh can be claimed under each."
+      ],
+      [
+        "Does PMSBY pay if death is from illness?",
+        "No. PMSBY is accident-only. PMJJBY covers death from any cause, including illness."
+      ]
+    ]
+  },
+  "janm-praman-patra": {
+    "hi": "<h3>Taaza niyam — der se panjikaran (27 December 2026)</h3><p>Janm ki soochna <b>21 din ke andar</b> dene par panjikaran muft hai aur pehla praman patra bhi muft milta hai (panjikaran poora hone ke 7 din ke andar). Der hone par prakriya is prakar lambi hoti hai:</p>\n<ul><li><b>21 din ke baad, 30 din tak:</b> vilamb shulk ke saath panjikaran.</li><li><b>30 din ke baad, 1 saal tak:</b> Jila Panjikaran Adhikari ki likhit anumati + shulk + swa-satyaapit dastavej.</li><li><b>1 saal ke baad, 2 saal tak:</b> Jila Magistrate/SDM/adhikrit Karyakari Magistrate ka aadesh.</li><li><b>2 saal ke baad:</b> <b>1 October 2026 se</b> Pratham Shreni Nyayik Magistrate ka aadesh chahiye (2026 sanshodhan).</li></ul>\n<p>Vilamb shulk rajya ke niyamon se tay hota hai; kendriya model niyamon me ye ₹20/₹50/₹100 hai — apne rajya ka shulk portal/panjikaran karyalaya par pushti karein. Bachche ka naam 12 mahine ke andar jodna model niyamon me muft hai.</p>\n<h3>Kaise karayein</h3><ol><li>Hospital me janm ho to hospital soochna bhejta hai; praman patra wahi se/portal se milta hai. Ghar par janm ho to parivar ke mukhiya ko soochna deni hoti hai.</li><li>Online: <b>dc.crsorgi.gov.in</b> (Civil Registration System) — UP samet kai rajya is par hain; kuchh rajya/nagar apna portal chalate hain.</li><li>Panjikaran janm sthan ke panjikaran adhikari ke paas hota hai, vartamaan pate par nahi.</li><li>1 October 2023 ke baad janme bachchon ke liye janm praman patra school dakhila, Aadhaar, passport aadi me janm tithi/sthan ka ekal dastavej hai — isliye samay par banwayein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/voter-id-banayein\">Voter ID</a>, <a href=\"/post/passport-banayein\">Passport</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko CRS/RBD Act ke taaza niyamon (1 October 2026 sanshodhan samet) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Current rules — late registration (27 December 2026)</h3><p>Reporting a birth <b>within 21 days</b> is free and the first certificate is also free (within 7 days of registration being completed). Delay makes the process longer:</p>\n<ul><li><b>After 21 days, within 30 days:</b> registration with a late fee.</li><li><b>After 30 days, within 1 year:</b> written permission of the District Registrar + fee + a self-attested document.</li><li><b>After 1 year, within 2 years:</b> order of the District Magistrate/SDM/authorised Executive Magistrate.</li><li><b>After 2 years:</b> from <b>1 October 2026</b>, an order of a Judicial Magistrate of the first class is required (2026 amendment).</li></ul>\n<p>Late fees are set by state rules; the central model rules put them at ₹20/₹50/₹100 — confirm your state's fee on the portal/at the registrar's office. Adding the child's name within 12 months is free under the model rules.</p>\n<h3>How to get it done</h3><ol><li>For a hospital birth, the hospital reports it; the certificate comes from there/the portal. For a home birth, the head of the household must report it.</li><li>Online: <b>dc.crsorgi.gov.in</b> (Civil Registration System) — many states including UP are on it; some states/cities run their own portal.</li><li>Registration is with the registrar of the place of birth, not the current address.</li><li>For children born on/after 1 October 2023, the birth certificate is the single document proving date/place of birth for school admission, Aadhaar, passport etc. — get it made in time.</li></ol>\n<p>Related: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/voter-id-banayein\">Voter ID</a>, <a href=\"/post/passport-banayein\">Passport</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against current CRS/RBD Act rules (including the 1 October 2026 amendment).</p>",
+    "excerptHi": "21 din ke andar panjikaran aur pehla praman patra muft. 2 saal se zyada der ho to 1 October 2026 se Nyayik Magistrate ka aadesh chahiye.",
+    "excerptEn": "Registration and first certificate are free within 21 days. Beyond 2 years' delay, a Judicial Magistrate's order is needed from 1 October 2026.",
+    "faqHi": [
+      [
+        "Janm ke 2 saal baad panjikaran kaise hoga?",
+        "1 October 2026 se Pratham Shreni Nyayik Magistrate ke aadesh se hoga. 1–2 saal ki der me DM/SDM ka aadesh lagta hai."
+      ],
+      [
+        "Praman patra kahan se milega?",
+        "Janm sthan ke panjikaran adhikari se, ya dc.crsorgi.gov.in / rajya portal se download karke. Panjikaran vartamaan pate par nahi, janm sthan par hota hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How is a birth registered after 2 years?",
+        "From 1 October 2026, with an order of a Judicial Magistrate of the first class. For 1–2 years' delay, a DM/SDM order is needed."
+      ],
+      [
+        "Where do I get the certificate?",
+        "From the registrar of the place of birth, or by downloading from dc.crsorgi.gov.in / the state portal. Registration is at the place of birth, not the current address."
+      ]
+    ]
+  },
+  "ssc-chsl": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>SSC CHSL 2026 ka vigyapan <b>7 September 2026</b> ko aaya tha, form <b>7 October 2026 ko band</b> ho gaya aur <b>Tier-I pariksha 3–31 December 2026</b> tak chal rahi hai. Pad lagbhag <b>2,536 (asthayi)</b> hain — LDC, JSA, DEO aur DEO Grade 'A'. Tier-II ki tareekh SSC ne abhi ghoshit nahi ki hai; parinaam ke baad ssc.gov.in par aayegi.</p>\n<h3>Ab kya karein</h3><ul><li>Jinka form bhara hai: apni pariksha tareekh/shift aur pravesh patra ssc.gov.in par login karke dekhein (pravesh patra pariksha se kuchh din pehle aata hai).</li><li>Jinka form nahi bhara: is chakr me ab aavedan nahi hoga. Agle vigyapan ke liye ssc.gov.in par One Time Registration (OTR) pehle se poora rakhein.</li><li>Tier-I ke baad Tier-II hota hai; antim chayan dono charanon aur dastavej jaanch ke baad hota hai. Yogyata 12th pass hai (DEO ke kuchh padon me vigyaan/ganit ki shart vigyapan me dekhein).</li></ul>\n<h3>Savdhani</h3><ol><li>Padon ki sankhya asthayi hai — antim sankhya SSC baad me jaari karta hai.</li><li>\"Pad pakka/setting\" ke naam par kisi ko paisa na dein; jaankari sirf ssc.gov.in se lein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-mts-havaldar\">SSC MTS</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko SSC CHSL 2026 vigyapan/pariksha karyakram se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The SSC CHSL 2026 notification came on <b>7 September 2026</b>, applications <b>closed on 7 October 2026</b> and the <b>Tier-I examination is running 3–31 December 2026</b>. Vacancies are about <b>2,536 (tentative)</b> — LDC, JSA, DEO and DEO Grade 'A'. SSC has not yet announced the Tier-II date; it will come on ssc.gov.in after the result.</p>\n<h3>What to do now</h3><ul><li>If you applied: check your exam date/shift and admission certificate by logging in at ssc.gov.in (the certificate comes a few days before your exam).</li><li>If you did not apply: no application is possible in this cycle now. Complete One Time Registration (OTR) on ssc.gov.in in advance for the next notification.</li><li>Tier-II follows Tier-I; final selection is after both stages and document verification. Eligibility is 12th pass (for some DEO posts check the science/maths condition in the notification).</li></ul>\n<h3>Caution</h3><ol><li>The vacancy count is tentative — SSC issues the final count later.</li><li>Do not pay anyone promising a \"confirmed seat/setting\"; take information only from ssc.gov.in.</li></ol>\n<p>Related: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-mts-havaldar\">SSC MTS</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the SSC CHSL 2026 notification/exam schedule.</p>",
+    "excerptHi": "CHSL 2026: form band, Tier-I pariksha 3–31 December 2026 tak, lagbhag 2,536 asthayi pad. Tier-II tareekh abhi ghoshit nahi.",
+    "excerptEn": "CHSL 2026: applications closed, Tier-I exam 3–31 December 2026, about 2,536 tentative vacancies. Tier-II date not yet announced.",
+    "faqHi": [
+      [
+        "Kya abhi SSC CHSL ka form bhar sakte hain?",
+        "Nahi. 2026 chakr ka form 7 October 2026 ko band ho gaya aur Tier-I pariksha chal rahi hai. Agle vigyapan ke liye OTR taiyaar rakhein."
+      ],
+      [
+        "Tier-II kab hoga?",
+        "SSC ne abhi tareekh ghoshit nahi ki hai. Tier-I parinaam ke baad ssc.gov.in par ghoshna hogi."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Can I still fill the SSC CHSL form?",
+        "No. The 2026 cycle closed on 7 October 2026 and Tier-I is under way. Keep OTR ready for the next notification."
+      ],
+      [
+        "When will Tier-II be held?",
+        "SSC has not announced the date yet. It will be declared on ssc.gov.in after the Tier-I result."
+      ]
+    ]
+  },
+  "pm-internship-scheme": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PM Internship Scheme abhi <b>pilot charan</b> me hai aur pilot <b>December 2026 tak</b> badhaya gaya tha — isliye vartamaan window band hone ke kareeb hai. March 2026 ke sanshodhit niyamon me mahina sahayata <b>₹9,000</b> hai (₹8,100 sarkar DBT se Aadhaar-seeded khate me + ₹900 company), judne par ek baar <b>₹6,000</b> aakasmik sahayata (do kiston me ₹3,000 + ₹3,000), aayu <b>18–25 saal</b> aur internship <b>6 ya 9 mahine</b> ki hai.</p>\n<h3>Kaise aavedan karein</h3><ol><li>Sirf <b>pminternship.mca.gov.in</b> par muft registration karein, profile poora bharein aur apni pasand ki internshipon ke liye aavedan karein.</li><li>Offer aaye to portal par samay-seema ke andar sveekar karke nirdharit sthan par join karein.</li><li>Poora karne par MCA aur company ka sanyukt praman patra milta hai. Ye naukri ki guarantee nahi hai.</li></ol>\n<h3>Savdhani</h3><ul><li>Aavedan bilkul muft hai. Koi website/agent fees ya \"seat pakki\" ke naam par paisa maange to woh dhokha hai.</li><li>December 2026 ke baad ke charan ki ghoshna abhi nahi hui hai — nayi jaankari sirf portal par milegi. Helpline: 1800-11-6090.</li><li>Patraata ki poori shartein (padhai/rozgar sthiti aadi) portal par dekhkar hi aavedan karein.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/pmkvy-kaushal-vikas\">PMKVY Skill Training</a>, <a href=\"/post/udyam-registration\">Udyam Registration</a>, <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko MCA/Sansad ke March 2026 sanshodhit niyamon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The PM Internship Scheme is still in its <b>pilot phase</b>, extended <b>till December 2026</b> — so the current window is near closing. Under the revised March 2026 rules, monthly assistance is <b>₹9,000</b> (₹8,100 from the government by DBT into the Aadhaar-seeded account + ₹900 from the company), with a one-time <b>₹6,000</b> incidental grant on joining (in two tranches of ₹3,000 + ₹3,000), age <b>18–25 years</b> and internship of <b>6 or 9 months</b>.</p>\n<h3>How to apply</h3><ol><li>Register free only at <b>pminternship.mca.gov.in</b>, complete your profile and apply to internships of your choice.</li><li>If an offer comes, accept it on the portal within the deadline and join at the assigned location.</li><li>On completion you get a joint MCA and company certificate. This is not a job guarantee.</li></ol>\n<h3>Caution</h3><ul><li>Applying is completely free. Any website/agent asking for a fee or promising a \"confirmed seat\" is a fraud.</li><li>The phase after December 2026 has not been announced yet — new information will come only on the portal. Helpline: 1800-11-6090.</li><li>Check the full eligibility conditions (education/employment status etc.) on the portal before applying.</li></ul>\n<p>Related: <a href=\"/post/pmkvy-kaushal-vikas\">PMKVY Skill Training</a>, <a href=\"/post/udyam-registration\">Udyam Registration</a>, <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the MCA/Parliament revised March 2026 rules.</p>",
+    "excerptHi": "Pilot December 2026 tak; mahina ₹9,000 (₹8,100 DBT + ₹900 company), ek baar ₹6,000, aayu 18–25, 6/9 mahine. Aavedan sirf pminternship.mca.gov.in par muft.",
+    "excerptEn": "Pilot till December 2026; ₹9,000/month (₹8,100 DBT + ₹900 company), one-time ₹6,000, age 18–25, 6/9 months. Apply free only at pminternship.mca.gov.in.",
+    "faqHi": [
+      [
+        "PM Internship me mahina kitna milta hai?",
+        "₹9,000 — ₹8,100 sarkar DBT se aur ₹900 company deti hai. Judne par ek baar ₹6,000 aakasmik sahayata bhi hai."
+      ],
+      [
+        "December 2026 ke baad aavedan hoga?",
+        "Agla charan abhi ghoshit nahi hai. Nayi ghoshna sirf pminternship.mca.gov.in par hogi; fees maangne walon se bachein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much does PM Internship pay monthly?",
+        "₹9,000 — ₹8,100 from the government by DBT and ₹900 from the company. There is also a one-time ₹6,000 incidental grant on joining."
+      ],
+      [
+        "Will applications open after December 2026?",
+        "The next phase is not announced yet. Any announcement will be only on pminternship.mca.gov.in; avoid anyone asking for fees."
+      ]
+    ]
+  },
+  "pmegp-yojana": {
+    "hi": "<h3>Subsidy aur seema (27 December 2026)</h3><p>PMEGP nayi micro unit ke liye bank loan se judi margin money subsidy hai. Subsidy ke liye adhiktam project cost: <b>manufacturing ₹50 lakh, service/business ₹20 lakh</b> (zameen ki keemat shamil nahi).</p>\n<ul><li><b>Aam shreni:</b> apna yogdan 10%; subsidy shahar me 15%, grameen me 25%.</li><li><b>Vishesh shreni</b> (SC/ST/OBC/alpsankhyak/mahila/purva sainik/divyang aadi): apna yogdan 5%; subsidy shahar me 25%, grameen me 35%.</li><li>Yogyata: 18 saal se upar; manufacturing me ₹10 lakh se bade aur service me ₹5 lakh se bade project ke liye kam se kam 8th pass.</li><li>Purani PMEGP/MUDRA unit ke vistaar ke liye dusra loan bhi hai (manufacturing ₹1 crore tak, subsidy 15%).</li></ul>\n<h3>Kaise aavedan karein, savdhani</h3><ol><li>Aavedan KVIC ke PMEGP e-portal se hota hai; project report aur dastavej taiyaar rakhein, bank loan manzoor karta hai.</li><li>Subsidy turant nakad nahi milti — ye margin money ke roop me loan khate se judi rehti hai aur niyamon ke anusaar samayojit hoti hai.</li><li>Yojana ka manzoor chakr 2025-26 tak tha; 2026-27 me bhi bhugtan/prakriya jaari report hui hai, par naye aavedan ki sthiti aur shartein portal/bank se pushti karke hi aage badhein.</li><li>Subsidy dilane ke naam par agent ko advance paisa na dein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/udyam-registration\">Udyam Registration</a>, <a href=\"/post/stand-up-india-loan\">Stand-Up India Loan</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko MSME/KVIC ke PMEGP niyamon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Subsidy and limits (27 December 2026)</h3><p>PMEGP is a margin money subsidy linked to a bank loan for a new micro unit. Maximum project cost for subsidy: <b>manufacturing ₹50 lakh, service/business ₹20 lakh</b> (land cost is not included).</p>\n<ul><li><b>General category:</b> own contribution 10%; subsidy 15% urban, 25% rural.</li><li><b>Special category</b> (SC/ST/OBC/minorities/women/ex-servicemen/differently abled etc.): own contribution 5%; subsidy 25% urban, 35% rural.</li><li>Eligibility: above 18 years; at least 8th pass for projects above ₹10 lakh in manufacturing and above ₹5 lakh in services.</li><li>A second loan exists for upgrading existing PMEGP/MUDRA units (manufacturing up to ₹1 crore, 15% subsidy).</li></ul>\n<h3>How to apply, and caution</h3><ol><li>Apply through KVIC's PMEGP e-portal; keep the project report and documents ready — the bank sanctions the loan.</li><li>The subsidy is not instant cash — it stays as margin money linked to the loan account and is adjusted as per rules.</li><li>The approved cycle ran till 2025-26; payments/processing are reported to continue in 2026-27, but confirm the current application status and terms on the portal/with the bank before proceeding.</li><li>Do not pay any agent an advance for getting the subsidy.</li></ol>\n<p>Related: <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/udyam-registration\">Udyam Registration</a>, <a href=\"/post/stand-up-india-loan\">Stand-Up India Loan</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against MSME/KVIC PMEGP rules.</p>",
+    "excerptHi": "Manufacturing ₹50 lakh / service ₹20 lakh project tak subsidy 15%–35%, apna yogdan 5%–10%. Aavedan KVIC e-portal se; subsidy nakad nahi, margin money hai.",
+    "excerptEn": "Subsidy 15%–35% on projects up to ₹50 lakh manufacturing / ₹20 lakh service; own share 5%–10%. Apply on the KVIC e-portal; subsidy is margin money, not cash.",
+    "faqHi": [
+      [
+        "PMEGP subsidy haath me nakad milti hai?",
+        "Nahi. Ye margin money ke roop me loan khate se judi rehti hai aur niyamon ke anusaar samayojit hoti hai."
+      ],
+      [
+        "Project ₹50 lakh se bada ho to?",
+        "Manufacturing me subsidy pehle ₹50 lakh tak ki project cost par hi milegi; usse upar ka kharch bank/apne star par hoga, us par subsidy nahi."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is the PMEGP subsidy paid in cash?",
+        "No. It remains as margin money linked to the loan account and is adjusted as per rules."
+      ],
+      [
+        "What if the project is bigger than ₹50 lakh?",
+        "In manufacturing, subsidy applies only up to ₹50 lakh of project cost; spending above that gets no subsidy."
+      ]
+    ]
+  },
+  "pm-jan-aushadhi": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Department of Pharmaceuticals ke Year End Review 2026 (PIB, 16 December 2026) ke anusaar 30 November 2026 tak desh me <b>21,960 Jan Aushadhi Kendra</b> khul chuke the; lakshya March 2027 tak 25,000 ka hai. Suchi me <b>2,110 dawaiyaan aur 315 medical device/consumable</b> hain. Sarkari tathya-patra ke anusaar ye dawaiyaan branded ke muqable aam taur par <b>50%–80% kam daam</b> par milti hain.</p>\n<h3>Kendra ka sahi upyog</h3><ol><li>Nazdeeki kendra aur dawai ka daam <b>janaushadhi.gov.in</b> ya <b>Jan Aushadhi Sugam app</b> par dekhein.</li><li>Doctor ka prescription saath le jayein. Generic dawai me wahi salt aur strength hoti hai — par dawai badalna, dose badalna ya band karna doctor ki salah se hi karein.</li><li>Har dawai har kendra par mile, ye zaroori nahi — jaane se pehle app par uplabdhata dekh lein ya kendra se poochh lein.</li><li>Expiry date aur batch number kharidte samay zaroor dekhein, bill lein.</li></ol>\n<h3>Kendra kholna hai to</h3><p>Kendra kholne ke niyam samay-samay par badalte hain (margin/incentive samet). Aavedan aur vartamaan shartein sirf janaushadhi.gov.in par dekhein; kisi agent ko paisa na dein.</p>\n<p>Sambandhit jaankari: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/ayushman-vay-vandana\">Ayushman Vay Vandana</a>, <a href=\"/post/abha-health-id\">ABHA Health ID</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB Year End Review 2026 (16 December 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>According to the Department of Pharmaceuticals' Year End Review 2026 (PIB, 16 December 2026), <b>21,960 Jan Aushadhi Kendras</b> had opened across the country by 30 November 2026; the target is 25,000 by March 2027. The basket has <b>2,110 medicines and 315 medical devices/consumables</b>. As per the government factsheet, these medicines generally cost <b>50%–80% less</b> than branded ones.</p>\n<h3>Using a Kendra correctly</h3><ol><li>Find the nearest Kendra and medicine prices on <b>janaushadhi.gov.in</b> or the <b>Jan Aushadhi Sugam app</b>.</li><li>Carry the doctor's prescription. A generic medicine has the same salt and strength — but change, adjust or stop a medicine only on a doctor's advice.</li><li>Every medicine may not be available at every Kendra — check availability on the app or ask the Kendra before going.</li><li>Check the expiry date and batch number while buying, and take the bill.</li></ol>\n<h3>If you want to open a Kendra</h3><p>Rules for opening a Kendra change from time to time (including margin/incentive). See applications and current terms only on janaushadhi.gov.in; do not pay any agent.</p>\n<p>Related: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/ayushman-vay-vandana\">Ayushman Vay Vandana</a>, <a href=\"/post/abha-health-id\">ABHA Health ID</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the PIB Year End Review 2026 (16 December 2026).</p>",
+    "excerptHi": "30 November 2026 tak 21,960 kendra, 2,110 dawaiyaan; daam branded se aam taur par 50%–80% kam (PIB). Nazdeeki kendra Sugam app par khojein.",
+    "excerptEn": "21,960 Kendras and 2,110 medicines by 30 November 2026; prices generally 50%–80% below branded (PIB). Find your Kendra on the Sugam app.",
+    "faqHi": [
+      [
+        "Kya generic dawai branded jitni asardar hoti hai?",
+        "Usme wahi salt aur strength hoti hai. Fir bhi dawai badalna ya dose badalna doctor ki salah se hi karein."
+      ],
+      [
+        "Nazdeeki Jan Aushadhi Kendra kaise khojoon?",
+        "janaushadhi.gov.in ya Jan Aushadhi Sugam app par. Jaane se pehle dawai ki uplabdhata bhi dekh lein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is a generic medicine as effective as the branded one?",
+        "It has the same salt and strength. Still, change a medicine or its dose only on a doctor's advice."
+      ],
+      [
+        "How do I find the nearest Jan Aushadhi Kendra?",
+        "On janaushadhi.gov.in or the Jan Aushadhi Sugam app. Check medicine availability before going."
+      ]
+    ]
+  },
+  "jaati-praman-patra-up": {
+    "hi": "<h3>Kaam ki baatein (27 December 2026)</h3><p>UP me jaati praman patra <b>e-District (e-Sathi) portal</b> se banta hai. Khud online aavedan par user charge <b>₹15</b> aur nirdharit samay-seema <b>20 din</b> hai; jaanch Lekhpal star par hoti hai aur praman patra Tehsildar jaari karte hain. Scholarship, bharti form aur aarakshan ke liye ye lagta hai — antim tareekh se pehle banwa lein.</p>\n<h3>Dastavej aur steps</h3><ol><li>Aadhaar, photo, parivar ke kisi sadasya ka purana jaati praman patra (yadi ho) aur niwas se juda dastavej taiyaar rakhein.</li><li>e-District par registration karke aavedan karein ya CSC se karayein; raseed aur aavedan sankhya sambhal kar rakhein.</li><li>Jaanch ke samay Lekhpal ko sahi jaankari dein. Naam ki vartani (spelling) Aadhaar/marksheet se milti rakhein, warna form me dikkat hogi.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li><b>Rajya aur kendra ki suchi alag ho sakti hai:</b> UP ki OBC suchi me hona kendriya naukri ki OBC suchi ki guarantee nahi hai — kendriya form se pehle kendriya suchi me apni jaati pushti karein.</li><li>OBC ke liye kai jagah <b>Non-Creamy Layer</b> praman patra alag se lagta hai; sirf jaati praman patra kaafi nahi hota.</li><li>Shulk se zyada paisa kisi ko na dein; sthiti aavedan sankhya se portal par dekhein.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>, <a href=\"/post/niwas-praman-patra-up\">Niwas Praman Patra UP</a>, <a href=\"/post/obc-non-creamy-layer-praman-patra\">OBC Non-Creamy Layer</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko taaza ki gayi hai; shulk aur samay-seema ka antim niyam e-District portal par dekhein.</p>",
+    "en": "<h3>Key points (27 December 2026)</h3><p>In UP, the caste certificate is made through the <b>e-District (e-Sathi) portal</b>. Applying online yourself costs a user charge of <b>₹15</b> with a prescribed time limit of <b>20 days</b>; verification happens at lekhpal level and the Tehsildar issues the certificate. It is needed for scholarships, recruitment forms and reservation — get it made before the last date.</p>\n<h3>Documents and steps</h3><ol><li>Keep Aadhaar, photograph, an older caste certificate of a family member (if any) and a residence-linked document ready.</li><li>Register on e-District and apply, or get it done through a CSC; keep the receipt and application number safe.</li><li>Give correct information during verification. Keep the name spelling matching Aadhaar/marksheet, otherwise forms will face problems.</li></ol>\n<h3>Common mistakes</h3><ul><li><b>State and central lists can differ:</b> being on UP's OBC list does not guarantee being on the central OBC list for central jobs — confirm your caste in the central list before a central form.</li><li>For OBC, a separate <b>Non-Creamy Layer</b> certificate is needed in many places; the caste certificate alone is not enough.</li><li>Do not pay anyone more than the fee; track status on the portal with the application number.</li></ul>\n<p>Related: <a href=\"/post/aay-praman-patra-up\">Income Certificate UP</a>, <a href=\"/post/niwas-praman-patra-up\">Domicile Certificate UP</a>, <a href=\"/post/obc-non-creamy-layer-praman-patra\">OBC Non-Creamy Layer</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026; see the e-District portal for the final fee and time-limit rules.</p>",
+    "faqHi": [
+      [
+        "Jaati praman patra banne me kitna samay lagta hai?",
+        "Nirdharit samay-seema 20 din hai; jaanch Lekhpal star par hoti hai. Aavedan sankhya se sthiti portal par dekhein."
+      ],
+      [
+        "UP ka OBC praman patra kendriya naukri me chalega?",
+        "Zaroori nahi. Rajya aur kendra ki OBC suchi alag ho sakti hai; kendriya form se pehle kendriya suchi me apni jaati pushti karein. Non-Creamy Layer praman patra bhi alag se lag sakta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How long does a caste certificate take?",
+        "The prescribed time limit is 20 days; verification is at lekhpal level. Track status on the portal with the application number."
+      ],
+      [
+        "Will a UP OBC certificate work for a central job?",
+        "Not necessarily. State and central OBC lists can differ; confirm your caste in the central list before a central form. A Non-Creamy Layer certificate may also be needed separately."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
