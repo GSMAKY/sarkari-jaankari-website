@@ -98247,3 +98247,273 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.verified = '2026-12-27';
   });
 })();
+
+/* DEEPEN-RUN25 (27 Dec 2026): top-100 flagship deepening batch 4 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, kuch excerpt taaza. Tathya official portal/PIB/Sansad se 27 Dec 2026 ko verify. */
+(function () {
+  var D = {
+  "ujjwala-yojana": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Sarkar ne vitt varsh 2025-26 me <b>25 lakh aur Ujjwala connection</b> dene ki manjuri di thi (prati connection ₹2,050 sarkari kharch). Sansad me diye gaye jawab ke anusaar 1 January 2026 tak inme se <b>10.35 lakh connection</b> diye ja chuke the aur kul labhaarthi <b>10.43 crore se zyada</b> mahilayein thi. Aavedan saral karne ke liye ab ek hi <b>Deprivation Declaration</b> (vanchit hone ki ghoshna) lagta hai.</p>\n<h3>Refill subsidy samjhein</h3><ul><li>Connection bina jama rashi ke milta hai — cylinder ki security, regulator, pipe, card aur lagana shamil; pehla refill aur chulha muft.</li><li>Refill par <b>₹300 prati 14.2 kg cylinder</b> ki lakshit subsidy bank khate me DBT se aati hai (5 kg par anupaat me). Saal me kitne refill par milegi, ye sarkar saal-dar-saal tay karti hai — vartamaan seema apne distributor ya pmuy.gov.in par pushti karein.</li><li>14.2 kg, 5 kg single ya 5 kg double — vikalp aavedan ke samay chuna ja sakta hai.</li></ul>\n<h3>Steps aur aam galtiyaan</h3><ol><li>pmuy.gov.in par online aavedan karein ya nazdeeki LPG distributor ke paas KYC form + Deprivation Declaration dein.</li><li>Parivar me pehle se LPG connection hai to naya Ujjwala connection nahi milega.</li><li>Connection, pehle refill aur chulhe ke liye kisi ko paisa na dein — ye muft hain.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/ration-card-up\">Ration Card UP</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>, <a href=\"/post/pm-surya-ghar\">PM Surya Ghar</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Sansad jawab aur PIB ke Ujjwala tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The government approved <b>25 lakh more Ujjwala connections</b> in FY 2025-26 (₹2,050 government cost per connection). According to the reply given in Parliament, <b>10.35 lakh</b> of these had been released by 1 January 2026 and total beneficiaries exceeded <b>10.43 crore</b> women. Applications were simplified to a single <b>Deprivation Declaration</b>.</p>\n<h3>Understand the refill subsidy</h3><ul><li>The connection is deposit-free — cylinder security, regulator, hose, card and installation are covered; the first refill and stove are free.</li><li>A targeted subsidy of <b>₹300 per 14.2 kg refill</b> comes by DBT into the bank account (pro-rated for 5 kg). How many refills a year it covers is decided year by year — confirm the current limit with your distributor or on pmuy.gov.in.</li><li>Choose 14.2 kg, 5 kg single or 5 kg double at application time.</li></ul>\n<h3>Steps and common mistakes</h3><ol><li>Apply online at pmuy.gov.in or submit the KYC form + Deprivation Declaration at the nearest LPG distributor.</li><li>If the family already has an LPG connection, a new Ujjwala connection will not be given.</li><li>Do not pay anyone for the connection, first refill or stove — they are free.</li></ol>\n<p>Related: <a href=\"/post/ration-card-up\">Ration Card UP</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>, <a href=\"/post/pm-surya-ghar\">PM Surya Ghar</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Parliament reply and PIB Ujjwala facts.</p>",
+    "excerptHi": "25 lakh aur connection ki manjuri, refill par ₹300 subsidy DBT se. Connection, pehla refill aur chulha muft — kisi ko paisa na dein.",
+    "excerptEn": "25 lakh more connections approved; ₹300 refill subsidy by DBT. Connection, first refill and stove are free — do not pay anyone.",
+    "faqHi": [
+      [
+        "Ujjwala connection ke liye kitna paisa lagta hai?",
+        "Kuchh nahi. Connection bina jama rashi ke hai, pehla refill aur chulha bhi muft hai. Koi paisa maange to distributor/company se shikayat karein."
+      ],
+      [
+        "Refill par ₹300 subsidy kaise milti hai?",
+        "Subsidy cylinder ke daam me kam nahi hoti; ₹300 bank khate me DBT se aata hai. Saal me kitne refill par milegi, ye vartamaan niyam distributor se pushti karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much does an Ujjwala connection cost?",
+        "Nothing. The connection is deposit-free and the first refill and stove are free. If anyone asks for money, complain to the distributor/company."
+      ],
+      [
+        "How is the ₹300 refill subsidy paid?",
+        "It is not deducted from the cylinder price; ₹300 comes by DBT into the bank account. Confirm the current yearly refill limit with your distributor."
+      ]
+    ]
+  },
+  "driving-licence": {
+    "hi": "<h3>Shulk aur samay-seema (27 December 2026)</h3><p>Kendra sarkar ke nirdharit shulk: learner licence <b>₹150 prati vahan shreni + ₹50 test shulk</b>; driving test <b>₹300 prati shreni</b>; licence jaari karne ka shulk <b>₹200</b>. Rajya apna smart-card/seva shulk jodta hai, isliye Sarathi portal par bhugtan ke samay kul rakam rajya anusaar zyada dikhegi — wahi antim rakam hai.</p>\n<h3>Umar aur vaigta</h3><ul><li>Bina gear wali 50cc tak ki motorcycle: 16 saal, mata-pita/abhibhavak ki likhit sahmati ke saath.</li><li>Gear wali motorcycle aur car (LMV): 18 saal. Transport vahan: 20 saal.</li><li>Learner licence <b>6 mahine</b> vaidh rehta hai; permanent licence ka test <b>30 din poore hone ke baad aur 6 mahine khatm hone se pehle</b> dena hota hai.</li></ul>\n<h3>Steps</h3><ol><li>sarathi.parivahan.gov.in par apna rajya chunein, learner licence ke liye aavedan karein, dastavej upload karein aur shulk online dein.</li><li>Learner test dein (online ya RTO par, rajya anusaar).</li><li>30 din baad permanent licence ke liye aavedan karke driving test ka slot lein aur test paas karein.</li></ol>\n<p><b>Savdhani:</b> Licence sirf parivahan.gov.in / Sarathi se banta hai. \"Bina test licence\" ka daava karne wale ko paisa na dein.</p>\n<p>Sambandhit jaankari: <a href=\"/post/digilocker\">DigiLocker</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/voter-id-banayein\">Voter ID</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Parivahan ke kendriya shulk aur niyamon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Fees and timelines (27 December 2026)</h3><p>Central government fees: learner's licence <b>₹150 per vehicle class + ₹50 test fee</b>; driving test <b>₹300 per class</b>; licence issue fee <b>₹200</b>. States add smart-card/service charges, so the total shown on Sarathi at payment will be higher and is the final amount.</p>\n<h3>Age and validity</h3><ul><li>Gearless motorcycle up to 50cc: 16 years, with written consent of a parent/guardian.</li><li>Geared motorcycle and car (LMV): 18 years. Transport vehicles: 20 years.</li><li>A learner's licence is valid for <b>6 months</b>; the permanent licence test must be taken <b>after 30 days and before the 6 months expire</b>.</li></ul>\n<h3>Steps</h3><ol><li>On sarathi.parivahan.gov.in select your state, apply for a learner's licence, upload documents and pay online.</li><li>Take the learner test (online or at the RTO, depending on the state).</li><li>After 30 days, apply for the permanent licence, book a driving test slot and pass the test.</li></ol>\n<p><b>Caution:</b> Licences are issued only through parivahan.gov.in / Sarathi. Do not pay anyone promising a licence without a test.</p>\n<p>Related: <a href=\"/post/digilocker\">DigiLocker</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/voter-id-banayein\">Voter ID</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against Parivahan central fees and rules.</p>",
+    "excerptHi": "Learner licence ₹150 + ₹50 test (kendra shulk), 6 mahine vaidh; permanent test 30 din baad. Aavedan sirf Sarathi portal se.",
+    "excerptEn": "Learner's licence ₹150 + ₹50 test (central fee), valid 6 months; permanent test after 30 days. Apply only on the Sarathi portal.",
+    "faqHi": [
+      [
+        "Learner licence kitne din vaidh rehta hai?",
+        "6 mahine. Permanent licence ka driving test 30 din poore hone ke baad aur 6 mahine khatm hone se pehle dena hota hai."
+      ],
+      [
+        "Driving licence ka kul kharch kitna aata hai?",
+        "Kendra shulk ek shreni ke liye learner ₹200, driving test ₹300 aur licence ₹200 hai; rajya ke shulk judne se kul rakam Sarathi par dikhegi."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How long is a learner's licence valid?",
+        "Six months. The permanent licence driving test must be taken after 30 days and before the six months expire."
+      ],
+      [
+        "What is the total cost of a driving licence?",
+        "Central fees for one class are learner ₹200, driving test ₹300 and licence ₹200; state charges are added and the total is shown on Sarathi."
+      ]
+    ]
+  },
+  "passport-banayein": {
+    "hi": "<h3>Taaza shulk — 1 July 2026 se badla hua (27 December 2026)</h3><p>Passports (Amendment) Rules, 2026 ke tahat <b>1 July 2026 se naye shulk</b> laagu hain. Bahut si purani website abhi bhi ₹1,500 dikhati hain — woh purana shulk hai.</p>\n<ul><li>Vayask (18+), naya/reissue, 36 panne: <b>Normal ₹2,500</b>, Tatkal kul <b>₹5,000</b>.</li><li>Vayask, 60 panne: Normal <b>₹3,500</b>, Tatkal kul <b>₹6,000</b>.</li><li>Nabalig (18 se kam), 36 panne: Normal <b>₹1,750</b>, Tatkal kul <b>₹4,250</b>.</li><li>Khoye/kshatigrast passport ke badle 36 panne: Normal ₹5,000, Tatkal ₹7,500.</li><li>8 saal tak ke bachcho aur 60 saal se upar ke varishth nagrikon ke <b>naye</b> aavedan par 10% chhoot hai (reissue par nahi).</li></ul>\n<h3>Steps</h3><ol><li>passportindia.gov.in par registration karke form bharein, shulk online dein aur Passport Seva Kendra (PSK) ya Post Office PSK ka appointment lein.</li><li>Appointment par asal dastavej lekar khud jayein — photo aur biometrics wahi hote hain.</li><li>Police jaanch ke baad passport dak se ghar aata hai. Tatkal me prakriya tez hoti hai, par dastavej poore hone chahiye.</li></ol>\n<p><b>Savdhani:</b> Aavedan sirf passportindia.gov.in se karein. Bhugtan se pehle portal ke Fee Calculator se apna shulk pushti karein; agent ko alag se paisa dene ki zaroorat nahi.</p>\n<p>Sambandhit jaankari: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/pan-card-banayein\">PAN Card</a>, <a href=\"/post/digilocker\">DigiLocker</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Passports (Amendment) Rules, 2026 ke naye shulk se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Current fees — revised from 1 July 2026 (27 December 2026)</h3><p>Under the Passports (Amendment) Rules, 2026, <b>new fees apply from 1 July 2026</b>. Many old websites still show ₹1,500 — that is the old fee.</p>\n<ul><li>Adult (18+), fresh/reissue, 36 pages: <b>Normal ₹2,500</b>, Tatkal total <b>₹5,000</b>.</li><li>Adult, 60 pages: Normal <b>₹3,500</b>, Tatkal total <b>₹6,000</b>.</li><li>Minor (below 18), 36 pages: Normal <b>₹1,750</b>, Tatkal total <b>₹4,250</b>.</li><li>Replacement for lost/damaged 36-page passport: Normal ₹5,000, Tatkal ₹7,500.</li><li>A 10% concession applies to <b>fresh</b> applications by children up to 8 years and senior citizens above 60 (not on reissue).</li></ul>\n<h3>Steps</h3><ol><li>Register on passportindia.gov.in, fill the form, pay online and book an appointment at a Passport Seva Kendra (PSK) or Post Office PSK.</li><li>Attend in person with original documents — photograph and biometrics are taken there.</li><li>After police verification the passport is delivered by post. Tatkal is faster, but documents must be complete.</li></ol>\n<p><b>Caution:</b> Apply only on passportindia.gov.in. Confirm your fee with the portal's Fee Calculator before paying; there is no need to pay an agent separately.</p>\n<p>Related: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/pan-card-banayein\">PAN Card</a>, <a href=\"/post/digilocker\">DigiLocker</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Passports (Amendment) Rules, 2026 fee schedule.</p>",
+    "excerptHi": "1 July 2026 se naya shulk: vayask 36 panne Normal ₹2,500, Tatkal ₹5,000. Purana ₹1,500 wala shulk ab nahi hai.",
+    "excerptEn": "New fees from 1 July 2026: adult 36-page Normal ₹2,500, Tatkal ₹5,000. The old ₹1,500 fee no longer applies.",
+    "faqHi": [
+      [
+        "Kya passport ka shulk ab bhi ₹1,500 hai?",
+        "Nahi. 1 July 2026 se vayask ke 36 panne wale passport ka Normal shulk ₹2,500 aur Tatkal kul ₹5,000 hai."
+      ],
+      [
+        "Tatkal me kul kitna dena padta hai?",
+        "36 panne ke liye kul ₹5,000 aur 60 panne ke liye kul ₹6,000 (Normal shulk samet). Bhugtan se pehle Fee Calculator se pushti karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is the passport fee still ₹1,500?",
+        "No. From 1 July 2026 an adult 36-page passport costs ₹2,500 Normal and ₹5,000 in total under Tatkal."
+      ],
+      [
+        "What is the total Tatkal charge?",
+        "₹5,000 in total for 36 pages and ₹6,000 for 60 pages, including the Normal fee. Confirm with the Fee Calculator before paying."
+      ]
+    ]
+  },
+  "aay-praman-patra-up": {
+    "hi": "<h3>Kaam ki baatein (27 December 2026)</h3><p>UP me aay praman patra <b>e-District portal (edistrict.up.gov.in)</b> se banta hai. Scholarship, Kanya Sumangala aur kai yojanaon me ye lagta hai, isliye form ki antim tareekh se pehle banwa lein — jaanch me samay lagta hai.</p>\n<h3>Dastavej aur steps</h3><ol><li>Aadhaar card, photo, ration card (yadi ho) aur parivar ki aay ki jaankari/swa-ghoshna taiyaar rakhein.</li><li>e-District par registration karke aay praman patra ke liye aavedan karein, ya CSC se karayein.</li><li>Lekhpal/tehsil star ki jaanch ke baad praman patra portal se download hota hai; aavedan sankhya se sthiti dekhte rahein.</li></ol>\n<h3>Shulk aur vaigta</h3><ul><li>Shulk aavedan ke samay portal/CSC par dikhta hai — bhugtan ki raseed zaroor lein, usse zyada paisa na dein.</li><li>Vaigta (validity) praman patra par likhi hoti hai. Samay khatm hone par naya banwayein; purana praman patra scholarship form me asweekar ho sakta hai.</li><li>Aay sahi-sahi likhein — galat aay par scholarship/yojana ka labh ruk sakta hai aur jaanch me aavedan nirast ho sakta hai.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>, <a href=\"/post/niwas-praman-patra-up\">Niwas Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko taaza ki gayi hai; shulk aur vaigta ka antim niyam e-District portal par dekhein.</p>",
+    "en": "<h3>Key points (27 December 2026)</h3><p>In UP, the income certificate is made through the <b>e-District portal (edistrict.up.gov.in)</b>. It is needed for scholarships, Kanya Sumangala and many schemes, so get it made before the form's last date — verification takes time.</p>\n<h3>Documents and steps</h3><ol><li>Keep your Aadhaar card, photograph, ration card (if any) and family income details/self-declaration ready.</li><li>Register on e-District and apply for the income certificate, or get it done through a CSC.</li><li>After lekhpal/tehsil-level verification, the certificate can be downloaded from the portal; track status with the application number.</li></ol>\n<h3>Fee and validity</h3><ul><li>The fee is shown on the portal/CSC at application time — always take a payment receipt and do not pay more than that.</li><li>Validity is printed on the certificate. Get a new one after it expires; an old certificate can be rejected in a scholarship form.</li><li>State income correctly — wrong income can stop scholarship/scheme benefits and the application can be rejected on verification.</li></ul>\n<p>Related: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/jaati-praman-patra-up\">Caste Certificate UP</a>, <a href=\"/post/niwas-praman-patra-up\">Domicile Certificate UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026; see the e-District portal for the final fee and validity rules.</p>",
+    "faqHi": [
+      [
+        "Aay praman patra banne me kitna samay lagta hai?",
+        "Jaanch lekhpal/tehsil star par hoti hai, isliye kuchh din lag sakte hain. Scholarship ki antim tareekh se pehle aavedan karein aur aavedan sankhya se sthiti dekhein."
+      ],
+      [
+        "Purana aay praman patra chalega?",
+        "Vaigta praman patra par likhi hoti hai. Samay khatm ho gaya ho to naya banwayein, warna form me asweekar ho sakta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How long does an income certificate take?",
+        "Verification happens at lekhpal/tehsil level, so it can take some days. Apply before the scholarship last date and track status with the application number."
+      ],
+      [
+        "Will an old income certificate work?",
+        "Validity is printed on the certificate. If it has expired, get a new one, otherwise it may be rejected in the form."
+      ]
+    ]
+  },
+  "digilocker": {
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>MeitY ke Year End Review 2026 (22 December 2026) ke anusaar DigiLocker par <b>78.38 crore se zyada upyogkarta</b> aur <b>912 crore se zyada jaari dastavej</b> uplabdh hain. Ye sarkari digital dastavej seva hai — digilocker.gov.in aur aadhikarik DigiLocker app hi asal hain.</p>\n<h3>\"Issued\" aur \"Uploaded\" ka antar samjhein</h3><ul><li><b>Issued Documents:</b> sarkari vibhag/board se seedha aaya dastavej (Aadhaar, driving licence, RC, marksheet aadi). Yahi sabse bharosemand hai.</li><li><b>Uploaded Documents:</b> aapki khud upload ki gayi scan copy. Ye jaari dastavej ke barabar nahi maani jaati.</li><li>Dastavej na mile to pehle dekhein ki jaari karne wala vibhag DigiLocker se juda hai ya nahi, aur naam/janm tithi wahi hai jo Aadhaar me hai.</li></ul>\n<h3>Suraksha</h3><ol><li>Khata Aadhaar se jude mobile number se kholein, majboot PIN rakhein.</li><li>OTP, PIN ya password kisi ke saath sajha na karein — sarkari karmchari bhi OTP nahi maangta.</li><li>Dastavej sajha karte samay sirf zaroori dastavej ki anumati dein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/driving-licence\">Driving Licence</a>, <a href=\"/post/pan-card-banayein\">PAN Card</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko MeitY Year End Review 2026 ke tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>According to MeitY's Year End Review 2026 (22 December 2026), DigiLocker has <b>over 78.38 crore users</b> and <b>over 912 crore issued documents</b> available. It is the government's digital document service — digilocker.gov.in and the official DigiLocker app are the real ones.</p>\n<h3>Understand \"Issued\" vs \"Uploaded\"</h3><ul><li><b>Issued Documents:</b> fetched directly from the government department/board (Aadhaar, driving licence, RC, marksheets etc.). These carry the most trust.</li><li><b>Uploaded Documents:</b> scans you uploaded yourself. They are not treated as equal to issued documents.</li><li>If a document is not found, check whether the issuing department is on DigiLocker and whether the name/date of birth match Aadhaar.</li></ul>\n<h3>Safety</h3><ol><li>Open the account with the Aadhaar-linked mobile number and keep a strong PIN.</li><li>Never share OTP, PIN or password with anyone — government staff do not ask for OTPs.</li><li>While sharing, allow access only to the document that is needed.</li></ol>\n<p>Related: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/driving-licence\">Driving Licence</a>, <a href=\"/post/pan-card-banayein\">PAN Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against MeitY's Year End Review 2026 figures.</p>",
+    "excerptHi": "78.38 crore se zyada upyogkarta, 912 crore se zyada jaari dastavej. Issued aur Uploaded dastavej ka antar samjhein.",
+    "excerptEn": "Over 78.38 crore users and 912 crore issued documents. Understand the difference between Issued and Uploaded documents.",
+    "faqHi": [
+      [
+        "DigiLocker ka dastavej asal ke barabar hai?",
+        "Vibhag se seedha aaya 'Issued Document' sabse bharosemand hota hai. Khud upload ki scan copy uske barabar nahi maani jaati."
+      ],
+      [
+        "Dastavej DigiLocker me nahi mil raha, kya karoon?",
+        "Dekhein ki jaari karne wala vibhag DigiLocker se juda hai ya nahi aur naam/janm tithi Aadhaar se milti hai ya nahi. Galti ho to pehle vibhag/Aadhaar me sudhaar karayein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is a DigiLocker document equal to the original?",
+        "An 'Issued Document' fetched directly from the department carries the most trust. A self-uploaded scan is not treated as its equal."
+      ],
+      [
+        "My document is not found in DigiLocker. What should I do?",
+        "Check whether the issuing department is on DigiLocker and whether name/date of birth match Aadhaar. If there is an error, get it corrected with the department/Aadhaar first."
+      ]
+    ]
+  },
+  "epfo-uan": {
+    "hi": "<h3>Bada badlav — UAN ab UMANG app se (27 December 2026)</h3><p><b>1 August 2025 se</b> naya UAN banana aur UAN activate karna <b>UMANG app me Aadhaar face authentication</b> se hota hai. EPFO website par OTP se activation ki purani suvidha band ho chuki hai — purane video/blog dekhkar website par samay barbaad na karein.</p>\n<h3>Steps</h3><ol><li>UMANG app aur <b>Aadhaar Face RD</b> app (UIDAI) dono install karein. Face RD app alag se kholna nahi padta, woh peeche kaam karta hai.</li><li>UMANG me EPFO sevaon me <b>UAN Allotment and Activation</b> chunein (purana UAN hai to activation wala vikalp).</li><li>Aadhaar number aur <b>Aadhaar se juda mobile number</b> daalein, OTP se satyaapan karein, fir chehra scan (face authentication) poora karein.</li><li>Safal hone par UAN aur asthayi password SMS se aata hai. Fir EPFO portal par login karke password badlein.</li></ol>\n<h3>Aam rukawatein</h3><ul><li>OTP sirf Aadhaar me darj mobile par aata hai — naya number chal raha ho par Aadhaar me purana ho to pehle Aadhaar me mobile update karein.</li><li>Naam, janm tithi aur ling Aadhaar aur EPFO record me ek jaise hone chahiye.</li><li>Activation ke baad Aadhaar, PAN aur bank KYC poora karein aur e-nomination bhi bharein, taaki PF nikaalne/transfer me dikkat na ho.</li></ul>\n<p>Sambandhit jaankari: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/pan-card-banayein\">PAN Card</a>, <a href=\"/post/eshram-card\">e-Shram Card</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko EPFO ki UMANG face-authentication suvidha ke tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Big change — UAN now through the UMANG app (27 December 2026)</h3><p>Since <b>1 August 2025</b>, generating a new UAN and activating a UAN happen through <b>Aadhaar face authentication in the UMANG app</b>. The old OTP-based activation on the EPFO website has been discontinued — do not waste time on the website following old videos/blogs.</p>\n<h3>Steps</h3><ol><li>Install both the UMANG app and the <b>Aadhaar Face RD</b> app (UIDAI). Face RD does not need to be opened separately; it works in the background.</li><li>In UMANG, under EPFO services choose <b>UAN Allotment and Activation</b> (the activation option if you already have a UAN).</li><li>Enter the Aadhaar number and the <b>Aadhaar-linked mobile number</b>, verify the OTP, then complete the face scan.</li><li>On success, the UAN and a temporary password arrive by SMS. Then log in on the EPFO portal and change the password.</li></ol>\n<h3>Common blockers</h3><ul><li>The OTP goes only to the mobile registered in Aadhaar — if Aadhaar still has an old number, update the mobile in Aadhaar first.</li><li>Name, date of birth and gender must match in Aadhaar and EPFO records.</li><li>After activation, complete Aadhaar, PAN and bank KYC and file e-nomination, so PF withdrawal/transfer does not get stuck.</li></ul>\n<p>Related: <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/pan-card-banayein\">PAN Card</a>, <a href=\"/post/eshram-card\">e-Shram Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against EPFO's UMANG face-authentication facility details.</p>",
+    "excerptHi": "1 August 2025 se UAN banana/activate karna UMANG app me face authentication se hota hai; website OTP activation band hai.",
+    "excerptEn": "Since 1 August 2025, UAN generation/activation is through face authentication in the UMANG app; website OTP activation is discontinued.",
+    "faqHi": [
+      [
+        "Kya UAN website par OTP se activate hota hai?",
+        "Nahi. 1 August 2025 se UAN allotment aur activation UMANG app me Aadhaar face authentication se hota hai."
+      ],
+      [
+        "Face authentication ke liye kya chahiye?",
+        "UMANG app, Aadhaar Face RD app, Aadhaar se juda mobile number aur saamne wala camera. Naam/janm tithi Aadhaar aur EPFO me ek jaise hon."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Can a UAN be activated by OTP on the website?",
+        "No. Since 1 August 2025, UAN allotment and activation happen through Aadhaar face authentication in the UMANG app."
+      ],
+      [
+        "What is needed for face authentication?",
+        "The UMANG app, Aadhaar Face RD app, the Aadhaar-linked mobile number and a front camera. Name/date of birth must match in Aadhaar and EPFO."
+      ]
+    ]
+  },
+  "pm-surya-ghar": {
+    "hi": "<h3>Taaza sthiti — naye aavedan ruke hue hain (27 December 2026)</h3><p>MNRE/PIB ki <b>18 December 2026</b> ki jaankari ke anusaar PM Surya Ghar me <b>naye seedhe aavedan abhi ruke hue hain</b>, kyunki sakriya aavedan 1 crore parivar ke lakshya tak pahunch gaye hain (lagbhag 72 lakh seedhe aavedan + lagbhag 28 lakh rajya/DISCOM ke ULA model ke tahat). Atke hue (stagnant) aavedan hatane par seemit slot khulenge, jinki ghoshna <b>pmsuryaghar.gov.in</b> par hogi. Yojana ki antim seema <b>31 March 2027</b> hai.</p>\n<p>18 December 2026 tak 74.07 lakh parivar jud chuke the, 62.90 lakh rooftop plant lag chuke the aur ₹39,522 crore kendriya subsidy jaari ho chuki thi (Lok Sabha jawab).</p>\n<h3>Subsidy (aam rajya)</h3><ul><li>1 kW: ₹30,000 | 2 kW: ₹60,000 | 3 kW ya zyada: ₹78,000 (adhiktam). 3 kW se bada plant lagane par bhi subsidy ₹78,000 se zyada nahi.</li><li>Subsidy seedha parivar ke bank khate me aati hai.</li></ul>\n<h3>Savdhani</h3><ol><li>\"Slot dilane\" ke naam par kisi agent/vendor ko paisa na dein — slot ki ghoshna sirf rashtriya portal par hogi.</li><li>Jinka aavedan pehle se hai, woh portal par apni sthiti aur vendor/installation ki samay-seema dekhte rahein; atka aavedan hataya ja sakta hai.</li><li>300 unit muft bijli ka matlab hai sahi aakar ke plant se kharch ki bachat — har ghar me bill shunya hoga, ye guarantee nahi.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/pm-kusum\">PM-KUSUM Solar Pump</a>, <a href=\"/post/ujjwala-yojana\">Ujjwala Yojana</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko MNRE/PIB (18 December 2026) aur Lok Sabha jawab ke tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — new applications are paused (27 December 2026)</h3><p>According to MNRE/PIB information of <b>18 December 2026</b>, <b>new direct applications under PM Surya Ghar are currently paused</b> because active applications have reached the 1 crore household target (about 72 lakh direct applications + about 28 lakh under the state/DISCOM ULA model). Limited slots will open as stagnant applications are removed, announced on <b>pmsuryaghar.gov.in</b>. The scheme's final deadline is <b>31 March 2027</b>.</p>\n<p>By 18 December 2026, 74.07 lakh households had been covered, 62.90 lakh rooftop plants installed and ₹39,522 crore central subsidy released (Lok Sabha reply).</p>\n<h3>Subsidy (general states)</h3><ul><li>1 kW: ₹30,000 | 2 kW: ₹60,000 | 3 kW or more: ₹78,000 (maximum). Even a larger plant does not get more than ₹78,000.</li><li>The subsidy comes directly into the household's bank account.</li></ul>\n<h3>Cautions</h3><ol><li>Do not pay any agent/vendor promising a \"slot\" — slots will be announced only on the national portal.</li><li>Those who already applied should keep checking their status and vendor/installation timelines on the portal; a stagnant application can be removed.</li><li>300 units of free electricity means savings from a rightly sized plant — a zero bill for every home is not guaranteed.</li></ol>\n<p>Related: <a href=\"/post/pm-kusum\">PM-KUSUM Solar Pump</a>, <a href=\"/post/ujjwala-yojana\">Ujjwala Yojana</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Account</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against MNRE/PIB (18 December 2026) and the Lok Sabha reply.</p>",
+    "excerptHi": "Naye aavedan ruke hue hain — 1 crore ka lakshya poora. Slot ki ghoshna sirf pmsuryaghar.gov.in par hogi; subsidy adhiktam ₹78,000.",
+    "excerptEn": "New applications are paused — the 1 crore target is reached. Slots will be announced only on pmsuryaghar.gov.in; subsidy up to ₹78,000.",
+    "faqHi": [
+      [
+        "Kya abhi PM Surya Ghar me naya aavedan ho raha hai?",
+        "Nahi, 18 December 2026 se naye seedhe aavedan ruke hue hain kyunki 1 crore ka lakshya poora ho gaya hai. Slot khulne ki ghoshna pmsuryaghar.gov.in par hogi."
+      ],
+      [
+        "3 kW se bada plant lagane par subsidy badhegi?",
+        "Nahi. Aam rajyon me subsidy adhiktam ₹78,000 hai, chahe plant usse bada lagayein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Are new PM Surya Ghar applications open right now?",
+        "No. New direct applications are paused since 18 December 2026 as the 1 crore target is reached. Slot openings will be announced on pmsuryaghar.gov.in."
+      ],
+      [
+        "Does a plant larger than 3 kW get more subsidy?",
+        "No. In general states the subsidy is capped at ₹78,000 even for a larger plant."
+      ]
+    ]
+  },
+  "eshram-card": {
+    "hi": "<h3>Taaza sthiti aur asal labh (27 December 2026)</h3><p>PIB ke anusaar 18 August 2026 tak e-Shram par <b>31.89 crore kaamgar</b> panjikrit ho chuke the, jinme lagbhag 54% mahilayein hain. October 2024 se portal par <b>One-Stop Solution</b> hai, jisse 15 kendriya yojanaon ki jaankari aur aavedan ka rasta ek jagah milta hai.</p>\n<p><b>Sabse zaroori baat:</b> e-Shram card se apne aap har mahine paisa nahi aata. Card panjikaran hai; labh judi yojanaon se milta hai, jinme alag se judna padta hai:</p>\n<ul><li><b>PMSBY</b> durghatna bima: ₹2 lakh tak ka cover, saalana premium bank khate se katata hai.</li><li><b>PMJJBY</b> jeevan bima: ₹2 lakh ka cover, premium ke saath.</li><li><b>PM Shram Yogi Maandhan:</b> patra kaamgar ko 60 saal ke baad ₹3,000 mahina pension, par isme mahina yogdan dena padta hai.</li></ul>\n<h3>Panjikaran</h3><ol><li>register.eshram.gov.in par Aadhaar OTP se muft self-registration karein, ya CSC se karayein.</li><li>Asangathit kaamgar ke liye hai; aaykar dene wale aur EPFO/ESIC sadasya iske liye patra nahi hain.</li><li>12 ank ka UAN sthayi rehta hai; card ki koi antim tareekh nahi hai. \"e-Shram ki kist\" ke naam par aane wale message/link par bharosa na karein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/pm-suraksha-bima\">PM Suraksha Bima</a>, <a href=\"/post/pm-jeevan-jyoti-bima\">PM Jeevan Jyoti Bima</a>, <a href=\"/post/pm-shram-yogi-maandhan\">PM Shram Yogi Maandhan</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB ke e-Shram tathyon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status and real benefits (27 December 2026)</h3><p>According to PIB, <b>31.89 crore workers</b> had registered on e-Shram by 18 August 2026, about 54% of them women. Since October 2024 the portal has a <b>One-Stop Solution</b> bringing information and application routes for 15 central schemes in one place.</p>\n<p><b>Most important:</b> the e-Shram card does not itself pay money every month. The card is a registration; benefits come through linked schemes you must join separately:</p>\n<ul><li><b>PMSBY</b> accident insurance: cover up to ₹2 lakh, annual premium debited from the bank account.</li><li><b>PMJJBY</b> life insurance: ₹2 lakh cover, with premium.</li><li><b>PM Shram Yogi Maandhan:</b> ₹3,000/month pension after age 60 for eligible workers, but it requires monthly contributions.</li></ul>\n<h3>Registration</h3><ol><li>Self-register free with Aadhaar OTP at register.eshram.gov.in, or through a CSC.</li><li>It is for unorganised workers; income-tax payers and EPFO/ESIC members are not eligible.</li><li>The 12-digit UAN is permanent and there is no last date. Do not trust messages/links promising an \"e-Shram instalment\".</li></ol>\n<p>Related: <a href=\"/post/pm-suraksha-bima\">PM Suraksha Bima</a>, <a href=\"/post/pm-jeevan-jyoti-bima\">PM Jeevan Jyoti Bima</a>, <a href=\"/post/pm-shram-yogi-maandhan\">PM Shram Yogi Maandhan</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB e-Shram facts.</p>",
+    "excerptHi": "31.89 crore panjikaran. Card se apne aap mahina paisa nahi aata — bima/pension yojanaon me alag se judna padta hai.",
+    "excerptEn": "31.89 crore registrations. The card itself pays no monthly money — insurance/pension schemes must be joined separately.",
+    "faqHi": [
+      [
+        "Kya e-Shram card se har mahine paisa aata hai?",
+        "Nahi. Card sirf panjikaran hai. PMSBY/PMJJBY bima aur PM-SYM pension jaisi yojanaon me alag se judna padta hai, unke premium/yogdan ke saath."
+      ],
+      [
+        "e-Shram panjikaran ka shulk kitna hai?",
+        "Self-registration bilkul muft hai (register.eshram.gov.in). CSC se karane par seva shulk lag sakta hai, raseed lein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Does the e-Shram card pay money every month?",
+        "No. The card is only a registration. Schemes like PMSBY/PMJJBY insurance and PM-SYM pension must be joined separately, with their premium/contributions."
+      ],
+      [
+        "What is the e-Shram registration fee?",
+        "Self-registration is completely free at register.eshram.gov.in. A CSC may charge a service fee; take a receipt."
+      ]
+    ]
+  },
+  "upsc-civil-services": {
+    "hi": "<h3>CSE 2027 ki tareekhein (27 December 2026)</h3><p>UPSC ke 2027 ke aadhikarik calendar ke anusaar: <b>vigyapan 13 January 2027, aavedan ki antim tareekh 2 February 2027, Prarambhik pariksha 23 May 2027 aur Mukhya pariksha 20 August 2027 se</b>. UPSC tareekh badal sakta hai; padon ki sankhya, yogyata aur niyam 13 January ke vigyapan me hi antim honge — form bharne se pehle vigyapan poora padhein.</p>\n<h3>Aayu aur prayas (pichhle vigyapan ke niyam)</h3><ul><li>Aayu: pariksha varsh ke 1 August ko 21 saal poore, aam/EWS ke liye 32 saal se kam. OBC ko 3 saal, SC/ST ko 5 saal, PwBD ko 10 saal ki chhoot (niyam anusaar).</li><li>Prayas: aam/EWS 6, OBC 9, SC/ST aayu seema tak aseemit.</li><li>Prarambhik pariksha ka <b>ek bhi paper dene se ek prayas gin liya jaata hai</b> — sirf form bharne se prayas nahi ginata.</li></ul>\n<h3>Taiyaari ki vyavharik baatein</h3><ol><li>Graduation kisi bhi vishay me chalega; antim varsh ke chhatra bhi sharton ke saath aavedan kar sakte hain (vigyapan dekhein).</li><li>Form sirf UPSC ki aadhikarik website se bharein aur antim tareekh se pehle bharein — aakhiri dinon me portal par bheed hoti hai.</li><li>Optional vishay aur CSAT ki taiyaari pehle se rakhein; CSAT qualifying hai par use halke me lene se Prarambhik ruk jaata hai.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-mts-havaldar\">SSC MTS</a>, <a href=\"/post/ctet\">CTET</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UPSC 2027 calendar se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>CSE 2027 dates (27 December 2026)</h3><p>According to UPSC's official 2027 calendar: <b>notification 13 January 2027, last date to apply 2 February 2027, Prelims 23 May 2027 and Mains from 20 August 2027</b>. UPSC can change dates; vacancies, eligibility and rules will be final only in the 13 January notification — read it fully before applying.</p>\n<h3>Age and attempts (previous notification rules)</h3><ul><li>Age: 21 completed and below 32 for General/EWS as on 1 August of the exam year. Relaxation: OBC 3 years, SC/ST 5 years, PwBD 10 years (as per rules).</li><li>Attempts: General/EWS 6, OBC 9, SC/ST unlimited up to the age limit.</li><li><b>Appearing in even one Prelims paper counts as an attempt</b> — merely filling the form does not.</li></ul>\n<h3>Practical preparation points</h3><ol><li>Graduation in any subject works; final-year students can also apply subject to conditions (see the notification).</li><li>Apply only on UPSC's official website and before the last date — the portal is crowded in the final days.</li><li>Prepare the optional subject and CSAT early; CSAT is qualifying but taking it lightly can block Prelims.</li></ol>\n<p>Related: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-mts-havaldar\">SSC MTS</a>, <a href=\"/post/ctet\">CTET</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the UPSC 2027 calendar.</p>",
+    "excerptHi": "CSE 2027: vigyapan 13 January 2027, antim tareekh 2 February, Prarambhik 23 May 2027 (UPSC calendar). Niyam vigyapan me antim honge.",
+    "excerptEn": "CSE 2027: notification 13 January 2027, last date 2 February, Prelims 23 May 2027 (UPSC calendar). Rules will be final in the notification.",
+    "faqHi": [
+      [
+        "UPSC CSE 2027 ka form kab bharega?",
+        "UPSC calendar ke anusaar vigyapan 13 January 2027 ko aayega aur aavedan 2 February 2027 tak hoga. Tareekh badal sakti hai, upsc.gov.in par pushti karein."
+      ],
+      [
+        "Kya sirf form bharne se prayas gin liya jaata hai?",
+        "Nahi. Prarambhik pariksha ka ek bhi paper dene par prayas ginata hai; sirf form bharne se nahi."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the UPSC CSE 2027 form open?",
+        "As per the UPSC calendar, the notification comes on 13 January 2027 and applications close on 2 February 2027. Dates can change; confirm on upsc.gov.in."
+      ],
+      [
+        "Does merely filling the form count as an attempt?",
+        "No. An attempt counts only when you appear in at least one Prelims paper."
+      ]
+    ]
+  },
+  "ssc-mts-havaldar": {
+    "hi": "<h3>Taaza sthiti samjhein (27 December 2026)</h3><p>SSC MTS/Havaldar ka form tabhi bharta hai jab SSC naya vigyapan jaari kare. <b>Padon ki sankhya aur antim tareekh har vigyapan me alag hoti hai</b> — kisi purani post/video ki tareekh par form ka intezaar na karein. Naya vigyapan aate hi jaankari <b>ssc.gov.in</b> par milegi; wahi antim satya hai.</p>\n<h3>Yogyata, shulk aur chayan (pichhle vigyapan ke anusaar)</h3><ul><li>Yogyata: manyata prapt board se <b>10th pass</b>.</li><li>Aayu: adhikansh MTS pad 18–25 saal; Havaldar aur kuchh MTS pad 18–27 saal (aarakshit shreniyon ko chhoot niyam anusaar).</li><li>Shulk: <b>₹100</b>; mahila, SC, ST, PwBD aur ESM ummeedwaron ke liye muft.</li><li>Vetan: Pay Level-1, mool vetan ₹18,000–56,900, upar se bhatte.</li><li>Chayan: computer pariksha (CBT); Havaldar ke liye paidal chalne ki sharirik pariksha (PET/PST) bhi hoti hai.</li></ul>\n<h3>Form se pehle taiyaari</h3><ol><li>ssc.gov.in par One Time Registration (OTR) pehle se poora rakhein, taaki vigyapan aate hi form jaldi bhare.</li><li>Photo, hastakshar aur dastavej vigyapan ke nirdesh anusaar rakhein — galat photo par form nirast ho sakta hai.</li><li>\"Pad pakka\" ya \"setting\" ke naam par kisi ko paisa na dein.</li></ol>\n<p>Sambandhit jaankari: <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/ssc-chsl\">SSC CHSL</a>, <a href=\"/post/rrb-group-d\">RRB Group D</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko taaza ki gayi hai; naye vigyapan ki tareekh aur pad ssc.gov.in par hi pushti karein.</p>",
+    "en": "<h3>Understand the current status (27 December 2026)</h3><p>The SSC MTS/Havaldar form opens only when SSC issues a new notification. <b>Vacancies and the last date differ in every notification</b> — do not wait for a form based on an old post/video date. When a new notification comes, it will be on <b>ssc.gov.in</b>; that is the final truth.</p>\n<h3>Eligibility, fee and selection (as per previous notification)</h3><ul><li>Eligibility: <b>10th pass</b> from a recognised board.</li><li>Age: most MTS posts 18–25 years; Havaldar and some MTS posts 18–27 years (relaxation for reserved categories as per rules).</li><li>Fee: <b>₹100</b>; free for women, SC, ST, PwBD and ESM candidates.</li><li>Pay: Pay Level-1, basic pay ₹18,000–56,900, plus allowances.</li><li>Selection: computer-based test (CBT); Havaldar also has a walking physical test (PET/PST).</li></ul>\n<h3>Prepare before the form</h3><ol><li>Complete One Time Registration (OTR) on ssc.gov.in in advance so the form can be filled quickly when the notification comes.</li><li>Keep photograph, signature and documents as per the notification instructions — a wrong photo can get the form rejected.</li><li>Do not pay anyone promising a \"confirmed seat\" or \"setting\".</li></ol>\n<p>Related: <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/ssc-chsl\">SSC CHSL</a>, <a href=\"/post/rrb-group-d\">RRB Group D</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026; confirm the new notification's dates and vacancies only on ssc.gov.in.</p>",
+    "faqHi": [
+      [
+        "SSC MTS ka form kab bharega?",
+        "Jab SSC naya vigyapan jaari karega. Pad aur antim tareekh har vigyapan me alag hote hain, isliye ssc.gov.in par hi pushti karein."
+      ],
+      [
+        "SSC MTS ka shulk kitna hai?",
+        "Pichhle vigyapan ke anusaar ₹100; mahila, SC, ST, PwBD aur ESM ummeedwaron ke liye muft. Naye vigyapan me pushti karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the SSC MTS form open?",
+        "When SSC issues a new notification. Vacancies and the last date differ each time, so confirm only on ssc.gov.in."
+      ],
+      [
+        "What is the SSC MTS fee?",
+        "₹100 as per the previous notification; free for women, SC, ST, PwBD and ESM candidates. Confirm in the new notification."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
