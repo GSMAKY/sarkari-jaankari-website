@@ -34,7 +34,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Sarkari Jankari">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="/styles.css?v=20261228-seo49">
+<link rel="stylesheet" href="/styles.css?v=20261228-seo50">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Sarkari Jankari","description":"Government schemes, jobs, documents and finance information in simple Hindi and English.","url":"https://sarkarijaankari.vercel.app/","inLanguage":["hi","en"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://sarkarijaankari.vercel.app/#/search/{search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://sarkarijaankari.vercel.app/#org"}},{"@type":"Organization","@id":"https://sarkarijaankari.vercel.app/#org","name":"Sarkari Jankari","url":"https://sarkarijaankari.vercel.app/","logo":"https://sarkarijaankari.vercel.app/logo.svg"}]}
 </script>
@@ -42,6 +42,7 @@
 <body>
 <a class="skip-link" href="#app">Seedha jaankari par jayein / Skip to content</a>
 <div class="tricolour" aria-hidden="true"><span></span><span></span><span></span></div>
+<div id="readProgress" aria-hidden="true"><span id="readProgressBar"></span></div>
 
 <header class="site-header">
   <a class="brand" href="/">
@@ -57,7 +58,7 @@
       <button type="button" id="langHi">हिंदी</button>
       <button type="button" id="langEn">English</button>
     </div>
-    <button type="button" class="icon-btn" id="fontBtn" title="Font size" aria-label="Font size">A+</button>
+    <button type="button" class="icon-btn" id="fontBtn" title="Font size" aria-label="Font size">A</button><span id="fontMsg" class="visually-hidden" role="status" aria-live="polite"></span>
     <button type="button" class="icon-btn" id="themeBtn" title="Dark mode" aria-label="Dark mode">🌙</button>
   </div>
 </header>
@@ -112,9 +113,9 @@
   <div class="admin-body" id="adminBody"></div>
 </section>
 
-<script defer src="/config.js?v=20261228-seo49"></script>
-<script defer src="/posts.js?v=20261228-seo49"></script>
+<script defer src="/config.js?v=20261228-seo50"></script>
+<script defer src="/posts.js?v=20261228-seo50"></script>
 <!-- posts2.js + posts3.js (~29 MB) app.js background me lazy load karta hai — pehla page tez khule -->
-<script defer src="/app.js?v=20261228-seo49"></script>
+<script defer src="/app.js?v=20261228-seo50"></script>
 </body>
 </html>

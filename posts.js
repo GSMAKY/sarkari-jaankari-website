@@ -107885,3 +107885,763 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
     p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
 })();
+
+/* SEO-FIX-RUN42 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "bihar-swayam-sahayata-bhatta": {
+    "hi": [
+      [
+        "Bihar Swayam Sahayata Bhatta kis baare me hai?",
+        "Berojgar ko 1,000 rupaye mahina bhatte ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Swayam Sahayata Bhatta is about what?",
+        "Allowance of 1,000 rupees a month for unemployed is stated in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "bihar-kanya-vivah-yojana": {
+    "hi": [
+      [
+        "Bihar Kanya Vivah Yojana kis baare me hai?",
+        "Shadi par sahayata kaise milegi, iski jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Kanya Vivah Yojana is about what?",
+        "How help on marriage is received is explained in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "bihar-cycle-poshak-yojana": {
+    "hi": [
+      [
+        "Bihar Cycle Poshak Yojana kis baare me hai?",
+        "Chhatron ko cycle-poshak ke liye paisa kaise milta hai, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Cycle Poshak Yojana is about what?",
+        "How students get money for cycle and uniform is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "bihar-krishi-input-anudan": {
+    "hi": [
+      [
+        "Bihar Krishi Input Anudan kis baare me hai?",
+        "Fasal nuksan par paisa kaise lein, iski jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Krishi Input Anudan is about what?",
+        "How to get money on crop loss is explained in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "bihar-fasal-sahayata-yojana": {
+    "hi": [
+      [
+        "Bihar Fasal Sahayata Yojana kis baare me hai?",
+        "Upaj ghatne par madad kaise mile, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Fasal Sahayata Yojana is about what?",
+        "How help is received when yield falls is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "bihar-diesel-anudan-kisan": {
+    "hi": [
+      [
+        "Bihar Diesel Anudan kis baare me hai?",
+        "Sinchai ke liye kisan aavedan kaise karein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Diesel Anudan is about what?",
+        "How farmers apply for irrigation is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "bihar-rtps-aay-jaati-niwas": {
+    "hi": [
+      [
+        "Bihar RTPS kis baare me hai?",
+        "Aay, jaati aur niwas praman patra online banane ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Kaun-kaun se praman patra bante hain?",
+        "Aay, jaati aur niwas — teeno praman patra ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar RTPS is about what?",
+        "Making income, caste and residence certificates online is explained in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Which certificates are made?",
+        "Income, caste and residence — all three are explained in this post."
+      ]
+    ]
+  },
+  "bihar-bhulekh-dakhil-kharij": {
+    "hi": [
+      [
+        "Bihar Bhulekh kis baare me hai?",
+        "Dakhil kharij aur khata online kaise dekhein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Khata dekhne ka tarika kahan hai?",
+        "Khata online dekhne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Bhulekh is about what?",
+        "How to see mutation and khata online is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is the method to see khata?",
+        "The method to see khata online is in this post."
+      ]
+    ]
+  },
+  "bihar-jeevika-shg": {
+    "hi": [
+      [
+        "Bihar Jeevika Samooh kis baare me hai?",
+        "Mahila samooh se kaise judein aur loan kaise paayein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Jeevika Group is about what?",
+        "How women join the group and get a loan is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "bihar-home-guard-bharti": {
+    "hi": [
+      [
+        "Bihar Home Guard Bharti kis baare me hai?",
+        "Form, yogyata aur physical ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Home Guard Recruitment is about what?",
+        "Form, eligibility and physical details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "bihar-bpsc-pcs-bharti": {
+    "hi": [
+      [
+        "Bihar BPSC PCS Bharti kis baare me hai?",
+        "SDM, DSP banne ke liye form kaise bharein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar BPSC PCS Recruitment is about what?",
+        "How to fill the form to become SDM, DSP is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mp-scholarship-portal-2026": {
+    "hi": [
+      [
+        "MP Scholarship Portal 2026 kis baare me hai?",
+        "Online form, status aur dastavej ki guide post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Status kahan dekhein?",
+        "Status dekhne ka tarika post me hai; taaza tareekh official portal se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Scholarship Portal 2026 is about what?",
+        "Online form, status and documents guide is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I see status?",
+        "The method to see status is in this post; confirm latest dates from official portal."
+      ]
+    ]
+  },
+  "mp-medhavi-vidyarthi-yojana": {
+    "hi": [
+      [
+        "MP Medhavi Vidyarthi Yojana kis baare me hai?",
+        "Fees sahayata, yogyata aur form ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Medhavi Vidyarthi Yojana is about what?",
+        "Fees help, eligibility and form details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-gaon-ki-beti-yojana": {
+    "hi": [
+      [
+        "MP Gaon Ki Beti Yojana kis baare me hai?",
+        "Grameen beti ko scholarship kaise mile, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Gaon Ki Beti Yojana is about what?",
+        "How a rural girl gets scholarship is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-pratibha-kiran-yojana": {
+    "hi": [
+      [
+        "MP Pratibha Kiran Yojana kis baare me hai?",
+        "Shahari garib beti ke liye scholarship guide post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Pratibha Kiran Yojana is about what?",
+        "Scholarship guide for urban poor girls is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-seekho-kamao-yojana": {
+    "hi": [
+      [
+        "MP Seekho Kamao Yojana kis baare me hai?",
+        "Training ke saath stipend kaise milega, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Seekho Kamao Yojana is about what?",
+        "How stipend with training is received is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mppsc-rajya-seva-pariksha": {
+    "hi": [
+      [
+        "MPPSC Rajya Seva Pariksha kis baare me hai?",
+        "Deputy Collector form aur yogyata ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MPPSC State Service Exam is about what?",
+        "Deputy Collector form and eligibility details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mp-patwari-bharti-mpesb": {
+    "hi": [
+      [
+        "MP Patwari Bharti kis baare me hai?",
+        "Form, yogyata, pariksha aur chayan ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Patwari Recruitment is about what?",
+        "Form, eligibility, exam and selection details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mp-shikshak-bharti-varg": {
+    "hi": [
+      [
+        "MP Shikshak Bharti Varg 1 2 3 kis baare me hai?",
+        "Patrata pariksha aur form guide post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Teacher Recruitment Category 1 2 3 is about what?",
+        "Eligibility exam and form guide is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mp-police-si-bharti": {
+    "hi": [
+      [
+        "MP Police SI Bharti kis baare me hai?",
+        "Sub Inspector form, yogyata aur physical ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Police SI Recruitment is about what?",
+        "Sub Inspector form, eligibility and physical details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mp-anganwadi-karyakarta-bharti": {
+    "hi": [
+      [
+        "MP Anganwadi Bharti kis baare me hai?",
+        "Karyakarta aur sahayika form kaise bharein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Anganwadi Recruitment is about what?",
+        "How to fill worker and helper form is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mp-forest-guard-bharti": {
+    "hi": [
+      [
+        "MP Forest Guard Bharti kis baare me hai?",
+        "Van rakshak form, physical aur yogyata ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Forest Guard Recruitment is about what?",
+        "Forest guard form, physical and eligibility details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mp-sambal-yojana": {
+    "hi": [
+      [
+        "MP Sambal Yojana kis baare me hai?",
+        "Shramik card, laabh aur panjikaran kaise karein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Sambal Yojana is about what?",
+        "How to do worker card, benefits and registration is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-samajik-suraksha-pension": {
+    "hi": [
+      [
+        "MP Samajik Suraksha Pension kis baare me hai?",
+        "Vriddha, vidhva aur divyang aavedan guide post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Social Security Pension is about what?",
+        "Elderly, widow and divyang application guide is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-ladli-laxmi-yojana": {
+    "hi": [
+      [
+        "MP Ladli Laxmi Yojana kis baare me hai?",
+        "Beti ke naam labh, form aur shartein post me hain."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Ladli Laxmi Yojana is about what?",
+        "Benefit in girl name, form and conditions are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
