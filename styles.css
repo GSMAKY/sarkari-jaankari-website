@@ -3,6 +3,7 @@
    Sarkari neela + kesariya + hara, category-wise rang
    ============================================================ */
 :root{
+  color-scheme:light;
   --bg:#eef3fb; --surface:rgba(255,255,255,.74); --text:#14213d; --muted:#5a6b87;
   --primary:#0b5fa5; --primary-dark:#073d6b; --accent:#0a8a5f; --saffron:#f97316;
   --border:rgba(255,255,255,.62); --radius:18px; --font-scale:1;
@@ -17,6 +18,7 @@
   --c-all:#334155;
 }
 body.dark{
+  color-scheme:dark;
   --bg:#0b1322; --surface:rgba(18,32,54,.76); --text:#eaf1fb; --muted:#a7b8d0;
   --primary:#4aa3e0; --primary-dark:#9cccf2; --accent:#2fbf8f;
   --border:rgba(148,190,235,.28); --shadow:0 8px 28px rgba(0,0,0,.45);
@@ -979,3 +981,18 @@ body.dark .cc-bars{background:rgba(18,32,54,.5)}
 .saved-clear{min-height:44px; cursor:pointer}
 #listenBtn[aria-pressed="true"]{outline:3px solid var(--primary); outline-offset:2px}
 @media print{.search-help,.search-refine,.saved-bar{display:none !important}}
+
+/* ---- Website team 27 Dec 2026 (20:07 run): offline banner ---- */
+#netBanner{position:fixed; left:50%; transform:translateX(-50%); bottom:calc(84px + env(safe-area-inset-bottom, 0px)); z-index:90; max-width:min(92vw,520px); padding:10px 16px; border-radius:999px; background:#7c2d12; color:#fff7ed; font-weight:700; font-size:.92rem; text-align:center; box-shadow:var(--shadow-lg)}
+#netBanner.online{background:#065f46; color:#ecfdf5}
+#netBanner[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){#netBanner{transition:none}}
+
+
+/* ---- Website team 28 Dec 2026 (04:07): footer share/install ---- */
+.footer-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 4px}
+.footer-action-btn{min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--border);background:var(--surface);color:var(--text);font-weight:800;cursor:pointer}
+.footer-action-btn:hover{border-color:var(--primary)}
+.footer-action-btn[hidden]{display:none}
+#shareSiteMsg{font-weight:700}
+@media print{.footer-actions{display:none !important}}

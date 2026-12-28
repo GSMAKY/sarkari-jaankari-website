@@ -99323,3 +99323,7045 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.verified = '2026-12-27';
   });
 })();
+
+/* DEEPEN-RUN29 (27 Dec 2026): top-100 flagship deepening batch 8 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, excerpt taaza. Tathya official portal/Sansad/PIB/RBI/PFRDA se 27 Dec 2026 ko verify. */
+(function () {
+  var D = {
+  "e-nam": {
+    "excerptHi": "e-NAM se 30 June 2026 tak 1,656 mandiyan judi theen aur 1.89 crore kisan panjikrit the. Panjikaran muft hai, lekin fasal judi mandi tak le jani padti hai — ghar baithe bikri nahi hoti; boli ke baad paisa seedha bank khate me aata hai.",
+    "excerptEn": "By 30 June 2026, 1,656 mandis were integrated on e-NAM with 1.89 crore farmers registered. Registration is free, but produce must reach the integrated mandi — it does not sell from home; payment goes straight to the bank account.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Sansad me diye jawab ke anusar 30 June 2026 tak <b>1,656 mandiyan</b> 23 rajyon aur 4 kendra shasit pradeshon me e-NAM se judi theen, <b>1.89 crore kisan</b> aur 2.78 lakh vyapari panjikrit the. Antarraajyiya vyapaar abhi bhi bahut chhota hai, isliye asal labh apni judi mandi me zyada kharidaron ke beech pardarshi boli ka hai — har jagah ek jaisa daam milega, ye daava sahi nahi.</p>\n<h3>Bikri ke din ke steps</h3><ol><li>Gate entry par lot ID banta hai; fasal ki gunvatta jaanch (nami, bahari padarth) hoti hai. Grade galat lage to boli se pehle dobara jaanch maangein.</li><li>Online band boli me sabse unchi boli kisan ko dikhti hai; kisan use <b>sveekar ya asveekar</b> kar sakta hai — boli lagte hi bechna majboori nahi.</li><li>Sveekar ke baad tol, bill aur bhugtan seedha kisan ke apne bank khate me hota hai. Lot ID aur bill sambhal kar rakhein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Bank khata band, galat ya dusre ke naam ka hona — bhugtan atak jata hai. PPF khata bhugtan ke liye nahi chalta.</li><li>Ye samajhna ki portal bilkul muft hai to mandi shulk bhi nahi lagega — e-NAM platform shulk nahi leta, lekin rajya APMC ke mandi shulk/commission niyam lagu rehte hain.</li><li>Har mandi aur har fasal e-NAM par hai, ye maan lena — sirf judi mandiyan aur ghoshit fasal hi aati hain.</li></ul>\n<p>Sambandhit: <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>, <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-fasal-bima\">PM Fasal Bima</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Sansad jawab (24 July 2026) aur PIB jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>As told to Parliament, by 30 June 2026 <b>1,656 mandis</b> in 23 states and 4 UTs were integrated, with <b>1.89 crore farmers</b> and 2.78 lakh traders registered. Inter-state trade is still very small, so the real benefit is transparent bidding among more buyers in your integrated mandi — not a guaranteed uniform price.</p>\n<h3>Sale-day steps</h3><ol><li>Gate entry creates a lot ID; quality assaying (moisture, foreign matter) follows. Ask for re-assaying before bidding if the grade looks wrong.</li><li>The highest online closed bid is shown to the farmer, who may <b>accept or refuse</b> it.</li><li>After acceptance: weighing, bill, and payment straight to the farmer's own bank account. Keep the lot ID and bill.</li></ol>\n<h3>Common mistakes</h3><ul><li>Closed, wrong or someone else's bank account — payment gets stuck. A PPF account does not work for settlement.</li><li>Assuming no mandi charges: e-NAM takes no platform fee, but state APMC mandi fee/commission rules still apply.</li><li>Assuming every mandi and crop is on e-NAM — only integrated mandis and notified commodities.</li></ul>\n<p>Related: <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>, <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Parliament reply of 24 July 2026 and PIB information.</p>",
+    "faqHi": [
+      [
+        "Kya fasal ghar baithe e-NAM par bik jati hai?",
+        "Nahi. Fasal judi hui mandi tak le jani padti hai; wahan jaanch aur online boli hoti hai, bhugtan bank khate me aata hai."
+      ],
+      [
+        "Sabse unchi boli manna zaroori hai kya?",
+        "Nahi, kisan boli sveekar ya asveekar kar sakta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Does crop sell from home on e-NAM?",
+        "No. Produce must reach the integrated mandi for assaying and online bidding; payment comes to the bank account."
+      ],
+      [
+        "Must the farmer accept the highest bid?",
+        "No, the farmer may accept or refuse the bid."
+      ]
+    ]
+  },
+  "agriculture-infrastructure-fund": {
+    "excerptHi": "Agriculture Infrastructure Fund anudaan nahi, bank loan hai — ₹2 crore tak ke loan par 3% saalana byaaj chhoot adhiktam 7 saal tak milti hai. Naye loan ki antim tareekh par takraati khabrein hain, isliye bank/portal se likhit me pakka karke hi aage badhein.",
+    "excerptEn": "The Agriculture Infrastructure Fund is a bank loan, not a grant — 3% yearly interest subvention on loans up to ₹2 crore for up to 7 years. Reports conflict on the new-loan deadline, so confirm in writing with the bank/portal first.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PIB ke anusar 30 June 2025 tak 1,13,419 pariyojanaon ke liye <b>₹66,310 crore</b> ke loan manzoor hue the. Yojana ka kul dhancha ₹1 lakh crore ka vittiya suvidha hai. <b>Chetaavni:</b> naye loan ki antim tareekh par alag-alag khabrein takra rahi hain — kuchh me 2025-26 ke ant tak, kuchh me 31 March 2027 tak vistar ki baat hai, lekin pakki official suchna is jaanch me nahi mili. Isliye koi tareekh maan kar paisa na lagayein; bank aur agriinfra.dac.gov.in portal se likhit me sthiti pakki karein.</p>\n<h3>Asal labh samjhein</h3><ul><li>₹2 crore tak ke loan par <b>3% saalana byaaj chhoot</b>, adhiktam 7 saal (moratorium sahit); covered hisse par byaaj dar ki seema 9% hai.</li><li>₹2 crore tak credit guarantee ka shulk sarkar deti hai, lekin loan chukana aavedak ko hi hai — ye muft paisa nahi hai.</li><li>Ek hi jagah ki kai pariyojanaon par ek hi ₹2 crore seema lagti hai; alag seema ke liye alag sthan (LGD) chahiye.</li></ul>\n<h3>Aavedan ke steps</h3><ol><li>agriinfra.dac.gov.in par mobile/Aadhaar OTP se panjikaran karein.</li><li>Detailed Project Report (DPR) — laagat, apna hissa, 5 saal ka anumaan, zameen/sthan ke kagaz — ke saath pariyojana bharein. Portal par model DPR bhi hain.</li><li>Rin dene wala bank chunein; kendriya jaanch ke baad bank apni appraisal se manzoori deta hai. Manzoori se pehle nirmaan shuru na karein.</li></ol>\n<p>Sambandhit: <a href=\"/post/e-nam\">e-NAM</a>, <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB aur AIF portal jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Per PIB, loans of <b>₹66,310 crore</b> for 1,13,419 projects were sanctioned by 30 June 2025, under a ₹1 lakh crore financing facility. <b>Warning:</b> reports conflict on the new-loan deadline — end of 2025-26 in some, extension to 31 March 2027 in others — and no firm official notice was found in this check. Confirm the position in writing with the bank and agriinfra.dac.gov.in before spending.</p>\n<h3>The real benefit</h3><ul><li><b>3% yearly interest subvention</b> on loans up to ₹2 crore, for up to 7 years including moratorium; interest on the covered portion is capped at 9%.</li><li>Government pays the credit-guarantee fee up to ₹2 crore, but the loan must be repaid — this is not free money.</li><li>Multiple projects at one location share one ₹2 crore limit; a separate limit needs a different location.</li></ul>\n<h3>Application steps</h3><ol><li>Register at agriinfra.dac.gov.in with mobile/Aadhaar OTP.</li><li>Submit the project with a Detailed Project Report — cost, own contribution, 5-year projections, land/location papers. Model DPRs are on the portal.</li><li>Choose the lending bank; after central verification the bank appraises and sanctions. Do not start construction before sanction.</li></ol>\n<p>Related: <a href=\"/post/e-nam\">e-NAM</a>, <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB and AIF portal information.</p>",
+    "faqHi": [
+      [
+        "Kya AIF me ₹2 crore muft milta hai?",
+        "Nahi. Ye bank loan hai; sirf 3% byaaj chhoot aur guarantee shulk me madad milti hai, loan chukana padta hai."
+      ],
+      [
+        "Naye loan ki antim tareekh kya hai?",
+        "Is par takraati khabrein hain aur pakki official suchna nahi mili. Bank/portal se likhit me pakka karke hi aage badhein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is ₹2 crore free under AIF?",
+        "No. It is a bank loan; only 3% interest subvention and guarantee-fee support are given, and the loan must be repaid."
+      ],
+      [
+        "What is the last date for new loans?",
+        "Reports conflict and no firm official notice was found. Confirm in writing with the bank/portal first."
+      ]
+    ]
+  },
+  "pm-matsya-sampada": {
+    "excerptHi": "PM Matsya Sampada me aam shreni ko manzoor laagat ka 40% aur SC/ST/mahila ko 60% tak sahayata milti hai; baaki rakam khud ya bank loan se lagti hai. Manzoori se pehle talab/unit banana sabse badi galti hai — sahayata manzoor laagat par milti hai, asal kharch par nahi.",
+    "excerptEn": "Under PM Matsya Sampada, subsidy is up to 40% of approved cost for general category and 60% for SC/ST/women; the rest is own contribution or bank loan. Building before approval is the biggest mistake — subsidy is on approved cost, not actual spend.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Budget 2026-27 me is yojana ke liye <b>₹2,500 crore</b> rakhe gaye, jo ab tak ka sabse zyada hai (PIB). Machhuaaron ke samuh durghatna bima me mrityu/sthayi poorna divyangta par ₹5 lakh, sthayi aanshik divyangta par ₹2.5 lakh aur aspatal kharch ₹25,000 tak ka cover hai. Yojana ki nayi antim tareekh ki pakki suchna is jaanch me nahi mili, isliye March 2027 ke baad aavedan khule rehne ka daava na maanein — jila matsya karyalaya se sthiti pakki karein.</p>\n<h3>Aavedan ka sahi kram</h3><ol><li>National Fisheries Digital Platform (NFDP) par Aadhaar se panjikaran karein; helpline 1800-425-1660 hai.</li><li>Pariyojana report, zameen/lease ke kagaz aur bank vivaran ke saath <b>Jila Matsya Adhikari</b> ke dwara aavedan karein.</li><li>Rajya star par manzoori ke baad hi kaam shuru karein. Har kaam (talab, biofloc, RAS, hatchery aadi) ki manzoor ikai laagat alag hoti hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Manzoori se pehle nirmaan kar lena ya zyada kharch karke poori rakam par sahayata maangna.</li><li>PMMSY aur uski up-yojana PM-MKSSY (protsahan/bima wale hisse) ko ek samajhna — dono ki patraata alag hai.</li><li>Zameen/lease aur paani ke srot ke kagaz adhoore rakhna.</li></ul>\n<p>Sambandhit: <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/agriculture-infrastructure-fund\">Agriculture Infrastructure Fund</a>, <a href=\"/post/lakhpati-didi\">Lakhpati Didi</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB aur Matsya Vibhag jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Budget 2026-27 allocated <b>₹2,500 crore</b>, the highest so far (PIB). Group accidental insurance for fishers covers ₹5 lakh for death/permanent total disability, ₹2.5 lakh for permanent partial disability and ₹25,000 hospitalisation. No firm new end-date notice was found, so do not assume applications stay open beyond March 2027 — confirm with the District Fisheries Officer.</p>\n<h3>Correct application order</h3><ol><li>Register on the National Fisheries Digital Platform (NFDP) with Aadhaar; helpline 1800-425-1660.</li><li>Apply through the <b>District Fisheries Officer</b> with project report, land/lease papers and bank details.</li><li>Start work only after state approval. Approved unit cost differs by activity (pond, biofloc, RAS, hatchery etc.).</li></ol>\n<h3>Common mistakes</h3><ul><li>Building before approval, or overspending and claiming subsidy on the full amount.</li><li>Confusing PMMSY with its sub-scheme PM-MKSSY (incentive/insurance parts) — eligibility differs.</li><li>Incomplete land/lease and water-source papers.</li></ul>\n<p>Related: <a href=\"/post/kisan-credit-card\">Kisan Credit Card</a>, <a href=\"/post/agriculture-infrastructure-fund\">Agriculture Infrastructure Fund</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB and Department of Fisheries information.</p>",
+    "faqHi": [
+      [
+        "Sahayata kis rakam par milti hai?",
+        "Manzoor ikai laagat par — aam shreni 40%, SC/ST/mahila 60% tak. Zyada kharch karne par bhi sahayata manzoor laagat se hi tay hoti hai."
+      ],
+      [
+        "Pehle talab bana lein, phir aavedan karein?",
+        "Nahi. Pehle NFDP panjikaran aur jila matsya karyalaya se manzoori, phir kaam shuru karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "On what amount is subsidy paid?",
+        "On the approved unit cost — 40% general, up to 60% SC/ST/women, even if you spend more."
+      ],
+      [
+        "Build the pond first, then apply?",
+        "No. Register on NFDP and get approval through the District Fisheries Officer first."
+      ]
+    ]
+  },
+  "abha-health-id": {
+    "excerptHi": "ABHA 14 ank ka muft swasthya khata hai jisse report ek jagah judti hain, lekin ye Ayushman card nahi hai — isse ₹5 lakh ka muft ilaaj nahi milta. Banana apni marzi se hai, koi majboori nahi.",
+    "excerptEn": "ABHA is a free 14-digit health account that links your reports in one place, but it is not the Ayushman card — it gives no ₹5 lakh free treatment. Creating it is voluntary.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PIB ke anusar 3 February 2025 tak 73.90 crore se zyada ABHA ID ban chuke the; uske baad ke bade aankde (90 crore se upar) khabron me aaye hain, lekin December 2026 ka pakka sahi aankda is jaanch me nahi mila, isliye yahan nahi likha gaya. Dhyaan dein — ye bane hue ID ki sankhya hai, roz istemal karne walon ki nahi, aur ek vyakti ke ek se zyada ID bhi ban sakte hain. Record aapki <b>anumati se hi</b> sajha hote hain; koi ek kendriya jagah par sabki report jama nahi hoti.</p>\n<h3>Banane ke do raaste</h3><ol><li><b>Aadhaar raasta (poora online):</b> abha.abdm.gov.in par Aadhaar number + jude mobile par OTP, phir ABHA address (jaise naam@abdm) chunein — 14 ank ka number aur card mil jata hai.</li><li><b>Driving licence raasta:</b> online sirf panjikaran number milta hai; asli ABHA ke liye licence lekar jude swasthya kendra par jaakar satyaapan karana padta hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>ABHA ko Ayushman (PM-JAY) card samajh lena — dono alag hain, ABHA se muft ilaaj ka adhikar nahi milta.</li><li>Aadhaar me mobile number juda/purana hona — OTP hi nahi aayega; pehle Aadhaar mobile update karein.</li><li>Kisi agent ya nakli website ko paisa/OTP dena — ABHA bilkul muft hai, helpline 1800-11-4477 hai.</li><li>14 ank ka ABHA number aur chuna hua ABHA address ek samajhna — number sthayi hai, address sajha karne ke kaam aata hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/digilocker\">DigiLocker</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB aur ABDM jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Per PIB, over 73.90 crore ABHA IDs had been created by 3 February 2025; larger later figures are reported, but no exact December 2026 count was verified in this check, so none is stated here. These are IDs created, not daily users, and one person can have more than one. Records are shared only with your <b>consent</b>; there is no central store of everyone's reports.</p>\n<h3>Two ways to create</h3><ol><li><b>Aadhaar route (fully online):</b> at abha.abdm.gov.in, Aadhaar number + OTP on the linked mobile, then choose an ABHA address (like name@abdm) — you get the 14-digit number and card.</li><li><b>Driving licence route:</b> online gives only an enrolment number; visit a participating facility with the licence for verification before the ABHA is issued.</li></ol>\n<h3>Common mistakes</h3><ul><li>Treating ABHA as the Ayushman (PM-JAY) card — they are different; ABHA gives no free-treatment entitlement.</li><li>Mobile not linked/updated in Aadhaar — the OTP will not arrive; update it first.</li><li>Paying an agent or fake website, or sharing OTP — ABHA is free; helpline 1800-11-4477.</li><li>Confusing the fixed 14-digit number with the chosen ABHA address used for sharing.</li></ul>\n<p>Related: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/digilocker\">DigiLocker</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB and ABDM information.</p>",
+    "faqHi": [
+      [
+        "Kya ABHA se muft ilaaj milta hai?",
+        "Nahi. ABHA sirf report jodne wala swasthya khata hai; muft ilaaj Ayushman PM-JAY card se milta hai, jo alag hai."
+      ],
+      [
+        "Kya ABHA banana majboori hai?",
+        "Nahi, ye apni marzi se banta hai. Ilaaj ke liye ise anivarya nahi bataya gaya hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Does ABHA give free treatment?",
+        "No. ABHA only links records; free treatment is under the separate Ayushman PM-JAY card."
+      ],
+      [
+        "Is ABHA compulsory?",
+        "No, creation is voluntary and it is not stated as mandatory for treatment."
+      ]
+    ]
+  },
+  "apaar-id": {
+    "excerptHi": "APAAR ID chhatron ki 12 ank ki sthayi pehchan hai jo school mata-pita ki anumati se banata hai. Ye swaichhik hai — admission ya board pariksha ke liye ise anivarya batana sahi nahi; koi shulk bhi nahi lagta.",
+    "excerptEn": "APAAR ID is a student's permanent 12-digit identity created by the school with parental consent. It is voluntary — calling it compulsory for admission or board exams is not correct; there is no fee.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PIB ke anusar July 2026 ki shuruaat tak <b>26.30 crore se zyada satyaapit APAAR ID</b> ban chuke the, jinme 16.62 crore school shiksha ke the. Portal par dikhne wale bade counter (registered) aur satyaapit sankhya alag hoti hai, isliye dono ko ek na samjhein. Shiksha Mantralaya ne Sansad me saaf kaha hai ki APAAR <b>swaichhik hai aur mata-pita ki soochit anumati</b> par banta hai.</p>\n<h3>Banane ka sahi tarika</h3><ol><li>Mata-pita ko khud online form nahi bharna hota. School jaakar vivaran jaanchein aur anumati patra padhkar hastakshar karein — anumati na dene ka vikalp bhi hota hai.</li><li>School chhatra ke PEN number ke aadhar par UDISE+ system se APAAR banata hai; PEN zaroori hai.</li><li>ID chhatra ke DigiLocker ke Issued Documents me dikhti hai. Helpline 1800-889-3511 hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>School record (UDISE+) me naam/janm tareekh Aadhaar se na milna — ID banti hi nahi. Pehle school record sudharwayein, dusri ID banwane ki koshish na karein.</li><li>Bina padhe anumati patra par hastakshar karna, ya school ka ise admission/pariksha ke liye anivarya batana.</li><li>Kisi ko APAAR ke naam par paisa dena ya bachche ka Aadhaar/OTP anjaan site par dalna — ye bilkul muft hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/digilocker\">DigiLocker</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/janm-praman-patra\">Janm Praman Patra</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB aur Shiksha Mantralaya jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Per PIB, over <b>26.30 crore verified APAAR IDs</b> existed by early July 2026, including 16.62 crore in school education. Portal \"registered\" counters and verified counts differ — do not mix them. The Education Ministry told Parliament APAAR is <b>voluntary and based on informed parental consent</b>.</p>\n<h3>Correct way to get it</h3><ol><li>Parents do not fill an online form. Visit the school, verify details and sign the consent form after reading it — refusing is also an option.</li><li>The school generates APAAR in UDISE+ against the student's PEN, which is mandatory.</li><li>The ID appears in the student's DigiLocker Issued Documents. Helpline 1800-889-3511.</li></ol>\n<h3>Common mistakes</h3><ul><li>Name/date-of-birth mismatch between school record (UDISE+) and Aadhaar — the ID is not generated. Fix the school record first; do not try for a second ID.</li><li>Signing consent without reading, or a school calling it compulsory for admission/exams.</li><li>Paying anyone for APAAR or entering the child's Aadhaar/OTP on unknown sites — it is free.</li></ul>\n<p>Related: <a href=\"/post/digilocker\">DigiLocker</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB and Education Ministry information.</p>",
+    "faqHi": [
+      [
+        "Kya APAAR ID anivarya hai?",
+        "Nahi. Shiksha Mantralaya ke anusar ye swaichhik hai aur mata-pita ki anumati se banti hai."
+      ],
+      [
+        "APAAR ID kahan dikhti hai?",
+        "Chhatra ke DigiLocker ke Issued Documents me. School PEN number se UDISE+ me banata hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is APAAR ID compulsory?",
+        "No. Per the Education Ministry it is voluntary and made with parental consent."
+      ],
+      [
+        "Where does the APAAR ID appear?",
+        "In the student's DigiLocker Issued Documents; the school generates it in UDISE+ using the PEN."
+      ]
+    ]
+  },
+  "udid-disability-card": {
+    "excerptHi": "UDID card ke liye aavedan sirf swavlambancard.gov.in par muft hota hai. Card ke rang se divyangta ka star pata chalta hai — safed 40% se kam, peela 40% se 80% se kam, neela 80% ya zyada; aarakshan jaise labh aam taur par 40% ya zyada par milte hain.",
+    "excerptEn": "UDID application is free only at swavlambancard.gov.in. Card colour shows the level — white below 40%, yellow 40% to below 80%, blue 80% or more; reservation-type benefits generally need 40% or more.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>RPwD (Sanshodhan) Niyam 2024 ke anusar aavedan <b>sirf UDID portal par Form IV</b> se hota hai aur divyangta ki pushti hone par chikitsa adhikari ko <b>3 mahine ke andar</b> praman patra/card jaari karna hota hai. Card poore Bharat me maanya hai aur RPwD Adhiniyam ki 21 maanya divyangtaon ko cover karta hai. Kul kitne card bane, iska pakka taaza aankda is jaanch me official source se nahi mila, isliye yahan nahi likha gaya.</p>\n<h3>Aavedan ke steps aur dastavej</h3><ol><li>swavlambancard.gov.in par naam/mobile/Aadhaar + OTP se panjikaran karein, vyaktigat aur divyangta vivaran bharein, panjikaran sankhya sambhalein.</li><li>Dastavej: Aadhaar (ya panjikaran raseed), 6 mahine se purani na ho aisi rangin photo, hastakshar/angootha, pehchan aur pate ka praman, purana divyang praman patra ho to woh, aur ilaaj ke kagaz.</li><li>Pehle se praman patra na ho to mamla nirdharit chikitsa adhikari/board ke paas jaanch ke liye jata hai — mool dastavej lekar samay par pahunchein. Sthiti portal par panjikaran/UDID/Aadhaar/mobile se dekhi ja sakti hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Milti-julti private website par aavedan ya agent ko paisa dena — official sirf swavlambancard.gov.in hai, aavedan muft hai.</li><li>Galat jila/pata bharna — chikitsa adhikari niwas jile se tay hota hai.</li><li>Jaanch ke phone/sandesh chookna aur mobile/email purana rakhna — sampark na hone par aavedan radd ho sakta hai.</li><li>40% se kam par card nahi banta, ye samajhna — safed band ka card banta hai, lekin benchmark labh aam taur par 40% ya zyada par milte hain. Card se apne aap pension/naukri ka paisa tay nahi hota; labh sambandhit yojana ke niyamon se milta hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/abha-health-id\">ABHA Health ID</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UDID portal aur RPwD Sanshodhan Niyam 2024 se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Under the RPwD (Amendment) Rules 2024, application is <b>only through the UDID portal in Form IV</b>, and where disability is diagnosed the medical authority must issue the certificate/card <b>within 3 months</b>. The card is valid across India and covers the 21 specified disabilities. No verified latest total of cards was found from an official source in this check, so none is stated.</p>\n<h3>Steps and documents</h3><ol><li>Register at swavlambancard.gov.in with name/mobile/Aadhaar + OTP, fill personal and disability details, save the enrolment number.</li><li>Documents: Aadhaar (or enrolment slip), recent colour photo not older than 6 months, signature/thumb impression, identity and address proof, existing disability certificate if any, and medical records.</li><li>Without a prior certificate, the case goes to the designated medical authority/board for assessment — attend with originals. Track status on the portal.</li></ol>\n<h3>Common mistakes</h3><ul><li>Applying on look-alike private sites or paying an agent — only swavlambancard.gov.in is official and application is free.</li><li>Wrong district/address — the medical authority is decided by residence district.</li><li>Missing assessment calls; outdated mobile/email can lead to rejection.</li><li>Thinking no card below 40% — a white-band card exists, but benchmark benefits generally need 40% or more. The card alone fixes no pension/job amount; benefits follow each scheme's rules.</li></ul>\n<p>Related: <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/abha-health-id\">ABHA Health ID</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the UDID portal and RPwD Amendment Rules 2024.</p>",
+    "faqHi": [
+      [
+        "UDID card ke rang ka kya matlab hai?",
+        "Safed 40% se kam, peela 40% se 80% se kam, neela 80% ya zyada divyangta dikhata hai."
+      ],
+      [
+        "Card kitne samay me banna chahiye?",
+        "Divyangta ki pushti hone par chikitsa adhikari ko 3 mahine ke andar praman patra/card jaari karna hota hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What do UDID card colours mean?",
+        "White below 40%, yellow 40% to below 80%, blue 80% or more disability."
+      ],
+      [
+        "How soon should the card be issued?",
+        "Within 3 months where disability is diagnosed, per the 2024 amendment rules."
+      ]
+    ]
+  },
+  "up-bhulekh-khatauni": {
+    "excerptHi": "upbhulekh.gov.in par khatauni ki muft nakal apraamanit hoti hai — sirf jaanch ke kaam ki. Bank, registry ya court ke liye pramanit prati chahiye, jo portal par online bhugtan se ya tehsil/CSC se milti hai; bhugtan screen par rakam pakki karke hi dein.",
+    "excerptEn": "The free khatauni copy at upbhulekh.gov.in is uncertified — only for checking. Bank, registry or court need a certified copy, available by online payment on the portal or from tehsil/CSC; confirm the amount on the payment screen.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Portal Rajswa Parishad (Board of Revenue) chalata hai. Khatauni adhikar abhilekh hai — khata sankhya, khatedaron ke naam, gata/khasra sankhya, kshetrafal aur aadesh isme hote hain. Pramanit prati ke liye portal par online bhugtan ka vikalp hai; rakam ke baare me <b>bhugtan screen par dikhne wali rakam hi antim maanein</b>, kisi website ke bataye shulk par bharosa na karein. Gaon ka naksha upbhunaksha.gov.in par aur dakhil-kharij/rajswa mukadme vaad.up.gov.in par dekhe ja sakte hain.</p>\n<h3>Khoj ke steps</h3><ol><li>upbhulekh.gov.in par khatauni nakal wala vikalp chunein, captcha bharein.</li><li>Jila, tehsil, gaon chunein; phir khata sankhya, khasra/gata sankhya ya khatedar ke naam se khojein. Naam ki vartani me antar ho to gata sankhya se khojna zyada sahi rehta hai.</li><li>Uddharan dekhkar print/PDF surakshit karein. Muft nakal par apraamanit prati likha hota hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Muft apraamanit print ko bank loan/court/registry me chalane ki koshish — wahan pramanit/digital hastaksharit prati lagti hai.</li><li>Khatauni ko hi malikana haq ka ekmatra saboot maan lena — kharid se pehle dakhil-kharij, bikri/bandhak/vivaad ki sthiti aur naksha bhi jaanchein.</li><li>Ek hi naam ke dusre gaon/tehsil ki khatauni nikal lena.</li><li>Muft dekhne ke liye private website/agent ko paisa dena. Naam/hisse ka sudhaar portal se nahi hota, tehsil/Lekhpal se hota hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>, <a href=\"/post/niwas-praman-patra-up\">Niwas Praman Patra UP</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UP Bhulekh portal jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The portal is run by the Board of Revenue. Khatauni is the Record of Rights — khata number, holders' names, gata/khasra numbers, area and orders. A certified copy can be obtained by online payment on the portal; treat <b>the amount shown on the payment screen as final</b>, not any website's stated fee. Village maps are at upbhunaksha.gov.in and mutation/revenue cases at vaad.up.gov.in.</p>\n<h3>Search steps</h3><ol><li>Choose the khatauni copy option at upbhulekh.gov.in and fill the captcha.</li><li>Select district, tehsil, village; search by khata number, khasra/gata number or holder name. If spelling differs, gata-number search works better.</li><li>View the extract and save print/PDF. The free copy is marked uncertified.</li></ol>\n<h3>Common mistakes</h3><ul><li>Using the free uncertified print for bank loan/court/registry — a certified/digitally signed copy is needed there.</li><li>Treating khatauni as sole proof of ownership — before buying, also check mutation, sale/mortgage/dispute status and the map.</li><li>Pulling the khatauni of another village/tehsil with the same name.</li><li>Paying private sites/agents for free viewing. Name/share correction is done at tehsil/Lekhpal, not on the portal.</li></ul>\n<p>Related: <a href=\"/post/aay-praman-patra-up\">Income Certificate UP</a>, <a href=\"/post/pm-kisan-samman-nidhi\">PM Kisan</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against UP Bhulekh portal information.</p>",
+    "faqHi": [
+      [
+        "Muft nakal kahan kaam aayegi?",
+        "Sirf jaanch ke liye. Bank, registry ya court ke liye pramanit prati chahiye."
+      ],
+      [
+        "Naam se khatauni na mile to kya karein?",
+        "Vartani ke antar se naam khoj fail ho sakti hai; khasra/gata sankhya ya khata sankhya se khojein, aur gaon/tehsil sahi chunein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Where does the free copy work?",
+        "Only for checking. Bank, registry or court need a certified copy."
+      ],
+      [
+        "Khatauni not found by name?",
+        "Spelling differences can fail name search; search by khasra/gata or khata number and check village/tehsil."
+      ]
+    ]
+  },
+  "nps-pension": {
+    "excerptHi": "NPS ke nikaasi niyam badal gaye hain: gair-sarkari khatedar 15 saal ya 60 saal ki umar, jo pehle ho, par nikal sakta hai aur 80% tak ek-musht le sakta hai, kam se kam 20% annuity zaroori hai. Lekin tax-mukt hissa ab bhi 60% hi hai — 80% tax-free samajhna galti hai.",
+    "excerptEn": "NPS exit rules have changed: non-government subscribers can exit after 15 years or at age 60, whichever is earlier, taking up to 80% lump sum with at least 20% annuity. But the tax-free part is still 60% — 80% tax-free is a mistake.",
+    "hi": "<h3>Taaza sthiti — naya nikaasi niyam (27 December 2026)</h3><p>PFRDA ke Sanshodhit Nikaasi Niyam <b>16 December 2025 se lagu</b> hain, mukhya roop se gair-sarkari (All Citizen/Corporate) khatedaron ke liye. Samanya nikaasi ab <b>15 saal poore ya 60 saal ki umar, jo pehle ho</b> par ho sakti hai. Bhugtan me <b>80% tak ek-musht</b> aur kam se kam 20% annuity; kul corpus ₹8 lakh tak ho to poora ek-musht liya ja sakta hai. Samay se pehle nikaasi par ab bhi adhiktam 20% ek-musht aur kam se kam 80% annuity hai, corpus ₹5 lakh tak ho to poora nikaasi sambhav hai. Khata 85 saal tak chalaya ja sakta hai.</p>\n<h3>Tax aur aanshik nikaasi ki sahi baat</h3><ul><li><b>Tax-mukt hissa 60% hi hai.</b> 60% se zyada ek-musht rakam par slab se tax lagega aur annuity ki aay bhi taxable hai.</li><li>Aanshik nikaasi 3 saal baad, sirf <b>apne yogdaan ka 25%</b> tak hoti hai — kul corpus ka 25% nahi, aur munafa/nishtha ka hissa isme nahi aata.</li><li>Sarkari karmchariyon ke niyam alag hain — unpar 80/20 wala niyam lagu na samjhein; unka ek-musht hissa 60% rehta hai.</li></ul>\n<h3>Nikaasi se pehle taiyaari</h3><ol><li>CRA khate (Protean/KFintech/CAMS) me PRAN, bank khata, nominee aur KYC taaza rakhein.</li><li>Nikaasi/aanshik nikaasi CRA online ya Point of Presence (bank/platform) se hoti hai.</li><li>Jaldi nikaasi ka faisla sochkar lein — samay se pehle nikalne par 80% annuity ki majboori hai, corpus chhota ho tabhi poora paisa milta hai.</li></ol>\n<p>Sambandhit: <a href=\"/post/atal-pension\">Atal Pension</a>, <a href=\"/post/epfo-uan\">EPFO UAN</a>, <a href=\"/post/ppf-khata\">PPF Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PFRDA ke 19 December 2025 press release aur sanshodhit niyamon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status — new exit rules (27 December 2026)</h3><p>PFRDA's amended Exit Regulations are <b>in force from 16 December 2025</b>, mainly for non-government (All Citizen/Corporate) subscribers. Normal exit is now after <b>15 years or at age 60, whichever is earlier</b>, with <b>up to 80% lump sum</b> and at least 20% annuity; corpus up to ₹8 lakh can be taken fully as lump sum. Premature exit still allows at most 20% lump sum and at least 80% annuity, with full withdrawal if corpus is up to ₹5 lakh. The account can continue to age 85.</p>\n<h3>Tax and partial withdrawal — the correct position</h3><ul><li><b>The tax-free part is still 60%.</b> Lump sum above 60% is taxed at slab and annuity income is taxable.</li><li>Partial withdrawal after 3 years is up to <b>25% of own contributions only</b> — not 25% of total corpus, excluding employer share and returns.</li><li>Government subscribers have different rules — do not apply 80/20 to them; their lump sum stays 60%.</li></ul>\n<h3>Before exiting</h3><ol><li>Keep PRAN, bank account, nominee and KYC updated in the CRA account (Protean/KFintech/CAMS).</li><li>Exit/partial withdrawal is via CRA online or a Point of Presence (bank/platform).</li><li>Decide early exit carefully — premature exit forces 80% annuity unless the corpus is small.</li></ol>\n<p>Related: <a href=\"/post/atal-pension\">Atal Pension</a>, <a href=\"/post/epfo-uan\">EPFO UAN</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PFRDA's 19 December 2025 press release and amended regulations.</p>",
+    "faqHi": [
+      [
+        "Kya NPS ka 80% paisa tax-free hai?",
+        "Nahi. Nikaasi seema 80% hai, lekin tax-mukt hissa 60% hi hai; usse zyada ek-musht par tax lagega."
+      ],
+      [
+        "60 saal se pehle NPS se nikal sakte hain?",
+        "Gair-sarkari khatedar 15 saal poore hone par bhi samanya nikaasi kar sakta hai. Usse pehle ki nikaasi me 80% annuity ki shart hai, corpus ₹5 lakh tak ho to poora mil sakta hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is 80% of NPS tax-free?",
+        "No. The withdrawal limit is 80%, but the tax-free part remains 60%; lump sum above that is taxed."
+      ],
+      [
+        "Can one exit NPS before 60?",
+        "Non-government subscribers can make a normal exit after 15 years. Earlier exit forces 80% annuity, unless corpus is up to ₹5 lakh."
+      ]
+    ]
+  },
+  "mahila-samman-savings": {
+    "excerptHi": "Mahila Samman me naya khata 31 March 2025 ke baad band hai aur December 2026 tak dobara khulne ki koi official ghoshna nahi mili. Purane khate 7.5% byaaj par jama tareekh se 2 saal me paripakv hote hain; aakhiri khate 31 March 2027 tak paripakv honge.",
+    "excerptEn": "No new Mahila Samman account after 31 March 2025, and no official relaunch was found by December 2026. Existing accounts earn 7.5% and mature 2 years from deposit; the last accounts mature by 31 March 2027.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Vitt Mantralaya aur Dak Vibhag ke aadeshon ke anusar yojana <b>31 March 2025 tak hi</b> prabhavi thi; uske baad naya khata/jama band hai. December 2026 tak vistar ya dobara shuruaat ki koi official suchna nahi mili — aisi khabar par kisi ko paisa na dein. Kuchh bank/post office page par 7.5% dar ab bhi dikhta hai, woh <b>purane khaton ke liye</b> hai, nayi peshkash nahi.</p>\n<h3>Purane khatedar kya karein</h3><ol><li>Paripakvta jama tareekh se 2 saal par hoti hai. Paisa apne aap khate me aayega, ye na maanein — jis post office/bank shakha me khata hai, wahan <b>Form-2</b> bhar kar bhugtan lein.</li><li>1 saal ke baad ek baar yogya rakam ka 40% tak aanshik nikasi ho sakti hai.</li><li>Samay se pehle band karne par byaaj 7.5% ki jagah <b>5.5%</b> milta hai (mrityu/atyant karunamay paristhiti me dastavej ke saath 7.5% bana reh sakta hai), isliye paripakvta tak rukna aam taur par behtar hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Khata apne aap renew ho jayega, ye samajhna — aisa nahi hota.</li><li>Byaaj ko tax-free samajhna — aisi chhoot ki pushti nahi mili hai; apni tax sthiti ke hisaab se ghoshit karein.</li><li>Sabke liye ek hi paripakvta tareekh maan lena — tareekh har khatedar ki jama tareekh se tay hoti hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a>, <a href=\"/post/ppf-khata\">PPF Khata</a>, <a href=\"/post/lakhpati-didi\">Lakhpati Didi</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Vitt Mantralaya/Dak Vibhag aadesh aur bank jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Per Finance Ministry and Department of Posts orders, the scheme was effective only <b>until 31 March 2025</b>; no new account/deposit after that. No official extension or relaunch was found by December 2026 — do not pay anyone on such claims. The 7.5% rate still shown on some bank/post office pages is for <b>existing accounts</b>, not a current offer.</p>\n<h3>What existing holders should do</h3><ol><li>Maturity is 2 years from the deposit date. Do not assume auto-credit — claim payment with <b>Form-2</b> at the post office/bank branch holding the account.</li><li>One withdrawal up to 40% of the eligible balance is allowed after 1 year.</li><li>Premature closure earns <b>5.5% instead of 7.5%</b> (7.5% can be retained on death/extreme compassionate grounds with documents), so waiting for maturity is usually better.</li></ol>\n<h3>Common mistakes</h3><ul><li>Assuming the account auto-renews — it does not.</li><li>Treating interest as tax-free — no such exemption was verified; declare per your tax position.</li><li>Assuming one maturity date for all — it depends on each deposit date.</li></ul>\n<p>Related: <a href=\"/post/sukanya-samriddhi\">Sukanya Samriddhi</a>, <a href=\"/post/ppf-khata\">PPF Account</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against Finance Ministry/Department of Posts orders and bank information.</p>",
+    "faqHi": [
+      [
+        "Kya Mahila Samman dobara shuru ho gayi hai?",
+        "December 2026 tak dobara shuruaat ki koi official ghoshna nahi mili. Naya khata 31 March 2025 ke baad band hai."
+      ],
+      [
+        "Paripakvta ka paisa kaise milega?",
+        "Jis post office/bank me khata hai wahan Form-2 bhar kar bhugtan lein; auto-credit maan kar na baithein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Has Mahila Samman relaunched?",
+        "No official relaunch was found by December 2026. New accounts closed after 31 March 2025."
+      ],
+      [
+        "How is maturity money received?",
+        "Claim with Form-2 at the holding post office/bank; do not assume auto-credit."
+      ]
+    ]
+  },
+  "cibil-score-free-check": {
+    "excerptHi": "RBI niyam se har bureau ko calendar saal me ek baar muft poori credit report score sahit deni hoti hai — chaar bureau se saal me chaar muft report. 2026 ki muft report 31 December 2026 tak le lein, 1 January se nayi ginati shuru hogi.",
+    "excerptEn": "Under RBI rules each bureau must give one free full credit report with score per calendar year — four free reports a year across four bureaus. Take the 2026 free report by 31 December 2026; counting resets on 1 January.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>RBI ke Credit Information Companies Nirdesh 2025 (28 November 2025) ke anusar har bureau ko <b>calendar saal (January-December) me ek baar</b> muft poori report score sahit deni hoti hai, un vyaktiyon ko jinka score bureau ke paas uplabdh hai. Chaar bureau hain — TransUnion CIBIL, Experian, Equifax aur CRIF — isliye saal me chaar muft report mil sakti hain. Ye rolling 12 mahine nahi hai; <b>2026 ki report 31 December 2026 tak</b> le lein.</p>\n<h3>Galti sudharne ka niyam</h3><ul><li>Report me galti ho to bureau aur/ya rin-data ke paas likhit me vivaad karein, shikayat sankhya aur tareekh sambhalein.</li><li>Sudhaar ki kul seema <b>30 calendar din</b> hai; usse zyada der par <b>₹100 prati din</b> muavza milta hai. Iske liye bank/UPI vivaran sahi dein.</li><li>Samadhan na ho to RBI Ombudsman tak shikayat ja sakti hai.</li></ul>\n<h3>Aam galtiyaan</h3><ul><li>Sirf CIBIL dekh kar baaki bureau saaf maan lena — galti har bureau me alag ho sakti hai, chaaron jaanchein.</li><li>Muft report ke liye subscription kharidna ya nakli muft-score website par PAN/OTP dalna — bureau ki official site ke homepage par muft report ka link hota hai.</li><li>Credit itihaas hi na ho to score ki ummeed karna — bina purane loan/card ke score banta hi nahi.</li><li>Score kitne din me kitna badhega, aise daave par paisa dena — aisi koi guarantee nahi hoti.</li></ul>\n<p>Sambandhit: <a href=\"/post/personal-loan-savdhani\">Personal Loan Savdhani</a>, <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko RBI Nirdesh 2025 se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Under RBI's Credit Information Companies Directions 2025 (28 November 2025), each bureau must give <b>one free full report with score per calendar year (January-December)</b> to individuals whose score is available with it. With four bureaus — TransUnion CIBIL, Experian, Equifax and CRIF — that is four free reports a year. It is not a rolling 12 months; <b>take the 2026 report by 31 December 2026</b>.</p>\n<h3>Correction rule</h3><ul><li>For an error, dispute in writing with the bureau and/or lender; keep the complaint number and date.</li><li>Total correction limit is <b>30 calendar days</b>; delay beyond that earns <b>₹100 per day</b> compensation. Give correct bank/UPI details for it.</li><li>If unresolved, the complaint can go to the RBI Ombudsman.</li></ul>\n<h3>Common mistakes</h3><ul><li>Checking only CIBIL and assuming other bureaus are clean — errors differ per bureau; check all four.</li><li>Buying a subscription for the free report, or entering PAN/OTP on fake free-score sites — the free-report link is on each bureau's official homepage.</li><li>Expecting a score with no credit history — without a prior loan/card, no score exists.</li><li>Paying for promises of a fixed score rise in fixed days — no such guarantee exists.</li></ul>\n<p>Related: <a href=\"/post/personal-loan-savdhani\">Personal Loan Caution</a>, <a href=\"/post/pm-mudra-loan\">PM Mudra Loan</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against RBI Directions 2025.</p>",
+    "faqHi": [
+      [
+        "Muft report saal me kitni baar milti hai?",
+        "Har bureau se calendar saal me ek baar — chaar bureau se kul chaar. 2026 ki report 31 December 2026 tak le lein."
+      ],
+      [
+        "Report ki galti sudharne me der ho to?",
+        "30 calendar din se zyada der par ₹100 prati din muavza milta hai; shikayat sankhya aur tareekh sambhal kar rakhein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How often is the free report available?",
+        "Once per calendar year per bureau — four in total. Take the 2026 report by 31 December 2026."
+      ],
+      [
+        "What if correction is delayed?",
+        "Beyond 30 calendar days, compensation is ₹100 per day; keep the complaint number and date."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
+
+/* DEEPEN-RUN30 (27 Dec 2026): top-100 flagship deepening batch 9 — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, excerpt taaza. Tathya official portal/PIB/Sansad/vigyapan se 27 Dec 2026 ko verify. LOCAL only — Vercel deploy limit baki, upload pending. */
+(function () {
+  var D = {
+  "jnvst-navodaya-admission": {
+    "excerptHi": "JNVST 2027-28 ka form band ho chuka hai aur pariksha 28 November 2026 ko ho gayi; parinaam March 2027 ke ant tak aane ki ummeed prospectus me likhi hai. Panjikaran muft hota hai, kaksha 6 me adhiktam 80 chhatra liye jate hain aur kam se kam 75% seatein grameen kshetra ke liye hoti hain.",
+    "excerptEn": "JNVST 2027-28 applications are closed and the test was held on 28 November 2026; the prospectus expects the result by end of March 2027. Registration is free, at most 80 students enter Class 6, and at least 75% of seats are for rural areas.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Satya 2027-28 ke liye prospectus me antim tareekh <b>31 July 2026</b> thi, form band ho chuka hai aur pariksha <b>28 November 2026</b> ko ek hi charan me ho gayi. Parinaam <b>March 2027 ke ant tak</b> aane ki ummeed prospectus me likhi hai — ye pakki ghoshna tareekh nahi hai. Agle satra (2028-29) ki tareekhein abhi ghoshit nahi hui hain; kuchh website par August 2026 tak form badhne ki baat hai, lekin official NVS suchna is jaanch me nahi mili, isliye use tathya na maanein.</p>\n<h3>Patraata ki asal shartein</h3><ul><li>Bachcha usi jile ka niwasi ho jahan admission chahiye aur wahin ke sarkari/sahayata prapt/manyata prapt school me poora satra kaksha 5 me padh raha ho.</li><li>Janm tareekh <b>1 May 2015 se 31 July 2017</b> ke beech (dono tareekhein sahit) honi chahiye thi.</li><li>Kaksha 3, 4 aur 5 poore satra padhe hon; pariksha me <b>keval ek baar</b> baith sakte hain.</li><li>Grameen quota ke liye kaksha 3-5 grameen kshetra ke school me padhe hon. SC kam se kam 15%, ST 7.5%, OBC 27% (keval kendriya suchi), kam se kam ek-tihaai ladkiyaan.</li></ul>\n<h3>Kharch aur dastavej</h3><p>Panjikaran sabke liye <b>muft</b> hai; padhai, rehna-khana, uniform aur kitabein muft milti hain. Kaksha 9-12 me Vidyalaya Vikas Nidhi ₹600 prati mahina hai, SC/ST, sabhi ladkiyaan, divyang aur BPL parivar isse mukt hain. Chayan ke baad dastavej jaanch me janm praman patra, kaksha 5 adhyayan praman patra, niwas praman, jaati praman patra (kendriya suchi wala OBC) aur photo lagte hain — jaanch poori hue bina pravesh pakka nahi hota.</p>\n<h3>Aam galtiyaan</h3><ul><li>Us jile se form bharna jahan bachcha niwasi nahi ya kaksha 5 nahi padh raha.</li><li>Rajya suchi ka OBC praman patra lagana — kendriya suchi chahiye.</li><li>Agent ko paisa dena ya nakli answer key website par bharosa karna — panjikaran muft hai aur prospectus me official answer key ka pravdhan nahi hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/national-scholarship-portal\">National Scholarship Portal</a>, <a href=\"/post/pm-yasasvi-scholarship\">PM YASASVI Scholarship</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko NVS JNVST-2027 prospectus se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>For session 2027-28 the prospectus last date was <b>31 July 2026</b>, applications are closed and the test was held in one phase on <b>28 November 2026</b>. The prospectus expects the result <b>by end of March 2027</b> — not a confirmed declaration date. Next session (2028-29) dates are not announced yet; some sites claim an August 2026 extension, but no official NVS notice was found in this check, so do not treat it as fact.</p>\n<h3>Real eligibility conditions</h3><ul><li>The child must be a bona fide resident of the district and studying Class 5 for the full session in a government/aided/recognised school there.</li><li>Date of birth between <b>1 May 2015 and 31 July 2017</b>, both inclusive.</li><li>Full sessions of Classes 3, 4 and 5 studied; the test can be taken <b>only once</b>.</li><li>Rural quota needs Classes 3-5 in rural schools. SC at least 15%, ST 7.5%, OBC 27% (Central List only), at least one-third girls.</li></ul>\n<h3>Cost and documents</h3><p>Registration is <b>free</b>; education, boarding, lodging, uniform and textbooks are free. Vidyalaya Vikas Nidhi is ₹600/month in Classes 9-12, with SC/ST, all girls, Divyang and BPL families exempt. After selection, document verification needs birth certificate, Class 5 studying certificate, residence proof, caste certificate (Central List for OBC) and photographs — admission is confirmed only after verification.</p>\n<h3>Common mistakes</h3><ul><li>Applying from a district where the child neither resides nor studies Class 5.</li><li>State-list OBC certificate — Central List is required.</li><li>Paying agents or trusting fake answer-key sites — registration is free and the prospectus provides no official answer key.</li></ul>\n<p>Related: <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/national-scholarship-portal\">National Scholarship Portal</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the NVS JNVST-2027 prospectus.</p>",
+    "faqHi": [
+      [
+        "JNVST 2027 ka parinaam kab aayega?",
+        "Prospectus ke anusar March 2027 ke ant tak aane ki ummeed hai; ye pakki ghoshna tareekh nahi hai. Parinaam navodaya.gov.in aur sambandhit Vidyalaya/jila karyalaya par milega."
+      ],
+      [
+        "Kya Navodaya me padhai bilkul muft hai?",
+        "Panjikaran, padhai, rehna-khana, uniform aur kitabein muft hain. Kaksha 9-12 me ₹600 prati mahina Vidyalaya Vikas Nidhi hai, jisse SC/ST, ladkiyaan, divyang aur BPL parivar mukt hain."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the JNVST 2027 result come?",
+        "The prospectus expects it by end of March 2027; that is not a confirmed date. Check navodaya.gov.in and the concerned Vidyalaya/district office."
+      ],
+      [
+        "Is Navodaya education fully free?",
+        "Registration, education, boarding, lodging, uniform and textbooks are free. Classes 9-12 pay ₹600/month Vidyalaya Vikas Nidhi, exempt for SC/ST, girls, Divyang and BPL families."
+      ]
+    ]
+  },
+  "vidya-lakshmi-education-loan": {
+    "excerptHi": "PM-Vidyalaxmi me chune hue 1,452 Quality sansthanon me merit par admission lene wale chhatra ko bina collateral/guarantor education loan milta hai, rakam ki koi upari seema nahi. Parivar ki aay ₹8 lakh tak ho to ₹10 lakh tak ke loan par moratorium me 3% byaaj chhoot milti hai. Aavedan pmvidyalaxmi.co.in par hota hai.",
+    "excerptEn": "Under PM-Vidyalaxmi, students admitted on merit to 1,452 listed Quality institutions get collateral/guarantor-free education loans with no upper ceiling. Family income up to ₹8 lakh gets 3% interest subvention during moratorium on loans up to ₹10 lakh. Apply at pmvidyalaxmi.co.in.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Do cheezein alag samjhein: purana Vidya Lakshmi portal (2015 se) ek form se adhiktam 3 bankon ko aavedan bhejne ki suvidha tha; <b>PM-Vidyalaxmi</b> 6 November 2024 ko manzoor vartamaan yojana hai, jiska portal <b>pmvidyalaxmi.co.in</b> hai. PIB (24 December 2026) ke anusar suchi me <b>1,452 Quality sansthan</b> hain aur 9 December 2026 tak 2,41,851 aavedan aaye, 1,56,322 manzoor hue. Sansthan suchi NIRF ranking ke hisaab se badalti rehti hai, isliye aavedan se pehle portal par apna sansthan pakka karein. Naye loan ki koi ek saalana antim tareekh nahi hai — ye admission se juda hai.</p>\n<h3>Patraata aur labh</h3><ul><li>Suchibaddh Quality sansthan me <b>merit</b> (pratiyogi pariksha/merit chayan) se admission; management/NRI quota par labh nahi. Loan ke liye parivar ki aay ki koi seema nahi.</li><li>Loan rakam ki <b>koi upari seema nahi</b> — fees, hostel/mess aur uchit kharch ke hisaab se; collateral aur guarantor nahi chahiye.</li><li>₹7.5 lakh tak ke loan par sarkar bank ko 75% credit guarantee deti hai (ye chhatra ko nakad nahi milta).</li><li>Parivar ki aay ₹8 lakh tak ho aur koi aur chhatravritti/byaaj sahayata na mil rahi ho to ₹10 lakh tak ke loan par moratorium (course + 1 saal) me <b>3% byaaj chhoot</b>. Byaaj dar bank ke EBLR + 0.5% se zyada nahi; chukauti moratorium ke baad adhiktam 15 saal.</li></ul>\n<h3>Aavedan ke steps</h3><ol><li>pmvidyalaxmi.co.in par sansthan suchi me hai ya nahi, pehle ye jaanchein.</li><li>Mobile/email OTP se panjikaran karke CELAF form bharein — vyaktigat, course, sansthan, laagat aur loan rakam.</li><li>Adhiktam 3 bank chunein aur aavedan jama karein; sthiti portal par dekhein. Manzoori aur bhugtan bank karta hai, portal sirf madhyam hai.</li><li>Byaaj chhoot ke liye bank ko claim karna hota hai — apne bank se claim window pakki karke samay par karwayein, sirf intezaar na karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Har college/course par labh maan lena — keval suchibaddh sansthan aur merit seat.</li><li>Ye samajhna ki sarkar loan deti hai — loan bank deta hai aur chukana chhatra ko hai.</li><li>Agent/nakli website ko paisa ya OTP dena.</li></ul>\n<p>Sambandhit: <a href=\"/post/national-scholarship-portal\">National Scholarship Portal</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/personal-loan-savdhani\">Personal Loan Savdhani</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB (6 November 2024, 29 July aur 24 December 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Keep two things separate: the old Vidya Lakshmi portal (since 2015) sent one form to up to 3 banks; <b>PM-Vidyalaxmi</b>, approved 6 November 2024, is the current scheme at <b>pmvidyalaxmi.co.in</b>. Per PIB (24 December 2026), <b>1,452 Quality institutions</b> are listed and by 9 December 2026 there were 2,41,851 applications with 1,56,322 sanctioned. The list changes with NIRF rankings, so confirm your institution on the portal before applying. There is no single annual last date for new loans — it follows admission.</p>\n<h3>Eligibility and benefit</h3><ul><li>Admission <b>on merit</b> to a listed Quality institution; management/NRI quota excluded. No family-income limit for the loan itself.</li><li><b>No upper ceiling</b> on loan amount — based on fees, hostel/mess and reasonable expenses; no collateral or guarantor.</li><li>Government gives the bank 75% credit guarantee on loans up to ₹7.5 lakh (not cash to the student).</li><li>Family income up to ₹8 lakh and no other scholarship/interest support: <b>3% interest subvention</b> during moratorium (course + 1 year) on loans up to ₹10 lakh. Interest capped at bank EBLR + 0.5%; repayment up to 15 years after moratorium.</li></ul>\n<h3>Application steps</h3><ol><li>Check the institution is listed at pmvidyalaxmi.co.in.</li><li>Register with mobile/email OTP and fill the CELAF form — personal, course, institution, cost and loan amount.</li><li>Select up to 3 banks and submit; track on the portal. The bank sanctions and disburses; the portal only facilitates.</li><li>For interest subvention the bank must file the claim — confirm the claim window with your bank and get it filed in time.</li></ol>\n<h3>Common mistakes</h3><ul><li>Assuming every college/course qualifies — only listed institutions and merit seats.</li><li>Thinking government gives the loan — the bank lends and the student repays.</li><li>Paying agents/fake sites or sharing OTP.</li></ul>\n<p>Related: <a href=\"/post/national-scholarship-portal\">National Scholarship Portal</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB releases of 6 November 2024, 29 July and 24 December 2026.</p>",
+    "faqHi": [
+      [
+        "PM-Vidyalaxmi me loan kitna mil sakta hai?",
+        "Rakam ki koi upari seema nahi hai; course fees, hostel/mess aur uchit kharch ke hisaab se bank tay karta hai. Collateral aur guarantor nahi chahiye."
+      ],
+      [
+        "3% byaaj chhoot kise milti hai?",
+        "Parivar ki saalana aay ₹8 lakh tak ho aur koi aur chhatravritti/byaaj sahayata na mil rahi ho to ₹10 lakh tak ke loan par moratorium me 3% chhoot milti hai. Claim bank ko karna hota hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much loan is possible under PM-Vidyalaxmi?",
+        "There is no upper ceiling; the bank decides by course fees, hostel/mess and reasonable expenses. No collateral or guarantor is needed."
+      ],
+      [
+        "Who gets the 3% interest subvention?",
+        "Family income up to ₹8 lakh with no other scholarship/interest support, on loans up to ₹10 lakh during moratorium. The bank must file the claim."
+      ]
+    ]
+  },
+  "pm-yasasvi-scholarship": {
+    "excerptHi": "PM YASASVI Top Class School (kaksha 9-12) ke liye aavedan National Scholarship Portal par 31 December 2026 tak khula hai; Top Class College ka form 11 December 2026 ko band ho chuka. Ye OBC, EBC aur DNT chhatron ke liye hai, parivar ki aay ₹2.5 lakh tak — EWS praman patra isme nahi chalta.",
+    "excerptEn": "PM YASASVI Top Class School (Classes 9-12) applications are open on the National Scholarship Portal till 31 December 2026; Top Class College closed on 11 December 2026. It is for OBC, EBC and DNT students with family income up to ₹2.5 lakh — an EWS certificate does not work here.",
+    "hi": "<h3>Taaza sthiti (27 December 2026) — tareekh paas hai</h3><p>National Scholarship Portal ke anusar <b>Top Class Education in Schools 2026-27</b> ke liye chhatra aavedan <b>31 December 2026</b> tak khula hai; school satyaapan 15 January 2027 aur jila/rajya satyaapan 31 January 2027 tak hoga. <b>Top Class College</b> ka aavedan 11 December 2026 ko band ho chuka hai. Pre-Matric aur Post-Matric hisse rajyon ke dwara chalte hain, unki tareekhein rajya-wise alag hain — 31 December wali tareekh un par na lagayein. 31 December ke baad ye sthiti badal jayegi, portal par pakka karein.</p>\n<h3>Patraata</h3><ul><li>Shreni <b>OBC, EBC (Aarthik Roop se Pichda Varg) ya DNT</b> (vimukt/ghumantu/ardh-ghumantu janjati) ka vaidh praman patra. Dhyaan dein — ye <b>EWS nahi, EBC</b> hai; EWS praman patra lagane se aavedan radd hoga.</li><li>Parivar ki saalana aay <b>₹2.5 lakh tak</b>; aay praman patra hi nirnayak hota hai.</li><li>Top Class School ke liye chune hue Top Class School me kaksha 9-12; naya pravesh aam taur par kaksha 9 aur 11 me, navinikaran 10 aur 12 me.</li><li>Iske liye alag pravesh pariksha nahi hoti; purani NTA pariksha wali baatein ab lagu nahi.</li></ul>\n<h3>Rakam</h3><p>Top Class School me kaksha 9-10 ke liye saalana <b>₹75,000 tak</b> aur kaksha 11-12 ke liye <b>₹1,25,000 tak</b> — ye asal fees/hostel kharch ki seema hai, pakki nakad rakam nahi. Har school suchi me nahi hota, pehle NSP par school jaanchein.</p>\n<h3>Aavedan ke steps aur dastavej</h3><ol><li>scholarships.gov.in par One Time Registration (OTR) poora karein.</li><li>Sahi hissa chunein (School/College/rajya Pre-Post Matric) aur form bharein.</li><li>Dastavej: jaati/shreni praman patra, aay praman patra, pichhli kaksha ki marksheet, school vivaran, Aadhaar aur Aadhaar se juda bank khata.</li><li>Form bharne ke baad school ke nodal adhikari se satyaapan samay par karwayein — satyaapan chhootna sabse aam kaaran hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Galat hisse me aavedan, ya EWS praman patra lagana.</li><li>Bank khata Aadhaar se juda na hona ya naam me antar.</li><li>Aakhiri din tak rukna — 31 December 2026 ke baad school hissa band ho jayega.</li></ul>\n<p>Sambandhit: <a href=\"/post/national-scholarship-portal\">National Scholarship Portal</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>, <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko National Scholarship Portal ki yojana suchi aur PIB (16 September 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026) — deadline near</h3><p>Per the National Scholarship Portal, <b>Top Class Education in Schools 2026-27</b> student applications are open till <b>31 December 2026</b>; institute verification till 15 January 2027 and district/state verification till 31 January 2027. <b>Top Class College</b> applications closed on 11 December 2026. Pre-Matric and Post-Matric run through States with state-wise dates — do not apply the 31 December date to them. After 31 December this status changes; confirm on the portal.</p>\n<h3>Eligibility</h3><ul><li>Valid <b>OBC, EBC (Economically Backward Classes) or DNT</b> certificate. Note — this is <b>EBC, not EWS</b>; an EWS certificate will get the application rejected.</li><li>Family income <b>up to ₹2.5 lakh</b> a year; the income certificate is decisive.</li><li>Top Class School: Classes 9-12 in an identified Top Class School; fresh entry generally in Classes 9 and 11, renewal in 10 and 12.</li><li>No separate entrance test; older NTA-test claims no longer apply.</li></ul>\n<h3>Amount</h3><p>Top Class School: up to <b>₹75,000/year (Classes 9-10)</b> and <b>₹1,25,000/year (Classes 11-12)</b> — a cap on actual fees/hostel charges, not guaranteed cash. Not every school is listed; check the school on NSP first.</p>\n<h3>Steps and documents</h3><ol><li>Complete One Time Registration (OTR) at scholarships.gov.in.</li><li>Choose the correct component (School/College/state Pre-Post Matric) and fill the form.</li><li>Documents: caste/category certificate, income certificate, previous marksheet, school details, Aadhaar and Aadhaar-seeded bank account.</li><li>Get institute nodal-officer verification done in time after submitting — missed verification is the commonest failure.</li></ol>\n<h3>Common mistakes</h3><ul><li>Wrong component, or uploading an EWS certificate.</li><li>Bank account not Aadhaar-seeded or name mismatch.</li><li>Waiting till the last day — the school component closes after 31 December 2026.</li></ul>\n<p>Related: <a href=\"/post/national-scholarship-portal\">National Scholarship Portal</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the National Scholarship Portal scheme list and PIB of 16 September 2026.</p>",
+    "faqHi": [
+      [
+        "PM YASASVI School ke liye antim tareekh kya hai?",
+        "Top Class School 2026-27 ke liye chhatra aavedan 31 December 2026 tak hai. Top Class College ka form 11 December 2026 ko band ho chuka hai."
+      ],
+      [
+        "Kya EWS praman patra se YASASVI milegi?",
+        "Nahi. Ye OBC, EBC aur DNT chhatron ke liye hai. EBC aur EWS alag hain — EWS praman patra isme nahi chalta."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What is the PM YASASVI School last date?",
+        "Top Class School 2026-27 student applications close 31 December 2026. Top Class College closed on 11 December 2026."
+      ],
+      [
+        "Does an EWS certificate work for YASASVI?",
+        "No. It is for OBC, EBC and DNT students. EBC and EWS are different — an EWS certificate does not work here."
+      ]
+    ]
+  },
+  "jal-jeevan-mission": {
+    "excerptHi": "Jal Jeevan Mission December 2028 tak badha diya gaya hai; 15 December 2026 tak 82.73% grameen gharon me nal connection pahunch chuka tha. Iske liye koi rashtriya online form nahi hai — connection gaon ki yojana se Gram Panchayat/Paani Samiti ke dwara milta hai, agent ko paisa na dein.",
+    "excerptEn": "Jal Jeevan Mission is extended to December 2028; by 15 December 2026, 82.73% of rural households had tap connections. There is no national online form — connections come village-wise through the Gram Panchayat/Paani Samiti; do not pay agents.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Kendriya Mantrimandal ne 10 March 2026 ko mission ko <b>December 2028</b> tak badhaya (JJM 2.0), kul parivyay ₹8.69 lakh crore. PIB ke anusar 15 December 2026 tak 19.35 crore grameen gharon me se <b>16.01 crore (82.73%)</b> me nal connection tha, aur 11 rajya/kendra shasit pradesh 100% Har Ghar Jal par the. Ab dhyaan keval connection ginne par nahi, asal me paani milne, gunvatta aur srot banaye rakhne par hai. Lakshya har grameen vyakti ko roz kam se kam <b>55 litre</b> saaf paani (BIS:10500 manak) hai. Shehri ghar is mission me nahi aate.</p>\n<h3>Chhoota hua ghar kya kare</h3><ol><li>Gram Panchayat/Paani Samiti se poochhein: gaon ki yojana bani hai, ban rahi hai ya chal rahi hai? Aapka ghar suchi me hai ya nahi?</li><li>Tareekh ke saath likhit aavedan dein aur uski prati/raseed rakhein; tola/majra yojana me na ho to Gram Sabha me uthayein.</li><li>Nal hai lekin paani nahi aata ya ganda aata hai to Paani Samiti, phir jila jal mission, phir rajya mission ko shikayat karein aur shikayat sankhya rakhein. Sookha nal 'coverage' nahi maana jana chahiye.</li></ol>\n<h3>Kharch par saaf baat</h3><p>Connection shulk, ghar ka yogdaan aur mahina shulk <b>rajya/panchayat ke niyam</b> se tay hote hain — poore desh ke liye 'bilkul muft connection aur muft paani' ka daava sahi nahi. Apne rajya ka niyam panchayat se likhit me pakka karein. Helpline numberon par alag-alag jaankari milti hai, isliye yahan koi number pakka kehkar nahi diya gaya — jaljeevanmission.gov.in ya rajya portal par diya sampark hi istemal karein.</p>\n<h3>Aam galtiyaan</h3><ul><li>Rashtriya 'online apply' form khojna ya connection ke naam par agent ko paisa dena — aisa koi form nahi hai.</li><li>Panchayat ko diye aavedan ki likhit prati na rakhna.</li><li>JJM ko shehri paani yojana se milana.</li></ul>\n<p>Sambandhit: <a href=\"/post/pm-awas-yojana\">PM Awas Yojana</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>, <a href=\"/post/swachh-bharat-shauchalay\">Swachh Bharat Shauchalay</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB (10 March aur 21 December 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The Union Cabinet extended the mission to <b>December 2028</b> on 10 March 2026 (JJM 2.0), with total outlay ₹8.69 lakh crore. Per PIB, by 15 December 2026 <b>16.01 crore (82.73%)</b> of 19.35 crore rural households had tap connections, and 11 States/UTs were at 100% Har Ghar Jal. Focus has shifted from counting connections to actual supply, quality and source sustainability. The norm is at least <b>55 litres per person per day</b> of potable water (BIS:10500). Urban households are not under JJM.</p>\n<h3>What a left-out household should do</h3><ol><li>Ask the Gram Panchayat/Paani Samiti: is the village scheme planned, under construction or running? Is your household in the list?</li><li>Give a dated written request and keep a copy/receipt; if your hamlet is not in the plan, raise it in the Gram Sabha.</li><li>If the tap exists but water does not come or is dirty, complain to the Paani Samiti, then district water mission, then state mission, keeping the complaint number. A dry tap should not count as coverage.</li></ol>\n<h3>Clear word on charges</h3><p>Connection charge, household contribution and monthly tariff follow <b>state/panchayat rules</b> — a nationwide 'fully free connection and free water' claim is not correct. Confirm your state's rule in writing from the panchayat. Helpline numbers conflict across sources, so none is stated here as certain — use the contact shown on jaljeevanmission.gov.in or the state portal.</p>\n<h3>Common mistakes</h3><ul><li>Searching for a national online application form or paying an agent — no such form exists.</li><li>Not keeping a written copy of the panchayat request.</li><li>Confusing JJM with urban water schemes.</li></ul>\n<p>Related: <a href=\"/post/pm-awas-yojana\">PM Awas Yojana</a>, <a href=\"/post/swachh-bharat-shauchalay\">Swachh Bharat Shauchalay</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB releases of 10 March and 21 December 2026.</p>",
+    "faqHi": [
+      [
+        "Jal Jeevan Mission ke liye online form kahan bharein?",
+        "Koi rashtriya online form nahi hai. Connection gaon ki yojana se Gram Panchayat/Paani Samiti ke dwara milta hai; chhoota ghar tareekh ke saath likhit aavedan de aur prati rakhe."
+      ],
+      [
+        "Kya nal connection aur paani bilkul muft hai?",
+        "Shulk aur yogdaan rajya/panchayat niyam se tay hote hain. Poore desh ke liye muft ka daava sahi nahi — apna niyam panchayat se likhit me pakka karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Where is the online form for Jal Jeevan Mission?",
+        "There is no national online form. Connections come village-wise through the Gram Panchayat/Paani Samiti; a left-out household should give a dated written request and keep a copy."
+      ],
+      [
+        "Are the tap connection and water fully free?",
+        "Charges and contribution follow state/panchayat rules. A nationwide free claim is not correct — confirm your rule in writing from the panchayat."
+      ]
+    ]
+  },
+  "swachh-bharat-shauchalay": {
+    "excerptHi": "Grameen shauchalay ke liye protsahan rakam ab bhi ₹12,000 hai — ye poori laagat nahi, sahayata hai, aur paisa nirmaan + satyaapan ke baad bank khate me aata hai. Pehle Gram Panchayat me naam manzoor karwayein ya citizen portal par aavedan karein; bina manzoori banakar paisa maangna sabse aam galti hai.",
+    "excerptEn": "The rural toilet incentive is still ₹12,000 — support, not full cost — paid to the bank account after construction and verification. Get your name approved by the Gram Panchayat or apply on the citizen portal first; building without approval and then claiming is the commonest mistake.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Sansad jawab (8 December 2025) ke anusar ek vyaktigat shauchalay (IHHL) ke liye protsahan rakam <b>₹12,000</b> hi hai, jisme haath dhone/safai ke liye paani bhandaran bhi shamil hai. Charan-II ka dhyaan ODF banaye rakhne aur ODF Plus (kachra/ganda paani prabandhan) par hai. <b>Chetaavni:</b> Charan-II 2026-27 tak badhaya gaya tha; March 2028 tak extension ki khabrein aayi hain, lekin is jaanch me PIB/DDWS ki official pushti nahi mili — antim tareekh pakki na maanein, Gram Panchayat se vartamaan sthiti pakki karein.</p>\n<h3>Patraata</h3><ul><li>Grameen parivar jiske paas shauchalay nahi hai aur jisne pehle kisi sarkari karyakram se shauchalay sahayata nahi li.</li><li>Sabhi BPL parivar, aur chune hue APL: SC/ST, chhote/seemant kisan, bhoomiheen mazdoor (ghar ki zameen sahit), divyang sadasya wale aur mahila-mukhiya parivar. APL me pehli prathmikta SC/ST ko.</li><li>Shehri parivar SBM-Shehri me aate hain, is ₹12,000 grameen vyavastha me nahi.</li></ul>\n<h3>Aavedan ke steps</h3><ol><li>Gram Panchayat me bina-shauchalay parivar ke roop me naam dein, <b>ya</b> swachhbharatmission.ddws.gov.in par Citizen Corner se IHHL aavedan karein (mobile OTP se panjikaran).</li><li>Block/jila adhikariyon se patraata satyaapan/manzoori pehle karwayein; aavedan ID sambhalein.</li><li>Twin-pit design ko prathmikta dekar shauchalay banayein, paani bhandaran sahit.</li><li>Satyaapan aur geo-tag photo ke baad ₹12,000 bank khate me aata hai. Bhugtan ke liye koi pakki 'itne din' wali samay-seema official roop se nahi mili, isliye kisi ke vaade par na jayein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Naam manzoor karwaye bina banakar svatah bhugtan ki ummeed karna.</li><li>Dusra shauchalay ya pehle sahayata le chuka parivar dobara aavedan karna.</li><li>₹12,000 ko poori laagat samajhna — asal laagat zyada ya kam ho sakti hai; rajya ki atirikt sahayata ho to woh rajya niyam se hai, pakki na maanein.</li><li>Bicholiye ko paisa dena — panchayat/citizen portal se aavedan muft hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/jal-jeevan-mission\">Jal Jeevan Mission</a>, <a href=\"/post/pm-awas-yojana\">PM Awas Yojana</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Sansad jawab (8 December 2025) aur SBM-G jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Per the Parliament reply of 8 December 2025, the incentive for one Individual Household Latrine (IHHL) is still <b>₹12,000</b>, including water storage for handwashing/cleaning. Phase II focuses on ODF sustainability and ODF Plus (solid/liquid waste management). <b>Warning:</b> Phase II was extended to 2026-27; reports of extension to March 2028 exist, but no PIB/DDWS official confirmation was found in this check — do not treat the end date as settled; confirm current status with the Gram Panchayat.</p>\n<h3>Eligibility</h3><ul><li>Rural household without a toilet that has not received toilet assistance under any government programme earlier.</li><li>All BPL households, plus identified APL: SC/ST, small/marginal farmers, landless labourers with homestead, households with a person with disability, women-headed households. Among APL, first preference to SC/ST.</li><li>Urban households fall under SBM-Urban, not this ₹12,000 rural structure.</li></ul>\n<h3>Application steps</h3><ol><li>Give your name to the Gram Panchayat as a household without a toilet, <b>or</b> apply for IHHL via Citizen Corner at swachhbharatmission.ddws.gov.in (mobile OTP registration).</li><li>Get eligibility verified/approved by block/district authorities first; keep the application ID.</li><li>Construct the toilet, twin-pit preferred, with water storage.</li><li>After verification and geo-tagged photo, ₹12,000 is credited to the bank account. No official fixed payment timeline was found, so do not rely on anyone's promise.</li></ol>\n<h3>Common mistakes</h3><ul><li>Building without approval and expecting automatic payment.</li><li>Second toilet, or a household that already received assistance applying again.</li><li>Treating ₹12,000 as full cost — actual cost may differ; any state top-up follows state rules and is not guaranteed.</li><li>Paying middlemen — panchayat/citizen-portal application is free.</li></ul>\n<p>Related: <a href=\"/post/jal-jeevan-mission\">Jal Jeevan Mission</a>, <a href=\"/post/pm-awas-yojana\">PM Awas Yojana</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Parliament reply of 8 December 2025 and SBM-G information.</p>",
+    "faqHi": [
+      [
+        "Shauchalay ke ₹12,000 kab milte hain?",
+        "Nirmaan ke baad satyaapan aur geo-tag photo hone par bank khate me. Pehle panchayat/portal se naam manzoor karwana zaroori hai; bhugtan ki koi pakki din-seema official roop se nahi mili."
+      ],
+      [
+        "Kya ₹12,000 me poora shauchalay ban jata hai?",
+        "Ye protsahan sahayata hai, poori laagat ki bharpai nahi. Asal laagat zyada ya kam ho sakti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When is the ₹12,000 toilet incentive paid?",
+        "After construction, verification and geo-tagged photo, into the bank account. Approval through panchayat/portal first is essential; no official fixed payment timeline was found."
+      ],
+      [
+        "Does ₹12,000 cover the full toilet cost?",
+        "It is an incentive, not full cost reimbursement. Actual cost may be higher or lower."
+      ]
+    ]
+  },
+  "one-nation-one-ration-card": {
+    "excerptHi": "One Nation One Ration Card ke liye alag se koi card ya form nahi hai — NFSA ration card wala parivar desh ki kisi bhi ePoS wali sarkari dukaan se biometric jaanch ke baad apna anaaj le sakta hai. Sabse badi rukawat Aadhaar seeding/eKYC adhoora hona hai; rajya ki atirikt cheezein (dal/tel) dusre rajya me nahi milti.",
+    "excerptEn": "There is no separate card or form for One Nation One Ration Card — an NFSA ration-card family can lift grain at any ePoS fair price shop in India after biometric authentication. Incomplete Aadhaar seeding/eKYC is the biggest blocker; state extras like dal/oil do not travel to another state.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PIB factsheet (12 November 2026) ke anusar ye vyavastha <b>sabhi 36 rajya/kendra shasit pradeshon</b> me lagu hai aur PMGKAY labharthiyon ko poori tarah cover karti hai; har mahine lagbhag 3.27 crore portability len-den hote hain. 5.51 lakh sarkari dukaanon me se 99.8% par ePoS machine hai. Dhyaan dein — ye <b>naya card nahi banata</b>; purane NFSA card ka adhikar hi dusri jagah chalta hai. PMGKAY me anaaj muft hai: Antyodaya parivar ko 35 kg prati mahina, Prathmikta parivar ko 5 kg prati vyakti prati mahina, 1 January 2024 se paanch saal ke liye.</p>\n<h3>Ration lene ke steps</h3><ol><li>Sabhi sadasyon ka Aadhaar seeding aur eKYC poora rakhein — adhoora eKYC hi sabse aam rukawat hai; dukaan ya rajya portal se poora karwayein.</li><li>Jahan ab rehte/kaam karte hain wahan ki kisi ePoS wali sarkari dukaan par jayein, ration card number/Aadhaar dein aur biometric jaanch karwayein.</li><li>Poora ya kuchh hissa le sakte hain; parivar ke sadasya alag-alag jagah se apne hisse ka anaaj le sakte hain, kul adhikar ke andar.</li><li>Mera Ration app (13 bhashayein) se adhikar, pichhle len-den, Aadhaar seeding sthiti aur paas ki dukaan dekhi ja sakti hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Alag 'one nation card' ke liye form/agent khojna — aisa kuchh nahi hai, portability ka koi shulk bhi nahi.</li><li>Aadhaar aur ration card me naam/janm tareekh ka antar — biometric jaanch atakti hai.</li><li>Dusre rajya me apne rajya ki atirikt cheezein (dal, tel aadi) milne ki ummeed — keval NFSA anaaj adhikar chalta hai.</li><li>Naya card, naam jodna ya sudhaar ONORC se hoga ye samajhna — ye kaam grih rajya ke khadya vibhag/portal se hota hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/ration-card-up\">Ration Card UP</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/jan-dhan-khata\">Jan Dhan Khata</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB factsheet (12 November 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Per the PIB factsheet of 12 November 2026, the system runs in <b>all 36 States/UTs</b> covering PMGKAY beneficiaries fully, with about 3.27 crore portability transactions a month; 99.8% of 5.51 lakh fair price shops have ePoS. Note — it does <b>not create a new card</b>; the existing NFSA entitlement becomes portable. PMGKAY grain is free: Antyodaya 35 kg/household/month, Priority Household 5 kg/person/month, for five years from 1 January 2024.</p>\n<h3>Steps to lift ration</h3><ol><li>Keep Aadhaar seeding and eKYC of all members complete — pending eKYC is the commonest blocker; complete it at the shop or state portal.</li><li>Go to any ePoS fair price shop where you now live/work, give ration-card number/Aadhaar and authenticate biometrically.</li><li>Lift full or part quantity; family members can lift separately at different places within the entitlement.</li><li>The Mera Ration app (13 languages) shows entitlement, past transactions, Aadhaar-seeding status and nearby shops.</li></ol>\n<h3>Common mistakes</h3><ul><li>Looking for a separate 'one nation card' form/agent — none exists, and portability has no fee.</li><li>Name/date-of-birth mismatch between Aadhaar and ration card — biometric authentication fails.</li><li>Expecting home-state extras (dal, oil etc.) in another state — only NFSA grain entitlement is portable.</li><li>Thinking new card/name addition/correction happens through ONORC — that stays with the home State food department/portal.</li></ul>\n<p>Related: <a href=\"/post/ration-card-up\">Ration Card UP</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the PIB factsheet of 12 November 2026.</p>",
+    "faqHi": [
+      [
+        "Kya One Nation One Ration Card alag se banwana padta hai?",
+        "Nahi. NFSA ration card hi desh ki kisi bhi ePoS wali sarkari dukaan par biometric jaanch ke baad chalta hai. Alag form ya shulk nahi hai."
+      ],
+      [
+        "Dusre rajya me ration na mile to sabse pehle kya jaanchein?",
+        "Sabhi sadasyon ka Aadhaar seeding aur eKYC poora hai ya nahi, aur naam/janm tareekh Aadhaar se milti hai ya nahi. Yahi sabse aam rukawat hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Must a separate One Nation One Ration Card be made?",
+        "No. The NFSA ration card itself works at any ePoS fair price shop in India after biometric authentication. No separate form or fee."
+      ],
+      [
+        "If ration is refused in another state, what to check first?",
+        "Whether Aadhaar seeding and eKYC of all members are complete and name/date of birth match Aadhaar. That is the commonest blocker."
+      ]
+    ]
+  },
+  "ssc-je-junior-engineer": {
+    "excerptHi": "SSC JE 2026 ka form band hai; Paper-I November-December 2026 me ho chuka, parinaam aur Paper-II ki tareekh 27 December 2026 tak ghoshit nahi hui. Pad asthayi roop se 1,699 hain, vetan Level-6 ₹35,400-1,12,400 hai. Kuchh website par Paper-II ki tareekh ghum rahi hai — SSC ne aisi ghoshna nahi ki.",
+    "excerptEn": "SSC JE 2026 applications are closed; Paper-I was held in November-December 2026, and the result and Paper-II date were not announced as of 27 December 2026. Tentative vacancies are 1,699, pay Level-6 ₹35,400-1,12,400. Paper-II dates circulating on some sites are not SSC announcements.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Junior Engineer Pariksha 2026 ka vigyapan 2 September 2026 ko aaya tha; form <b>2-22 September 2026</b> tak bhara gaya, ab band hai. Paper-I 2-6 November 2026 (Civil/Electrical/Mechanical/CS-IT/Physics) aur 30 November-1 December 2026 (Telecommunication) ko hua; asthayi answer key par aapatti ki samay-seema bhi beet chuki. <b>Paper-I parinaam aur Paper-II ki tareekh abhi ghoshit nahi hui hai</b> — vigyapan me Paper-II keval December 2026 me asthayi roop se kaha gaya tha. Kuchh website 'Paper-II 1 December' likhti hain, woh Telecom Paper-I ki aakhiri tareekh se uljhan hai, SSC ki ghoshna nahi. Pad vigyapan me 1,748 asthayi the, 8 October 2026 ki asthayi suchi me <b>1,699</b> hain; antim sankhya ssc.gov.in par aayegi.</p>\n<h3>Yogyata aur vetan (is cycle ke anusar)</h3><ul><li>Aayu adhiktar padon par 18-30 saal, CPWD aur DG Lighthouses par 18-32 saal (1 August 2026 ko); SC/ST 5 saal, OBC 3 saal ki chhoot.</li><li>Adhiktar JE padon par sambandhit shakha me degree <b>ya</b> 3 saal ka diploma; kuchh padon par anubhav bhi chahiye (jaise BRO, Lighthouses). JE Telecom ke liye B.E./B.Tech chahiye — diploma wahan nahi chalta.</li><li>Shulk ₹100; mahila, SC, ST, divyang aur poorva sainik mukt. Vetan Group B, <b>Level-6 ₹35,400-1,12,400</b> + bhatte.</li></ul>\n<h3>Agli baar ke liye sahi kram</h3><ol><li>ssc.gov.in par One-Time Registration pehle se poora rakhein; form keval wahin se bharein.</li><li>Pad-wise yogyata talika vigyapan se hi padhein — shakha, anubhav aur aayu ki ganana tareekh galat samajhna sabse aam galti hai.</li><li>Chayan: Paper-I (CBT), Paper-II (CBT, shakha), phir dastavej jaanch.</li></ol>\n<p>Sambandhit: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>, <a href=\"/post/rrb-ntpc\">RRB NTPC</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko SSC vigyapan (2 September 2026) aur ssc.gov.in suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The Junior Engineer Examination 2026 notice came on 2 September 2026; applications ran <b>2-22 September 2026</b> and are closed. Paper-I was held 2-6 November 2026 (Civil/Electrical/Mechanical/CS-IT/Physics) and 30 November-1 December 2026 (Telecommunication); the tentative answer-key challenge window is also over. <b>Paper-I result and Paper-II date are not announced yet</b> — the notice only said Paper-II tentatively in December 2026. Sites writing 'Paper-II 1 December' confuse it with the Telecom Paper-I end date; that is not an SSC announcement. Vacancies were 1,748 tentative in the notice and <b>1,699</b> in the 8 October 2026 tentative list; final numbers will be on ssc.gov.in.</p>\n<h3>Eligibility and pay (this cycle)</h3><ul><li>Age 18-30 for most posts, 18-32 for CPWD and DG Lighthouses (as on 1 August 2026); SC/ST 5 years, OBC 3 years relaxation.</li><li>Degree <b>or</b> 3-year diploma in the relevant branch for most JE posts; some posts also need experience (e.g. BRO, Lighthouses). JE Telecom needs B.E./B.Tech — diploma does not suffice there.</li><li>Fee ₹100; women, SC, ST, PwBD and ex-servicemen exempt. Pay Group B, <b>Level-6 ₹35,400-1,12,400</b> plus allowances.</li></ul>\n<h3>Correct order next time</h3><ol><li>Keep One-Time Registration on ssc.gov.in complete in advance; apply only there.</li><li>Read the post-wise qualification table from the notice itself — branch, experience and age-counting date are the commonest errors.</li><li>Selection: Paper-I (CBT), Paper-II (CBT, branch), then document verification.</li></ol>\n<p>Related: <a href=\"/post/ssc-cgl\">SSC CGL</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the SSC notice of 2 September 2026 and ssc.gov.in notices.</p>",
+    "faqHi": [
+      [
+        "SSC JE 2026 Paper-II kab hoga?",
+        "27 December 2026 tak SSC ne Paper-I parinaam aur Paper-II ki tareekh ghoshit nahi ki hai. Website par ghumti tareekhein SSC ki ghoshna nahi hain; ssc.gov.in hi dekhein."
+      ],
+      [
+        "Kya diploma se SSC JE ban sakte hain?",
+        "Adhiktar JE padon par sambandhit shakha ka 3 saal ka diploma chalta hai, lekin JE Telecom ke liye B.E./B.Tech chahiye aur kuchh padon par anubhav bhi maanga gaya tha."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When is SSC JE 2026 Paper-II?",
+        "As of 27 December 2026 SSC has announced neither the Paper-I result nor the Paper-II date. Dates circulating on websites are not SSC announcements; check ssc.gov.in only."
+      ],
+      [
+        "Can a diploma holder become SSC JE?",
+        "A 3-year diploma in the relevant branch works for most JE posts, but JE Telecom needs B.E./B.Tech and some posts also required experience."
+      ]
+    ]
+  },
+  "ibps-rrb-office-assistant-officer": {
+    "excerptHi": "IBPS RRB CRP-XV ka form band hai: Officer Scale-I mains 20 December 2026 ko hua, Office Assistant prelims December me hue — dono ke parinaam 27 December 2026 tak ghoshit nahi. Pad asthayi roop se 13,757 hain. Vetan IBPS vigyapan me nahi diya gaya, isliye website par ghumte vetan ke aankde official na maanein.",
+    "excerptEn": "IBPS RRB CRP-XV applications are closed: Officer Scale-I mains was on 20 December 2026 and Office Assistant prelims in December — neither result was announced as of 27 December 2026. Tentative vacancies are 13,757. Salary is not stated in the IBPS notification, so figures circulating on websites are not official.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>CRP RRBs-XV ka vigyapan 1 September 2026 ko aaya, form September 2026 me band ho chuka. Officer Scale-I prelims 21-22 November ko hue, mains aur Scale-II/III ki ekal pariksha <b>20 December 2026</b> ko hui; Office Assistant prelims 6, 12, 13 December 2026 ko hue. <b>Dono ke parinaam abhi ghoshit nahi hue hain.</b> OA mains 30 January 2027 ko asthayi roop se calendar me hai, adhikariyon ka sakshatkar January-February 2027 me asthayi hai. Pad 25 September 2026 ki sanshodhit suchi me <b>13,757 asthayi</b> hain (Office Assistant 8,222, Officer Scale-I 4,256, Scale-II 1,059, Scale-III 220); purane 13,441 wale aankde ab lagu nahi.</p>\n<h3>Yogyata aur shulk (is cycle ke anusar)</h3><ul><li>Office Assistant: 18-28 saal, kisi bhi vishay me snatak, sthaniya bhasha me kushalta anivarya.</li><li>Officer Scale-I: 18 se upar, 30 se kam, snatak, sthaniya bhasha anivarya. Scale-II: 21-32, visheshagyata/anubhav pad ke anusar. Scale-III: 21-40, 50% sahit snatak + bank me 5 saal adhikari anubhav.</li><li>Shulk ₹850; SC/ST/divyang ke liye ₹175. Office Assistant aur Officer ke liye alag aavedan aur alag shulk; Officer me keval ek scale chuna ja sakta hai.</li><li><b>Vetan par saaf baat:</b> IBPS vigyapan me vetan nahi diya gaya hai. Gramin bank ka vetan bank/udyog samjhaute se tay hota hai — kisi website ka aankda official kehkar na maanein.</li></ul>\n<h3>Aam galtiyaan</h3><ul><li>Do Officer scale me aavedan karna, ya galat rajya/sthaniya bhasha chunna — rajya chunav badla nahi jata.</li><li>OBC non-creamy layer praman patra purana ya galat format ka hona (1 April 2026 ke baad jaari chahiye tha).</li><li>Score card ki samay-seema chookna — ye keval login se aur nishchit samay ke liye milta hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/ibps-po\">IBPS PO</a>, <a href=\"/post/sbi-clerk\">SBI Clerk</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko IBPS CRP RRBs-XV vigyapan aur ibps.in suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>CRP RRBs-XV notification came on 1 September 2026 and applications closed in September 2026. Officer Scale-I prelims were on 21-22 November, mains and the Scale-II/III single exam on <b>20 December 2026</b>; Office Assistant prelims on 6, 12, 13 December 2026. <b>Neither result is announced yet.</b> OA mains is tentatively on 30 January 2027 in the calendar, officer interviews tentatively January-February 2027. Vacancies in the revised list of 25 September 2026 are <b>13,757 tentative</b> (Office Assistant 8,222, Officer Scale-I 4,256, Scale-II 1,059, Scale-III 220); older 13,441 figures no longer apply.</p>\n<h3>Eligibility and fee (this cycle)</h3><ul><li>Office Assistant: 18-28 years, bachelor's in any discipline, local-language proficiency essential.</li><li>Officer Scale-I: above 18, below 30, bachelor's, local language essential. Scale-II: 21-32 with specialisation/experience per post. Scale-III: 21-40, degree with 50% plus 5 years as bank officer.</li><li>Fee ₹850; ₹175 for SC/ST/PwBD. Separate application and fee for Office Assistant and Officer; only one Officer scale can be chosen.</li><li><b>Clear word on salary:</b> the IBPS notification does not state salary. RRB pay follows bank/industry settlement — do not treat any website figure as official.</li></ul>\n<h3>Common mistakes</h3><ul><li>Applying for two Officer scales, or wrong State/local language — State choice cannot be changed.</li><li>Old or wrong-format OBC non-creamy layer certificate (issued on/after 1 April 2026 was required).</li><li>Missing the score-card window — it is login-only and time-bound.</li></ul>\n<p>Related: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/ibps-po\">IBPS PO</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the IBPS CRP RRBs-XV notification and ibps.in notices.</p>",
+    "faqHi": [
+      [
+        "IBPS RRB Office Assistant prelims ka parinaam kab aayega?",
+        "27 December 2026 tak ghoshit nahi hua hai. OA mains 30 January 2027 ko asthayi roop se calendar me hai; pakki jaankari ibps.in par hi milegi."
+      ],
+      [
+        "IBPS RRB me vetan kitna milta hai?",
+        "IBPS vigyapan me vetan nahi diya gaya hai. Gramin bank ka vetan bank/udyog samjhaute se tay hota hai, isliye website ke aankde official na maanein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the IBPS RRB Office Assistant prelims result come?",
+        "Not announced as of 27 December 2026. OA mains is tentatively on 30 January 2027 in the calendar; firm information will be on ibps.in only."
+      ],
+      [
+        "What salary does IBPS RRB pay?",
+        "The IBPS notification does not state salary. RRB pay follows bank/industry settlement, so website figures are not official."
+      ]
+    ]
+  },
+  "rbi-assistant-bharti": {
+    "excerptHi": "RBI Assistant Panel Year 2025 (vigyapan February 2026) ka form band hai, mains 7 June 2026 ko hua aur karyalaya-wise antim suchiyan Opportunities@RBI par jaari ho rahi hain. Pad 650 the, shuruaati mool vetan ₹29,000 prati mahina hai. Naye Panel Year 2026 ka vigyapan 27 December 2026 tak nahi aaya.",
+    "excerptEn": "RBI Assistant Panel Year 2025 (advertised February 2026) applications are closed, mains was on 7 June 2026 and office-wise final lists are being published on Opportunities@RBI. Vacancies were 650, starting basic pay ₹29,000/month. No Panel Year 2026 advertisement had come as of 27 December 2026.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Ye bharti <b>Panel Year 2025</b> ki hai, vigyapan 16 February 2026 ko aaya tha — ise 'Panel Year 2026' kehna galat hai, aur naye Panel Year 2026 ka vigyapan abhi nahi aaya hai. Form 10 March 2026 tak (badhaya gaya) bhara gaya, prelims 11 April, mains <b>7 June 2026</b> ko hua, bhasha pariksha (LPT) ke liye suchi September 2026 se jaari hui. Ab <b>karyalaya-wise antim suchiyan</b> Opportunities@RBI par jaari ho rahi hain; ek hi akhil Bharatiya antim parinaam tareekh ya cut-off is jaanch me pakki nahi mili, isliye yahan nahi di gayi — apne bharti karyalaya ki suchna hi dekhein. Pad kul <b>650</b> the, 17 bharti karyalayon me.</p>\n<h3>Yogyata, shulk aur vetan (is cycle ke anusar)</h3><ul><li>Aayu 20-28 saal (1 February 2026 ko); SC/ST 5, OBC 3 saal ki chhoot.</li><li>Kisi bhi vishay me snatak <b>kam se kam 50%</b> ke saath (SC/ST/divyang ke liye keval pass); 49.99% ko 50% nahi maana jata. Computer par word processing ki jaankari chahiye.</li><li>Chune hue karyalaya ke rajya ki bhasha padhna-likhna-bolna-samajhna anivarya hai; LPT sabko dena hota hai, chhoot nahi.</li><li>Shulk: aam/OBC/EWS ₹450 + GST, SC/ST/divyang/poorva sainik ₹50 + GST. Shuruaati mool vetan <b>₹29,000 prati mahina</b> (scale ₹29,000-78,640), HRA ke bina shuruaati sakal lagbhag ₹58,514 prati mahina vigyapan me diya gaya tha.</li></ul>\n<h3>Aam galtiyaan</h3><ul><li>Us karyalaya se form bharna jiski bhasha LPT me pass na kar sakein.</li><li>OBC/EWS praman patra ki tareekh ya format galat hona.</li><li>Expected cut-off par bharosa karna — RBI ne cut-off/ank aadhikarik roop se jaari nahi kiye the.</li></ul>\n<p>Sambandhit: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/sbi-clerk\">SBI Clerk</a>, <a href=\"/post/ssc-cgl\">SSC CGL</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko RBI vigyapan (16 February 2026) aur rbi.org.in suchnaon se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>This recruitment is <b>Panel Year 2025</b>, advertised 16 February 2026 — calling it 'Panel Year 2026' is wrong, and no new Panel Year 2026 advertisement has come yet. Applications ran till 10 March 2026 (extended), prelims 11 April, mains <b>7 June 2026</b>, language test (LPT) shortlists from September 2026. <b>Office-wise final lists</b> are now being published on Opportunities@RBI; no single all-India final-result date or cut-off was verified in this check, so none is stated — check your recruiting office notice. Vacancies were <b>650</b> across 17 recruiting offices.</p>\n<h3>Eligibility, fee and pay (this cycle)</h3><ul><li>Age 20-28 (as on 1 February 2026); SC/ST +5, OBC +3 years.</li><li>Bachelor's in any discipline with <b>at least 50%</b> (pass class for SC/ST/PwBD); 49.99% is treated as below 50%. Word-processing knowledge on PC required.</li><li>Proficiency in the language of the chosen office's State is mandatory; LPT is compulsory for all, no exemption.</li><li>Fee: GEN/OBC/EWS ₹450 + GST, SC/ST/PwBD/ex-servicemen ₹50 + GST. Starting basic pay <b>₹29,000/month</b> (scale ₹29,000-78,640), initial gross about ₹58,514/month without HRA as stated in the advertisement.</li></ul>\n<h3>Common mistakes</h3><ul><li>Applying for an office whose language you cannot pass LPT in.</li><li>Wrong date or format of OBC/EWS certificate.</li><li>Relying on expected cut-offs — RBI had not officially published cut-off/marks.</li></ul>\n<p>Related: <a href=\"/post/ibps-clerk\">IBPS Clerk</a>, <a href=\"/post/sbi-clerk\">SBI Clerk</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the RBI advertisement of 16 February 2026 and rbi.org.in notices.</p>",
+    "faqHi": [
+      [
+        "RBI Assistant ka naya form kab aayega?",
+        "27 December 2026 tak Panel Year 2026 ka vigyapan nahi aaya hai. Chal rahi bharti Panel Year 2025 ki hai; naya vigyapan rbi.org.in par hi aayega."
+      ],
+      [
+        "RBI Assistant ke liye graduation me kitne pratishat chahiye?",
+        "Kam se kam 50% (SC/ST/divyang ke liye keval pass). 49.99% ko 50% nahi maana jata."
+      ]
+    ],
+    "faqEn": [
+      [
+        "When will the next RBI Assistant form come?",
+        "No Panel Year 2026 advertisement had come as of 27 December 2026. The ongoing recruitment is Panel Year 2025; the next advertisement will be on rbi.org.in only."
+      ],
+      [
+        "What graduation percentage is needed for RBI Assistant?",
+        "At least 50% (pass class for SC/ST/PwBD). 49.99% is treated as below 50%."
+      ]
+    ]
+  },
+  "indian-navy-agniveer-ssr-mr": {
+    "excerptHi": "Indian Navy Agniveer SSR/MR 01/2027 aur 02/2027 batch ka form band hai; parinaam keval candidate dashboard par milta hai, koi sarvajanik merit list nahi aati. Padon ki sankhya vigyapan me nahi di gayi thi — job portal ke aankde official na maanein. Seva 4 saal ki hai, adhiktam 25% niyamit cadre me liye ja sakte hain.",
+    "excerptEn": "Indian Navy Agniveer SSR/MR 01/2027 and 02/2027 batch applications are closed; results appear only on the candidate dashboard, with no public merit list. Vacancy numbers were not disclosed in the notification — job-portal figures are not official. Engagement is 4 years, with up to 25% possibly enrolled in the regular cadre.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>01/2027 aur 02/2027 batch ka vigyapan 10 March 2026 ko aaya tha, form <b>14 March-6 April 2026</b> tak bhara gaya, ab band hai. INET pariksha May 2026 me hui; Stage-II aur prashikshan batch ke hisaab se chal raha hai. <b>Parinaam keval candidate dashboard par milta hai</b> — koi sarvajanik merit list jaari nahi hoti, isliye nakli result PDF se savdhaan rahein. Agle batch (01/2028, 02/2028) ka vigyapan abhi nahi aaya hai. <b>Padon ki sankhya vigyapan me di hi nahi gayi thi</b>; kisi portal ka aankda official na maanein.</p>\n<h3>Yogyata (is cycle ke anusar)</h3><ul><li>Avivahit purush aur mahila (SSR Medical keval avivahit purush). Janm tareekh batch-wise tay thi — 01/2027 ke liye 1 December 2004-31 May 2009, 02/2027 ke liye 1 May 2005-31 October 2009.</li><li>SSR: 12vi Maths-Physics sahit kam se kam 50%, ya sambandhit shakha me 3 saal ka engineering diploma 50% sahit.</li><li>MR: 10vi kam se kam 50% ke saath.</li><li>Sharirik pariksha me daud (purush 1.6 km 6:30 me, mahila 8:00 me) aadi shamil; asafal hone par bahar. Chikitsa manak vigyapan me diye gaye the.</li></ul>\n<h3>Vetan aur seva ki asaliyat</h3><p>Seva <b>4 saal</b> ki hai. Package: pehle saal ₹30,000, dusre ₹33,000, teesre ₹36,500, chauthe ₹40,000 prati mahina (70% haath me, 30% corpus, sarkar ka barabar yogdaan); seva ke ant me Seva Nidhi lagbhag ₹11.71 lakh, kar-mukt, lekin pension/gratuity nahi. Adhiktam <b>25%</b> ko sangathan ki zaroorat aur neeti ke anusar niyamit cadre me liya ja sakta hai — sabke liye sthayi naukri ka vaada nahi hai. Shulk ₹550 + GST tha.</p>\n<h3>Aam galtiyaan</h3><ul><li>Vivahit ummeedwar ka aavedan, ya janm tareekh batch window se bahar hona.</li><li>SSR ke liye Maths-Physics na hona ya 50% se kam ank.</li><li>Sharirik/chikitsa manak (drishti, tattoo, lambai-vajan) ko halke me lena.</li></ul>\n<p>Sambandhit: <a href=\"/post/agniveer-army\">Agniveer Army</a>, <a href=\"/post/agniveer-vayu\">Agniveer Vayu</a>, <a href=\"/post/ssc-gd-constable\">SSC GD Constable</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Navy vigyapan (10 March 2026) aur PIB Agnipath jaankari se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The 01/2027 and 02/2027 batch notification came on 10 March 2026; applications ran <b>14 March-6 April 2026</b> and are closed. INET was held in May 2026; Stage-II and training proceed batch-wise. <b>Results appear only on the candidate dashboard</b> — no public merit list is issued, so beware fake result PDFs. The next batch (01/2028, 02/2028) notification has not come yet. <b>Vacancy numbers were not disclosed in the notification</b>; do not treat any portal figure as official.</p>\n<h3>Eligibility (this cycle)</h3><ul><li>Unmarried male and female (SSR Medical: unmarried male only). Date-of-birth windows were batch-wise — 01/2027: 1 December 2004-31 May 2009; 02/2027: 1 May 2005-31 October 2009.</li><li>SSR: Class 12 with Maths and Physics, at least 50%, or 3-year engineering diploma in a relevant branch with 50%.</li><li>MR: Class 10 with at least 50%.</li><li>Physical test includes run (men 1.6 km in 6:30, women 8:00); failure means out. Medical standards were in the notice.</li></ul>\n<h3>Pay and the reality of service</h3><p>Engagement is <b>4 years</b>. Package: ₹30,000 in year 1, ₹33,000 year 2, ₹36,500 year 3, ₹40,000/month year 4 (70% in hand, 30% corpus with matching government contribution); Seva Nidhi about ₹11.71 lakh on exit, tax-exempt, but no pension/gratuity. Up to <b>25%</b> may be enrolled in the regular cadre per organisational requirement and policy — not a permanent-job promise for all. Fee was ₹550 + GST.</p>\n<h3>Common mistakes</h3><ul><li>Married candidates applying, or date of birth outside the batch window.</li><li>SSR without Maths-Physics or below 50% aggregate.</li><li>Taking physical/medical standards (vision, tattoo, height-weight) lightly.</li></ul>\n<p>Related: <a href=\"/post/agniveer-army\">Agniveer Army</a>, <a href=\"/post/agniveer-vayu\">Agniveer Vayu</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Navy notification of 10 March 2026 and PIB Agnipath information.</p>",
+    "faqHi": [
+      [
+        "Navy Agniveer ka parinaam kahan milega?",
+        "Keval candidate dashboard par login karke. Koi sarvajanik merit list jaari nahi hoti — nakli result PDF se savdhaan rahein."
+      ],
+      [
+        "Kya Navy Agniveer me padon ki sankhya tay hoti hai?",
+        "Vigyapan me padon ki sankhya di hi nahi gayi thi; ye seva ki zaroorat se tay hoti hai. Job portal ke aankde official na maanein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Where will the Navy Agniveer result be available?",
+        "Only by logging into the candidate dashboard. No public merit list is issued — beware fake result PDFs."
+      ],
+      [
+        "Are Navy Agniveer vacancy numbers fixed?",
+        "The notification did not disclose vacancy numbers; they depend on service requirement. Job-portal figures are not official."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
+
+/* DEEPEN-RUN31 (27 Dec 2026): top-100 flagship deepening batch 10 (aakhiri) — 10 posts me taaza sthiti/dastavej/steps/aam galti/internal link + 2 FAQ hi+en, excerpt taaza. Tathya official portal/PIB/Sansad/DoPT/adhiniyam se 27 Dec 2026 ko verify. LOCAL only — Vercel deploy limit baki, upload pending. */
+(function () {
+  var D = {
+  "upsssc-lekhpal-bharti": {
+    "excerptHi": "UPSSSC Lekhpal bharti (Vigyapan 02-Exam/2025, 7,994 pad) ka antim parinaam 17 December 2026 ko jaari ho chuka hai — 7,890 chune gaye, 104 pad aage badhe. Form band hai aur nayi Lekhpal bharti ka vigyapan 27 December 2026 tak nahi aaya hai. Agli bharti ke liye PET scorecard sabse pehli shart hoga.",
+    "excerptEn": "The UPSSSC Lekhpal recruitment (Advertisement 02-Exam/2025, 7,994 posts) final result was declared on 17 December 2026 — 7,890 selected, 104 posts carried forward. Applications are closed and no new Lekhpal advertisement had come as of 27 December 2026. A PET scorecard will be the first requirement next time.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Ye bharti <b>Vigyapan Sankhya 02-Exam/2025</b> ki hai: kul <b>7,994 pad</b> (26 December 2025 ko shreni-wise vivaran sanshodhit hua, kul sankhya wahi rahi — kuchh website par 7,794/7,996 galat chhapa hai). Form 29 December 2025 se 28 January 2026 tak bhara gaya, mukhya pariksha <b>21 May 2026</b> ko hui (100 prashn, 100 ank, 2 ghante) aur <b>antim chayan parinaam 17 December 2026</b> ko jaari hua — <b>7,890 ummeedwar chune gaye</b>, 104 pad (acid attack peedit 32 + bahu-divyangta 72 upshreni) upyukt ummeedwar na milne se aage badhaye gaye. Kuchh chayan asthayi hain aur parinaam nyayalaya ke aadeshon ke adheen hai. <b>Nayi Lekhpal bharti ka vigyapan abhi nahi aaya hai</b> — 'form khul gaya' wali khabron par bharosa na karein, keval upsssc.gov.in dekhein.</p>\n<h3>Yogyata aur chayan (is cycle ke anusar)</h3><ul><li>Keval wahi aavedan kar sakta tha jisne <b>UPSSSC PET 2025</b> diya ho aur jiske paas vaidh scorecard ho; mukhya pariksha ke liye shortlist PET ke normalised score se hui, shunya/negative score wala bahar raha.</li><li>Yogyata: Intermediate (12vi) pass; aayu 18-40 saal (1 July 2025 ko), aarakshit shreniyon ko niyamanusar chhoot.</li><li>Shulk sabhi shreniyon ke liye <b>₹25</b> tha. Vetan Pay Level-3, ₹21,700-₹69,100.</li><li>Chayan: PET shortlist, mukhya likhit pariksha, dastavej jaanch — sakshatkar nahi hota.</li></ul>\n<h3>Agli bharti ke liye taiyaari</h3><ol><li>Sabse pehle UPSSSC PET dein aur score sudharne par dhyaan dein — bina PET scorecard Lekhpal form bhar hi nahi sakte.</li><li>Jaati/EWS/niwas praman patra samay par banwayein; is cycle me praman patra 28 January 2026 tak vaidh maange gaye the.</li><li>Vigyapan aane par form keval upsssc.gov.in se bharein; PET panjikaran vivaran se login hota hai.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Bina PET diye ya purane PET scorecard se aavedan ki koshish.</li><li>Purani shreni-wise pad talika dekhna — 26 December 2025 wali sanshodhit talika hi sahi thi.</li><li>Nakli 'nayi bharti' website par paisa ya dastavej dena.</li></ul>\n<p>Sambandhit: <a href=\"/post/upsssc-pet\">UPSSSC PET</a>, <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>, <a href=\"/post/niwas-praman-patra-up\">Niwas Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UPSSSC vigyapan 02-Exam/2025 aur 17 December 2026 ke parinaam suchna se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>This recruitment is <b>Advertisement No. 02-Exam/2025</b>: <b>7,994 posts</b> in total (category breakup revised on 26 December 2025, total unchanged — some sites wrongly print 7,794/7,996). Applications ran 29 December 2025 to 28 January 2026, the main examination was held on <b>21 May 2026</b> (100 questions, 100 marks, 2 hours) and the <b>final selection result came on 17 December 2026</b> — <b>7,890 candidates selected</b>, 104 posts (32 acid-attack victim + 72 multiple-disability subcategories) carried forward for want of suitable candidates. Some selections are provisional and the result is subject to court orders. <b>No new Lekhpal advertisement has come yet</b> — do not trust 'form opened' news; check upsssc.gov.in only.</p>\n<h3>Eligibility and selection (this cycle)</h3><ul><li>Only candidates who appeared in <b>UPSSSC PET 2025</b> with a valid scorecard could apply; shortlisting for the main exam used the PET normalised score, zero/negative scores were out.</li><li>Qualification: Intermediate (Class 12) pass; age 18-40 as on 1 July 2025, relaxation as per rules.</li><li>Fee was <b>₹25 for all categories</b>. Pay Level-3, ₹21,700-₹69,100.</li><li>Selection: PET shortlist, main written exam, document verification — no interview.</li></ul>\n<h3>Preparing for the next cycle</h3><ol><li>First take UPSSSC PET and focus on improving the score — without a PET scorecard you cannot even apply for Lekhpal.</li><li>Get caste/EWS/domicile certificates made in time; this cycle required certificates valid as on 28 January 2026.</li><li>When the advertisement comes, apply only at upsssc.gov.in using PET registration details.</li></ol>\n<h3>Common mistakes</h3><ul><li>Trying to apply without PET or with an old PET scorecard.</li><li>Reading the old category-wise table — the 26 December 2025 revised table was the correct one.</li><li>Giving money or documents to fake 'new recruitment' websites.</li></ul>\n<p>Related: <a href=\"/post/upsssc-pet\">UPSSSC PET</a>, <a href=\"/post/jaati-praman-patra-up\">Caste Certificate UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against UPSSSC Advertisement 02-Exam/2025 and the result notice of 17 December 2026.</p>",
+    "faqHi": [
+      [
+        "UPSSSC Lekhpal ka parinaam aa gaya kya?",
+        "Haan, Vigyapan 02-Exam/2025 ka antim chayan parinaam 17 December 2026 ko jaari hua: 7,890 chune gaye, 104 pad aage badhe. Parinaam upsssc.gov.in par dekhein."
+      ],
+      [
+        "Nayi Lekhpal bharti ka form kab aayega?",
+        "27 December 2026 tak nayi bharti ka vigyapan nahi aaya hai. Agli bharti ke liye pehle UPSSSC PET scorecard zaroori hoga; suchna keval upsssc.gov.in par milegi."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is the UPSSSC Lekhpal result out?",
+        "Yes, the final selection result for Advertisement 02-Exam/2025 came on 17 December 2026: 7,890 selected, 104 posts carried forward. See upsssc.gov.in."
+      ],
+      [
+        "When will the next Lekhpal form come?",
+        "No new advertisement had come as of 27 December 2026. A UPSSSC PET scorecard will be required first; notice will appear only on upsssc.gov.in."
+      ]
+    ]
+  },
+  "pm-poshan-mid-day-meal": {
+    "excerptHi": "PM POSHAN me Balvatika se Class 8 tak sarkari/sahayata prapt school ke har bachche ko har school-diwas muft garam khana milta hai — koi form ya shulk nahi. 1 May 2025 se pakane ki laagat prati bachcha roz ₹6.78 (primary) aur ₹10.17 (upper primary) hai, anaaj kendra muft deta hai.",
+    "excerptEn": "Under PM POSHAN every child in Balvatika to Class 8 in government/aided schools gets a free hot cooked meal each school day — no form or fee. From 1 May 2025 cooking cost is ₹6.78 (primary) and ₹10.17 (upper primary) per child per day, with grain supplied free by the Centre.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>PM POSHAN (purana Mid-Day Meal) Shiksha Mantralaya ki kendra-prayojit yojana hai. PIB (18 September 2025) ke anusar lagbhag <b>11.80 crore bachche</b> aur 11.20 lakh school isse jude hain. Pakane ki laagat <b>1 May 2025</b> se Balvatika/Primary ke liye <b>₹6.78</b> aur Upper Primary (Class 6-8) ke liye <b>₹10.17</b> prati bachcha prati diwas hai (PIB 10 April 2025); ye nyuntam dar hai, rajya apne hisse se zyada de sakta hai. Anaaj (primary 100 gram, upper primary 150 gram prati bachcha) kendra muft deta hai, isliye ₹6.78 poori thali ki laagat nahi hai. <b>Chetaavni:</b> yojana ki vartamaan manzoori 2025-26 tak thi aur antarim vistaar 30 September 2026 tak ki jaankari mili hai; uske aage ke naye chakra ki Cabinet manzoori is jaanch me nahi mili, halanki Budget 2026-27 me ₹12,750 crore ka pravdhaan bataya gaya hai — antim sthiti pmposhan.education.gov.in par pakki karein.</p>\n<h3>Thali me kya milna chahiye</h3><ul><li>Primary (Balvatika-Class 5): 450 calorie, 12 gram protein — anaaj 100g, dal 20g, sabzi 50g, tel/ghee 5g.</li><li>Upper Primary (Class 6-8): 700 calorie, 20 gram protein — anaaj 150g, dal 30g, sabzi 75g, tel/ghee 7.5g.</li><li>Class 9-12 kendriya yojana me nahi hai; doodh/anda jaisi cheezein rajya ki atirikt vyavastha hoti hain, kendriya adhikar nahi.</li></ul>\n<h3>Abhibhaavak kya karein</h3><ol><li>Koi form, shulk ya aay praman nahi chahiye — adhikar school me pravesh se judta hai.</li><li>Khana na mile, kam mile ya gunvatta kharab ho to pehle school/School Prabandhan Samiti, phir block/jila shiksha karyalaya me shikayat karein aur likhit prati rakhein.</li><li>School-diwas par khana na bane to Khadya Suraksha Bhatta (anaaj + pakane ki laagat ke barabar) ka siddhant hai; rajya-wise prakriya alag hai, jila karyalaya se pakki karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>₹6.78 ko poori thali ki keemat samajhna.</li><li>PM POSHAN ko Poshan Abhiyaan (anganwadi, 0-6 saal) se milana — dono alag hain.</li><li>Shikayat keval maukhik karna, likhit prati na rakhna.</li></ul>\n<p>Sambandhit: <a href=\"/post/samagra-shiksha\">Samagra Shiksha</a>, <a href=\"/post/pm-shri-schools\">PM SHRI Schools</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB (10 April aur 18 September 2025) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>PM POSHAN (formerly Mid-Day Meal) is a centrally sponsored scheme of the Ministry of Education. Per PIB (18 September 2025), about <b>11.80 crore children</b> in 11.20 lakh schools are covered. Cooking cost from <b>1 May 2025</b> is <b>₹6.78</b> for Balvatika/Primary and <b>₹10.17</b> for Upper Primary (Classes 6-8) per child per day (PIB, 10 April 2025); this is a minimum rate and States may add more. Grain (100g primary, 150g upper primary per child) is supplied free by the Centre, so ₹6.78 is not the full plate cost. <b>Warning:</b> approval ran to 2025-26 with an interim extension reported to 30 September 2026; no Cabinet approval for the next cycle was found in this check, though Budget 2026-27 reportedly provides ₹12,750 crore — confirm final status at pmposhan.education.gov.in.</p>\n<h3>What the plate should contain</h3><ul><li>Primary (Balvatika-Class 5): 450 kcal, 12g protein — grain 100g, pulses 20g, vegetables 50g, oil/fat 5g.</li><li>Upper Primary (Classes 6-8): 700 kcal, 20g protein — grain 150g, pulses 30g, vegetables 75g, oil/fat 7.5g.</li><li>Classes 9-12 are not under the central scheme; milk/egg type items are State additions, not a central entitlement.</li></ul>\n<h3>What parents should do</h3><ol><li>No form, fee or income proof — entitlement follows enrolment.</li><li>If the meal is missing, short or poor quality, complain to the school/School Management Committee, then block/district education office, keeping a written copy.</li><li>If no meal is served on a school day, a Food Security Allowance (grain + cooking cost equivalent) applies in principle; State procedure varies, confirm with the district office.</li></ol>\n<h3>Common mistakes</h3><ul><li>Taking ₹6.78 as the full meal price.</li><li>Confusing PM POSHAN with Poshan Abhiyaan (anganwadi, ages 0-6) — they are separate.</li><li>Complaining only verbally without a written copy.</li></ul>\n<p>Related: <a href=\"/post/samagra-shiksha\">Samagra Shiksha</a>, <a href=\"/post/pm-shri-schools\">PM SHRI Schools</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB releases of 10 April and 18 September 2025.</p>",
+    "faqHi": [
+      [
+        "PM POSHAN ke liye form bharna padta hai kya?",
+        "Nahi. Sarkari/sahayata prapt school me Balvatika se Class 8 tak padhne wale har bachche ko bina form aur bina shulk har school-diwas garam khana milta hai."
+      ],
+      [
+        "Ek bachche ke khane par sarkar kitna kharch karti hai?",
+        "1 May 2025 se pakane ki laagat primary ₹6.78 aur upper primary ₹10.17 prati bachcha prati diwas hai; anaaj kendra alag se muft deta hai, isliye poori laagat isse zyada hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is a form needed for PM POSHAN?",
+        "No. Every child in Balvatika to Class 8 in a government/aided school gets a hot meal each school day without any form or fee."
+      ],
+      [
+        "How much does government spend per child's meal?",
+        "From 1 May 2025 cooking cost is ₹6.78 (primary) and ₹10.17 (upper primary) per child per day; grain is supplied free separately, so total cost is higher."
+      ]
+    ]
+  },
+  "janani-suraksha-yojana": {
+    "excerptHi": "Janani Suraksha Yojana me aspatal me delivery par maa ko nakad sahayata milti hai: UP jaise Low Performing Rajya me grameen maa ko ₹1,400 aur shehri maa ko ₹1,000. ASHA ka protsahan isse alag hai, maa ke paise se nahi katta. Koi online form nahi — ASHA/ANM ke paas panjikaran hi pehla kadam hai.",
+    "excerptEn": "Janani Suraksha Yojana pays cash for institutional delivery: in a Low Performing State like UP, ₹1,400 for a rural mother and ₹1,000 for an urban mother. The ASHA incentive is separate and not deducted from the mother. No online form — registration with ASHA/ANM is the first step.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>JSY Rashtriya Swasthya Mission ke tahat April 2005 se chal rahi hai; rakam me koi nayi badhotri ka kendriya aadesh is jaanch me nahi mila (NHM jaankari aur Lok Sabha jawab 4 April 2025 me wahi dar hain). Dar aam nivaas (grameen/shehri) aur rajya shreni se tay hoti hai, delivery wali jagah se nahi.</p>\n<h3>Rakam kitni milti hai</h3><ul><li><b>Low Performing Rajya</b> (UP, Uttarakhand, Bihar, Jharkhand, Madhya Pradesh, Chhattisgarh, Assam, Rajasthan, Odisha, Jammu-Kashmir): sarkari sansthan me delivery par <b>sabhi mahilaon</b> ko grameen ₹1,400 / shehri ₹1,000.</li><li><b>High Performing Rajya</b> (baaki rajya): keval BPL/SC/ST mahila ko grameen ₹700 / shehri ₹600.</li><li>Ghar par delivery par BPL mahila ko ₹500 (ye protsahan nahi, apvaad hai — aspatal delivery hi surakshit hai).</li><li>ASHA protsahan alag hai: grameen ₹600, shehri ₹400 — ye maa ki rakam se <b>nahi</b> katta.</li><li>Manyata prapt niji sansthan me labh keval BPL/SC/ST mahila ko milta hai; bina manyata wale niji aspatal me JSY nahi milti.</li></ul>\n<h3>Steps</h3><ol><li>Garbhaavastha ki jaankari milte hi ASHA/ANM ke paas panjikaran karwayein aur jaanch (ANC) samay par karwayein.</li><li>Delivery sarkari ya manyata prapt sansthan me karwayein; JSY card/form sansthan me bhara jata hai.</li><li>Paisa maa ke bank khate me aata hai — khata naam/Aadhaar se mel khata ho, varna bhugtan rukta hai. Bhugtan ki pakki din-seema official roop se nahi mili, isliye kisi ke vaade par na jayein.</li><li>Rakam na mile ya kam mile to jila JSY shikayat kaksh me likhit shikayat karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Bina manyata wale niji aspatal me delivery karke JSY ki ummeed karna.</li><li>Ye samajhna ki ASHA ka paisa maa ke paise se katta hai.</li><li>Panjikaran der se karwana ya bank khata vivaran galat dena.</li></ul>\n<p>Sambandhit: <a href=\"/post/pm-matru-vandana\">PM Matru Vandana Yojana</a>, <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>, <a href=\"/post/janm-praman-patra\">Janm Praman Patra</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko NHM aur Lok Sabha jawab (4 April 2025) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>JSY has run under the National Health Mission since April 2005; no central order raising the amounts was found in this check (NHM information and the Lok Sabha reply of 4 April 2025 show the same rates). The rate depends on usual residence (rural/urban) and State category, not the place of delivery.</p>\n<h3>How much is paid</h3><ul><li><b>Low Performing States</b> (UP, Uttarakhand, Bihar, Jharkhand, Madhya Pradesh, Chhattisgarh, Assam, Rajasthan, Odisha, Jammu &amp; Kashmir): <b>all women</b> delivering in a government facility get rural ₹1,400 / urban ₹1,000.</li><li><b>High Performing States</b> (all others): only BPL/SC/ST women get rural ₹700 / urban ₹600.</li><li>Home delivery: ₹500 for a BPL woman (an exception, not an incentive — institutional delivery is safer).</li><li>ASHA incentive is separate: rural ₹600, urban ₹400 — <b>not</b> deducted from the mother's amount.</li><li>In an accredited private facility only BPL/SC/ST women are eligible; non-accredited private hospitals get no JSY.</li></ul>\n<h3>Steps</h3><ol><li>Register the pregnancy with ASHA/ANM early and complete antenatal checkups on time.</li><li>Deliver in a government or accredited facility; the JSY card/form is filled at the facility.</li><li>Money goes to the mother's bank account — name/Aadhaar mismatch delays payment. No official fixed payment timeline was found, so do not rely on promises.</li><li>If payment is missing or short, give a written complaint to the district JSY grievance cell.</li></ol>\n<h3>Common mistakes</h3><ul><li>Delivering in a non-accredited private hospital and expecting JSY.</li><li>Thinking the ASHA amount is cut from the mother's money.</li><li>Late registration or wrong bank details.</li></ul>\n<p>Related: <a href=\"/post/pm-matru-vandana\">PM Matru Vandana Yojana</a>, <a href=\"/post/ayushman-bharat-card\">Ayushman Card</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against NHM information and the Lok Sabha reply of 4 April 2025.</p>",
+    "faqHi": [
+      [
+        "UP me JSY me kitna paisa milta hai?",
+        "UP Low Performing Rajya hai: sarkari sansthan me delivery par grameen maa ko ₹1,400 aur shehri maa ko ₹1,000 milta hai, sabhi mahilaon ko."
+      ],
+      [
+        "Kya ASHA ka paisa maa ke paise se katta hai?",
+        "Nahi. ASHA protsahan (grameen ₹600, shehri ₹400) alag se milta hai; maa ki poori rakam maa ko milti hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How much does JSY pay in UP?",
+        "UP is a Low Performing State: all women delivering in a government facility get ₹1,400 (rural) or ₹1,000 (urban)."
+      ],
+      [
+        "Is the ASHA amount deducted from the mother?",
+        "No. The ASHA incentive (rural ₹600, urban ₹400) is paid separately; the mother receives her full amount."
+      ]
+    ]
+  },
+  "mission-indradhanush": {
+    "excerptHi": "Mission Indradhanush chhoote hue bachcho aur garbhvati mahilaon ke teekakaran ka catch-up abhiyaan hai. Aakhiri rashtriya round IMI 5.0 saal 2023 me hua tha; 2026 ke naye round ki official ghoshna nahi mili — lekin chhooti khuraak kisi bhi sarkari teekakaran satra me muft milti hai, round ka intezaar na karein.",
+    "excerptEn": "Mission Indradhanush is a catch-up drive for left-out children and pregnant women. The last national round, IMI 5.0, was in 2023; no official 2026 round announcement was found — but missed doses are free at any government immunisation session, so do not wait for a round.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>December 2014 se shuru is abhiyaan ke 12 charanon me kul <b>5.46 crore bachche</b> aur <b>1.32 crore garbhvati mahilayein</b> teekakrit hue (PIB tathya-patra 12 August 2026; Sansad jawab 27 March 2026). Aakhiri rashtriya round <b>IMI 5.0</b> August-October 2023 me hua — pehli baar sabhi jilon me aur <b>5 saal tak</b> ke bachcho ke liye. <b>Chetaavni:</b> 2024, 2025 ya 2026 ke naye IMI round ki PIB/Swasthya Mantralaya ghoshna is jaanch me nahi mili; 'IMI 6.0 chal raha hai' wali baat official suchna ke bina tathya na maanein. Roz ke sarkari teekakaran satra saal bhar chalte hain.</p>\n<h3>Kise labh milta hai</h3><ul><li>Chhoote hue ya adhoore teekakaran wale bachche (IMI 5.0 me 5 saal tak; har teeke ki umar-seema alag hoti hai) aur garbhvati mahilayein (Td khuraak).</li><li>Sarvabhaumik Teekakaran Karyakram ke teeke 12 beemariyon se suraksha dete hain; koi shulk, aay ya ration praman nahi chahiye.</li><li>U-WIN digital record hai: March 2026 tak 11.87 crore bachche panjikrit bataye gaye (PIB). Card kho jaye to U-WIN se record mil sakta hai.</li></ul>\n<h3>Chhooti khuraak kaise dilwayein</h3><ol><li>ASHA/ANM/anganwadi karyakarta se agle teekakaran diwas ki jaankari lein.</li><li>MCP/teekakaran card ho to le jayein; na ho to bhi mana nahi hota — karyakarta U-WIN me khoj/panjikaran kar sakti hai.</li><li>Sarkari satra/PHC/CHC me khuraak muft lagwayein aur card + U-WIN dono me entry pakki karwayein, agli tareekh note karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Round ka intezaar karna, jabki roz ke satra me wahi khuraak muft hai.</li><li>Niji teeka lagwakar card/U-WIN me entry na karwana.</li><li>Ye samajhna ki 2 saal se bada bachcha catch-up nahi le sakta — IMI 5.0 me seema 5 saal thi, teeke-wise niyam lagu hote hain.</li></ul>\n<p>Sambandhit: <a href=\"/post/janani-suraksha-yojana\">Janani Suraksha Yojana</a>, <a href=\"/post/pm-matru-vandana\">PM Matru Vandana Yojana</a>, <a href=\"/post/janm-praman-patra\">Janm Praman Patra</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB tathya-patra (12 August 2026) aur Sansad jawab (27 March 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Across 12 phases since December 2014, <b>5.46 crore children</b> and <b>1.32 crore pregnant women</b> have been vaccinated under this drive (PIB factsheet, 12 August 2026; Parliament reply, 27 March 2026). The last national round, <b>IMI 5.0</b>, ran August-October 2023 — first time in all districts and for children <b>up to 5 years</b>. <b>Warning:</b> no PIB/Health Ministry announcement of a new IMI round for 2024, 2025 or 2026 was found in this check; do not treat 'IMI 6.0 is running' as fact without an official notice. Routine government immunisation sessions run all year.</p>\n<h3>Who benefits</h3><ul><li>Left-out or partially immunised children (up to 5 years in IMI 5.0; each vaccine has its own age limit) and pregnant women (Td doses).</li><li>Universal Immunisation Programme vaccines protect against 12 diseases; no fee, income or ration proof is needed.</li><li>U-WIN is the digital record: 11.87 crore children registered by March 2026 (PIB). A lost card can be traced through U-WIN.</li></ul>\n<h3>How to get a missed dose</h3><ol><li>Ask the ASHA/ANM/anganwadi worker for the next immunisation day.</li><li>Carry the MCP/immunisation card if available; without it you are still not turned away — the worker can search/register on U-WIN.</li><li>Get the dose free at the government session/PHC/CHC and ensure entry on both card and U-WIN; note the next due date.</li></ol>\n<h3>Common mistakes</h3><ul><li>Waiting for a round when the same dose is free at routine sessions.</li><li>Private vaccination without card/U-WIN entry.</li><li>Thinking a child above 2 years cannot catch up — IMI 5.0 went to 5 years, with vaccine-wise rules.</li></ul>\n<p>Related: <a href=\"/post/janani-suraksha-yojana\">Janani Suraksha Yojana</a>, <a href=\"/post/pm-matru-vandana\">PM Matru Vandana Yojana</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the PIB factsheet of 12 August 2026 and Parliament reply of 27 March 2026.</p>",
+    "faqHi": [
+      [
+        "Kya 2026 me Mission Indradhanush round chal raha hai?",
+        "27 December 2026 tak naye IMI round ki official ghoshna is jaanch me nahi mili; aakhiri rashtriya round IMI 5.0 saal 2023 me hua tha. Chhooti khuraak roz ke sarkari satra me muft milti hai."
+      ],
+      [
+        "Teekakaran card kho gaya to kya karein?",
+        "ASHA/ANM se milein; U-WIN digital record se purani khuraak ki jaankari mil sakti hai aur nayi entry bhi wahin hoti hai. Card na hone par teeka mana nahi hota."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is a Mission Indradhanush round running in 2026?",
+        "No official announcement of a new IMI round was found as of 27 December 2026; the last national round, IMI 5.0, was in 2023. Missed doses are free at routine government sessions."
+      ],
+      [
+        "What if the immunisation card is lost?",
+        "Meet the ASHA/ANM; the U-WIN digital record can show past doses and new entries are made there. Vaccination is not refused for want of a card."
+      ]
+    ]
+  },
+  "pm-shri-schools": {
+    "excerptHi": "PM SHRI me naye school nahi bante — maujooda sarkari schoolon ko NEP 2020 ke model school ke roop me majboot kiya jata hai. Lakshya 14,500 se zyada school ka hai; July 2026 tak 13,092 chune ja chuke the, jinme UP ke 1,888 school hain. Abhibhaavak ke liye koi alag form ya lottery nahi hai.",
+    "excerptEn": "PM SHRI does not build new schools — existing government schools are strengthened as NEP 2020 exemplar schools. The target is over 14,500 schools; 13,092 were selected by July 2026, including 1,888 in UP. There is no separate form or lottery for parents.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Pradhan Mantri Schools for Rising India 7 September 2022 ko shuru kendra-prayojit yojana hai, avadhi <b>2022-23 se 2026-27</b>, kul pariyojana laagat <b>₹27,360 crore</b> (kendra hissa ₹18,128 crore). PIB (9 September 2026) ke anusar July 2026 tak <b>13,092 school</b> chune ja chuke the — lakshya (14,500 se zyada) ka lagbhag 90% — 36 rajya/UT, 725 jilon me. Inme 913 Kendriya Vidyalaya, 620 Navodaya, 80 Kasturba Gandhi Balika Vidyalaya aur 4 NCERT school <b>shamil</b> hain, alag se nahi jodne hain. Sansad jawab (29 July 2026) ke anusar UP me kul <b>1,888</b> PM SHRI school hain. Apna school suchi me hai ya nahi, pmshri.education.gov.in par jaanchein.</p>\n<h3>Chayan kaise hota hai</h3><ol><li>Rajya/UT kendra ke saath NEP 2020 lagu karne ka samjhauta (MoU) karta hai.</li><li>UDISE+ aankdon se nyuntam manak poore karne wale schoolon ka samooh banta hai.</li><li>Challenge Mode me school pratispardha karte hain (shehri 70%, grameen 60% nyuntam ank), bhautik jaanch ke baad chayan hota hai.</li></ol>\n<h3>Abhibhaavak ke liye saaf baat</h3><ul><li>Ye pravesh yojana nahi hai: koi alag form, shulk ya lottery nahi; pravesh us school ke aam niyamon se hota hai.</li><li>PM SHRI school aas-paas ke schoolon ke margdarshak (mentor) bhi bante hain.</li><li>14,500 lakshya hai, chune hue school nahi — July 2026 ka asal aankda 13,092 hai.</li></ul>\n<h3>Aam galtiyaan</h3><ul><li>PM SHRI ko naya school ya pravesh form samajhna.</li><li>KVS/NVS aankde 13,092 ke upar alag se jodna.</li><li>Purana 12,084 wala aankda (January 2025) taaza kehna.</li></ul>\n<p>Sambandhit: <a href=\"/post/samagra-shiksha\">Samagra Shiksha</a>, <a href=\"/post/pm-poshan-mid-day-meal\">PM POSHAN Yojana</a>, <a href=\"/post/up-scholarship\">UP Scholarship</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko PIB (9 September 2026) aur Sansad jawab (27-29 July 2026) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Pradhan Mantri Schools for Rising India, launched 7 September 2022, is a centrally sponsored scheme for <b>2022-23 to 2026-27</b> with total project cost <b>₹27,360 crore</b> (Central share ₹18,128 crore). Per PIB (9 September 2026), <b>13,092 schools</b> had been selected by July 2026 — about 90% of the target of over 14,500 — across 36 States/UTs and 725 districts. This <b>includes</b> 913 Kendriya Vidyalayas, 620 Navodaya Vidyalayas, 80 Kasturba Gandhi Balika Vidyalayas and 4 NCERT schools; do not add them separately. Per the Parliament reply of 29 July 2026, UP has <b>1,888</b> PM SHRI schools. Check whether your school is listed at pmshri.education.gov.in.</p>\n<h3>How selection works</h3><ol><li>The State/UT signs an MoU with the Centre to implement NEP 2020.</li><li>A pool of schools meeting minimum benchmarks is identified from UDISE+ data.</li><li>Schools compete in Challenge Mode (minimum 70% urban, 60% rural score), verified by physical inspection.</li></ol>\n<h3>Clear word for parents</h3><ul><li>This is not an admission scheme: no separate form, fee or lottery; admission follows that school's normal rules.</li><li>PM SHRI schools also mentor neighbouring schools.</li><li>14,500 is the target, not the selected count — the July 2026 figure is 13,092.</li></ul>\n<h3>Common mistakes</h3><ul><li>Taking PM SHRI as a new school or admission form.</li><li>Adding KVS/NVS numbers on top of 13,092.</li><li>Quoting the old 12,084 figure (January 2025) as latest.</li></ul>\n<p>Related: <a href=\"/post/samagra-shiksha\">Samagra Shiksha</a>, <a href=\"/post/pm-poshan-mid-day-meal\">PM POSHAN</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against PIB of 9 September 2026 and Parliament replies of 27-29 July 2026.</p>",
+    "faqHi": [
+      [
+        "PM SHRI school me admission ke liye alag form hai kya?",
+        "Nahi. Ye maujooda sarkari school ko majboot karne ki yojana hai; pravesh school ke aam niyamon se hota hai, koi alag form ya lottery nahi hai."
+      ],
+      [
+        "Kitne PM SHRI school chune ja chuke hain?",
+        "July 2026 tak 13,092 school chune gaye the, lakshya 14,500 se zyada ka hai. UP me 1,888 school hain (Sansad jawab, 29 July 2026)."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Is there a separate admission form for PM SHRI schools?",
+        "No. The scheme strengthens existing government schools; admission follows normal school rules, with no separate form or lottery."
+      ],
+      [
+        "How many PM SHRI schools are selected?",
+        "13,092 by July 2026 against a target of over 14,500. UP has 1,888 (Parliament reply, 29 July 2026)."
+      ]
+    ]
+  },
+  "samagra-shiksha": {
+    "excerptHi": "Samagra Shiksha pre-school se Class 12 tak ka ekikrit karyakram hai — ye chhatra ke liye form bharne wali yojana nahi, paisa kendra se rajya hote hue schoolon tak jata hai. 2021-22 se 2025-26 ki manzoori ke baad antarim vistaar 30 September 2026 tak mila tha; naye chakra ki pakki manzoori is jaanch me nahi mili.",
+    "excerptEn": "Samagra Shiksha is the integrated programme from pre-school to Class 12 — not a form-filling scheme for students; funds flow Centre to State to schools. After the 2021-22 to 2025-26 approval, an interim extension ran to 30 September 2026; firm approval of a new cycle was not found in this check.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>2018-19 me Sarva Shiksha Abhiyan, Rashtriya Madhyamik Shiksha Abhiyan aur Shikshak Shiksha ko milakar bani ye yojana NEP 2020 ke anusar <b>2021-22 se 2025-26</b> tak manzoor thi (kul parivyay ₹2,94,283.04 crore, kendra hissa ₹1,85,398.32 crore). Lok Sabha jawab (3 August 2026) ke anusar Vitt Mantralaya ne <b>1 April se 30 September 2026</b> tak antarim vistaar diya aur aage ki manzoori mulyankan ke baad hogi; Budget 2026-27 me ₹42,100 crore ka pravdhaan hai. <b>Chetaavni:</b> 30 September 2026 ke baad naye paanch-saala chakra ('Samagra Shiksha 3.0') ki pakki manzoori is jaanch me nahi mili — use manzoor kehna sahi nahi hoga. Vitt poshan aam taur par 60:40 (kendra:rajya), poorvottar/pahadi rajyon me 90:10 hai.</p>\n<h3>Isme kya-kya aata hai</h3><ul><li>Pre-primary/ECCE, buniyadi saksharta-ganit (NIPUN Bharat), school buniyadi dhancha (kaksha, shauchalay, paani, ramp).</li><li>Kasturba Gandhi Balika Vidyalaya, ladkiyon ke hostel, divyang bachcho ke liye samaveshi shiksha.</li><li>ICT lab/smart kaksha, vyavasayik shiksha, shikshak prashikshan (NISHTHA), RTE adhikar (uniform/pathya-pustak).</li><li>PM POSHAN (khana) aur PM SHRI (model school) isse alag yojanayein hain, inhe Samagra me na milayein.</li></ul>\n<h3>Chhatra/abhibhaavak ke liye</h3><ol><li>Koi vyaktigat form, shulk ya aay praman nahi hai; labh sarkari/sahayata prapt school ke dwara milta hai.</li><li>Uniform, pustak, cycle aadi ka vitran rajya ki varshik yojana (AWP&amp;B) se hota hai — samay aur vastu rajya-wise alag hoti hai, school se pakki karein.</li><li>School suvidha ki shikayat pehle school/SMC, phir block/jila shiksha karyalaya me likhit dein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Ise chhatravritti ya seedha paisa dene wali yojana samajhna.</li><li>'Samagra Shiksha 3.0 manzoor' kehna, jabki manzoori is jaanch me nahi mili.</li><li>Kul parivyay ko keval kendra ka paisa samajhna — usme rajya hissa bhi hai.</li></ul>\n<p>Sambandhit: <a href=\"/post/pm-poshan-mid-day-meal\">PM POSHAN Yojana</a>, <a href=\"/post/pm-shri-schools\">PM SHRI Schools</a>, <a href=\"/post/national-scholarship-portal\">National Scholarship Portal</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Lok Sabha jawab (3 August 2026) aur PIB se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Formed in 2018-19 by merging Sarva Shiksha Abhiyan, Rashtriya Madhyamik Shiksha Abhiyan and Teacher Education, the scheme was approved for <b>2021-22 to 2025-26</b> aligned to NEP 2020 (total outlay ₹2,94,283.04 crore, Central share ₹1,85,398.32 crore). Per the Lok Sabha reply of 3 August 2026, the Finance Ministry granted an <b>interim extension from 1 April to 30 September 2026</b>, with further approval after appraisal; Budget 2026-27 provides ₹42,100 crore. <b>Warning:</b> firm approval of a new five-year cycle ('Samagra Shiksha 3.0') after 30 September 2026 was not found in this check — do not call it approved. Funding is generally 60:40 (Centre:State), 90:10 for NE/Himalayan States.</p>\n<h3>What it covers</h3><ul><li>Pre-primary/ECCE, foundational literacy-numeracy (NIPUN Bharat), school infrastructure (classrooms, toilets, water, ramps).</li><li>Kasturba Gandhi Balika Vidyalayas, girls' hostels, inclusive education for children with disabilities.</li><li>ICT labs/smart classrooms, vocational education, teacher training (NISHTHA), RTE entitlements (uniforms/textbooks).</li><li>PM POSHAN (meals) and PM SHRI (exemplar schools) are separate schemes; do not merge them into Samagra.</li></ul>\n<h3>For students/parents</h3><ol><li>No individual form, fee or income proof; benefits come through the government/aided school.</li><li>Uniforms, books, cycles etc. follow the State annual plan (AWP&amp;B) — timing and items vary by State; confirm with the school.</li><li>School-facility complaints go first to school/SMC, then block/district education office, in writing.</li></ol>\n<h3>Common mistakes</h3><ul><li>Taking it as a scholarship or direct-cash scheme.</li><li>Calling 'Samagra Shiksha 3.0 approved' when approval was not found in this check.</li><li>Taking total outlay as Centre-only money — it includes the State share.</li></ul>\n<p>Related: <a href=\"/post/pm-poshan-mid-day-meal\">PM POSHAN</a>, <a href=\"/post/pm-shri-schools\">PM SHRI Schools</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Lok Sabha reply of 3 August 2026 and PIB.</p>",
+    "faqHi": [
+      [
+        "Samagra Shiksha ke liye form kahan bharein?",
+        "Koi vyaktigat form nahi hai. Paisa kendra se rajya hote hue schoolon tak jata hai; chhatra ko labh school ke dwara milta hai."
+      ],
+      [
+        "Kya Samagra Shiksha ka naya chakra manzoor ho gaya hai?",
+        "27 December 2026 tak naye paanch-saala chakra ki pakki manzoori is jaanch me nahi mili; antarim vistaar 30 September 2026 tak tha aur Budget 2026-27 me pravdhaan hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Where is the form for Samagra Shiksha?",
+        "There is no individual form. Funds flow Centre to State to schools; students benefit through the school."
+      ],
+      [
+        "Is the new Samagra Shiksha cycle approved?",
+        "Firm approval of a new five-year cycle was not found as of 27 December 2026; interim extension ran to 30 September 2026 with Budget 2026-27 provision."
+      ]
+    ]
+  },
+  "ews-praman-patra": {
+    "excerptHi": "EWS praman patra (Aay evam Parisampatti Praman Patra) keval unke liye hai jo SC/ST/OBC aarakshan me nahi aate. Parivar ki kul aay sabhi sroton se ₹8 lakh se kam aur sampatti seema ke andar honi chahiye. Ye ek vittiya varsh ke liye hota hai — purane saal ka praman patra kendriya bharti me nahi chalta.",
+    "excerptEn": "The EWS certificate (Income and Asset Certificate) is only for those not covered by SC/ST/OBC reservation. Family gross income from all sources must be below ₹8 lakh and assets within limits. It is valid for one financial year — an old year's certificate does not work in central recruitment.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>EWS 10% aarakshan ke niyam DoPT aadesh (31 January 2019) se chalte hain; aay seema <b>₹8 lakh</b> me badlaav is jaanch me nahi mila. UP me aavedan e-District/e-Sathi (esathi.up.gov.in) par Rajasva Vibhag ki <b>'Aay evam Parisampatti Praman Patra (EWS)'</b> seva se hota hai — aam aay praman patra wali seva na chunein. Shulk ki pakki official dar is jaanch me nahi mili, isliye yahan koi rakam pakki kehkar nahi di gayi — bhugtan screen par dikhne wala user charge hi dein aur raseed rakhein.</p>\n<h3>Patraata ki asal shartein</h3><ul><li>Aavedak SC, ST ya OBC aarakshan ke dayre me na ho — creamy layer wala OBC parivar bhi EWS nahi le sakta.</li><li>Parivar (aavedak, mata-pita, 18 se kam bhai-behen, jeevan-saathi, 18 se kam bachche) ki <b>kul aay sabhi sroton</b> (vetan, kheti, vyapaar, pesha) se pichhle vittiya varsh me <b>₹8 lakh se kam</b>. OBC-NCL se antar yahi hai: EWS me vetan aur kheti ki aay bhi judti hai.</li><li>Sampatti seema (koi ek bhi zyada ho to apatra): 5 acre ya zyada krishi bhoomi; 1,000 varg feet ya bada flat; adhisuchit nagar kshetra me 100 varg gaj ya bada plot; anya kshetra me 200 varg gaj ya bada plot.</li><li>Vaiddhata ek vittiya varsh (1 April-31 March); 2026-27 me banwaya praman patra 2025-26 ki aay par banta hai.</li></ul>\n<h3>Dastavej aur steps</h3><ol><li>esathi.up.gov.in par panjikaran karke sahi EWS seva chunein.</li><li>Aadhaar, niwas praman, aay dastavej/ghoshnapatra, bhoomi-sampatti vivaran aur photo upload karein (sahi suchi form me dikhti hai).</li><li>Tehsildar star se jaanch ke baad praman patra portal se download karein; kendriya naukri ke liye nirdharit Annexure-I format aur adhikrit adhikari ke hastakshar pakke karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Aam aay praman patra ko EWS praman patra samajhna.</li><li>Keval aavedak ki aay ginna, parivar ki nahi; sampatti seema bhool jana.</li><li>Purane vittiya varsh ka praman patra nayi bharti me lagana.</li></ul>\n<p>Sambandhit: <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>, <a href=\"/post/obc-non-creamy-layer-praman-patra\">OBC Non-Creamy Layer Praman Patra</a>, <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko DoPT aadesh (31 January 2019) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>EWS 10% reservation rules run under the DoPT order of 31 January 2019; no change to the <b>₹8 lakh</b> income limit was found in this check. In UP, apply on e-District/e-Sathi (esathi.up.gov.in) under the Revenue Department service <b>'Income and Asset Certificate (EWS)'</b> — do not pick the ordinary income certificate service. No firm official fee was verified in this check, so no amount is stated here as certain — pay only the user charge shown on the payment screen and keep the receipt.</p>\n<h3>Real eligibility conditions</h3><ul><li>Applicant must not be covered by SC, ST or OBC reservation — even a creamy-layer OBC family cannot take EWS.</li><li>Family (applicant, parents, siblings below 18, spouse, children below 18) <b>gross income from all sources</b> (salary, agriculture, business, profession) <b>below ₹8 lakh</b> in the previous financial year. This differs from OBC-NCL: salary and farm income count in EWS.</li><li>Asset limits (any one exceeded means ineligible): 5 acres or more agricultural land; flat of 1,000 sq ft or more; plot of 100 sq yards or more in notified municipal areas; 200 sq yards or more elsewhere.</li><li>Validity is one financial year (1 April-31 March); a certificate made in 2026-27 rests on 2025-26 income.</li></ul>\n<h3>Documents and steps</h3><ol><li>Register at esathi.up.gov.in and choose the correct EWS service.</li><li>Upload Aadhaar, residence proof, income documents/declaration, land-asset details and photograph (exact list shows in the form).</li><li>After Tehsildar-level verification, download from the portal; for central jobs confirm the prescribed Annexure-I format and authorised officer's signature.</li></ol>\n<h3>Common mistakes</h3><ul><li>Taking an ordinary income certificate as the EWS certificate.</li><li>Counting only the applicant's income, not the family's; forgetting the asset test.</li><li>Using a previous financial year's certificate in a new recruitment.</li></ul>\n<p>Related: <a href=\"/post/aay-praman-patra-up\">Income Certificate UP</a>, <a href=\"/post/obc-non-creamy-layer-praman-patra\">OBC Non-Creamy Layer Certificate</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the DoPT order of 31 January 2019.</p>",
+    "faqHi": [
+      [
+        "EWS praman patra kitne samay ke liye vaidh hota hai?",
+        "Ek vittiya varsh (1 April-31 March) ke liye. Har naye vittiya varsh me pichhle varsh ki aay par naya praman patra banwana padta hai."
+      ],
+      [
+        "Kya OBC parivar EWS praman patra le sakta hai?",
+        "Nahi. EWS keval unke liye hai jo SC/ST/OBC aarakshan me nahi aate; creamy layer wala OBC parivar bhi EWS nahi le sakta."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How long is an EWS certificate valid?",
+        "One financial year (1 April-31 March). A fresh certificate on the previous year's income is needed each financial year."
+      ],
+      [
+        "Can an OBC family take an EWS certificate?",
+        "No. EWS is only for those not covered by SC/ST/OBC reservation; even a creamy-layer OBC family cannot take it."
+      ]
+    ]
+  },
+  "obc-non-creamy-layer-praman-patra": {
+    "excerptHi": "OBC Non-Creamy Layer me ₹8 lakh seema EWS se alag tareeke se lagti hai: mata-pita ki aay lagatar 3 saal ₹8 lakh ya zyada ho tab creamy layer, aur vetan va krishi aay is ganana me nahi judti. Kendriya naukri ke liye jaati kendriya OBC suchi me honi chahiye, keval rajya suchi kaafi nahi.",
+    "excerptEn": "In OBC Non-Creamy Layer the ₹8 lakh limit works differently from EWS: creamy layer applies when parents' income is ₹8 lakh or more for 3 consecutive years, and salary plus agricultural income are not clubbed. For central jobs the caste must be on the Central OBC list; the State list alone is not enough.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>₹8 lakh seema 1 September 2017 se lagu hai (DoPT aadesh 13 September 2017); isme badlaav is jaanch me nahi mila. UP me aavedan e-Sathi/e-District se hota hai, Tehsildar jaanch ke baad jaari karta hai, aur form me <b>Bharat Sarkar (kendriya) ya Uttar Pradesh (rajya) format</b> chunna padta hai — galat format sabse aam galti hai. Shulk aur samay-seema ki pakki official dar is jaanch me nahi mili, isliye yahan rakam/din pakke kehkar nahi diye gaye — portal par dikhne wala charge dein, raseed rakhein.</p>\n<h3>Creamy layer kab lagta hai</h3><ul><li>Mata-pita ki kul aay <b>lagatar 3 vittiya varshon</b> me har saal ₹8 lakh ya zyada ho; is ganana me <b>vetan aur krishi bhoomi ki aay nahi judti</b> — vyapaar, pesha, kiraya, byaaj aadi judte hain. Ummeedwar ya jeevan-saathi ki apni aay nahi ginni jati.</li><li>Kuchh pad/sthiti par aay dekhe bina creamy layer lagta hai: samvaidhanik pad, mata-pita me se koi seedha bharti Group A adhikari, dono Group B (ya pita 40 saal se pehle Group A), sena me Colonel ya upar, aadi (DoPT aadesh 8 September 1993 ki suchi).</li><li>Vaiddhata par saaf baat: rajya upyog me samay-seema alag batayi jati hai, lekin kendriya bharti me aam taur par <b>vartamaan vittiya varsh me jaari</b> praman patra maanga jata hai — vigyapan me di gayi issue-date shart hi antim hai.</li></ul>\n<h3>Dastavej aur steps</h3><ol><li>esathi.up.gov.in par jaati praman patra seva chunein aur sahi format (kendriya/rajya) chunein.</li><li>Aadhaar, niwas praman, jaati ka purana praman/saboot, mata-pita ki aay aur seva vivaran, photo upload karein.</li><li>Jaanch ke baad praman patra download karke naam, jaati, format aur tareekh turant jaanchein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>₹8 lakh ko EWS ki tarah sabhi sroton aur ek saal se ginna.</li><li>Rajya suchi ki jaati se kendriya naukri me OBC daava karna.</li><li>Purana praman patra vigyapan ki tareekh-shart se bahar hone par bhi lagana.</li></ul>\n<p>Sambandhit: <a href=\"/post/jaati-praman-patra-up\">Jaati Praman Patra UP</a>, <a href=\"/post/ews-praman-patra\">EWS Praman Patra</a>, <a href=\"/post/aay-praman-patra-up\">Aay Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko DoPT aadeshon (8 September 1993, 13 September 2017) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>The ₹8 lakh limit applies from 1 September 2017 (DoPT order, 13 September 2017); no revision was found in this check. In UP, apply via e-Sathi/e-District; the Tehsildar issues after verification, and the form asks you to choose <b>Government of India (central) or Uttar Pradesh (State) format</b> — wrong format is the commonest mistake. No firm official fee/timeline was verified in this check, so no amount/days are stated here as certain — pay the charge shown on the portal and keep the receipt.</p>\n<h3>When creamy layer applies</h3><ul><li>Parents' gross income is ₹8 lakh or more in <b>each of 3 consecutive financial years</b>; <b>salary and agricultural-land income are not clubbed</b> in this calculation — business, profession, rent, interest etc. count. The candidate's or spouse's own income does not count.</li><li>Some posts/status attract creamy layer regardless of income: constitutional posts, either parent a directly recruited Group A officer, both parents Group B (or father Group A before age 40), Colonel and above in the Armed Forces, etc. (DoPT order of 8 September 1993 schedule).</li><li>On validity, plainly: State-use periods are cited differently, but central recruitments normally require a certificate <b>issued in the current financial year</b> — the advertisement's issue-date condition is final.</li></ul>\n<h3>Documents and steps</h3><ol><li>Choose the caste certificate service at esathi.up.gov.in and select the correct format (central/State).</li><li>Upload Aadhaar, residence proof, old caste certificate/proof, parents' income and service details, photograph.</li><li>After verification, download and immediately check name, caste, format and date.</li></ol>\n<h3>Common mistakes</h3><ul><li>Counting ₹8 lakh like EWS — all sources, one year.</li><li>Claiming central OBC reservation with a State-list caste.</li><li>Using an old certificate outside the advertisement's date window.</li></ul>\n<p>Related: <a href=\"/post/jaati-praman-patra-up\">Caste Certificate UP</a>, <a href=\"/post/ews-praman-patra\">EWS Certificate</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against DoPT orders of 8 September 1993 and 13 September 2017.</p>",
+    "faqHi": [
+      [
+        "OBC-NCL me ₹8 lakh seema kaise lagti hai?",
+        "Mata-pita ki aay lagatar 3 saal har saal ₹8 lakh ya zyada ho tab creamy layer lagta hai; vetan aur krishi aay is ganana me nahi judti."
+      ],
+      [
+        "Kendriya naukri ke liye rajya OBC praman patra chalega kya?",
+        "Keval tab jab jaati kendriya OBC suchi me ho aur praman patra kendriya format me ho. Form bharte samay Bharat Sarkar format chunein aur vigyapan ki tareekh-shart dekhein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "How does the ₹8 lakh limit work in OBC-NCL?",
+        "Creamy layer applies when parents' income is ₹8 lakh or more in each of 3 consecutive years; salary and agricultural income are not clubbed."
+      ],
+      [
+        "Will a State OBC certificate work for a central job?",
+        "Only if the caste is on the Central OBC list and the certificate is in central format. Choose the Government of India format and check the advertisement's date condition."
+      ]
+    ]
+  },
+  "vivah-panjikaran-up": {
+    "excerptHi": "UP me vivah panjikaran nagar palika se nahi, Stamp evam Panjikaran Vibhag ke igrsup.gov.in portal se hota hai aur Sub-Registrar karyalaya me poora hota hai. UP Vivah Panjikaran Niyamavali 2017 ke anusar shulk vivah ke 1 saal ke andar ₹10 hai, uske baad har saal ke vilamb par ₹50.",
+    "excerptEn": "Marriage registration in UP is not through the municipality but on the Stamp and Registration Department portal igrsup.gov.in, completed at the Sub-Registrar office. Under the UP Marriage Registration Rules 2017 the fee is ₹10 within one year of marriage, then ₹50 per year of delay.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>UP me vivah panjikaran <b>UP Vivah Panjikaran Niyamavali, 2017</b> ke tahat hota hai; portal <b>igrsup.gov.in</b> par 'Vivah Panjikaran' seva hai aur Vivah Panjikaran Adhikari jile ka Sub-Registrar hota hai. Shulk (Niyam 8): vivah ke <b>1 saal ke andar ₹10</b>, uske baad <b>har saal ke vilamb par ₹50</b> (2 saal par ₹100, 3 saal par ₹150 aadi). <b>Chetaavni:</b> purani 1973 niyamavali ke ₹2/₹4 wale aankde ab vartamaan shulk ke roop me na maanein; bhugtan screen par dikhne wali rakam hi dein aur raseed rakhein. Panjikaran pehle se hue vivah ka hota hai — ye Special Marriage Act wali 'court marriage' (30 din notice) se alag hai.</p>\n<h3>Shartein aur dastavej</h3><ul><li>Vivah ke samay var ki umar kam se kam 21 saal aur vadhu ki 18 saal (jahan Hindu Vivah Adhiniyam lagu ho).</li><li>Dono ke Aadhaar (2017 niyamon me anivarya; Aadhaar se juda mobile OTP ke liye taaza rakhein), umar praman (matric praman patra/janm praman patra/passport), UP niwas praman (isse Sub-Registrar karyalaya tay hota hai).</li><li>Dono ki alag aur saath ki photo, vivah ka saboot (nimantran card/photo), shapath patra, 2 gawahon ke pehchan-pata praman; punarvivah ho to talaak aadesh ya pehle jeevan-saathi ka mrityu praman patra.</li></ul>\n<h3>Steps</h3><ol><li>igrsup.gov.in par Vivah Panjikaran me naya aavedan karke panjikaran/mobile OTP se login karein.</li><li>Var, vadhu, vivah sthan-tareekh aur 2 gawahon ka vivaran bharein, dastavej upload karein, form lock karke shulk online dein.</li><li>Chune hue Sub-Registrar karyalaya me dono jeevan-saathi, 2 gawah aur mool dastavej lekar jayein (portal nirdesh me samay-seema dekhein).</li><li>Praman patra sankhya se online satyaapan bhi ho sakta hai; naam/tareekh turant jaanchein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Nagar palika ya e-District jaana, jabki seva IGRSUP par hai.</li><li>Aadhaar mobile purana hone se OTP na aana; ek jeevan-saathi ya gawah ka anupasthit rehna.</li><li>Naam/janm tareekh me dastavejon ke beech antar.</li></ul>\n<p>Sambandhit: <a href=\"/post/janm-praman-patra\">Janm Praman Patra</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>, <a href=\"/post/niwas-praman-patra-up\">Niwas Praman Patra UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko UP Vivah Panjikaran Niyamavali 2017 (igrsup.gov.in) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Marriage registration in UP runs under the <b>UP Marriage Registration Rules, 2017</b>; the service is 'Vivah Panjikaran' on <b>igrsup.gov.in</b> and the Marriage Registration Officer is the district Sub-Registrar. Fee (Rule 8): <b>₹10 within 1 year</b> of marriage, then <b>₹50 per year of delay</b> (₹100 after 2 years, ₹150 after 3, and so on). <b>Warning:</b> do not treat the old 1973 rules' ₹2/₹4 figures as the current fee; pay the amount shown on the payment screen and keep the receipt. This registers an already-solemnised marriage — separate from Special Marriage Act 'court marriage' (30-day notice).</p>\n<h3>Conditions and documents</h3><ul><li>Groom at least 21 and bride at least 18 at marriage (where the Hindu Marriage Act applies).</li><li>Aadhaar of both (compulsory under the 2017 Rules; keep the Aadhaar-linked mobile updated for OTP), age proof (matriculation/birth certificate/passport), UP residence proof (decides the Sub-Registrar office).</li><li>Individual and joint photographs, marriage proof (invitation card/photos), affidavits, ID/address proof of 2 witnesses; divorce decree or previous spouse's death certificate if remarriage.</li></ul>\n<h3>Steps</h3><ol><li>Start a new application under Vivah Panjikaran at igrsup.gov.in and log in with registration/mobile OTP.</li><li>Fill groom, bride, marriage place/date and 2 witnesses, upload documents, lock the form and pay online.</li><li>Visit the chosen Sub-Registrar office with both spouses, 2 witnesses and originals (check the portal's time limit).</li><li>The certificate can be verified online by number; check names/dates immediately.</li></ol>\n<h3>Common mistakes</h3><ul><li>Going to the municipality or e-District when the service is on IGRSUP.</li><li>OTP failing due to an old Aadhaar mobile; one spouse or witness absent.</li><li>Name/date-of-birth mismatch across documents.</li></ul>\n<p>Related: <a href=\"/post/janm-praman-patra\">Birth Certificate</a>, <a href=\"/post/aadhaar-update\">Aadhaar Update</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the UP Marriage Registration Rules 2017 (igrsup.gov.in).</p>",
+    "faqHi": [
+      [
+        "UP me vivah panjikaran ka shulk kitna hai?",
+        "2017 niyamavali ke anusar vivah ke 1 saal ke andar ₹10, uske baad har saal ke vilamb par ₹50. Bhugtan screen ki rakam hi antim hai, raseed rakhein."
+      ],
+      [
+        "Vivah panjikaran kahan hota hai — nagar palika ya Sub-Registrar?",
+        "Stamp evam Panjikaran Vibhag ke igrsup.gov.in portal par aavedan hota hai aur Sub-Registrar karyalaya me dono jeevan-saathi va 2 gawahon ke saath poora hota hai."
+      ]
+    ],
+    "faqEn": [
+      [
+        "What is the marriage registration fee in UP?",
+        "Under the 2017 Rules, ₹10 within one year of marriage, then ₹50 per year of delay. The payment-screen amount is final; keep the receipt."
+      ],
+      [
+        "Where is marriage registered — municipality or Sub-Registrar?",
+        "Apply on the Stamp and Registration Department portal igrsup.gov.in and complete it at the Sub-Registrar office with both spouses and 2 witnesses."
+      ]
+    ]
+  },
+  "mrityu-praman-patra-up": {
+    "excerptHi": "Mrityu ka panjikaran mrityu wale sthan ke Registrar ke paas 21 din ke andar muft hota hai aur pehla praman patra panjikaran ke 7 din ke andar milna chahiye. 1 October 2026 se 2 saal se zyada deri par Judicial Magistrate First Class ka aadesh chahiye. UP me seva CRS portal dc.crsorgi.gov.in par hai.",
+    "excerptEn": "Death registration with the Registrar of the place of death is free within 21 days, and the first certificate should be given within 7 days of registration. From 1 October 2026, delay beyond 2 years needs a Judicial Magistrate First Class order. In UP the service is on the CRS portal dc.crsorgi.gov.in.",
+    "hi": "<h3>Taaza sthiti (27 December 2026)</h3><p>Janm-Mrityu Panjikaran Adhiniyam, 1969 ke tahat mrityu ki soochna <b>mrityu wale sthan</b> (sthayi nivaas nahi) ke Registrar ko <b>21 din ke andar</b> deni hoti hai; is avadhi me panjikaran aur pehla praman patra <b>muft</b> hai aur praman patra panjikaran poora hone ke <b>7 din ke andar</b> milna chahiye (2023 sanshodhan). UP me janm-mrityu seva e-Nagar Sewa se hatkar rashtriya <b>CRS portal (dc.crsorgi.gov.in)</b> par hai. <b>Naya niyam:</b> 2026 sanshodhan <b>1 October 2026</b> se lagu hai — 2 saal se zyada deri par Judicial Magistrate First Class ka aadesh chahiye. Vilamb shulk ki pakki UP dar is jaanch me official roop se nahi mili, isliye yahan rakam pakki kehkar nahi di gayi — Registrar/portal se pakki karke raseed lein.</p>\n<h3>Deri ho jaye to kya hota hai</h3><ul><li>22-30 din: Registrar ke paas nirdharit vilamb shulk ke saath panjikaran.</li><li>31 din-1 saal: Jila Registrar ki likhit anumati, swaghoshna dastavej aur shulk.</li><li>1-2 saal: DM/SDM/adhikrit Executive Magistrate ka aadesh, jaanch ke baad.</li><li>2 saal se zyada: <b>Judicial Magistrate First Class</b> ka aadesh (1 October 2026 se).</li></ul>\n<h3>Dastavej aur steps</h3><ol><li>Aspatal me mrityu ho to sansthan soochna deta hai aur kaaran praman patra (MCCD) ki prati nikat sambandhi ko muft milni chahiye; ghar par mrityu ho to parivar 21 din ke andar CRS par online ya sthaniya Registrar (gram panchayat/nagar nikay) ko soochna de.</li><li>Mritak ka Aadhaar/pehchan-pata praman, soochna dene wale ka pehchan praman, maange jaane par antim sanskar saboot rakhein; deri ke mamle me deri ka kaaran batane wali ghoshna aur magistrate aadesh (1 saal se zyada par) lagega.</li><li>Panjikaran ke baad praman patra download/lekar naam, tareekh aur sthan turant jaanchein; galti ho to Registrar se sudhaar ki prakriya turant shuru karein.</li></ol>\n<h3>Aam galtiyaan</h3><ul><li>Nivaas jile me aavedan karna, jabki panjikaran mrityu sthan par hota hai.</li><li>Band ho chuki e-Nagar Sewa seva par samay barbaad karna.</li><li>21 din, 1 saal aur 2 saal ki seemayein paar karke prakriya kathin banana; bina raseed agent ko paisa dena.</li></ul>\n<p>Sambandhit: <a href=\"/post/janm-praman-patra\">Janm Praman Patra</a>, <a href=\"/post/vivah-panjikaran-up\">Vivah Panjikaran UP</a>, <a href=\"/post/ration-card-up\">Ration Card UP</a>.</p>\n<p><b>Satyaapan:</b> Ye jaankari 27 December 2026 ko Janm-Mrityu Panjikaran Adhiniyam aur 2023/2026 sanshodhanon (1 October 2026 se lagu) se milakar taaza ki gayi hai.</p>",
+    "en": "<h3>Latest status (27 December 2026)</h3><p>Under the Registration of Births and Deaths Act, 1969, a death must be reported to the Registrar of the <b>place of death</b> (not permanent residence) <b>within 21 days</b>; registration and the first certificate are <b>free</b> in this period and the certificate should be given <b>within 7 days</b> of completed registration (2023 amendment). In UP, birth-death services have moved from e-Nagar Sewa to the national <b>CRS portal (dc.crsorgi.gov.in)</b>. <b>New rule:</b> the 2026 amendment is in force from <b>1 October 2026</b> — delay beyond 2 years needs a Judicial Magistrate First Class order. No firm official UP late-fee rate was verified in this check, so no amount is stated here as certain — confirm with the Registrar/portal and take a receipt.</p>\n<h3>If you are late</h3><ul><li>22-30 days: registration with the Registrar on prescribed late fee.</li><li>31 days-1 year: District Registrar's written permission, self-attested document and fee.</li><li>1-2 years: DM/SDM/authorised Executive Magistrate order after verification.</li><li>More than 2 years: <b>Judicial Magistrate First Class</b> order (from 1 October 2026).</li></ul>\n<h3>Documents and steps</h3><ol><li>For a hospital death the institution reports it and a copy of the cause-of-death certificate (MCCD) should be given free to the nearest relative; for a home death the family reports within 21 days online on CRS or to the local Registrar (gram panchayat/municipal body).</li><li>Keep the deceased's Aadhaar/ID and address proof, informant's ID, cremation/burial proof where asked; late cases need a declaration explaining delay and a magistrate order (beyond 1 year).</li><li>After registration, download/collect the certificate and immediately check name, date and place; start correction with the Registrar at once if wrong.</li></ol>\n<h3>Common mistakes</h3><ul><li>Applying in the residence district when registration is at the place of death.</li><li>Wasting time on the stopped e-Nagar Sewa service.</li><li>Crossing the 21-day, 1-year and 2-year limits and making the process harder; paying agents without receipt.</li></ul>\n<p>Related: <a href=\"/post/janm-praman-patra\">Birth Certificate</a>, <a href=\"/post/vivah-panjikaran-up\">Marriage Registration UP</a>.</p>\n<p><b>Verification:</b> Updated on 27 December 2026 against the Registration of Births and Deaths Act and its 2023/2026 amendments (in force 1 October 2026).</p>",
+    "faqHi": [
+      [
+        "Mrityu praman patra kitne din me banwana chahiye?",
+        "Mrityu ke 21 din ke andar panjikaran muft hai aur pehla praman patra panjikaran ke 7 din ke andar milna chahiye. Deri badhne par anumati/magistrate aadesh ki shart judti jati hai."
+      ],
+      [
+        "2 saal se zyada purani mrityu ka panjikaran kaise hoga?",
+        "1 October 2026 se 2 saal se zyada deri par Judicial Magistrate First Class ka aadesh chahiye, jaanch aur shulk ke saath. Aavedan mrityu sthan ke Registrar se shuru karein."
+      ]
+    ],
+    "faqEn": [
+      [
+        "Within how many days should a death certificate be made?",
+        "Registration within 21 days of death is free and the first certificate should be given within 7 days of registration. Longer delay adds permission/magistrate-order conditions."
+      ],
+      [
+        "How is a death older than 2 years registered?",
+        "From 1 October 2026, delay beyond 2 years needs a Judicial Magistrate First Class order, with verification and fee. Start with the Registrar of the place of death."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { var d = D[p.id]; if (!d) return;
+    p.body.hi += '\n' + d.hi; p.body.en += '\n' + d.en;
+    if (d.excerptHi) { p.excerpt.hi = d.excerptHi; p.excerpt.en = d.excerptEn; }
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(d.faqHi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(d.faqEn);
+    p.meta.seo.verified = '2026-12-27';
+  });
+})();
+
+/* SEO-FIX-RUN32 (27 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en + batch-10 ki 10 posts par teesra FAQ. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, upload pending. */
+(function () {
+  var F = {
+  "aadhaar-pvc-card-order": {
+    "hi": [
+      [
+        "Aadhaar PVC card kya hai?",
+        "Ye wallet me rakhne layak mazboot plastic Aadhaar card hai, jo UIDAI ke myAadhaar portal se online order hota hai."
+      ],
+      [
+        "PVC card order karne ki fees kitni hai?",
+        "Post ke anusar fees ₹75 dikhayi gayi hai; order karte samay myAadhaar portal par vartaman fees pakki kar lein."
+      ],
+      [
+        "PVC card kahan se order karein?",
+        "UIDAI ke myAadhaar portal se ghar baithe online order karein; kisi teesri website ko paisa na dein."
+      ]
+    ],
+    "en": [
+      [
+        "What is an Aadhaar PVC card?",
+        "It is a durable wallet-size plastic Aadhaar card ordered online from UIDAI's myAadhaar portal."
+      ],
+      [
+        "What is the fee to order a PVC card?",
+        "The fee shown is ₹75; confirm the current fee on the myAadhaar portal while ordering."
+      ],
+      [
+        "Where should I order the PVC card from?",
+        "Order online from home on UIDAI's myAadhaar portal; do not pay any third-party website."
+      ]
+    ]
+  },
+  "national-savings-certificate-nsc-2026": {
+    "hi": [
+      [
+        "NSC kitne saal ki yojana hai?",
+        "National Savings Certificate 5 saal ka praman-patra hai, jo post office se milta hai."
+      ],
+      [
+        "NSC ka byaj kab milta hai?",
+        "Byaj har saal judta hai aur maturity par ek saath milta hai."
+      ],
+      [
+        "NSC ki vartaman byaj dar kya hai?",
+        "Dar samay-samay par badalti hai, isliye khata kholne se pehle official site par vartaman dar check karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is the term of NSC?",
+        "The National Savings Certificate is a 5-year certificate available at post offices."
+      ],
+      [
+        "When is NSC interest paid?",
+        "Interest accrues every year and is paid together at maturity."
+      ],
+      [
+        "What is the current NSC interest rate?",
+        "Rates change from time to time, so check the current rate on the official site before opening."
+      ]
+    ]
+  },
+  "kisan-vikas-patra-kvp-2026": {
+    "hi": [
+      [
+        "KVP me rakam kab dugni hoti hai?",
+        "Kisan Vikas Patra me jama rakam maturity par dugni hoti hai."
+      ],
+      [
+        "Dugna hone me kitna samay lagta hai?",
+        "Avadhi khata kholte samay ki byaj dar par nirbhar karti hai, isliye vartaman dar official site par check karein."
+      ],
+      [
+        "KVP kahan se khulta hai?",
+        "Ye post office ki bachat yojana hai; khata kholne se pehle vartaman dar aur shartein official site par pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "When does money double in KVP?",
+        "In Kisan Vikas Patra the deposit doubles at maturity."
+      ],
+      [
+        "How long does doubling take?",
+        "The period depends on the interest rate at account opening, so check the current rate on the official site."
+      ],
+      [
+        "Where is KVP opened?",
+        "It is a post office savings scheme; confirm the current rate and terms on the official site before opening."
+      ]
+    ]
+  },
+  "senior-citizens-savings-scheme-scss-2026": {
+    "hi": [
+      [
+        "SCSS ke liye umr kitni honi chahiye?",
+        "60 saal ya usse adhik umr ke log SCSS khata khol sakte hain."
+      ],
+      [
+        "SCSS me byaj kab milta hai?",
+        "Ek-mushth jama par har timahi (quarterly) byaj milta hai."
+      ],
+      [
+        "SCSS ki avadhi kitni hai?",
+        "Avadhi 5 saal hai; vartaman dar official site par check karein."
+      ]
+    ],
+    "en": [
+      [
+        "What age is needed for SCSS?",
+        "People aged 60 or above can open an SCSS account."
+      ],
+      [
+        "When is SCSS interest paid?",
+        "Quarterly interest is paid on the lump-sum deposit."
+      ],
+      [
+        "What is the SCSS term?",
+        "The term is 5 years; check the current rate on the official site."
+      ]
+    ]
+  },
+  "post-office-recurring-deposit-rd-2026": {
+    "hi": [
+      [
+        "Post Office RD kaise kaam karta hai?",
+        "Har mahine nishchit kist jama karke 5 saal me ek badi rakam jodi ja sakti hai."
+      ],
+      [
+        "RD ki avadhi kitni hai?",
+        "Post Office RD ki avadhi 5 saal hai."
+      ],
+      [
+        "RD ki vartaman byaj dar kya hai?",
+        "Dar badalti rehti hai, isliye khata kholne se pehle official site par vartaman dar check karein."
+      ]
+    ],
+    "en": [
+      [
+        "How does Post Office RD work?",
+        "A fixed monthly instalment builds a lump sum over 5 years."
+      ],
+      [
+        "What is the RD term?",
+        "The Post Office RD term is 5 years."
+      ],
+      [
+        "What is the current RD interest rate?",
+        "Rates change, so check the current rate on the official site before opening an account."
+      ]
+    ]
+  },
+  "income-tax-return-itr-e-filing-2026": {
+    "hi": [
+      [
+        "ITR kahan bharein?",
+        "Aaykar vibhag ke official e-filing portal par ghar baithe muft me ITR bhara ja sakta hai."
+      ],
+      [
+        "ITR bharte samay kya dhyaan dein?",
+        "Sahi form chunein aur pehle se bhari jaankari dhyaan se jaanchein."
+      ],
+      [
+        "E-verify kyun zaroori hai?",
+        "Return bharne ke baad samay par e-verify zaroor karein, varna return poora nahi maana jaata."
+      ]
+    ],
+    "en": [
+      [
+        "Where should I file ITR?",
+        "ITR can be filed free of cost from home on the Income Tax Department's official e-filing portal."
+      ],
+      [
+        "What should I check while filing?",
+        "Choose the right form and carefully check the pre-filled details."
+      ],
+      [
+        "Why is e-verification necessary?",
+        "E-verify in time after filing, otherwise the return is not treated as complete."
+      ]
+    ]
+  },
+  "pm-krishi-sinchai-yojana-per-drop-more-crop": {
+    "hi": [
+      [
+        "Drip-sprinkler par kitni subsidy milti hai?",
+        "Chhote aur seemant kisaanon ko micro-irrigation par 55% aur anya kisaanon ko 45% sahayata milti hai."
+      ],
+      [
+        "Per Drop More Crop kya hai?",
+        "Ye PM Krishi Sinchai Yojana ka hissa hai jisme drip-sprinkler jaise micro-irrigation par sahayata milti hai."
+      ],
+      [
+        "Aavedan se pehle kya jaanchein?",
+        "Yogyata, dastavej aur aavedan ka sahi tarika post me diye official link se pakka karein."
+      ]
+    ],
+    "en": [
+      [
+        "How much subsidy is given for drip-sprinkler?",
+        "Small and marginal farmers get 55% and other farmers 45% assistance for micro-irrigation."
+      ],
+      [
+        "What is Per Drop More Crop?",
+        "It is the part of PM Krishi Sinchai Yojana that assists micro-irrigation like drip and sprinkler."
+      ],
+      [
+        "What should I check before applying?",
+        "Confirm eligibility, documents and the correct application method from the official link in this post."
+      ]
+    ]
+  },
+  "paramparagat-krishi-vikas-yojana-jaivik-kheti": {
+    "hi": [
+      [
+        "PKVY me kitni sahayata milti hai?",
+        "Jaivik kheti par 3 saal me Rs 31,500 prati hectare sahayata ka pravdhaan hai."
+      ],
+      [
+        "Sahayata kaise milti hai?",
+        "Cluster ke zariye sahayata, prashikshan aur PGS pramanikaran milta hai."
+      ],
+      [
+        "PKVY kis ke liye hai?",
+        "Jaivik kheti apnane wale kisaanon ke liye hai; shartein official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "How much assistance does PKVY give?",
+        "Rs 31,500 per hectare over 3 years for organic farming."
+      ],
+      [
+        "How is the assistance given?",
+        "Assistance, training and PGS certification are given through clusters."
+      ],
+      [
+        "Who is PKVY for?",
+        "Farmers adopting organic farming; confirm the conditions from the official link."
+      ]
+    ]
+  },
+  "day-nrlm-mahila-swayam-sahayata-samooh": {
+    "hi": [
+      [
+        "DAY-NRLM kya hai?",
+        "Deendayal Antyodaya Yojana ke tahat grameen mahilayein swaym sahayata samooh (SHG) se jud sakti hain."
+      ],
+      [
+        "SHG se judne se kya labh hai?",
+        "Bachat, bank rin aur aajeevika ke mauke se judna aasan hota hai."
+      ],
+      [
+        "Samooh se kaise judein?",
+        "Post me diya tarika padhein aur sthaniya aajeevika mission se sampark karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is DAY-NRLM?",
+        "Under Deendayal Antyodaya Yojana, rural women can join self-help groups (SHGs)."
+      ],
+      [
+        "What is the benefit of joining an SHG?",
+        "It helps access savings, bank credit and livelihood opportunities."
+      ],
+      [
+        "How do I join a group?",
+        "Read the method in this post and contact the local livelihood mission."
+      ]
+    ]
+  },
+  "mission-shakti-mahila-suraksha-sashaktikaran": {
+    "hi": [
+      [
+        "Mission Shakti kya hai?",
+        "Mahila suraksha aur sashaktikaran ke liye Sambal aur Samarthya hisso wali yojana hai."
+      ],
+      [
+        "Turant madad ke liye helpline kya hai?",
+        "Mahila helpline 181 hai; One Stop Centre se bhi madad milti hai."
+      ],
+      [
+        "Mission Shakti me kya suvidhayein milti hain?",
+        "Turant madad, aashray, helpline aur sashaktikaran ki suvidhayein milti hain."
+      ]
+    ],
+    "en": [
+      [
+        "What is Mission Shakti?",
+        "A scheme for women's safety and empowerment with Sambal and Samarthya parts."
+      ],
+      [
+        "What is the helpline for immediate help?",
+        "The women helpline is 181; help is also available at One Stop Centres."
+      ],
+      [
+        "What facilities does Mission Shakti provide?",
+        "Immediate help, shelter, helpline and empowerment facilities."
+      ]
+    ]
+  },
+  "nikshay-poshan-yojana-tb-poshan-sahayata": {
+    "hi": [
+      [
+        "Nikshay Poshan me kitna paisa milta hai?",
+        "TB mareez ko ilaaj ki poori avadhi tak har mahine Rs 1,000 poshan sahayata milti hai."
+      ],
+      [
+        "Paisa kaise milta hai?",
+        "Ni-kshay portal par panjikaran ke baad DBT se seedha khate me milta hai."
+      ],
+      [
+        "Kya alag se form bharna padta hai?",
+        "Nahi, alag se form nahi bharna padta; panjikaran ilaaj ke saath hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much does Nikshay Poshan pay?",
+        "TB patients get Rs 1,000 per month nutrition support for the full treatment period."
+      ],
+      [
+        "How is the money paid?",
+        "By DBT directly to the account after registration on the Ni-kshay portal."
+      ],
+      [
+        "Is a separate form needed?",
+        "No, no separate form is needed; registration happens with treatment."
+      ]
+    ]
+  },
+  "ssc-cpo-bharti": {
+    "hi": [
+      [
+        "SSC CPO se kaun sa pad milta hai?",
+        "Delhi Police aur CAPF (BSF, CISF, CRPF, ITBP, SSB) me Sub Inspector bante hain."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band hai; naya notification aane par hi aavedan hoga."
+      ],
+      [
+        "Aavedan kahan karein?",
+        "Notification aane par ssc.gov.in par aavedan karein."
+      ]
+    ],
+    "en": [
+      [
+        "Which post does SSC CPO recruit for?",
+        "Sub Inspector in Delhi Police and CAPFs (BSF, CISF, CRPF, ITBP, SSB)."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle is closed; apply only when the new notification arrives."
+      ],
+      [
+        "Where should I apply?",
+        "Apply on ssc.gov.in when the notification comes."
+      ]
+    ]
+  },
+  "upsc-nda-bharti": {
+    "hi": [
+      [
+        "NDA form ki antim tithi kya thi?",
+        "NDA aur Naval Academy Pariksha (I) 2027 ki antim tithi 24 December 2026 shaam 6 baje thi, form ab band hai."
+      ],
+      [
+        "NDA ke liye yogyata kya hai?",
+        "12vi ke baad Army, Navy aur Air Force officer entry ke liye ye pariksha hai."
+      ],
+      [
+        "Agla vigyapan kahan dekhein?",
+        "Agla vigyapan upsconline.nic.in par dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "What was the NDA form last date?",
+        "For NDA and Naval Academy Examination (I) 2027 it was 24 December 2026, 6 PM; applications are now closed."
+      ],
+      [
+        "Who can apply for NDA?",
+        "It is officer entry to Army, Navy and Air Force after Class 12."
+      ],
+      [
+        "Where will the next notification come?",
+        "Watch upsconline.nic.in for the next notification."
+      ]
+    ]
+  },
+  "upsc-cds-bharti": {
+    "hi": [
+      [
+        "CDS form ki antim tithi kya thi?",
+        "Combined Defence Services (I) 2027 ki antim tithi 24 December 2026 shaam 6 baje thi, form ab band hai."
+      ],
+      [
+        "CDS se kahan entry milti hai?",
+        "Graduation ke baad IMA, INA, AFA aur OTA officer entry milti hai."
+      ],
+      [
+        "Agla vigyapan kahan dekhein?",
+        "Agla vigyapan upsconline.nic.in par dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "What was the CDS form last date?",
+        "For Combined Defence Services (I) 2027 it was 24 December 2026, 6 PM; applications are now closed."
+      ],
+      [
+        "Where does CDS give entry?",
+        "IMA, INA, AFA and OTA officer entry after graduation."
+      ],
+      [
+        "Where will the next notification come?",
+        "Watch upsconline.nic.in for the next notification."
+      ]
+    ]
+  },
+  "afcat-bharti": {
+    "hi": [
+      [
+        "AFCAT se kaun se officer bante hain?",
+        "Vayu Sena me Flying Branch aur Ground Duty (Technical/Non-Technical) officer bante hain."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band hai; naya notification aane par aavedan hoga."
+      ],
+      [
+        "Aavedan kahan karein?",
+        "Notification aane par official portal par aavedan karein."
+      ]
+    ],
+    "en": [
+      [
+        "Which officers does AFCAT recruit?",
+        "Flying Branch and Ground Duty (Technical/Non-Technical) officers for the Air Force."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle is closed; apply when the new notification arrives."
+      ],
+      [
+        "Where should I apply?",
+        "Apply on the official portal when the notification comes."
+      ]
+    ]
+  },
+  "indian-coast-guard-navik-bharti": {
+    "hi": [
+      [
+        "Navik GD ke liye yogyata kya hai?",
+        "Navik (General Duty) ke liye 12vi Physics-Ganit chahiye."
+      ],
+      [
+        "Navik DB ke liye yogyata kya hai?",
+        "Navik (Domestic Branch) ke liye 10vi chahiye."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band hai; naya notification official site par dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "What is the eligibility for Navik GD?",
+        "Navik (General Duty) needs Class 12 with Physics-Maths."
+      ],
+      [
+        "What is the eligibility for Navik DB?",
+        "Navik (Domestic Branch) needs Class 10."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle is closed; watch the official site for the new notification."
+      ]
+    ]
+  },
+  "rrb-je-bharti": {
+    "hi": [
+      [
+        "RRB JE me kaun se pad hote hain?",
+        "Junior Engineer aur Depot Material Superintendent padon par bharti hoti hai."
+      ],
+      [
+        "Yogyata kya chahiye?",
+        "Diploma/degree yogyata chahiye; vivaran vigyapan me hota hai."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band hai; naya CEN aane par rrbapply.gov.in par aavedan karein."
+      ]
+    ],
+    "en": [
+      [
+        "Which posts does RRB JE recruit?",
+        "Junior Engineer and Depot Material Superintendent posts."
+      ],
+      [
+        "What qualification is needed?",
+        "Diploma/degree qualification; details are in the advertisement."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle is closed; apply on rrbapply.gov.in when the new CEN arrives."
+      ]
+    ]
+  },
+  "india-post-gds-bharti": {
+    "hi": [
+      [
+        "GDS me chayan kaise hota hai?",
+        "10vi ke ankon ki merit se chayan hota hai, likhit pariksha nahi hoti."
+      ],
+      [
+        "GDS me kaun se pad hote hain?",
+        "BPM, ABPM aur Dak Sevak pad hote hain."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle schedule ka form band hai; naya notification official portal par dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "How is GDS selection done?",
+        "By Class 10 marks merit, with no written exam."
+      ],
+      [
+        "Which posts are in GDS?",
+        "BPM, ABPM and Dak Sevak posts."
+      ],
+      [
+        "Is the form open now?",
+        "The last schedule is closed; watch the official portal for the new notification."
+      ]
+    ]
+  },
+  "sbi-po-bharti": {
+    "hi": [
+      [
+        "SBI PO me chayan kaise hota hai?",
+        "Prelims, mains aur interview hote hain."
+      ],
+      [
+        "Yogyata kya chahiye?",
+        "Graduation yogyata chahiye; vivaran vigyapan me hota hai."
+      ],
+      [
+        "Kya abhi form khula hai?",
+        "Pichhle cycle ka form band hai; naya vigyapan SBI careers page par dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "How is SBI PO selection done?",
+        "Through prelims, mains and interview."
+      ],
+      [
+        "What qualification is needed?",
+        "Graduation; details are in the advertisement."
+      ],
+      [
+        "Is the form open now?",
+        "The last cycle is closed; watch the SBI careers page for the new advertisement."
+      ]
+    ]
+  },
+  "lic-aao-bharti": {
+    "hi": [
+      [
+        "LIC AAO kya pad hai?",
+        "Ye beema kshetra ka adhikari pad hai, jisme Generalist aur Specialist stream hote hain."
+      ],
+      [
+        "Yogyata kya chahiye?",
+        "Graduation yogyata chahiye; vivaran notification me hota hai."
+      ],
+      [
+        "Kya naya notification aaya hai?",
+        "Abhi naya notification nahi aaya hai; licindia.in ke careers section par nazar rakhein."
+      ]
+    ],
+    "en": [
+      [
+        "What is the LIC AAO post?",
+        "An officer post in the insurance sector with Generalist and Specialist streams."
+      ],
+      [
+        "What qualification is needed?",
+        "Graduation; details are in the notification."
+      ],
+      [
+        "Has a new notification come?",
+        "No new notification is out yet; watch the careers section of licindia.in."
+      ]
+    ]
+  },
+  "fci-bharti": {
+    "hi": [
+      [
+        "FCI me kaun se padon par bharti hoti hai?",
+        "Manager (Category II) aur Assistant Grade III (Category III) padon par bharti hoti hai."
+      ],
+      [
+        "Kya naya notification aaya hai?",
+        "Abhi naya official notification nahi aaya hai."
+      ],
+      [
+        "Viral pad sankhya par bharosa karein kya?",
+        "Nahi, viral pad sankhya par bharosa na karein; keval official notification dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "Which posts does FCI recruit?",
+        "Manager (Category II) and Assistant Grade III (Category III) posts."
+      ],
+      [
+        "Has a new notification come?",
+        "No fresh official notification is out yet."
+      ],
+      [
+        "Should I trust viral vacancy figures?",
+        "No, do not trust viral vacancy figures; rely only on the official notification."
+      ]
+    ]
+  },
+  "pm-garib-kalyan-anna-yojana": {
+    "hi": [
+      [
+        "Muft ration kisko milta hai?",
+        "NFSA ration card dharkon ko har mahine muft anaaj milta hai."
+      ],
+      [
+        "Antyodaya parivar ko kitna milta hai?",
+        "Antyodaya parivar ko 35 kg anaaj har mahine muft milta hai."
+      ],
+      [
+        "Priority parivar ko kitna milta hai?",
+        "Priority parivar ke har sadasya ko 5 kg anaaj har mahine muft milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets free ration?",
+        "NFSA ration card holders get free foodgrains every month."
+      ],
+      [
+        "How much does an Antyodaya household get?",
+        "35 kg foodgrains free every month."
+      ],
+      [
+        "How much does a Priority household get?",
+        "5 kg foodgrains free per member every month."
+      ]
+    ]
+  },
+  "esanjeevani-telemedicine": {
+    "hi": [
+      [
+        "eSanjeevani kya hai?",
+        "Swasthya Mantralaya ki eSanjeevani OPD se ghar baithe online doctor salah milti hai."
+      ],
+      [
+        "Salah ka shulk kitna hai?",
+        "Video salah muft milti hai aur e-prescription bhi milta hai."
+      ],
+      [
+        "Salah kahan se lein?",
+        "Mobile ya computer se online le sakte hain."
+      ]
+    ],
+    "en": [
+      [
+        "What is eSanjeevani?",
+        "The Health Ministry's eSanjeevani OPD gives online doctor consultation from home."
+      ],
+      [
+        "What is the consultation fee?",
+        "Video consultation is free and an e-prescription is also given."
+      ],
+      [
+        "How can I consult?",
+        "Online from a mobile or computer."
+      ]
+    ]
+  },
+  "tele-manas-helpline": {
+    "hi": [
+      [
+        "Tele-MANAS helpline number kya hai?",
+        "14416 par muft salah milti hai."
+      ],
+      [
+        "Helpline kab uplabdh hai?",
+        "Din-raat 24x7 uplabdh hai."
+      ],
+      [
+        "Kis pareshani me call karein?",
+        "Tanav, chinta ya neend ki pareshani me gopniya salah ke liye call karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is the Tele-MANAS helpline number?",
+        "Free counselling is available on 14416."
+      ],
+      [
+        "When is the helpline available?",
+        "Day and night, 24x7."
+      ],
+      [
+        "When should I call?",
+        "For stress, anxiety or sleep problems, for confidential counselling."
+      ]
+    ]
+  },
+  "janani-shishu-suraksha-karyakram": {
+    "hi": [
+      [
+        "JSSK me delivery par kya muft milta hai?",
+        "Sarkari aspatal me delivery, caesarean, dawa, jaanch, khoon, khana aur transport muft milta hai."
+      ],
+      [
+        "Shishu ke liye kya suvidha hai?",
+        "Bimar shishu ko 1 saal tak muft ilaaj milta hai."
+      ],
+      [
+        "Labh kahan milta hai?",
+        "Sarkari aspatal me milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is free under JSSK for delivery?",
+        "Delivery, caesarean, medicines, tests, blood, diet and transport are free in public hospitals."
+      ],
+      [
+        "What facility is there for the infant?",
+        "Sick infants up to one year get free care."
+      ],
+      [
+        "Where is the benefit available?",
+        "In government hospitals."
+      ]
+    ]
+  },
+  "upsssc-lekhpal-bharti": {
+    "hi": [
+      [
+        "Lekhpal ke liye yogyata kya hai?",
+        "12vi pass ke saath PET scorecard sabse pehli shart hai; agla vigyapan upsssc.gov.in par hi aayega."
+      ]
+    ],
+    "en": [
+      [
+        "What is the Lekhpal eligibility?",
+        "Class 12 pass with a PET scorecard is the first requirement; the next advertisement will come only on upsssc.gov.in."
+      ]
+    ]
+  },
+  "pm-poshan-mid-day-meal": {
+    "hi": [
+      [
+        "PM POSHAN kis class tak milta hai?",
+        "Balvatika se Class 8 tak sarkari/sahayata prapt school ke har bachche ko har school-diwas muft garam khana milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "Up to which class is PM POSHAN given?",
+        "Every child in Balvatika to Class 8 in government/aided schools gets a free hot meal each school day."
+      ]
+    ]
+  },
+  "janani-suraksha-yojana": {
+    "hi": [
+      [
+        "JSY ke liye online form bharna padta hai kya?",
+        "Nahi, koi online form nahi hai; ASHA/ANM ke paas panjikaran hi pehla kadam hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is an online form needed for JSY?",
+        "No, there is no online form; registration with ASHA/ANM is the first step."
+      ]
+    ]
+  },
+  "mission-indradhanush": {
+    "hi": [
+      [
+        "Round ka intezaar karna chahiye kya?",
+        "Nahi, chhooti khuraak kisi bhi sarkari teekakaran satra me muft milti hai, round ka intezaar na karein."
+      ]
+    ],
+    "en": [
+      [
+        "Should I wait for a round?",
+        "No, missed doses are free at any government immunisation session, so do not wait for a round."
+      ]
+    ]
+  },
+  "pm-shri-schools": {
+    "hi": [
+      [
+        "Kya PM SHRI me naye school bante hain?",
+        "Nahi, maujooda sarkari schoolon ko NEP 2020 ke model school ke roop me majboot kiya jata hai."
+      ]
+    ],
+    "en": [
+      [
+        "Are new schools built under PM SHRI?",
+        "No, existing government schools are strengthened as NEP 2020 exemplar schools."
+      ]
+    ]
+  },
+  "samagra-shiksha": {
+    "hi": [
+      [
+        "Samagra Shiksha kis class tak hai?",
+        "Pre-school se Class 12 tak ka ekikrit karyakram hai."
+      ]
+    ],
+    "en": [
+      [
+        "Up to which class is Samagra Shiksha?",
+        "It is the integrated programme from pre-school to Class 12."
+      ]
+    ]
+  },
+  "ews-praman-patra": {
+    "hi": [
+      [
+        "EWS ke liye aay seema kitni hai?",
+        "Parivar ki kul aay sabhi sroton se ₹8 lakh se kam aur sampatti seema ke andar honi chahiye."
+      ]
+    ],
+    "en": [
+      [
+        "What is the EWS income limit?",
+        "Family gross income from all sources must be below ₹8 lakh and assets within limits."
+      ]
+    ]
+  },
+  "obc-non-creamy-layer-praman-patra": {
+    "hi": [
+      [
+        "Kendriya naukri ke liye jaati kahan honi chahiye?",
+        "Jaati kendriya OBC suchi me honi chahiye, keval rajya suchi kaafi nahi hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where must the caste be listed for a central job?",
+        "The caste must be on the Central OBC list; the State list alone is not enough."
+      ]
+    ]
+  },
+  "vivah-panjikaran-up": {
+    "hi": [
+      [
+        "Vivah panjikaran online kahan karein?",
+        "Stamp evam Panjikaran Vibhag ke igrsup.gov.in portal par karein, poora Sub-Registrar karyalaya me hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is marriage registration done online?",
+        "On the Stamp and Registration Department portal igrsup.gov.in, completed at the Sub-Registrar office."
+      ]
+    ]
+  },
+  "mrityu-praman-patra-up": {
+    "hi": [
+      [
+        "Mrityu panjikaran online kahan hota hai?",
+        "UP me seva CRS portal dc.crsorgi.gov.in par hai; panjikaran mrityu wale sthan ke Registrar ke paas hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is death registration done online?",
+        "In UP the service is on the CRS portal dc.crsorgi.gov.in; registration is with the Registrar of the place of death."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN33 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, pending ekmatra deploy me jayega. */
+(function () {
+  var F = {
+  "pm-surakshit-matritva-abhiyan": {
+    "hi": [
+      [
+        "PMSMA jaanch kab hoti hai?",
+        "Har mahine ki 9 tareekh ko sarkari kendra par muft garbh jaanch hoti hai."
+      ],
+      [
+        "Kis charan ki garbhavati ko labh milta hai?",
+        "Dusre-teesre charan ki garbhavati ko doctor dwara muft jaanch, test aur dawa milti hai."
+      ],
+      [
+        "Jaanch ka shulk kitna hai?",
+        "Sarkari kendra par ye jaanch muft hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is the PMSMA check-up held?",
+        "Free pregnancy check-ups are held on the 9th of every month at government centres."
+      ],
+      [
+        "Which stage of pregnancy is covered?",
+        "Women in the second and third trimester get free check-up, tests and medicines by a doctor."
+      ],
+      [
+        "What is the fee?",
+        "The check-up is free at government centres."
+      ]
+    ]
+  },
+  "rashtriya-arogya-nidhi": {
+    "hi": [
+      [
+        "Rashtriya Arogya Nidhi me kitni sahayta milti hai?",
+        "Gambheer bimari ke ilaaj ke liye 15 lakh tak ki ek baar ki aarthik sahayta ka pravdhaan hai."
+      ],
+      [
+        "Ye sahayta kisko milti hai?",
+        "Garibi rekha se neeche ke mareez ko sarkari super-speciality aspatal me jaanleva bimari ke ilaaj ke liye milti hai."
+      ],
+      [
+        "Aavedan se pehle kya pakka karein?",
+        "Yogyata aur prakriya post me diye official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "How much assistance does Rashtriya Arogya Nidhi give?",
+        "One-time financial assistance of up to Rs 15 lakh for treatment of serious illness."
+      ],
+      [
+        "Who can get it?",
+        "Below-poverty-line patients for life-threatening illness treatment in government super-speciality hospitals."
+      ],
+      [
+        "What should I confirm before applying?",
+        "Confirm eligibility and procedure from the official link in this post."
+      ]
+    ]
+  },
+  "pm-national-dialysis-programme": {
+    "hi": [
+      [
+        "Muft dialysis kisko milta hai?",
+        "Gurda rog ke BPL mareezon ko muft haemodialysis milta hai."
+      ],
+      [
+        "Dialysis kahan hota hai?",
+        "Jila aspatal ke dialysis kendra par hota hai."
+      ],
+      [
+        "Shulk kitna hai?",
+        "BPL mareezon ke liye muft hai; yogyata official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets free dialysis?",
+        "BPL patients with kidney disease get free haemodialysis."
+      ],
+      [
+        "Where is dialysis done?",
+        "At the dialysis centre of the district hospital."
+      ],
+      [
+        "What is the fee?",
+        "Free for BPL patients; confirm eligibility from the official link."
+      ]
+    ]
+  },
+  "mission-vatsalya": {
+    "hi": [
+      [
+        "Mission Vatsalya kya hai?",
+        "Dekhbhal aur suraksha ke zarooratmand bachchon ke liye sponsorship, foster care aur sanstha dekhbhal ki vyavastha hai."
+      ],
+      [
+        "Child Helpline number kya hai?",
+        "Child Helpline 1098 hai."
+      ],
+      [
+        "Madad kab maangein?",
+        "Bachche ko dekhbhal ya suraksha ki zaroorat ho to 1098 par sampark karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is Mission Vatsalya?",
+        "Sponsorship, foster care and institutional care for children in need of care and protection."
+      ],
+      [
+        "What is the Child Helpline number?",
+        "The Child Helpline is 1098."
+      ],
+      [
+        "When should I seek help?",
+        "Contact 1098 when a child needs care or protection."
+      ]
+    ]
+  },
+  "ddu-gky-kaushal-rozgar": {
+    "hi": [
+      [
+        "DDU-GKY kis ke liye hai?",
+        "15 se 35 saal ke garib grameen yuvaon ke liye hai."
+      ],
+      [
+        "Prashikshan ka shulk kitna hai?",
+        "Kaushal prashikshan muft hai."
+      ],
+      [
+        "Prashikshan ke baad kya hota hai?",
+        "Naukri se jodne ka lakshya rakha jata hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is DDU-GKY for?",
+        "Poor rural youth aged 15 to 35 years."
+      ],
+      [
+        "What is the training fee?",
+        "Skill training is free."
+      ],
+      [
+        "What happens after training?",
+        "The aim is to connect trainees with jobs."
+      ]
+    ]
+  },
+  "pm-daksh-yojana": {
+    "hi": [
+      [
+        "PM-DAKSH kis ke liye hai?",
+        "SC, OBC aur safai karmiyon ke liye muft kaushal prashikshan yojana hai."
+      ],
+      [
+        "Umr seema kya hai?",
+        "18 se 45 saal ke lakshit samoohon ke liye vyavastha rahi hai."
+      ],
+      [
+        "Stipend milta hai kya?",
+        "Niyam anusar stipend ki vyavastha rahi hai; taaza sthiti official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is PM-DAKSH for?",
+        "Free skill training for SC, OBC and sanitation workers."
+      ],
+      [
+        "What is the age limit?",
+        "For target groups aged 18 to 45 years."
+      ],
+      [
+        "Is a stipend given?",
+        "Stipend as per rules has been provided; confirm the current status from the official link."
+      ]
+    ]
+  },
+  "voter-id-sudhar-form-8": {
+    "hi": [
+      [
+        "Voter ID sudhar kis form se hota hai?",
+        "Form 8 se naam, pata aur photo ka sudhar hota hai."
+      ],
+      [
+        "Sudhar ki fees kitni hai?",
+        "Online sudhar bina fees ke hota hai."
+      ],
+      [
+        "Sudhar kahan karein?",
+        "Election Commission ke Voters' Service Portal par online karein."
+      ]
+    ],
+    "en": [
+      [
+        "Which form corrects a Voter ID?",
+        "Form 8 corrects name, address and photo."
+      ],
+      [
+        "What is the correction fee?",
+        "Online correction is free of fee."
+      ],
+      [
+        "Where do I apply?",
+        "Online on the Election Commission's Voters' Service Portal."
+      ]
+    ]
+  },
+  "pan-card-sudhar": {
+    "hi": [
+      [
+        "PAN sudhar me number badal jata hai kya?",
+        "Nahi, PAN number wahi rahega, sirf galat jaankari theek hogi."
+      ],
+      [
+        "Kya-kya sudhar sakta hai?",
+        "Naam, janm tithi aur photo jaisi jaankari sudhar sakti hai."
+      ],
+      [
+        "Sudhar kahan karein?",
+        "Protean aur UTIITSL se online sudhar hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Does the PAN number change on correction?",
+        "No, the PAN number stays the same; only wrong details are corrected."
+      ],
+      [
+        "What can be corrected?",
+        "Details like name, date of birth and photo."
+      ],
+      [
+        "Where do I apply?",
+        "Online through Protean and UTIITSL."
+      ]
+    ]
+  },
+  "vahan-rc-transfer": {
+    "hi": [
+      [
+        "RC transfer kab zaroori hai?",
+        "Purani gaadi kharidne par RC transfer zaroor karwayein."
+      ],
+      [
+        "Kaun se form lagte hain?",
+        "Form 29 aur 30 lagte hain."
+      ],
+      [
+        "Fees aur samay seema kahan dekhein?",
+        "Fees aur samay seema ki jaankari post me hai; Parivahan Sewa portal se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "When is RC transfer necessary?",
+        "Always transfer the RC when buying a used vehicle."
+      ],
+      [
+        "Which forms are needed?",
+        "Forms 29 and 30."
+      ],
+      [
+        "Where do I check fee and time limit?",
+        "Fee and time-limit details are in this post; confirm on the Parivahan Sewa portal."
+      ]
+    ]
+  },
+  "puc-certificate-vahan": {
+    "hi": [
+      [
+        "PUC certificate kya hai?",
+        "Ye vahan ka pradushan praman patra hai."
+      ],
+      [
+        "PUC kahan banta hai?",
+        "Adhikrit PUC kendra par banta hai; sthiti online dekhi ja sakti hai."
+      ],
+      [
+        "Validity aur fees kahan dekhein?",
+        "Validity, fees aur online sthiti ki jaankari post me hai; Parivahan PUC portal se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is a PUC certificate?",
+        "It is the vehicle's pollution under control certificate."
+      ],
+      [
+        "Where is PUC made?",
+        "At authorised PUC centres; status can be checked online."
+      ],
+      [
+        "Where do I check validity and fee?",
+        "Validity, fee and online status details are in this post; confirm on the Parivahan PUC portal."
+      ]
+    ]
+  },
+  "police-satypan-praman-patra-up": {
+    "hi": [
+      [
+        "Police satyapan kis ke liye hota hai?",
+        "Kirayedaar, karmchari aur ghar kamgar ke satyapan ke liye hota hai."
+      ],
+      [
+        "UP me satyapan kahan karein?",
+        "UPCOP app aur CCTNS portal se online karein."
+      ],
+      [
+        "Satyapan kyun karwayein?",
+        "Kiraye ya kaam par rakhne se pehle pehchan pakki karne ke liye."
+      ]
+    ],
+    "en": [
+      [
+        "Whose police verification is done?",
+        "Tenants, employees and domestic workers."
+      ],
+      [
+        "Where is it done in UP?",
+        "Online through the UPCOP app and CCTNS portal."
+      ],
+      [
+        "Why get verification done?",
+        "To confirm identity before renting out or hiring."
+      ]
+    ]
+  },
+  "charitra-praman-patra-up": {
+    "hi": [
+      [
+        "Charitra praman patra kis kaam aata hai?",
+        "Naukri aur bharti me lagta hai."
+      ],
+      [
+        "UP me ye kahan se milta hai?",
+        "UP Police ke CCTNS citizen portal se online milta hai."
+      ],
+      [
+        "Aavedan se pehle kya dekhein?",
+        "Prakriya post me hai; official portal par taaza niyam pakke karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is a character certificate used for?",
+        "It is required for jobs and recruitments."
+      ],
+      [
+        "Where is it issued in UP?",
+        "Online through the UP Police CCTNS citizen portal."
+      ],
+      [
+        "What should I check before applying?",
+        "The process is in this post; confirm current rules on the official portal."
+      ]
+    ]
+  },
+  "uttaradhikari-praman-patra-up": {
+    "hi": [
+      [
+        "Uttaradhikari praman patra kis kaam aata hai?",
+        "Bank, pension aur beema ke daave ke liye lagta hai."
+      ],
+      [
+        "Ye kahan se banta hai?",
+        "Tehsil se banta hai; aavedan e-District UP se hota hai."
+      ],
+      [
+        "Prakriya kahan dekhein?",
+        "Poori prakriya post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is a successor certificate used for?",
+        "Bank, pension and insurance claims."
+      ],
+      [
+        "Where is it issued?",
+        "From the tehsil; application is through e-District UP."
+      ],
+      [
+        "Where is the process given?",
+        "The full process is in this post."
+      ]
+    ]
+  },
+  "janm-praman-patra-sudhar": {
+    "hi": [
+      [
+        "Janm praman patra me kya sudhar sakta hai?",
+        "Naam aur janm tithi ki galti sudhar sakti hai."
+      ],
+      [
+        "Naam jodna aur naam badalna ek hai kya?",
+        "Nahi, naam jodna aur naam badalna alag-alag prakriya hai."
+      ],
+      [
+        "Sudhar ka sahi tarika kahan hai?",
+        "Sahi tarika post me hai; CRS official link se pakka karein."
+      ]
+    ],
+    "en": [
+      [
+        "What can be corrected in a birth certificate?",
+        "Errors in name and date of birth."
+      ],
+      [
+        "Is adding a name the same as changing it?",
+        "No, adding a name and changing a name are separate processes."
+      ],
+      [
+        "Where is the correct method given?",
+        "In this post; confirm from the CRS official link."
+      ]
+    ]
+  },
+  "ration-card-me-naam-jodna-up": {
+    "hi": [
+      [
+        "Ration card me kis ka naam jud sakta hai?",
+        "Bacche ya bahu ka naam joda ja sakta hai."
+      ],
+      [
+        "UP me naam kahan jodein?",
+        "FCS UP portal par online prakriya hai."
+      ],
+      [
+        "Kagaz kya lagte hain?",
+        "Zaroori kagaz aur kadam post me saral Hindi me diye hain."
+      ]
+    ],
+    "en": [
+      [
+        "Whose name can be added to a ration card?",
+        "A child's or daughter-in-law's name can be added."
+      ],
+      [
+        "Where is it added in UP?",
+        "Through the online process on the FCS UP portal."
+      ],
+      [
+        "Which documents are needed?",
+        "Required documents and steps are given in simple Hindi in this post."
+      ]
+    ]
+  },
+  "bhu-naksha-up": {
+    "hi": [
+      [
+        "Bhu Naksha UP kahan dekhein?",
+        "upbhunaksha.gov.in par gata number se khet ka naksha muft dekhein."
+      ],
+      [
+        "Naksha dekhne ka shulk kitna hai?",
+        "Online naksha dekhna muft hai."
+      ],
+      [
+        "Naksha kis se milayein?",
+        "Khasra-khatauni se milan karne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where can I see the UP land map?",
+        "Free on upbhunaksha.gov.in using the gata number."
+      ],
+      [
+        "What is the fee to view the map?",
+        "Viewing the map online is free."
+      ],
+      [
+        "What should I match it with?",
+        "The method to match with khasra-khatauni is in this post."
+      ]
+    ]
+  },
+  "post-matric-sc-scholarship": {
+    "hi": [
+      [
+        "Post Matric SC Scholarship kis ke liye hai?",
+        "SC chhatron ke liye Class 11 se aage ki padhai ke liye hai."
+      ],
+      [
+        "Isme kya madad milti hai?",
+        "Non-refundable fees aur saalana academic allowance ki madad milti hai."
+      ],
+      [
+        "Aavedan kahan karein?",
+        "National Scholarship Portal par; parivar aay seema post me dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is the Post Matric SC Scholarship for?",
+        "SC students studying from Class 11 onwards."
+      ],
+      [
+        "What assistance is given?",
+        "Non-refundable fees and annual academic allowance."
+      ],
+      [
+        "Where do I apply?",
+        "On the National Scholarship Portal; see the family income limit in this post."
+      ]
+    ]
+  },
+  "aicte-pragati-scholarship": {
+    "hi": [
+      [
+        "Pragati Scholarship me kitna milta hai?",
+        "Saalana Rs 50,000 milta hai."
+      ],
+      [
+        "Ye kis ke liye hai?",
+        "AICTE-approved degree ya diploma course me padhne wali ladkiyon ke liye hai."
+      ],
+      [
+        "Aay seema kya hai?",
+        "Aay seema Rs 8 lakh hai aur ek parivar se adhiktam do ladkiyan patra hain."
+      ]
+    ],
+    "en": [
+      [
+        "How much does Pragati Scholarship give?",
+        "Rs 50,000 per year."
+      ],
+      [
+        "Who is it for?",
+        "Girls studying in AICTE-approved degree or diploma courses."
+      ],
+      [
+        "What is the income limit?",
+        "Rs 8 lakh, with at most two girls per family eligible."
+      ]
+    ]
+  },
+  "inspire-she-scholarship": {
+    "hi": [
+      [
+        "INSPIRE SHE me kitni madad milti hai?",
+        "Saalana Rs 60,000 scholarship aur mentorship grant ka pravdhan hai."
+      ],
+      [
+        "Ye kis padhai ke liye hai?",
+        "Basic aur natural science me BSc ya integrated MSc ke liye hai."
+      ],
+      [
+        "Kisko milti hai?",
+        "Pratibhashali chhatron ko; shartein INSPIRE portal se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "How much does INSPIRE SHE give?",
+        "Annual Rs 60,000 scholarship with mentorship grant."
+      ],
+      [
+        "For which studies?",
+        "BSc or integrated MSc in basic and natural sciences."
+      ],
+      [
+        "Who gets it?",
+        "Meritorious students; confirm conditions on the INSPIRE portal."
+      ]
+    ]
+  },
+  "pm-research-fellowship": {
+    "hi": [
+      [
+        "PMRF me kitni fellowship milti hai?",
+        "Rs 70,000 se Rs 80,000 mahina fellowship milti hai."
+      ],
+      [
+        "Research grant kitna hai?",
+        "Saalana Rs 2 lakh research grant milta hai."
+      ],
+      [
+        "Pehli shart kya hai?",
+        "Pehle PMRF sansthan me PhD admission zaroori hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much fellowship does PMRF give?",
+        "Rs 70,000 to Rs 80,000 per month."
+      ],
+      [
+        "What is the research grant?",
+        "Rs 2 lakh per year."
+      ],
+      [
+        "What is the first requirement?",
+        "PhD admission in a PMRF institution is necessary first."
+      ]
+    ]
+  },
+  "begum-hazrat-mahal-scholarship": {
+    "hi": [
+      [
+        "Kya is scholarship ke liye ab aavedan karein?",
+        "Purani khabar par aavedan na karein; sthiti pehle jaanein."
+      ],
+      [
+        "Ye kis ke liye rahi hai?",
+        "Alpsankhyak samudaay ki Class 9 se 12 ki ladkiyon ke liye rahi hai."
+      ],
+      [
+        "Taaza sthiti kahan dekhein?",
+        "2022-23 se anya yojanaon me milaya gaya bataya gaya hai; taaza sthiti official site par dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "Should I apply for this scholarship now?",
+        "Do not apply on old news; check the status first."
+      ],
+      [
+        "Who was it for?",
+        "Girls of minority communities in Classes 9 to 12."
+      ],
+      [
+        "Where do I check the current status?",
+        "It is reported merged into other schemes from 2022-23; check the official site."
+      ]
+    ]
+  },
+  "post-office-monthly-income-scheme": {
+    "hi": [
+      [
+        "Monthly Income Scheme kaise kaam karti hai?",
+        "Ek baar jama karke har mahine byaj milta hai aur 5 saal me mool rakam wapas milti hai."
+      ],
+      [
+        "Byaj dar kitni rahi?",
+        "Oct-Dec 2026 me dar 7.4 percent saalana rahi; vartaman dar official site se pakki karein."
+      ],
+      [
+        "Jama seema kya hai?",
+        "Seema single Rs 9 lakh aur joint Rs 15 lakh hai."
+      ]
+    ],
+    "en": [
+      [
+        "How does the Monthly Income Scheme work?",
+        "Deposit once, get monthly interest, and principal back in 5 years."
+      ],
+      [
+        "What was the interest rate?",
+        "7.4 percent per year in Oct-Dec 2026; confirm the current rate on the official site."
+      ],
+      [
+        "What is the deposit limit?",
+        "Rs 9 lakh single and Rs 15 lakh joint."
+      ]
+    ]
+  },
+  "post-office-time-deposit": {
+    "hi": [
+      [
+        "Time Deposit me avadhi ke vikalp kya hain?",
+        "1, 2, 3 ya 5 saal ke vikalp hain."
+      ],
+      [
+        "Byaj dar kitni rahi?",
+        "Oct-Dec 2026 me dar 6.9 percent se 7.5 percent saalana ke beech rahi; vartaman dar pakki karein."
+      ],
+      [
+        "Ye kahan khulta hai?",
+        "Post office me khulta hai, bank FD jaisi bachat hai."
+      ]
+    ],
+    "en": [
+      [
+        "What term options does Time Deposit have?",
+        "1, 2, 3 or 5 years."
+      ],
+      [
+        "What was the interest rate?",
+        "Between 6.9 and 7.5 percent per year in Oct-Dec 2026; confirm the current rate."
+      ],
+      [
+        "Where is it opened?",
+        "At the post office; it is like a bank FD."
+      ]
+    ]
+  },
+  "rbi-retail-direct": {
+    "hi": [
+      [
+        "RBI Retail Direct kya hai?",
+        "Aam niveshak bina beech wale ke sarkari bond aur T-Bill seedha RBI se kharid sakta hai."
+      ],
+      [
+        "RDG khata kholne ka shulk kitna hai?",
+        "RDG khata kholna muft hai."
+      ],
+      [
+        "Nyuntam nivesh kitna hai?",
+        "Nyuntam nivesh aam taur par Rs 10,000 se shuru hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is RBI Retail Direct?",
+        "Retail investors can buy government bonds and T-Bills directly from RBI without intermediaries."
+      ],
+      [
+        "What is the RDG account opening fee?",
+        "Opening an RDG account is free."
+      ],
+      [
+        "What is the minimum investment?",
+        "Usually starting at Rs 10,000."
+      ]
+    ]
+  },
+  "pm-vaya-vandana-yojana": {
+    "hi": [
+      [
+        "Kya PM Vaya Vandana ki nayi policy milegi?",
+        "Nahi, ye yojana 31 March 2023 ke baad naye grahakon ke liye band hai."
+      ],
+      [
+        "Purani policy ka kya hoga?",
+        "Purani policy chalti rahegi."
+      ],
+      [
+        "Nayi policy ka dawa kare to kya karein?",
+        "Savdhaan rahein aur LIC ki official site se pakka karein."
+      ]
+    ],
+    "en": [
+      [
+        "Can I buy a new PM Vaya Vandana policy?",
+        "No, the scheme is closed for new customers after 31 March 2023."
+      ],
+      [
+        "What happens to old policies?",
+        "Existing policies continue."
+      ],
+      [
+        "What if someone offers a new policy?",
+        "Be cautious and verify on LIC's official site."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN34 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, pending ekmatra deploy me jayega. */
+(function () {
+  var F = {
+  "floating-rate-savings-bond": {
+    "hi": [
+      [
+        "Floating Rate Savings Bond ki avadhi kitni hai?",
+        "Ye 7 saal ka sarkari bond hai."
+      ],
+      [
+        "Byaaj dar kaise tay hoti hai?",
+        "Dar NSC dar se 0.35 percent zyada rakhi jaati hai aur har chhah mahine me badal sakti hai."
+      ],
+      [
+        "July-December 2026 me dar kitni rahi?",
+        "Us avadhi ke liye byaaj dar 8.05 percent saalana rahi; nayi dar official ghoshna se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is the tenure of Floating Rate Savings Bonds?",
+        "It is a 7-year government bond."
+      ],
+      [
+        "How is the interest rate set?",
+        "The rate is kept 0.35 percent above the NSC rate and can change every six months."
+      ],
+      [
+        "What was the rate for July-December 2026?",
+        "It was 8.05 percent per year for that period; confirm the new rate from the official announcement."
+      ]
+    ]
+  },
+  "pm-aasha-yojana": {
+    "hi": [
+      [
+        "PM AASHA kab kaam aati hai?",
+        "Jab fasal ka bhaav MSP se neeche gire, tab kharid ya keemat ke antar ka bhugtan mil sakta hai."
+      ],
+      [
+        "Ye kin faslon ke liye hai?",
+        "Mukhya roop se dalhan-tilhan par MSP suraksha ke liye hai; faslon ki suchi post me dekhein."
+      ],
+      [
+        "Registration kaise karein?",
+        "Registration ka tarika post me hai; antim sthiti official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "When does PM AASHA help?",
+        "When the crop price falls below MSP, procurement or price-difference payment may be given."
+      ],
+      [
+        "Which crops does it cover?",
+        "Mainly pulses and oilseeds for MSP protection; see the crop list in this post."
+      ],
+      [
+        "How do I register?",
+        "The registration method is in this post; confirm the latest status from the official link."
+      ]
+    ]
+  },
+  "rashtriya-krishi-vikas-yojana": {
+    "hi": [
+      [
+        "Kya RKVY me kisan ko seedha paisa milta hai?",
+        "Nahi, kendra se seedha paisa nahi milta; rajya sarkar project banati hai."
+      ],
+      [
+        "Laabh kahan se milega?",
+        "Rajya ke project ke zariye laabh milta hai; apne rajya ki yojana dekhein."
+      ],
+      [
+        "Paisa kahan lagta hai?",
+        "Paisa rajya ke krishi projecton me lagta hai, jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Does RKVY pay farmers directly?",
+        "No, there is no direct payment from the Centre; the state government makes projects."
+      ],
+      [
+        "Where does the benefit come from?",
+        "Through state projects; check your state's scheme."
+      ],
+      [
+        "Where is the money spent?",
+        "On state agriculture projects, as explained in this post."
+      ]
+    ]
+  },
+  "krishi-yantra-subsidy-smam": {
+    "hi": [
+      [
+        "SMAM me subsidy kitni mil sakti hai?",
+        "Chhote, SC/ST aur mahila kisanon ko 50% tak, anya kisanon ko 40% tak subsidy mil sakti hai."
+      ],
+      [
+        "Subsidy kis par milti hai?",
+        "Tractor aur krishi machine ki keemat par anudan mil sakta hai."
+      ],
+      [
+        "Aavedan kaise karein?",
+        "Aavedan ka sahi tarika post me hai; dar official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "How much subsidy is available under SMAM?",
+        "Up to 50% for small, SC/ST and women farmers, and up to 40% for other farmers."
+      ],
+      [
+        "What is the subsidy for?",
+        "On the price of tractors and farm machines."
+      ],
+      [
+        "How do I apply?",
+        "The correct application method is in this post; confirm rates from the official link."
+      ]
+    ]
+  },
+  "pmfme-khadya-prasanskaran-yojana": {
+    "hi": [
+      [
+        "PMFME me subsidy kitni hai?",
+        "Khadya prasanskaran unit par 35% credit-linked subsidy, 10 lakh tak mil sakti hai."
+      ],
+      [
+        "Kaun si unit lag sakti hai?",
+        "Achaar, masala, aata, tel ya anya khadya unit lagayi ja sakti hai."
+      ],
+      [
+        "Shartein kahan dekhein?",
+        "Shartein aur aavedan ki jaankari post me hai; official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "What subsidy does PMFME give?",
+        "35% credit-linked subsidy up to Rs 10 lakh for a food processing unit."
+      ],
+      [
+        "What units can be set up?",
+        "Pickle, spice, flour, oil or other food units."
+      ],
+      [
+        "Where do I check conditions?",
+        "Conditions and application details are in this post; confirm from the official link."
+      ]
+    ]
+  },
+  "madhumakkhi-palan-honey-mission": {
+    "hi": [
+      [
+        "Honey Mission me sahayata kitni hai?",
+        "Madhumakkhi palan me 50-75% tak sahayata ka pravdhaan hai."
+      ],
+      [
+        "Registration kahan hota hai?",
+        "Madhukranti par registration ki jaankari post me hai."
+      ],
+      [
+        "Isse aur kya laabh hai?",
+        "Shahad ke saath fasal ki paidavaar bhi badh sakti hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much assistance does the Honey Mission give?",
+        "Assistance of 50-75% for beekeeping."
+      ],
+      [
+        "Where is registration done?",
+        "Registration details on Madhukranti are in this post."
+      ],
+      [
+        "What other benefit is there?",
+        "Along with honey, crop yield can also increase."
+      ]
+    ]
+  },
+  "pm-kisan-maandhan-yojana": {
+    "hi": [
+      [
+        "PM Kisan Maandhan kis ke liye hai?",
+        "18-40 saal ke chhote-seemant kisan ke liye swaichhik pension yojana hai."
+      ],
+      [
+        "Mahina kitna jama hota hai?",
+        "55-200 rupaye mahina anshdaan umr ke hisaab se hota hai."
+      ],
+      [
+        "Pension kitni milti hai?",
+        "60 saal ke baad 3,000 rupaye mahina pension ka pravdhaan hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is PM Kisan Maandhan for?",
+        "A voluntary pension scheme for small and marginal farmers aged 18-40."
+      ],
+      [
+        "What is the monthly contribution?",
+        "Rs 55-200 per month depending on age."
+      ],
+      [
+        "How much pension is given?",
+        "Rs 3,000 per month after age 60."
+      ]
+    ]
+  },
+  "kisan-fpo-gathan-yojana": {
+    "hi": [
+      [
+        "FPO banane se kya laabh hai?",
+        "Samooh banakar behtar daam aur loan ki suvidha mil sakti hai."
+      ],
+      [
+        "Yojana me kitne FPO ka lakshya hai?",
+        "10,000 FPO yojana me equity grant, management sahayata aur credit guarantee ka pravdhaan hai."
+      ],
+      [
+        "FPO kaise banta hai?",
+        "Gathan ki prakriya aur vartaman sthiti post me samjhayi gayi hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the benefit of an FPO?",
+        "Farmers can get better prices and loan facilities by forming a group."
+      ],
+      [
+        "How many FPOs does the scheme target?",
+        "The 10,000 FPO scheme provides equity grant, management support and credit guarantee."
+      ],
+      [
+        "How is an FPO formed?",
+        "The formation process and current status are explained in this post."
+      ]
+    ]
+  },
+  "beti-bachao-beti-padhao": {
+    "hi": [
+      [
+        "Kya is yojana me vyaktigat cash milta hai?",
+        "Nahi, ye yojana beti ki suraksha aur shiksha ke liye jila star par chalti hai, vyaktigat cash ke liye nahi."
+      ],
+      [
+        "Yojana ka asli maksad kya hai?",
+        "Beti ki suraksha aur shiksha badhana hai."
+      ],
+      [
+        "Cash ka vaada karne walon se kya karein?",
+        "Aise vaade galat hain; sahi jaankari aur madad ke number post me dekhein."
+      ]
+    ],
+    "en": [
+      [
+        "Does this scheme give individual cash?",
+        "No, it runs at district level for girls' safety and education, not individual cash."
+      ],
+      [
+        "What is its real purpose?",
+        "To improve safety and education of girls."
+      ],
+      [
+        "What about people promising cash?",
+        "Such promises are wrong; see correct information and help numbers in this post."
+      ]
+    ]
+  },
+  "sakhi-niwas-working-women-hostel": {
+    "hi": [
+      [
+        "Sakhi Niwas kis ke liye hai?",
+        "Doosre shahar me naukri ya training ke liye gayi kaamkaji mahilaon ke liye surakshit hostel hai."
+      ],
+      [
+        "Yahan kya suvidha milti hai?",
+        "Surakshit aur sasta niwas mil sakta hai."
+      ],
+      [
+        "Aay seema aur aavedan kahan dekhein?",
+        "Yogyata, aay seema aur prakriya post me hai; official link se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Sakhi Niwas for?",
+        "Safe hostel for working women who go to another city for a job or training."
+      ],
+      [
+        "What facility is given?",
+        "Safe and affordable accommodation."
+      ],
+      [
+        "Where do I check income limit and application?",
+        "Eligibility, income limit and process are in this post; confirm from the official link."
+      ]
+    ]
+  },
+  "mahila-e-haat": {
+    "hi": [
+      [
+        "Mahila E-Haat kya tha?",
+        "Mahila udyamiyon aur SHG ke utpaad online dikhane ka manch tha."
+      ],
+      [
+        "Kya portal ab bhi chalta hai?",
+        "Portal ki vartaman sthiti par savdhani rakhein; taaza sthiti official link se pakki karein."
+      ],
+      [
+        "Utpaad bechne ka tarika kahan samjhein?",
+        "Tarika aur savdhani post me samjhayi gayi hai."
+      ]
+    ],
+    "en": [
+      [
+        "What was Mahila E-Haat?",
+        "A platform to showcase products of women entrepreneurs and SHGs online."
+      ],
+      [
+        "Is the portal still running?",
+        "Be cautious about its current status; confirm from the official link."
+      ],
+      [
+        "Where do I learn how to sell products?",
+        "The method and cautions are explained in this post."
+      ]
+    ]
+  },
+  "ssc-selection-post-bharti": {
+    "hi": [
+      [
+        "SSC Selection Post ki jaankari kahan milegi?",
+        "Yogyata, chayan prakriya aur form bharne ka tarika post me aasan bhasha me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par SSC ki official website se form bharein."
+      ],
+      [
+        "Pad aur tareekh pakki kaise karein?",
+        "Har vigyapan me pad aur tareekh badal sakte hain; official vigyapan zaroor padhein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find SSC Selection Post details?",
+        "Eligibility, selection process and form method are explained simply in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On SSC's official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm posts and dates?",
+        "Posts and dates can change in every advertisement; always read the official notice."
+      ]
+    ]
+  },
+  "upsc-capf-assistant-commandant": {
+    "hi": [
+      [
+        "UPSC CAPF Assistant Commandant ki jaankari kahan milegi?",
+        "Yogyata, chayan prakriya aur form bharne ka tarika post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par UPSC ki official website se form bharein."
+      ],
+      [
+        "Tareekh pakki kaise karein?",
+        "Antim tareekh official vigyapan se hi pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find UPSC CAPF Assistant Commandant details?",
+        "Eligibility, selection process and form method are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On UPSC's official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm dates?",
+        "Confirm the last date only from the official advertisement."
+      ]
+    ]
+  },
+  "uppsc-pcs-bharti": {
+    "hi": [
+      [
+        "UPPSC PCS ki jaankari kahan milegi?",
+        "Yogyata, Prelims-Mains aur form guide post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par UPPSC ki official website se form bharein."
+      ],
+      [
+        "Pad aur tareekh pakki kaise karein?",
+        "Official vigyapan se hi pad aur tareekh pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find UPPSC PCS details?",
+        "Eligibility, Prelims-Mains and form guide are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On UPPSC's official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm posts and dates?",
+        "Confirm posts and dates only from the official advertisement."
+      ]
+    ]
+  },
+  "uppsc-ro-aro-bharti": {
+    "hi": [
+      [
+        "UPPSC RO/ARO ki jaankari kahan milegi?",
+        "Samiksha Adhikari ki yogyata aur form jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par UPPSC ki official website se form bharein."
+      ],
+      [
+        "Tareekh pakki kaise karein?",
+        "Antim tareekh official vigyapan se hi pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find UPPSC RO/ARO details?",
+        "Review Officer eligibility and form information are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On UPPSC's official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm dates?",
+        "Confirm the last date only from the official advertisement."
+      ]
+    ]
+  },
+  "upsssc-kanishth-sahayak-bharti": {
+    "hi": [
+      [
+        "UPSSSC Kanishth Sahayak ke liye kya chahiye?",
+        "PET, typing aur yogyata ki jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par UPSSSC ki official website se form bharein."
+      ],
+      [
+        "Pad aur tareekh pakki kaise karein?",
+        "Official vigyapan se hi pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is needed for UPSSSC Junior Assistant?",
+        "PET, typing and eligibility details are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On UPSSSC's official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm posts and dates?",
+        "Confirm only from the official advertisement."
+      ]
+    ]
+  },
+  "up-home-guard-bharti": {
+    "hi": [
+      [
+        "UP Home Guard ki jaankari kahan milegi?",
+        "Yogyata, physical aur chayan jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ],
+      [
+        "Tareekh pakki kaise karein?",
+        "Antim tareekh official vigyapan se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find UP Home Guard details?",
+        "Eligibility, physical and selection information are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm dates?",
+        "Confirm the last date from the official advertisement."
+      ]
+    ]
+  },
+  "bihar-police-constable-bharti": {
+    "hi": [
+      [
+        "Bihar Police Constable ki jaankari kahan milegi?",
+        "Yogyata, physical aur form jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ],
+      [
+        "Pad aur tareekh pakki kaise karein?",
+        "Official vigyapan se hi pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find Bihar Police Constable details?",
+        "Eligibility, physical and form information are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm posts and dates?",
+        "Confirm only from the official advertisement."
+      ]
+    ]
+  },
+  "mp-police-constable-bharti": {
+    "hi": [
+      [
+        "MP Police Constable ki jaankari kahan milegi?",
+        "Yogyata, physical aur form guide post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ],
+      [
+        "Tareekh pakki kaise karein?",
+        "Antim tareekh official vigyapan se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find MP Police Constable details?",
+        "Eligibility, physical and form guide are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm dates?",
+        "Confirm the last date from the official advertisement."
+      ]
+    ]
+  },
+  "rajasthan-police-constable-bharti": {
+    "hi": [
+      [
+        "Rajasthan Police Constable ke liye kya chahiye?",
+        "CET, yogyata aur form jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ],
+      [
+        "Pad aur tareekh pakki kaise karein?",
+        "Official vigyapan se hi pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "What is needed for Rajasthan Police Constable?",
+        "CET, eligibility and form information are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm posts and dates?",
+        "Confirm only from the official advertisement."
+      ]
+    ]
+  },
+  "rrb-paramedical-bharti": {
+    "hi": [
+      [
+        "RRB Paramedical me kaun se pad hote hain?",
+        "Nurse, Pharmacist jaise padon ki yogyata aur form jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par RRB ki official website se form bharein."
+      ],
+      [
+        "Tareekh pakki kaise karein?",
+        "Antim tareekh official vigyapan se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Which posts are in RRB Paramedical?",
+        "Eligibility and form details for posts like Nurse and Pharmacist are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On RRB's official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm dates?",
+        "Confirm the last date from the official advertisement."
+      ]
+    ]
+  },
+  "indian-army-tes-entry": {
+    "hi": [
+      [
+        "Army TES Entry kis ke liye hai?",
+        "12th PCM ke baad officer banne ka rasta hai."
+      ],
+      [
+        "Yogyata aur chayan kahan samjhein?",
+        "Yogyata, chayan prakriya aur form tarika post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Army TES Entry for?",
+        "A route to become an officer after 12th with PCM."
+      ],
+      [
+        "Where do I check eligibility and selection?",
+        "Eligibility, selection process and form method are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ]
+    ]
+  },
+  "indian-navy-ssc-officer-entry": {
+    "hi": [
+      [
+        "Navy SSC Officer Entry ki jaankari kahan milegi?",
+        "Yogyata aur aavedan jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ],
+      [
+        "Tareekh pakki kaise karein?",
+        "Antim tareekh official vigyapan se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find Navy SSC Officer Entry details?",
+        "Eligibility and application information are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm dates?",
+        "Confirm the last date from the official advertisement."
+      ]
+    ]
+  },
+  "indian-army-ncc-special-entry": {
+    "hi": [
+      [
+        "NCC Special Entry kis ke liye hai?",
+        "NCC C Certificate se officer banne ka rasta hai."
+      ],
+      [
+        "Yogyata aur chayan kahan samjhein?",
+        "Yogyata, chayan prakriya aur form tarika post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is NCC Special Entry for?",
+        "A route to become an officer with the NCC C Certificate."
+      ],
+      [
+        "Where do I check eligibility and selection?",
+        "Eligibility, selection process and form method are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ]
+    ]
+  },
+  "territorial-army-officer-bharti": {
+    "hi": [
+      [
+        "Territorial Army kya hai?",
+        "Naukri ke saath officer banne ka avsar hai."
+      ],
+      [
+        "Yogyata aur chayan kahan samjhein?",
+        "Yogyata, chayan prakriya aur form tarika post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ]
+    ],
+    "en": [
+      [
+        "What is the Territorial Army?",
+        "An opportunity to become an officer along with your job."
+      ],
+      [
+        "Where do I check eligibility and selection?",
+        "Eligibility, selection process and form method are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN35 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, pending ekmatra deploy me jayega. */
+(function () {
+  var F = {
+  "coast-guard-assistant-commandant": {
+    "hi": [
+      [
+        "Coast Guard Assistant Commandant ki jaankari kahan milegi?",
+        "Yogyata, chayan prakriya aur form bharne ka tarika post me aasan bhasha me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se hi form bharein."
+      ],
+      [
+        "Pad aur tareekh pakki kaise karein?",
+        "Official vigyapan se hi pad aur antim tareekh pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I find Coast Guard Assistant Commandant details?",
+        "Eligibility, selection process and form method are explained simply in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "Only on the official website when the advertisement comes."
+      ],
+      [
+        "How do I confirm posts and dates?",
+        "Confirm posts and the last date only from the official advertisement."
+      ]
+    ]
+  },
+  "up-anganwadi-bharti": {
+    "hi": [
+      [
+        "UP Anganwadi Bharti kahan nikalti hai?",
+        "Ye bharti jile ke hisaab se nikalti hai."
+      ],
+      [
+        "Kaun se pad hote hain?",
+        "Karyakatri aur Sahayika padon ke liye bharti hoti hai."
+      ],
+      [
+        "Yogyata aur form kahan samjhein?",
+        "Yogyata, dastavej aur online form ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where does UP Anganwadi recruitment come out?",
+        "It is released district-wise."
+      ],
+      [
+        "Which posts are there?",
+        "Karyakatri and Sahayika posts."
+      ],
+      [
+        "Where do I check eligibility and form?",
+        "Eligibility, documents and the correct online form method are in this post."
+      ]
+    ]
+  },
+  "up-asha-worker-bharti": {
+    "hi": [
+      [
+        "UP ASHA Worker Bharti kahan hoti hai?",
+        "Ye bharti gaon aur block star par hoti hai."
+      ],
+      [
+        "ASHA banne ke liye kya shart hai?",
+        "Yogyata aur niwas shart post me samjhayi gayi hai."
+      ],
+      [
+        "Form kahan se bharna hota hai?",
+        "CMO karyalaya se form bharne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where does UP ASHA Worker recruitment happen?",
+        "At village and block level."
+      ],
+      [
+        "What conditions are needed to become ASHA?",
+        "Eligibility and residence conditions are explained in this post."
+      ],
+      [
+        "Where is the form filled from?",
+        "The method through the CMO office is in this post."
+      ]
+    ]
+  },
+  "up-basic-teacher-bharti": {
+    "hi": [
+      [
+        "UP Basic Teacher Bharti kis pad ke liye hai?",
+        "Prathmik vidyalaya ke Assistant Teacher pad ke liye hai."
+      ],
+      [
+        "Kya yogyata chahiye?",
+        "BTC/D.El.Ed aur TET ki jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "UPESSC form ki jaankari post me hai; vigyapan aane par official site se bharein."
+      ]
+    ],
+    "en": [
+      [
+        "Which post is UP Basic Teacher recruitment for?",
+        "Assistant Teacher in primary schools."
+      ],
+      [
+        "What qualification is needed?",
+        "BTC/D.El.Ed and TET details are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "UPESSC form details are in this post; fill only on the official site when advertised."
+      ]
+    ]
+  },
+  "up-tgt-pgt-teacher-bharti": {
+    "hi": [
+      [
+        "UP TGT PGT Bharti kaun karata hai?",
+        "Aided secondary schools ke liye UPESSC karata hai."
+      ],
+      [
+        "Kya shart hoti hai?",
+        "Vishay yogyata aur B.Ed shart post me hai."
+      ],
+      [
+        "Form kaise bhara jata hai?",
+        "OTR form ka tarika post me samjhaya gaya hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who conducts UP TGT PGT recruitment?",
+        "UPESSC, for aided secondary schools."
+      ],
+      [
+        "What conditions apply?",
+        "Subject eligibility and B.Ed condition are in this post."
+      ],
+      [
+        "How is the form filled?",
+        "The OTR form method is explained in this post."
+      ]
+    ]
+  },
+  "up-lt-grade-teacher-bharti": {
+    "hi": [
+      [
+        "UP LT Grade Bharti kaun karata hai?",
+        "Rajkiya madhyamik vidyalayon ke liye UPPSC karata hai."
+      ],
+      [
+        "Kya yogyata chahiye?",
+        "Vishay yogyata aur B.Ed ki jaankari post me hai."
+      ],
+      [
+        "Form kaise bhara jata hai?",
+        "OTR form ki jaankari post me milegi."
+      ]
+    ],
+    "en": [
+      [
+        "Who conducts UP LT Grade recruitment?",
+        "UPPSC, for government secondary schools."
+      ],
+      [
+        "What qualification is needed?",
+        "Subject eligibility and B.Ed details are in this post."
+      ],
+      [
+        "How is the form filled?",
+        "OTR form information is in this post."
+      ]
+    ]
+  },
+  "dsssb-bharti-delhi": {
+    "hi": [
+      [
+        "DSSSB Bharti kin padon ke liye hoti hai?",
+        "Delhi sarkar ke teacher, clerk aur anya padon ke liye hoti hai."
+      ],
+      [
+        "Post code kya hota hai?",
+        "Har pad ka post code hota hai; jaankari post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "OARS form bharne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Which posts does DSSSB recruit for?",
+        "Delhi government teacher, clerk and other posts."
+      ],
+      [
+        "What is a post code?",
+        "Every post has a post code; details are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "The OARS form method is in this post."
+      ]
+    ]
+  },
+  "kvs-teacher-bharti": {
+    "hi": [
+      [
+        "KVS Teacher Bharti kin padon ke liye hai?",
+        "Kendriya Vidyalayon me PRT, TGT aur PGT padon ke liye hai."
+      ],
+      [
+        "Kya yogyata chahiye?",
+        "CTET aur B.Ed yogyata ki jaankari post me hai."
+      ],
+      [
+        "Form kaise bharein?",
+        "Form ka sahi tarika post me hai; vigyapan par official site se bharein."
+      ]
+    ],
+    "en": [
+      [
+        "Which posts is KVS Teacher recruitment for?",
+        "PRT, TGT and PGT posts in Kendriya Vidyalayas."
+      ],
+      [
+        "What qualification is needed?",
+        "CTET and B.Ed eligibility details are in this post."
+      ],
+      [
+        "How do I fill the form?",
+        "The correct method is in this post; fill on the official site when advertised."
+      ]
+    ]
+  },
+  "nvs-teacher-bharti": {
+    "hi": [
+      [
+        "NVS Teacher Bharti kahan ke liye hai?",
+        "Jawahar Navodaya Vidyalayon me TGT aur PGT padon ke liye hai."
+      ],
+      [
+        "CTET shart kya hai?",
+        "Yogyata aur CTET shart post me samjhayi gayi hai."
+      ],
+      [
+        "Form prakriya kahan samjhein?",
+        "Form prakriya post me hai; official vigyapan zaroor padhein."
+      ]
+    ],
+    "en": [
+      [
+        "Where is NVS Teacher recruitment for?",
+        "TGT and PGT posts in Jawahar Navodaya Vidyalayas."
+      ],
+      [
+        "What is the CTET condition?",
+        "Eligibility and CTET condition are explained in this post."
+      ],
+      [
+        "Where do I check the form process?",
+        "The process is in this post; always read the official advertisement."
+      ]
+    ]
+  },
+  "emrs-teacher-bharti": {
+    "hi": [
+      [
+        "EMRS Teacher Bharti kaun karata hai?",
+        "Eklavya Model Residential Schools me TGT PGT padon ke liye NESTS karata hai."
+      ],
+      [
+        "ESSE kya hai?",
+        "ESSE yogyata ki jaankari post me hai."
+      ],
+      [
+        "Form tarika kahan samjhein?",
+        "Form tarika post me hai; vigyapan par official site se bharein."
+      ]
+    ],
+    "en": [
+      [
+        "Who conducts EMRS Teacher recruitment?",
+        "NESTS, for TGT PGT posts in Eklavya Model Residential Schools."
+      ],
+      [
+        "What is ESSE?",
+        "ESSE eligibility details are in this post."
+      ],
+      [
+        "Where do I check the form method?",
+        "The method is in this post; fill on the official site when advertised."
+      ]
+    ]
+  },
+  "ibps-specialist-officer-bharti": {
+    "hi": [
+      [
+        "IBPS Specialist Officer kin padon ke liye hai?",
+        "Sarkari bankon me IT, Law, HR, Marketing jaise vishesh padon ke liye hai."
+      ],
+      [
+        "Yogyata kahan samjhein?",
+        "Yogyata aur form tarika post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par IBPS ki official website se bharein."
+      ]
+    ],
+    "en": [
+      [
+        "Which posts is IBPS Specialist Officer for?",
+        "Specialist posts like IT, Law, HR and Marketing in government banks."
+      ],
+      [
+        "Where do I check eligibility?",
+        "Eligibility and form method are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On IBPS's official website when advertised."
+      ]
+    ]
+  },
+  "rbi-grade-b-bharti": {
+    "hi": [
+      [
+        "RBI Grade B Bharti kis pad ke liye hai?",
+        "Reserve Bank me Officer pad ke liye hai."
+      ],
+      [
+        "Stream kaun se hote hain?",
+        "General, DEPR aur DSIM stream hote hain."
+      ],
+      [
+        "Yogyata aur form kahan samjhein?",
+        "Stream ki yogyata aur form tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Which post is RBI Grade B for?",
+        "Officer post in the Reserve Bank."
+      ],
+      [
+        "What streams are there?",
+        "General, DEPR and DSIM streams."
+      ],
+      [
+        "Where do I check eligibility and form?",
+        "Stream eligibility and form method are in this post."
+      ]
+    ]
+  },
+  "sebi-grade-a-bharti": {
+    "hi": [
+      [
+        "SEBI Grade A me kaun sa pad aata hai?",
+        "Assistant Manager pad General, Legal, IT jaise stream me aate hain."
+      ],
+      [
+        "Chayan kaise hota hai?",
+        "Yogyata aur chayan charan post me hain."
+      ],
+      [
+        "Form tarika kahan samjhein?",
+        "Form tarika post me hai; official vigyapan padhein."
+      ]
+    ],
+    "en": [
+      [
+        "Which post comes in SEBI Grade A?",
+        "Assistant Manager in streams like General, Legal and IT."
+      ],
+      [
+        "How is selection done?",
+        "Eligibility and selection stages are in this post."
+      ],
+      [
+        "Where do I check the form method?",
+        "The method is in this post; read the official advertisement."
+      ]
+    ]
+  },
+  "nabard-grade-a-bharti": {
+    "hi": [
+      [
+        "NABARD Grade A me kaun sa pad aata hai?",
+        "Assistant Manager pad RDBS aur anya stream me aate hain."
+      ],
+      [
+        "Yogyata kis kshetra ki chahiye?",
+        "Krishi aur gramin vikas yogyata ki jaankari post me hai."
+      ],
+      [
+        "Form tarika kahan samjhein?",
+        "Form tarika post me hai; official vigyapan padhein."
+      ]
+    ],
+    "en": [
+      [
+        "Which post comes in NABARD Grade A?",
+        "Assistant Manager in RDBS and other streams."
+      ],
+      [
+        "What field eligibility is needed?",
+        "Agriculture and rural development eligibility details are in this post."
+      ],
+      [
+        "Where do I check the form method?",
+        "The method is in this post; read the official advertisement."
+      ]
+    ]
+  },
+  "sidbi-grade-a-bharti": {
+    "hi": [
+      [
+        "SIDBI Grade A me kaun sa pad aata hai?",
+        "Assistant Manager pad chhote udyogon ke vikas bank me aate hain."
+      ],
+      [
+        "Stream aur yogyata kahan samjhein?",
+        "Yogyata aur stream ki jaankari post me hai."
+      ],
+      [
+        "Form kaise bharein?",
+        "Form bharne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Which post comes in SIDBI Grade A?",
+        "Assistant Manager in the small industries development bank."
+      ],
+      [
+        "Where do I check streams and eligibility?",
+        "Eligibility and stream details are in this post."
+      ],
+      [
+        "How do I fill the form?",
+        "The form method is in this post."
+      ]
+    ]
+  },
+  "irdai-assistant-manager-bharti": {
+    "hi": [
+      [
+        "IRDAI Assistant Manager Bharti kahan ke liye hai?",
+        "Beema niyamak me Generalist aur vishesh stream ke padon ke liye hai."
+      ],
+      [
+        "Yogyata kahan samjhein?",
+        "Yogyata aur form tarika post me hai."
+      ],
+      [
+        "Form kahan bhara jata hai?",
+        "Vigyapan aane par official website se bharein."
+      ]
+    ],
+    "en": [
+      [
+        "Where is IRDAI Assistant Manager recruitment for?",
+        "Generalist and specialist stream posts in the insurance regulator."
+      ],
+      [
+        "Where do I check eligibility?",
+        "Eligibility and form method are in this post."
+      ],
+      [
+        "Where is the form filled?",
+        "On the official website when advertised."
+      ]
+    ]
+  },
+  "rashtriya-bal-swasthya-karyakram": {
+    "hi": [
+      [
+        "RBSK me kis umr ke bachcho ki jaanch hoti hai?",
+        "Janm se 18 saal tak ke bachcho ki muft screening hoti hai."
+      ],
+      [
+        "Kya ilaaj me bhi madad milti hai?",
+        "Referral aur ilaaj me madad milti hai."
+      ],
+      [
+        "Labh kahan se milega?",
+        "School aur anganwadi se labh kaise mile, post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What age children are screened under RBSK?",
+        "Free screening from birth to 18 years."
+      ],
+      [
+        "Is treatment help also given?",
+        "Referral and treatment help is given."
+      ],
+      [
+        "Where does the benefit come from?",
+        "How to get it through school and anganwadi is in this post."
+      ]
+    ]
+  },
+  "ayushman-arogya-mandir": {
+    "hi": [
+      [
+        "Ayushman Arogya Mandir par kya suvidha milti hai?",
+        "Muft prathmik ilaaj, jaanch, dawa aur tele-consultation milti hai."
+      ],
+      [
+        "Kya paisa lagta hai?",
+        "Prathmik ilaaj aur jaanch muft batayi gayi hai."
+      ],
+      [
+        "Najdeeki kendra kaise khojein?",
+        "Kendra khojne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What facilities are at Ayushman Arogya Mandir?",
+        "Free primary treatment, tests, medicine and tele-consultation."
+      ],
+      [
+        "Does it cost money?",
+        "Primary treatment and tests are stated as free."
+      ],
+      [
+        "How do I find the nearest centre?",
+        "The method is in this post."
+      ]
+    ]
+  },
+  "pm-swasthya-suraksha-yojana": {
+    "hi": [
+      [
+        "PMSSY se kya hua?",
+        "Naye AIIMS bane aur sarkari medical college upgrade hue."
+      ],
+      [
+        "Kya vyakti ko form bharna padta hai?",
+        "Nahi, vyakti ko form nahi bharna; labh aspataal ilaaj se milta hai."
+      ],
+      [
+        "Labh kaise milega?",
+        "In aspataalon me ilaaj se labh milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What did PMSSY do?",
+        "New AIIMS were built and government medical colleges upgraded."
+      ],
+      [
+        "Does a person fill a form?",
+        "No, there is no individual form; benefit comes through hospital treatment."
+      ],
+      [
+        "How is the benefit received?",
+        "Through treatment in these hospitals."
+      ]
+    ]
+  },
+  "national-health-mission": {
+    "hi": [
+      [
+        "NHM ke tahat kya suvidhayein milti hain?",
+        "ASHA, teekakaran, maa-bachcha seva aur muft jaanch jaisi suvidhayein milti hain."
+      ],
+      [
+        "Kya jaanch muft hai?",
+        "Muft jaanch ki suvidha batayi gayi hai."
+      ],
+      [
+        "Labh lene ka tarika kahan samjhein?",
+        "Sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What facilities come under NHM?",
+        "ASHA, vaccination, mother-child services and free tests."
+      ],
+      [
+        "Are tests free?",
+        "Free test facility is stated."
+      ],
+      [
+        "Where do I check how to get benefits?",
+        "The correct method is in this post."
+      ]
+    ]
+  },
+  "pm-atmanirbhar-swasth-bharat": {
+    "hi": [
+      [
+        "Ye yojana ab kis naam se jani jati hai?",
+        "Ab PM-ABHIM naam se jani jati hai."
+      ],
+      [
+        "Isse kya bana?",
+        "Arogya Mandir, lab aur critical care block bane."
+      ],
+      [
+        "Kya vyakti ko form bharna padta hai?",
+        "Nahi, vyakti ko form nahi bharna padta."
+      ]
+    ],
+    "en": [
+      [
+        "What is this scheme now called?",
+        "It is now known as PM-ABHIM."
+      ],
+      [
+        "What was built under it?",
+        "Arogya Mandirs, labs and critical care blocks."
+      ],
+      [
+        "Does a person fill a form?",
+        "No individual form is needed."
+      ]
+    ]
+  },
+  "mukhyamantri-jan-arogya-up": {
+    "hi": [
+      [
+        "UP Mukhyamantri Jan Arogya me kitna ilaaj milta hai?",
+        "Patra parivaron ko saal me 5 lakh tak cashless ilaaj milta hai."
+      ],
+      [
+        "Naam list me hai ya nahi kaise jaanein?",
+        "List check karne ka tarika post me hai."
+      ],
+      [
+        "Card kaise bane?",
+        "Card banane ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much treatment is given under UP Mukhyamantri Jan Arogya?",
+        "Cashless treatment up to Rs 5 lakh a year for eligible families."
+      ],
+      [
+        "How do I check if my name is in the list?",
+        "The list-check method is in this post."
+      ],
+      [
+        "How is the card made?",
+        "The card method is in this post."
+      ]
+    ]
+  },
+  "up-asadhya-rog-sahayata": {
+    "hi": [
+      [
+        "UP Asadhya Rog Sahayata kis ke liye hai?",
+        "Gambhir bimari ke ilaaj me sahayata ke liye hai."
+      ],
+      [
+        "Sahayata kahan se mil sakti hai?",
+        "Sarkari aspataal se sahayata mil sakti hai."
+      ],
+      [
+        "Patrata kaise pakki karein?",
+        "Patrata aur sahi tarika official jaankari se jaanein, post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Asadhya Rog Sahayata for?",
+        "Help in treatment of serious illness."
+      ],
+      [
+        "Where can assistance come from?",
+        "Through a government hospital."
+      ],
+      [
+        "How do I confirm eligibility?",
+        "Eligibility and correct method from official information are in this post."
+      ]
+    ]
+  },
+  "pm-jan-vikas-karyakram": {
+    "hi": [
+      [
+        "PMJVK se kya banta hai?",
+        "Alpsankhyak bahul kshetro me school, aspataal aur skill centre bante hain."
+      ],
+      [
+        "Kya vyakti ko paisa milta hai?",
+        "Nahi, vyakti ko paisa nahi, samudaay ko suvidha milti hai."
+      ],
+      [
+        "Labh kis ko milta hai?",
+        "Kshetra ke samudaay ko suvidhaon ka labh milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is built under PMJVK?",
+        "Schools, hospitals and skill centres in minority-concentration areas."
+      ],
+      [
+        "Does a person get money?",
+        "No, the community gets facilities, not individual money."
+      ],
+      [
+        "Who benefits?",
+        "The area's community through these facilities."
+      ]
+    ]
+  },
+  "pm-adi-adarsh-gram-yojana": {
+    "hi": [
+      [
+        "PMAAGY se gaon me kya hua?",
+        "Janjatiya gaon me sadak, paani, school jaisi suvidha majboot hui."
+      ],
+      [
+        "Kya yojana ab bhi alag chalti hai?",
+        "Avadhi khatm hokar ye DAJGUA me samahit batayi gayi hai."
+      ],
+      [
+        "Taaza sthiti kahan pakki karein?",
+        "Official link se sthiti pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "What happened in villages under PMAAGY?",
+        "Road, water and school facilities were strengthened in tribal villages."
+      ],
+      [
+        "Does it still run separately?",
+        "Its period ended and it is stated as merged into DAJGUA."
+      ],
+      [
+        "Where do I confirm latest status?",
+        "Confirm from the official link."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN36 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, pending ekmatra deploy me jayega. */
+(function () {
+  var F = {
+  "saubhagya-yojana-bijli-connection": {
+    "hi": [
+      [
+        "Kya Saubhagya Yojana ab bhi chal rahi hai?",
+        "Nahi, Saubhagya yojana band ho chuki hai."
+      ],
+      [
+        "Ab ghar me bijli connection kaise milega?",
+        "DISCOM se naya connection lene ka sahi tarika post me hai."
+      ],
+      [
+        "Kahan aavedan karein?",
+        "Apne kshetra ke DISCOM se hi aavedan karein."
+      ]
+    ],
+    "en": [
+      [
+        "Is Saubhagya Yojana still running?",
+        "No, the Saubhagya scheme has closed."
+      ],
+      [
+        "How do I get a home electricity connection now?",
+        "The correct way through your DISCOM is in this post."
+      ],
+      [
+        "Where do I apply?",
+        "Apply only through your area DISCOM."
+      ]
+    ]
+  },
+  "pm-gram-sadak-yojana": {
+    "hi": [
+      [
+        "PM Gram Sadak Yojana se kya milta hai?",
+        "Bina sadak wale gaon ko pakki sadak milti hai."
+      ],
+      [
+        "Gaon ka chayan kaise hota hai?",
+        "Chayan ka tarika post me samjhaya gaya hai."
+      ],
+      [
+        "Sadak ki shikayat kahan karein?",
+        "Shikayat ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does PM Gram Sadak Yojana give?",
+        "An all-weather road to villages without one."
+      ],
+      [
+        "How is a village selected?",
+        "The selection method is explained in this post."
+      ],
+      [
+        "Where do I complain about a road?",
+        "The correct complaint method is in this post."
+      ]
+    ]
+  },
+  "atal-bhujal-yojana": {
+    "hi": [
+      [
+        "Atal Bhujal Yojana kahan chali?",
+        "Chune gaye kshetro me paani bachane ki yojana bani."
+      ],
+      [
+        "Kya pilot avadhi ke baad sthiti badli?",
+        "Pilot avadhi ke baad ki sthiti post me hai."
+      ],
+      [
+        "Gaon ko labh kaise mile?",
+        "Labh ka tarika post me samjhaya gaya hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where did Atal Bhujal Yojana run?",
+        "Water-saving plans were made in selected areas."
+      ],
+      [
+        "Did status change after the pilot period?",
+        "The post-pilot status is in this post."
+      ],
+      [
+        "How does a village benefit?",
+        "The benefit method is explained in this post."
+      ]
+    ]
+  },
+  "namami-gange-yojana": {
+    "hi": [
+      [
+        "Namami Gange se kya kaam hote hain?",
+        "Sewerage, ghat aur Ganga safai ke kaam hote hain."
+      ],
+      [
+        "Kya vyakti ko paisa milta hai?",
+        "Nahi, vyakti ko paisa nahi, kshetra ko saaf nadi ka labh milta hai."
+      ],
+      [
+        "Labh kis ko milta hai?",
+        "Kshetra ke logon ko saaf nadi ka labh milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What work happens under Namami Gange?",
+        "Sewerage, ghat and Ganga cleaning work."
+      ],
+      [
+        "Does a person get money?",
+        "No, the area gets a cleaner river, not individual money."
+      ],
+      [
+        "Who benefits?",
+        "People of the area through a cleaner river."
+      ]
+    ]
+  },
+  "pm-devine-yojana": {
+    "hi": [
+      [
+        "PM-DevINE se kya banta hai?",
+        "Poorvottar rajyon me sadak, sehat aur rozgar project bante hain."
+      ],
+      [
+        "Kya vyakti ko form bharna padta hai?",
+        "Nahi, vyakti ko form nahi, kshetra ko suvidha milti hai."
+      ],
+      [
+        "Labh kis kshetra ko milta hai?",
+        "Poorvottar rajyon ko suvidhaon ka labh milta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is built under PM-DevINE?",
+        "Road, health and employment projects in north-eastern states."
+      ],
+      [
+        "Does a person fill a form?",
+        "No, the region gets facilities, not an individual form."
+      ],
+      [
+        "Which region benefits?",
+        "The north-eastern states through these facilities."
+      ]
+    ]
+  },
+  "vibrant-villages-programme": {
+    "hi": [
+      [
+        "Vibrant Villages se kya badhta hai?",
+        "Seema ke gaon me sadak, bijli, internet aur rozgar suvidha badhti hai."
+      ],
+      [
+        "Gaon ka chayan kaise hota hai?",
+        "Chayan ka tarika post me hai."
+      ],
+      [
+        "Labh kaise milega?",
+        "Labh ka tarika post me samjhaya gaya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What improves under Vibrant Villages?",
+        "Road, electricity, internet and employment facilities in border villages."
+      ],
+      [
+        "How is a village selected?",
+        "The selection method is in this post."
+      ],
+      [
+        "How is the benefit received?",
+        "The benefit method is explained in this post."
+      ]
+    ]
+  },
+  "national-apprenticeship-naps": {
+    "hi": [
+      [
+        "NAPS apprenticeship me kya milta hai?",
+        "Company me kaam seekhte hue mahina stipend milta hai."
+      ],
+      [
+        "Yogyata aur stipend kahan samjhein?",
+        "Yogyata aur stipend rakam ki jaankari post me hai."
+      ],
+      [
+        "Apply kaise karein?",
+        "Online apply ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What do you get in NAPS apprenticeship?",
+        "A monthly stipend while learning work in a company."
+      ],
+      [
+        "Where do I check eligibility and stipend?",
+        "Eligibility and stipend details are in this post."
+      ],
+      [
+        "How do I apply?",
+        "The correct online apply method is in this post."
+      ]
+    ]
+  },
+  "skill-india-digital-portal": {
+    "hi": [
+      [
+        "Skill India Digital Portal par kya milta hai?",
+        "Muft online course, training centre, apprenticeship aur naukri ek hi login se milte hain."
+      ],
+      [
+        "Kya course muft hain?",
+        "Portal par muft online course bataye gaye hain."
+      ],
+      [
+        "Registration kaise karein?",
+        "Registration ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is on Skill India Digital Portal?",
+        "Free online courses, training centres, apprenticeship and jobs in one login."
+      ],
+      [
+        "Are courses free?",
+        "Free online courses are stated on the portal."
+      ],
+      [
+        "How do I register?",
+        "The registration method is in this post."
+      ]
+    ]
+  },
+  "nai-manzil-yojana": {
+    "hi": [
+      [
+        "Nai Manzil kis ke liye thi?",
+        "School chhod chuke alpasankhyak yuvaon ko shiksha aur hunar dono deti thi."
+      ],
+      [
+        "Kya ab isme naya aavedan hota hai?",
+        "Nahi, ye purani yojana ab PM VIKAS me mil chuki hai."
+      ],
+      [
+        "Ab aavedan kahan hoga?",
+        "Naya aavedan PM VIKAS portal se hi hoga."
+      ]
+    ],
+    "en": [
+      [
+        "Who was Nai Manzil for?",
+        "Minority youth who left school, giving both education and skills."
+      ],
+      [
+        "Can I apply afresh in it now?",
+        "No, this old scheme has merged into PM VIKAS."
+      ],
+      [
+        "Where is the application now?",
+        "New applications are only through the PM VIKAS portal."
+      ]
+    ]
+  },
+  "seekho-aur-kamao-yojana": {
+    "hi": [
+      [
+        "Seekho Aur Kamao kis ke liye thi?",
+        "Alpasankhyak yuvaon ko rozgaar wali skill training deti thi."
+      ],
+      [
+        "Kya ab isme naya aavedan hota hai?",
+        "Nahi, ye purani yojana ab PM VIKAS me mil chuki hai."
+      ],
+      [
+        "Ab aavedan kahan hoga?",
+        "Naya aavedan PM VIKAS portal se hi hoga."
+      ]
+    ],
+    "en": [
+      [
+        "Who was Seekho Aur Kamao for?",
+        "Minority youth, giving employment-linked skill training."
+      ],
+      [
+        "Can I apply afresh in it now?",
+        "No, this old scheme has merged into PM VIKAS."
+      ],
+      [
+        "Where is the application now?",
+        "New applications are only through the PM VIKAS portal."
+      ]
+    ]
+  },
+  "usttad-yojana": {
+    "hi": [
+      [
+        "USTTAD kis ke liye thi?",
+        "Paramparik kala aur hastshilp ke karigaron ka hunar badhati thi."
+      ],
+      [
+        "Kya ab isme naya aavedan hota hai?",
+        "Nahi, ye purani yojana ab PM VIKAS me mil chuki hai."
+      ],
+      [
+        "Ab aavedan kahan hoga?",
+        "Naya aavedan PM VIKAS portal se hi hoga."
+      ]
+    ],
+    "en": [
+      [
+        "Who was USTTAD for?",
+        "Artisans of traditional art and handicrafts, to raise their skills."
+      ],
+      [
+        "Can I apply afresh in it now?",
+        "No, this old scheme has merged into PM VIKAS."
+      ],
+      [
+        "Where is the application now?",
+        "New applications are only through the PM VIKAS portal."
+      ]
+    ]
+  },
+  "pm-vikas-yojana": {
+    "hi": [
+      [
+        "PM VIKAS me kya milta hai?",
+        "Alpasankhyak yuvaon, mahilaon aur karigaron ko skill training, shiksha aur stipend sahayata milti hai."
+      ],
+      [
+        "Yogyata kahan samjhein?",
+        "Yogyata ki jaankari post me hai."
+      ],
+      [
+        "Apply kaise karein?",
+        "Apply ka tarika post me samjhaya gaya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does PM VIKAS give?",
+        "Skill training, education and stipend support to minority youth, women and artisans."
+      ],
+      [
+        "Where do I check eligibility?",
+        "Eligibility details are in this post."
+      ],
+      [
+        "How do I apply?",
+        "The apply method is explained in this post."
+      ]
+    ]
+  },
+  "pm-suraj-yojana": {
+    "hi": [
+      [
+        "PM SURAJ portal se kya milta hai?",
+        "SC, OBC, safai karmachari aur vanchit vargon ko vyavasaya ke liye rin sahayata milti hai."
+      ],
+      [
+        "Yogyata kahan samjhein?",
+        "Yogyata ki jaankari post me hai."
+      ],
+      [
+        "Aavedan kaise karein?",
+        "Aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does the PM SURAJ portal give?",
+        "Loan assistance for business to SC, OBC, sanitation workers and deprived groups."
+      ],
+      [
+        "Where do I check eligibility?",
+        "Eligibility details are in this post."
+      ],
+      [
+        "How do I apply?",
+        "The application method is in this post."
+      ]
+    ]
+  },
+  "national-career-service-portal": {
+    "hi": [
+      [
+        "NCS portal par kya milta hai?",
+        "Sarkari aur private naukri, job fair aur career salah bilkul muft milti hai."
+      ],
+      [
+        "Kya paisa lagta hai?",
+        "Naukri khoj aur career salah muft batayi gayi hai."
+      ],
+      [
+        "Registration kaise karein?",
+        "Jobseeker registration ka aasan tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is on the NCS portal?",
+        "Government and private jobs, job fairs and career advice, completely free."
+      ],
+      [
+        "Does it cost money?",
+        "Job search and career advice are stated as free."
+      ],
+      [
+        "How do I register?",
+        "The easy jobseeker registration method is in this post."
+      ]
+    ]
+  },
+  "startup-india-registration": {
+    "hi": [
+      [
+        "Startup India DPIIT recognition se kya fayda hai?",
+        "Tax aur sarkari khareed me fayde mil sakte hain."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Aavedan kahan hota hai?",
+        "NSWS par muft aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the benefit of Startup India DPIIT recognition?",
+        "Benefits in tax and government procurement may be available."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "Where is the application made?",
+        "The free application method on NSWS is in this post."
+      ]
+    ]
+  },
+  "cgtmse-credit-guarantee": {
+    "hi": [
+      [
+        "CGTMSE se kya milta hai?",
+        "Micro aur small business ko bina sampatti girvi rakhe bank loan mil sakta hai."
+      ],
+      [
+        "Seema aur yogyata kahan samjhein?",
+        "Seema aur yogyata ki jaankari post me hai."
+      ],
+      [
+        "Loan ka sahi tarika kya hai?",
+        "Sahi tarika post me samjhaya gaya hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does CGTMSE give?",
+        "Micro and small businesses may get a bank loan without mortgaging property."
+      ],
+      [
+        "Where do I check limit and eligibility?",
+        "Limit and eligibility details are in this post."
+      ],
+      [
+        "What is the correct loan method?",
+        "The correct method is explained in this post."
+      ]
+    ]
+  },
+  "pm-rojgar-protsahan-yojana": {
+    "hi": [
+      [
+        "Kya PM Rojgar Protsahan Yojana ab chal rahi hai?",
+        "Nahi, ye yojana band ho chuki hai aur naya registration nahi hota."
+      ],
+      [
+        "Purani shartein kahan samjhein?",
+        "Purani shartein post me hain."
+      ],
+      [
+        "Ab vikalp kya hai?",
+        "Vartaman vikalp ki sahi jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is PM Rojgar Protsahan Yojana still running?",
+        "No, it has closed and new registration does not happen."
+      ],
+      [
+        "Where do I check old conditions?",
+        "The old conditions are in this post."
+      ],
+      [
+        "What is the option now?",
+        "Correct information on current options is in this post."
+      ]
+    ]
+  },
+  "atmanirbhar-bharat-rojgar-yojana": {
+    "hi": [
+      [
+        "Kya is yojana me naya form bharta hai?",
+        "Nahi, naya registration band hai."
+      ],
+      [
+        "Ye kab chali aur kise labh mila?",
+        "Iski jaankari post me hai."
+      ],
+      [
+        "Ab kya karein?",
+        "Ab kya karein, sahi jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is a new form filled in this scheme?",
+        "No, new registration is closed."
+      ],
+      [
+        "When did it run and who benefited?",
+        "That information is in this post."
+      ],
+      [
+        "What should I do now?",
+        "Correct guidance is in this post."
+      ]
+    ]
+  },
+  "rozgar-mela-sarkari-naukri": {
+    "hi": [
+      [
+        "Rozgar Mela me kya milta hai?",
+        "Chune gaye ummeedvaron ko appointment letter milta hai."
+      ],
+      [
+        "Kya ye seedhi bharti hai?",
+        "Nahi, seedhi bharti nahi hoti."
+      ],
+      [
+        "Poori prakriya kahan samjhein?",
+        "Poori prakriya aur sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is given in Rozgar Mela?",
+        "Appointment letters to selected candidates."
+      ],
+      [
+        "Is it direct recruitment?",
+        "No, it is not direct recruitment."
+      ],
+      [
+        "Where do I check the full process?",
+        "The full process and correct method are in this post."
+      ]
+    ]
+  },
+  "pm-yuva-udyamita-yojana": {
+    "hi": [
+      [
+        "Kya PM Yuva Udyamita me naya aavedan hota hai?",
+        "Nahi, ye purani yojana hai aur is naam par naya aavedan nahi hota."
+      ],
+      [
+        "Iska itihaas kahan samjhein?",
+        "Itihaas ki jaankari post me hai."
+      ],
+      [
+        "Aaj ke vikalp kya hain?",
+        "Aaj ke sahi vikalp post me hain."
+      ]
+    ],
+    "en": [
+      [
+        "Is a new application made in PM Yuva Udyamita?",
+        "No, it is an old scheme and no new application happens in this name."
+      ],
+      [
+        "Where do I check its history?",
+        "History details are in this post."
+      ],
+      [
+        "What are today's options?",
+        "Correct current options are in this post."
+      ]
+    ]
+  },
+  "credit-linked-capital-subsidy": {
+    "hi": [
+      [
+        "Kya CLCSS ab chal rahi hai?",
+        "Nahi, Credit Linked Capital Subsidy Scheme band ho chuki hai."
+      ],
+      [
+        "Machine subsidy ka naya aavedan hota hai kya?",
+        "Nahi, machine par 15 pratishat subsidy ka naya aavedan nahi hota."
+      ],
+      [
+        "Sahi sthiti kahan samjhein?",
+        "Sahi sthiti post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is CLCSS still running?",
+        "No, the Credit Linked Capital Subsidy Scheme has closed."
+      ],
+      [
+        "Is a new machine subsidy application made?",
+        "No, no new application for 15 percent machine subsidy happens."
+      ],
+      [
+        "Where do I check the correct status?",
+        "The correct status is in this post."
+      ]
+    ]
+  },
+  "eaadhaar-download-online": {
+    "hi": [
+      [
+        "eAadhaar kahan se download hota hai?",
+        "myAadhaar portal se Aadhaar number, EID ya VID aur OTP se hota hai."
+      ],
+      [
+        "PDF password kya hota hai?",
+        "PDF password aur masked Aadhaar ki jaankari post me hai."
+      ],
+      [
+        "Mobile link na ho to kya karein?",
+        "Mobile link na hone par upaay post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is eAadhaar downloaded from?",
+        "From myAadhaar portal with Aadhaar number, EID or VID and OTP."
+      ],
+      [
+        "What is the PDF password?",
+        "PDF password and masked Aadhaar details are in this post."
+      ],
+      [
+        "What if mobile is not linked?",
+        "The remedy is in this post."
+      ]
+    ]
+  },
+  "pan-aadhaar-link-status-check": {
+    "hi": [
+      [
+        "PAN Aadhaar link status kahan check hota hai?",
+        "Income Tax portal par bina login kiye hota hai."
+      ],
+      [
+        "Link na ho to kya hoga?",
+        "Link na hone par kya hoga, post me hai."
+      ],
+      [
+        "Naam mismatch par upaay kya hai?",
+        "Naam mismatch par upaay post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "Where is PAN Aadhaar link status checked?",
+        "On the Income Tax portal without login."
+      ],
+      [
+        "What happens if not linked?",
+        "That is explained in this post."
+      ],
+      [
+        "What is the remedy for name mismatch?",
+        "Read the remedy in this post."
+      ]
+    ]
+  },
+  "e-epic-voter-card-download": {
+    "hi": [
+      [
+        "e-EPIC kahan se download hota hai?",
+        "voters.eci.gov.in se EPIC number aur registered mobile OTP se hota hai."
+      ],
+      [
+        "Voter list me naam kaise jaanein?",
+        "Naam check karne ka tarika post me hai."
+      ],
+      [
+        "Mobile link na ho to kya karein?",
+        "Mobile link na hone par upaay post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is e-EPIC downloaded from?",
+        "From voters.eci.gov.in with EPIC number and registered mobile OTP."
+      ],
+      [
+        "How do I check my name in the voter list?",
+        "The name-check method is in this post."
+      ],
+      [
+        "What if mobile is not linked?",
+        "The remedy is in this post."
+      ]
+    ]
+  },
+  "driving-licence-renewal-online": {
+    "hi": [
+      [
+        "Driving licence renewal online kahan hota hai?",
+        "Sarathi portal par DL number aur janm tithi se hota hai."
+      ],
+      [
+        "Medical certificate kab chahiye?",
+        "Medical certificate kab chahiye, post me hai."
+      ],
+      [
+        "Expiry ke baad kya hoga?",
+        "Expiry ke baad ki sthiti post me step by step hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is driving licence renewal done online?",
+        "On Sarathi portal with DL number and date of birth."
+      ],
+      [
+        "When is a medical certificate needed?",
+        "That is explained in this post."
+      ],
+      [
+        "What happens after expiry?",
+        "The post-expiry position is step by step in this post."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN37 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, pending ekmatra deploy me jayega. */
+(function () {
+  var F = {
+  "international-driving-permit": {
+    "hi": [
+      [
+        "International Driving Permit kahan banta hai?",
+        "IDP videsh me gaadi chalane ke liye Sarathi portal se banta hai."
+      ],
+      [
+        "Yogyata me kya-kya lagta hai?",
+        "Passport-visa aur medical samet yogyata ki jaankari post me hai."
+      ],
+      [
+        "IDP ki validity kitni hoti hai?",
+        "Validity ki jaankari post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "Where is an International Driving Permit made?",
+        "IDP for driving abroad is made through the Sarathi portal."
+      ],
+      [
+        "What is needed for eligibility?",
+        "Eligibility including passport-visa and medical is in this post."
+      ],
+      [
+        "How long is IDP valid?",
+        "Validity details are in this post."
+      ]
+    ]
+  },
+  "vahan-fitness-certificate": {
+    "hi": [
+      [
+        "Fitness certificate kis gaadi ke liye hai?",
+        "Commercial gaadiyon ke liye Vahan portal se online aavedan hota hai."
+      ],
+      [
+        "Aavedan ke baad kya hota hai?",
+        "Aavedan ke baad gaadi ki jaanch hoti hai."
+      ],
+      [
+        "Dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Which vehicles need a fitness certificate?",
+        "Commercial vehicles apply online through the Vahan portal."
+      ],
+      [
+        "What happens after applying?",
+        "The vehicle is inspected after application."
+      ],
+      [
+        "Where do I check documents?",
+        "Eligibility and document details are in this post."
+      ]
+    ]
+  },
+  "up-vahan-tax-online": {
+    "hi": [
+      [
+        "UP vahan tax online kaise bharta hai?",
+        "Vahan portal par registration number se bhara jata hai."
+      ],
+      [
+        "Dues kaise check karein?",
+        "Dues check ka tarika post me hai."
+      ],
+      [
+        "Raseed kaise milegi?",
+        "Raseed download ki jaankari post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "How is UP vehicle tax paid online?",
+        "Through the Vahan portal with the registration number."
+      ],
+      [
+        "How do I check dues?",
+        "The dues-check method is in this post."
+      ],
+      [
+        "How do I get the receipt?",
+        "Receipt download details are in this post."
+      ]
+    ]
+  },
+  "up-property-registry-stamp-duty": {
+    "hi": [
+      [
+        "Stamp duty ka hisab kahan jaanein?",
+        "IGRSUP portal par calculator se jaanein."
+      ],
+      [
+        "Circle rate aur mahila chhoot kahan samjhein?",
+        "Circle rate aur mahila chhoot ki jaankari post me hai."
+      ],
+      [
+        "Registry ki prakriya kahan padhein?",
+        "Registry ki prakriya post me samjhayi gayi hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I calculate stamp duty?",
+        "With the calculator on the IGRSUP portal."
+      ],
+      [
+        "Where do I check circle rate and women rebate?",
+        "Circle rate and women rebate details are in this post."
+      ],
+      [
+        "Where is the registry process explained?",
+        "The registry process is explained in this post."
+      ]
+    ]
+  },
+  "up-circle-rate-jameen": {
+    "hi": [
+      [
+        "UP circle rate kahan dekhein?",
+        "igrsup.gov.in par mulyankan suchi me jila aur sub-registrar karyalaya chunke dekhein."
+      ],
+      [
+        "DM rate kya hota hai?",
+        "DM rate ki jaankari post me hai."
+      ],
+      [
+        "Stamp duty se iska sambandh kya hai?",
+        "Registry mulya aur stamp duty se sambandh post me samjhaya gaya hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I see UP circle rate?",
+        "In the valuation list on igrsup.gov.in by choosing district and sub-registrar office."
+      ],
+      [
+        "What is DM rate?",
+        "DM rate details are in this post."
+      ],
+      [
+        "How does it relate to stamp duty?",
+        "The relation with registry value and stamp duty is explained in this post."
+      ]
+    ]
+  },
+  "up-dakhil-kharij-mutation": {
+    "hi": [
+      [
+        "Dakhil kharij kab hota hai?",
+        "Registry ya virasat ke baad khatauni me naam chadhane ke liye hota hai."
+      ],
+      [
+        "Aavedan aur dastavej kahan samjhein?",
+        "Aavedan aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Status kaise dekhein?",
+        "Tehsil prakriya aur status ki jaankari post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "When is dakhil kharij done?",
+        "To enter the name in khatauni after registry or inheritance."
+      ],
+      [
+        "Where do I check application and documents?",
+        "Application and document details are in this post."
+      ],
+      [
+        "How do I check status?",
+        "Tehsil process and status details are in this post."
+      ]
+    ]
+  },
+  "up-parivar-register-nakal": {
+    "hi": [
+      [
+        "Parivar register nakal kahan se milti hai?",
+        "Gram panchayat se milti hai."
+      ],
+      [
+        "Ye kis kaam aati hai?",
+        "Kai sarkari kaamon me lagti hai."
+      ],
+      [
+        "Naam judwana-ghatwana kaise ho?",
+        "Aavedan, dastavej aur shulk ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is parivar register copy obtained?",
+        "From the gram panchayat."
+      ],
+      [
+        "What is it used for?",
+        "It is needed in many government works."
+      ],
+      [
+        "How are names added or removed?",
+        "Application, document and fee details are in this post."
+      ]
+    ]
+  },
+  "up-parivar-id-kutumb": {
+    "hi": [
+      [
+        "UP Parivar ID kya hai?",
+        "Ek Parivar Ek Pehchan ke tahat parivar ki ek pehchan hai."
+      ],
+      [
+        "Panjikaran kaise karein?",
+        "Online panjikaran ka tarika post me step by step hai."
+      ],
+      [
+        "Ration card se link aur laabh kahan samjhein?",
+        "Ration card link aur laabh ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is UP Parivar ID?",
+        "One family identity under Ek Parivar Ek Pehchan."
+      ],
+      [
+        "How do I register?",
+        "The online registration method is step by step in this post."
+      ],
+      [
+        "Where do I check ration card link and benefits?",
+        "Ration card link and benefit details are in this post."
+      ]
+    ]
+  },
+  "up-jansunwai-igrs-shikayat": {
+    "hi": [
+      [
+        "Jansunwai IGRS par kya hota hai?",
+        "Sarkari vibhag ki shikayat online darj karein aur status dekhein."
+      ],
+      [
+        "Sandarbh sankhya kya hai?",
+        "Sandarbh sankhya ki jaankari post me hai."
+      ],
+      [
+        "Shikayat sahi kaise likhein?",
+        "Shikayat likhne ka sahi tareeka post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What happens on Jansunwai IGRS?",
+        "Register a complaint against a government department online and check status."
+      ],
+      [
+        "What is the reference number?",
+        "Reference number details are in this post."
+      ],
+      [
+        "How do I write the complaint correctly?",
+        "The correct way to write it is in this post."
+      ]
+    ]
+  },
+  "up-cm-helpline-1076": {
+    "hi": [
+      [
+        "CM Helpline number kya hai?",
+        "UP CM Helpline 1076 par phone karke sarkari shikayat darj karayein."
+      ],
+      [
+        "Call par kya milega?",
+        "Sandarbh sankhya lein, jaankari post me hai."
+      ],
+      [
+        "Status kaise dekhein?",
+        "Kab call karein aur status kaise dekhein, post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the CM Helpline number?",
+        "Call UP CM Helpline 1076 to register a government complaint."
+      ],
+      [
+        "What do I get on the call?",
+        "Take the reference number; details are in this post."
+      ],
+      [
+        "How do I check status?",
+        "When to call and how to check status is in this post."
+      ]
+    ]
+  },
+  "up-edistrict-online-sevayein": {
+    "hi": [
+      [
+        "eDistrict par kaun si sevayein milti hain?",
+        "Aay, jaati, niwas praman patra samet kai sevayein online milti hain."
+      ],
+      [
+        "Panjikaran aur aavedan kaise karein?",
+        "Panjikaran aur aavedan ka tarika post me hai."
+      ],
+      [
+        "Praman patra download kaise ho?",
+        "Status aur download ki jaankari post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "What services are on eDistrict?",
+        "Many services online including income, caste and domicile certificates."
+      ],
+      [
+        "How do I register and apply?",
+        "Registration and application method is in this post."
+      ],
+      [
+        "How do I download the certificate?",
+        "Status and download details are in this post."
+      ]
+    ]
+  },
+  "dormant-bank-account-kyc": {
+    "hi": [
+      [
+        "Dormant khata kab hota hai?",
+        "2 saal se band pada bank khata dormant hota hai."
+      ],
+      [
+        "Khata dobara chalu kaise ho?",
+        "KYC dekar khata dobara chalu karne ka tarika post me hai."
+      ],
+      [
+        "Kya fees lagti hai?",
+        "Bina fees khata chalu karne ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "When does an account become dormant?",
+        "A bank account inactive for 2 years becomes dormant."
+      ],
+      [
+        "How do I reactivate it?",
+        "The method to reactivate by giving KYC is in this post."
+      ],
+      [
+        "Is there a fee?",
+        "Reactivation without fees is explained in this post."
+      ]
+    ]
+  },
+  "upi-fraud-complaint-npci": {
+    "hi": [
+      [
+        "UPI fraud me sabse pehle kya karein?",
+        "Pehle 1930 par call karein."
+      ],
+      [
+        "Uske baad kya karein?",
+        "Bank block aur NPCI complaint ka sahi order post me hai."
+      ],
+      [
+        "Complaint kahan karein?",
+        "NPCI complaint ka tarika post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "What first in UPI fraud?",
+        "First call 1930."
+      ],
+      [
+        "What next?",
+        "The correct order of bank block and NPCI complaint is in this post."
+      ],
+      [
+        "Where do I complain?",
+        "The NPCI complaint method is in this post."
+      ]
+    ]
+  },
+  "cyber-crime-complaint-1930": {
+    "hi": [
+      [
+        "Online fraud me paise gaye to kya karein?",
+        "1930 call aur cybercrime.gov.in par shikayat karein."
+      ],
+      [
+        "Shikayat ka poora tarika kahan hai?",
+        "Poora tarika post me hai."
+      ],
+      [
+        "Samay seema kya hai?",
+        "Samay seema ki jaankari post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "What if money went in online fraud?",
+        "Call 1930 and complain on cybercrime.gov.in."
+      ],
+      [
+        "Where is the full method?",
+        "The full method is in this post."
+      ],
+      [
+        "What is the time limit?",
+        "Time limit details are in this post."
+      ]
+    ]
+  },
+  "rbi-ombudsman-bank-shikayat": {
+    "hi": [
+      [
+        "Bank na sune to kahan jayein?",
+        "RBI Ombudsman me shikayat karein."
+      ],
+      [
+        "Kya shikayat muft hai?",
+        "Muft shikayat ka tarika post me hai."
+      ],
+      [
+        "30 din aur 90 din ka niyam kya hai?",
+        "Dono niyam post me samjhaye gaye hain."
+      ]
+    ],
+    "en": [
+      [
+        "Where to go if the bank does not listen?",
+        "Complain to the RBI Ombudsman."
+      ],
+      [
+        "Is the complaint free?",
+        "The free complaint method is in this post."
+      ],
+      [
+        "What are the 30-day and 90-day rules?",
+        "Both rules are explained in this post."
+      ]
+    ]
+  },
+  "epf-withdrawal-online-pf-nikasi": {
+    "hi": [
+      [
+        "PF online kaise nikalein?",
+        "UAN portal se Form 19, 31 aur 10C bhar kar nikalein."
+      ],
+      [
+        "KYC shartein kya hain?",
+        "KYC shartein post me hain."
+      ],
+      [
+        "Aam galtiyan kahan samjhein?",
+        "Aam galtiyan post me batayi gayi hain."
+      ]
+    ],
+    "en": [
+      [
+        "How do I withdraw PF online?",
+        "Through the UAN portal with Form 19, 31 and 10C."
+      ],
+      [
+        "What are the KYC conditions?",
+        "KYC conditions are in this post."
+      ],
+      [
+        "Where are common mistakes explained?",
+        "Common mistakes are given in this post."
+      ]
+    ]
+  },
+  "eps-pension-epfo": {
+    "hi": [
+      [
+        "EPS pension kab milti hai?",
+        "10 saal service aur 58 saal umar ka niyam hai."
+      ],
+      [
+        "Formula kahan samjhein?",
+        "Formula post me samjhaya gaya hai."
+      ],
+      [
+        "Claim kaise karein?",
+        "Form 10D se claim ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is EPS pension received?",
+        "The rule is 10 years service and 58 years age."
+      ],
+      [
+        "Where is the formula explained?",
+        "The formula is explained in this post."
+      ],
+      [
+        "How do I claim?",
+        "The Form 10D claim method is in this post."
+      ]
+    ]
+  },
+  "gratuity-niyam-karmchari": {
+    "hi": [
+      [
+        "Gratuity ke liye kitni service chahiye?",
+        "5 saal service, fixed term par 1 saal ka niyam hai."
+      ],
+      [
+        "Formula kahan samjhein?",
+        "Formula post me hai."
+      ],
+      [
+        "Seema kitni hai?",
+        "20 lakh ki seema ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much service for gratuity?",
+        "5 years service, 1 year for fixed term."
+      ],
+      [
+        "Where is the formula?",
+        "The formula is in this post."
+      ],
+      [
+        "What is the limit?",
+        "The 20 lakh limit is explained in this post."
+      ]
+    ]
+  },
+  "esic-esi-card-labh": {
+    "hi": [
+      [
+        "ESI card se kya milta hai?",
+        "Muft ilaaj, bimaari aur maternity benefit milta hai."
+      ],
+      [
+        "Vetan seema kahan samjhein?",
+        "Vetan seema ki jaankari post me hai."
+      ],
+      [
+        "Yogdan kaise hota hai?",
+        "Yogdan ki jaankari post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "What does ESI card give?",
+        "Free treatment, sickness and maternity benefit."
+      ],
+      [
+        "Where do I check the wage limit?",
+        "Wage limit details are in this post."
+      ],
+      [
+        "How is contribution made?",
+        "Contribution details are in this post."
+      ]
+    ]
+  },
+  "up-bocw-majdoor-panjikaran": {
+    "hi": [
+      [
+        "BOCW panjikaran kis ke liye hai?",
+        "UP ke nirman shramikon ke liye hai."
+      ],
+      [
+        "Umar aur kaam ki shart kya hai?",
+        "18 se 60 umar aur 90 din kaam ki shart hai."
+      ],
+      [
+        "Yogdan kitna hai?",
+        "20 rupaye varshik yogdan ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is BOCW registration for?",
+        "Construction workers of UP."
+      ],
+      [
+        "What are age and work conditions?",
+        "18 to 60 age and 90 days work."
+      ],
+      [
+        "How much is the contribution?",
+        "20 rupees yearly contribution is explained in this post."
+      ]
+    ]
+  },
+  "gst-registration-online": {
+    "hi": [
+      [
+        "GST registration kab zaroori hai?",
+        "40 lakh aur 20 lakh ki limit ki jaankari post me hai."
+      ],
+      [
+        "Form kaun sa hai?",
+        "REG-01 form bharna hota hai."
+      ],
+      [
+        "Dastavej kahan samjhein?",
+        "Dastavejon ki poori jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is GST registration necessary?",
+        "40 lakh and 20 lakh limit details are in this post."
+      ],
+      [
+        "Which form is it?",
+        "Form REG-01 is filled."
+      ],
+      [
+        "Where do I check documents?",
+        "Full document details are in this post."
+      ]
+    ]
+  },
+  "fssai-food-licence-registration": {
+    "hi": [
+      [
+        "FSSAI licence kis ke liye hai?",
+        "Hotel, dhaba, kirana ya home kitchen ke liye hai."
+      ],
+      [
+        "Kahan se lein?",
+        "FoSCoS portal se registration aur licence lein."
+      ],
+      [
+        "Registration aur licence me antar kahan samjhein?",
+        "Antar post me samjhaya gaya hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who needs FSSAI licence?",
+        "Hotel, dhaba, kirana or home kitchen."
+      ],
+      [
+        "Where do I get it?",
+        "Registration and licence through the FoSCoS portal."
+      ],
+      [
+        "Where is registration vs licence explained?",
+        "The difference is explained in this post."
+      ]
+    ]
+  },
+  "up-dukan-panjikaran-shop-act": {
+    "hi": [
+      [
+        "Dukaan panjikaran kab zaroori hai?",
+        "Kab zaroori hai, jaankari post me hai."
+      ],
+      [
+        "Kahan karein?",
+        "Nivesh Mitra aur shram vibhag portal ka tarika post me hai."
+      ],
+      [
+        "Poora tarika kahan padhein?",
+        "Poora tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is shop registration necessary?",
+        "That information is in this post."
+      ],
+      [
+        "Where do I do it?",
+        "Nivesh Mitra and labour department portal method is in this post."
+      ],
+      [
+        "Where is the full method?",
+        "The full method is in this post."
+      ]
+    ]
+  },
+  "trade-licence-nagar-nigam": {
+    "hi": [
+      [
+        "Trade licence kahan se milta hai?",
+        "Nagar nigam se milta hai."
+      ],
+      [
+        "Dastavej aur fees kahan samjhein?",
+        "Dastavej aur fees ki jaankari post me hai."
+      ],
+      [
+        "Renewal kaise ho?",
+        "Renewal ki jaankari sheher ke niyam ke saath post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is trade licence obtained?",
+        "From the municipal corporation."
+      ],
+      [
+        "Where do I check documents and fees?",
+        "Document and fee details are in this post."
+      ],
+      [
+        "How is renewal done?",
+        "Renewal details with city rules are in this post."
+      ]
+    ]
+  },
+  "bank-locker-niyam-rbi": {
+    "hi": [
+      [
+        "Locker me nuksan ho to zimmedari kis ki?",
+        "Chori ya aag se nuksan par bank ki zimmedari post me samjhayi gayi hai."
+      ],
+      [
+        "Nominee niyam kya hai?",
+        "Nominee niyam post me hai."
+      ],
+      [
+        "Agreement kahan samjhein?",
+        "Agreement ki jaankari post me padhein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is responsible for locker loss?",
+        "Bank responsibility in theft or fire loss is explained in this post."
+      ],
+      [
+        "What is the nominee rule?",
+        "The nominee rule is in this post."
+      ],
+      [
+        "Where is the agreement explained?",
+        "Agreement details are in this post."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN38 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, pending ekmatra deploy me jayega. */
+(function () {
+  var F = {
+  "bank-account-nomination-niyam": {
+    "hi": [
+      [
+        "Bank khate me kitne nominee jod sakte hain?",
+        "Bank khate me 4 tak nominee jode ja sakte hain."
+      ],
+      [
+        "Hissa kaise tay hota hai?",
+        "Hissa pratishat ya kram wala vikalp post me samjhaya gaya hai."
+      ],
+      [
+        "Nominee kaise badlein?",
+        "Nominee badalne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "How many nominees can be added to a bank account?",
+        "Up to 4 nominees can be added."
+      ],
+      [
+        "How is the share decided?",
+        "Percentage share or order option is explained in this post."
+      ],
+      [
+        "How do I change a nominee?",
+        "The method to change a nominee is in this post."
+      ]
+    ]
+  },
+  "neet-ug-pariksha": {
+    "hi": [
+      [
+        "NEET UG kis admission ke liye hai?",
+        "NEET UG MBBS BDS admission ke liye rashtriya pravesh pariksha hai."
+      ],
+      [
+        "Form aur yogyata kahan samjhein?",
+        "Form, yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Official website kahan milegi?",
+        "Official website ki jaankari post me di gayi hai; tareekh wahi se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "NEET UG is for which admission?",
+        "NEET UG is the national entrance exam for MBBS BDS admission."
+      ],
+      [
+        "Where do I check form and eligibility?",
+        "Form, eligibility and document details are in this post."
+      ],
+      [
+        "Where is the official website?",
+        "Official website details are in this post; confirm dates there."
+      ]
+    ]
+  },
+  "jee-main-pariksha": {
+    "hi": [
+      [
+        "JEE Main se kahan admission milta hai?",
+        "JEE Main NIT, IIIT aur GFTI me BTech admission ka pehla kadam hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Online form kaise bharein?",
+        "Online form bharne ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where does JEE Main give admission?",
+        "JEE Main is the first step for BTech admission in NIT, IIIT and GFTI."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "How do I fill the online form?",
+        "The correct online form method is in this post."
+      ]
+    ]
+  },
+  "cuet-ug-admission": {
+    "hi": [
+      [
+        "CUET UG se kahan admission milta hai?",
+        "CUET UG se central universities ke UG courses me admission milta hai."
+      ],
+      [
+        "Subject chayan kaise karein?",
+        "Subject chayan ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur form kahan samjhein?",
+        "Yogyata, dastavej aur form ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where does CUET UG give admission?",
+        "CUET UG gives admission to UG courses in central universities."
+      ],
+      [
+        "How do I choose subjects?",
+        "Subject choice details are in this post."
+      ],
+      [
+        "Where do I check eligibility and form?",
+        "Eligibility, documents and form method are in this post."
+      ]
+    ]
+  },
+  "ignou-admission-online": {
+    "hi": [
+      [
+        "IGNOU se kaun se course hote hain?",
+        "IGNOU se ghar baithe BA, MA, BCom jaise course hote hain."
+      ],
+      [
+        "Online admission kaise karein?",
+        "Online admission ka poora tarika post me hai."
+      ],
+      [
+        "Yogyata, dastavej aur fees kahan samjhein?",
+        "Yogyata, dastavej aur fees ki jaankari post me hai; fees official portal se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Which courses does IGNOU offer?",
+        "Courses like BA, MA and BCom from home."
+      ],
+      [
+        "How do I take online admission?",
+        "The full online admission method is in this post."
+      ],
+      [
+        "Where do I check eligibility, documents and fees?",
+        "Details are in this post; confirm fees on the official portal."
+      ]
+    ]
+  },
+  "central-sector-scholarship": {
+    "hi": [
+      [
+        "Central Sector Scholarship kis ke liye hai?",
+        "12th ke baad college padhai ke liye kendra sarkar ki madad hai."
+      ],
+      [
+        "Form kahan bharta hai?",
+        "NSP par form bharta hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Central Sector Scholarship for?",
+        "Central government help for college study after 12th."
+      ],
+      [
+        "Where is the form filled?",
+        "On NSP."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ]
+    ]
+  },
+  "pre-matric-scholarship": {
+    "hi": [
+      [
+        "Pre Matric Scholarship kin chhatron ke liye hai?",
+        "Class 1 se 10 ke chhatron ke liye hai."
+      ],
+      [
+        "Form kahan bharta hai?",
+        "NSP par form bharta hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Pre Matric Scholarship for?",
+        "Students of class 1 to 10."
+      ],
+      [
+        "Where is the form filled?",
+        "On NSP."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ]
+    ]
+  },
+  "merit-cum-means-scholarship": {
+    "hi": [
+      [
+        "Merit Cum Means Scholarship kin ke liye hai?",
+        "Takneeki aur vyavsayik course ke chhatron ke liye hai."
+      ],
+      [
+        "Form kahan bharta hai?",
+        "NSP par form bharta hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Merit Cum Means Scholarship for?",
+        "Students of technical and professional courses."
+      ],
+      [
+        "Where is the form filled?",
+        "On NSP."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ]
+    ]
+  },
+  "aicte-saksham-scholarship": {
+    "hi": [
+      [
+        "AICTE Saksham Scholarship kin ke liye hai?",
+        "Divyang chhatron ko takneeki padhai ke liye hai."
+      ],
+      [
+        "Kitni rakam milti hai?",
+        "Saalana 50000 rupaye milte hain."
+      ],
+      [
+        "Form kahan bharta hai?",
+        "NSP par form bharta hai; yogyata aur dastavej post me hain."
+      ]
+    ],
+    "en": [
+      [
+        "Who is AICTE Saksham Scholarship for?",
+        "Students with disabilities for technical study."
+      ],
+      [
+        "How much is given?",
+        "50000 rupees per year."
+      ],
+      [
+        "Where is the form filled?",
+        "On NSP; eligibility and documents are in this post."
+      ]
+    ]
+  },
+  "aicte-swanath-scholarship": {
+    "hi": [
+      [
+        "AICTE Swanath Scholarship kin ke liye hai?",
+        "Anath aur vishesh paristhiti wale chhatron ke liye hai."
+      ],
+      [
+        "Kitni rakam milti hai?",
+        "Saalana 50000 rupaye milte hain."
+      ],
+      [
+        "Form kahan bharta hai?",
+        "NSP par form bharta hai; yogyata aur dastavej post me hain."
+      ]
+    ],
+    "en": [
+      [
+        "Who is AICTE Swanath Scholarship for?",
+        "Orphan students and those in special circumstances."
+      ],
+      [
+        "How much is given?",
+        "50000 rupees per year."
+      ],
+      [
+        "Where is the form filled?",
+        "On NSP; eligibility and documents are in this post."
+      ]
+    ]
+  },
+  "ugc-net-pariksha": {
+    "hi": [
+      [
+        "UGC NET se kya yogyata milti hai?",
+        "Assistant Professor aur JRF ki yogyata milti hai."
+      ],
+      [
+        "Form aur subject chayan kahan samjhein?",
+        "Form, yogyata aur subject chayan ki jaankari post me hai."
+      ],
+      [
+        "Dastavej kahan samjhein?",
+        "Dastavejon ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What eligibility does UGC NET give?",
+        "Assistant Professor and JRF eligibility."
+      ],
+      [
+        "Where do I check form and subject choice?",
+        "Form, eligibility and subject details are in this post."
+      ],
+      [
+        "Where do I check documents?",
+        "Document details are in this post."
+      ]
+    ]
+  },
+  "csir-net-pariksha": {
+    "hi": [
+      [
+        "CSIR NET kin vishayon ke liye hai?",
+        "Vigyaan vishayon me JRF aur Assistant Professor yogyata ke liye hai."
+      ],
+      [
+        "Form aur subject kahan samjhein?",
+        "Form, yogyata aur subject ki jaankari post me hai."
+      ],
+      [
+        "Dastavej kahan samjhein?",
+        "Dastavejon ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "CSIR NET is for which subjects?",
+        "JRF and Assistant Professor eligibility in science subjects."
+      ],
+      [
+        "Where do I check form and subject?",
+        "Form, eligibility and subject details are in this post."
+      ],
+      [
+        "Where do I check documents?",
+        "Document details are in this post."
+      ]
+    ]
+  },
+  "gate-pariksha": {
+    "hi": [
+      [
+        "GATE score se kya milta hai?",
+        "IIT NIT me MTech admission aur PSU naukri ka mauka milta hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Online form kaise bharein?",
+        "Online form ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does GATE score give?",
+        "MTech admission in IIT NIT and PSU job opportunity."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "How do I fill the online form?",
+        "The online form method is in this post."
+      ]
+    ]
+  },
+  "iit-jam-pariksha": {
+    "hi": [
+      [
+        "IIT JAM se kahan admission milta hai?",
+        "IIT me MSc admission milta hai."
+      ],
+      [
+        "Yogyata aur subject kahan samjhein?",
+        "Yogyata aur subject ki jaankari post me hai."
+      ],
+      [
+        "Online form kaise bharein?",
+        "Online form bharne ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where does IIT JAM give admission?",
+        "MSc admission in IIT."
+      ],
+      [
+        "Where do I check eligibility and subject?",
+        "Eligibility and subject details are in this post."
+      ],
+      [
+        "How do I fill the online form?",
+        "The correct online form method is in this post."
+      ]
+    ]
+  },
+  "diksha-pm-evidya": {
+    "hi": [
+      [
+        "DIKSHA PM eVidya par kya milta hai?",
+        "School ki muft padhai, video lesson aur pathya pustak milti hai."
+      ],
+      [
+        "Ye kin ke liye hai?",
+        "School chhatron ke liye hai."
+      ],
+      [
+        "App aur website kaise istemal karein?",
+        "App aur website istemal ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is on DIKSHA PM eVidya?",
+        "Free school study, video lessons and textbooks."
+      ],
+      [
+        "Who is it for?",
+        "School students."
+      ],
+      [
+        "How do I use the app and website?",
+        "App and website use method is in this post."
+      ]
+    ]
+  },
+  "swayam-online-course": {
+    "hi": [
+      [
+        "SWAYAM par kaun se course milte hain?",
+        "IIT aur university ke muft online course milte hain."
+      ],
+      [
+        "Registration kaise karein?",
+        "Registration aur course chayan ki jaankari post me hai."
+      ],
+      [
+        "Certificate kaise milega?",
+        "Certificate pariksha ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Which courses are on SWAYAM?",
+        "Free online courses from IITs and universities."
+      ],
+      [
+        "How do I register?",
+        "Registration and course choice details are in this post."
+      ],
+      [
+        "How do I get a certificate?",
+        "Certificate exam details are in this post."
+      ]
+    ]
+  },
+  "post-office-savings-account": {
+    "hi": [
+      [
+        "Post Office Savings Account kitne se khulta hai?",
+        "500 rupaye se khulta hai."
+      ],
+      [
+        "Byaj dar kaun tay karta hai?",
+        "Byaj dar sarkar har timahi tay karti hai; vartaman dar official site se pakki karein."
+      ],
+      [
+        "Minimum balance aur dastavej kahan samjhein?",
+        "Minimum balance, dastavej aur khata kholne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Post Office Savings Account opens with how much?",
+        "With 500 rupees."
+      ],
+      [
+        "Who decides the interest rate?",
+        "Government decides every quarter; confirm the current rate on the official site."
+      ],
+      [
+        "Where do I check minimum balance and documents?",
+        "Minimum balance, documents and account opening method are in this post."
+      ]
+    ]
+  },
+  "sovereign-gold-bond-sthiti": {
+    "hi": [
+      [
+        "Kya Sovereign Gold Bond ka naya issue aaya hai?",
+        "Naya issue February 2024 ke baad nahi aaya hai."
+      ],
+      [
+        "Purane SGB ka kya hoga?",
+        "Purane SGB ka byaj aur redemption post me samjhaya gaya hai."
+      ],
+      [
+        "Bazaar se kharidne me jokhim kya hai?",
+        "Bazaar se kharidne ka jokhim post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Has a new Sovereign Gold Bond issue come?",
+        "No new issue has come after February 2024."
+      ],
+      [
+        "What about old SGB?",
+        "Interest and redemption of old SGB are explained in this post."
+      ],
+      [
+        "What is the risk in buying from market?",
+        "Market buying risk is in this post."
+      ]
+    ]
+  },
+  "nps-vatsalya-bachcho-ke-liye": {
+    "hi": [
+      [
+        "NPS Vatsalya kin ke liye hai?",
+        "18 saal se kam umar ke bachcho ke liye hai."
+      ],
+      [
+        "Minimum yogdan kitna hai?",
+        "250 rupaye minimum yogdan hai."
+      ],
+      [
+        "Dastavej, nikaasi aur jokhim kahan samjhein?",
+        "Dastavej, nikaasi aur bazaar jokhim ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is NPS Vatsalya for?",
+        "Children below 18 years."
+      ],
+      [
+        "What is the minimum contribution?",
+        "250 rupees minimum contribution."
+      ],
+      [
+        "Where do I check documents, withdrawal and risk?",
+        "Document, withdrawal and market risk details are in this post."
+      ]
+    ]
+  },
+  "form-15g-15h-tds": {
+    "hi": [
+      [
+        "Form 15G 15H se kya hota hai?",
+        "Byaj par TDS ruk sakta hai yadi shartein poori hon."
+      ],
+      [
+        "Kaun bhar sakta hai?",
+        "Umr aur aay seema ki shartein post me hain."
+      ],
+      [
+        "Galat ghoshna ka jokhim kya hai?",
+        "Galat ghoshna ka jokhim aur bharne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What do Form 15G 15H do?",
+        "TDS on interest can stop if conditions are met."
+      ],
+      [
+        "Who can fill it?",
+        "Age and income limit conditions are in this post."
+      ],
+      [
+        "What is the risk of wrong declaration?",
+        "Wrong declaration risk and filling method are in this post."
+      ]
+    ]
+  },
+  "digital-signature-certificate-dsc": {
+    "hi": [
+      [
+        "DSC kahan kaam aata hai?",
+        "ITR, tender, company aur sarkari portal par kaam aata hai."
+      ],
+      [
+        "DSC kaise banwayein?",
+        "Banwane ka tarika post me hai."
+      ],
+      [
+        "Class, dastavej aur validity kahan samjhein?",
+        "Class, dastavej, validity aur savdhani post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is DSC used?",
+        "ITR, tender, company and government portals."
+      ],
+      [
+        "How do I get a DSC made?",
+        "The method is in this post."
+      ],
+      [
+        "Where do I check class, documents and validity?",
+        "Class, documents, validity and precautions are in this post."
+      ]
+    ]
+  },
+  "advance-tax-kaise-bharein": {
+    "hi": [
+      [
+        "Advance Tax kinhe bharna pad sakta hai?",
+        "Jinki TDS ke baad bhi tax dena banta hai."
+      ],
+      [
+        "Kist ki tarikh kahan samjhein?",
+        "Kist ki tarikh ki jaankari post me hai; vartaman tarikh official site se pakki karein."
+      ],
+      [
+        "Challan aur byaj se bachav kahan samjhein?",
+        "Challan aur byaj se bachne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who may have to pay Advance Tax?",
+        "Those who still owe tax after TDS."
+      ],
+      [
+        "Where do I check instalment dates?",
+        "Instalment date details are in this post; confirm current dates on the official site."
+      ],
+      [
+        "Where do I check challan and interest avoidance?",
+        "Challan and interest avoidance method are in this post."
+      ]
+    ]
+  },
+  "home-loan-tax-labh": {
+    "hi": [
+      [
+        "Home loan par tax labh kis par mil sakta hai?",
+        "Byaj aur mool bhugtan par sharton ke saath mil sakta hai."
+      ],
+      [
+        "Purani-nayi vyavastha me antar kahan samjhein?",
+        "Purani-nayi vyavastha ki jaankari post me hai."
+      ],
+      [
+        "Dastavej aur savdhani kahan samjhein?",
+        "Dastavej aur savdhani post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Tax benefit on home loan is on what?",
+        "On interest and principal payment, with conditions."
+      ],
+      [
+        "Where is old vs new regime explained?",
+        "Old-new regime details are in this post."
+      ],
+      [
+        "Where do I check documents and precautions?",
+        "Documents and precautions are in this post."
+      ]
+    ]
+  },
+  "health-insurance-80d-labh": {
+    "hi": [
+      [
+        "Section 80D katauti kis par milti hai?",
+        "Health insurance premium par mil sakti hai."
+      ],
+      [
+        "Kaun si vyavastha me milti hai?",
+        "Purani vyavastha me sharton ke saath mil sakti hai."
+      ],
+      [
+        "Parivar aur mata-pita ke niyam kahan samjhein?",
+        "Parivar, mata-pita aur bhugtan ke niyam post me hain."
+      ]
+    ],
+    "en": [
+      [
+        "Section 80D deduction is on what?",
+        "On health insurance premium."
+      ],
+      [
+        "In which regime is it available?",
+        "In the old regime, with conditions."
+      ],
+      [
+        "Where do I check family and parents rules?",
+        "Family, parents and payment rules are in this post."
+      ]
+    ]
+  },
+  "term-insurance-kaise-chunein": {
+    "hi": [
+      [
+        "Term insurance kya hai?",
+        "Parivar ki aay suraksha ke liye hai, nivesh nahi."
+      ],
+      [
+        "Kitna cover aur kitni avadhi rakhein?",
+        "Cover aur avadhi chunne ki jaankari post me hai."
+      ],
+      [
+        "Claim ke niyam kahan samjhein?",
+        "Sahi jaankari aur claim ke niyam post me hain."
+      ]
+    ],
+    "en": [
+      [
+        "What is term insurance?",
+        "For family income protection, not investment."
+      ],
+      [
+        "How much cover and term to keep?",
+        "Cover and term choice details are in this post."
+      ],
+      [
+        "Where do I check claim rules?",
+        "Correct information and claim rules are in this post."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN39 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. LOCAL only — Vercel deploy limit baki, pending ekmatra deploy me jayega. */
+(function () {
+  var F = {
+  "mutual-fund-sip-savdhani": {
+    "hi": [
+      [
+        "Kya Mutual Fund SIP me return ki guarantee hoti hai?",
+        "Nahi, SIP bazaar se juda hai aur return ki guarantee nahi hoti."
+      ],
+      [
+        "Riskometer aur kharch kaise samjhein?",
+        "Riskometer, kharch aur lakshya ki jaankari post me hai."
+      ],
+      [
+        "Galat vaadon se kaise bachein?",
+        "Galat vaadon se bachne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is return guaranteed in Mutual Fund SIP?",
+        "No, SIP is market-linked and return is not guaranteed."
+      ],
+      [
+        "How do I understand riskometer and charges?",
+        "Riskometer, charges and goal details are in this post."
+      ],
+      [
+        "How do I avoid false promises?",
+        "The method to avoid false promises is in this post."
+      ]
+    ]
+  },
+  "chit-fund-savdhani": {
+    "hi": [
+      [
+        "Chit fund me paisa lagane se pehle kya jaanchein?",
+        "Registration, samjhota aur jokhim jaanchna chahiye."
+      ],
+      [
+        "Kanooni chit aur thagi yojana me antar kahan samjhein?",
+        "Antar ki jaankari post me hai."
+      ],
+      [
+        "Dugna return ke vaade se kaise bachein?",
+        "Thagi yojana se bachne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What to check before putting money in a chit fund?",
+        "Registration, agreement and risk should be checked."
+      ],
+      [
+        "Where is legal chit vs fraud scheme explained?",
+        "The difference is explained in this post."
+      ],
+      [
+        "How do I avoid double-return promises?",
+        "The method to avoid fraud schemes is in this post."
+      ]
+    ]
+  },
+  "sahara-refund-portal-crcs": {
+    "hi": [
+      [
+        "Sahara refund ki asli website kaun si hai?",
+        "Sirf mocrefund.crcs.gov.in official portal ka upyog karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Resubmission aur thagi se bachav kahan samjhein?",
+        "Resubmission aur thagi se bachav post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Which is the real Sahara refund website?",
+        "Use only the official portal mocrefund.crcs.gov.in."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "Where is resubmission and fraud safety explained?",
+        "Resubmission and fraud safety are in this post."
+      ]
+    ]
+  },
+  "digital-gold-savdhani": {
+    "hi": [
+      [
+        "Kya digital gold par SEBI jaisa niyaman hai?",
+        "Digital gold par SEBI jaisa seedha niyaman nahi hai."
+      ],
+      [
+        "Kharidne se pehle kya samjhein?",
+        "GST, spread, storage aur bechne ki keemat samajh kar faisla lein."
+      ],
+      [
+        "Surakshit vikalp kahan samjhein?",
+        "Surakshit vikalp ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Is digital gold regulated like SEBI products?",
+        "Digital gold has no direct SEBI-like regulation."
+      ],
+      [
+        "What to understand before buying?",
+        "Decide after understanding GST, spread, storage and selling price."
+      ],
+      [
+        "Where are safer alternatives explained?",
+        "Safer alternative details are in this post."
+      ]
+    ]
+  },
+  "loan-foreclosure-charges-niyam": {
+    "hi": [
+      [
+        "Floating rate loan pehle band karne par charges ka niyam kya hai?",
+        "Floating rate loan par RBI ke charges niyam post me samjhaye gaye hain."
+      ],
+      [
+        "Fixed rate par kya niyam hai?",
+        "Fixed rate ki jaankari post me hai."
+      ],
+      [
+        "Shikayat ka tarika kahan samjhein?",
+        "Sanction letter aur shikayat ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the charge rule on closing a floating rate loan early?",
+        "RBI charge rules for floating rate loans are explained in this post."
+      ],
+      [
+        "What is the rule for fixed rate?",
+        "Fixed rate details are in this post."
+      ],
+      [
+        "Where is the complaint method explained?",
+        "Sanction letter and complaint method are in this post."
+      ]
+    ]
+  },
+  "credit-card-shikayat-band-karna": {
+    "hi": [
+      [
+        "Credit card par galat charge aaye to kya karein?",
+        "Galat charge par shikayat ka sahi tarika post me hai."
+      ],
+      [
+        "Card band na ho to kya karein?",
+        "Bina bataye shulk ya card band na hone par tarika post me hai."
+      ],
+      [
+        "RBI Ombudsman kab jayein?",
+        "RBI Ombudsman aur saboot surakshit rakhne ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What if a wrong charge appears on credit card?",
+        "The correct complaint method for wrong charges is in this post."
+      ],
+      [
+        "What if the card is not closed?",
+        "Method for hidden charges or card not closing is in this post."
+      ],
+      [
+        "When to go to RBI Ombudsman?",
+        "RBI Ombudsman and keeping evidence safe are explained in this post."
+      ]
+    ]
+  },
+  "rashtriya-gokul-mission": {
+    "hi": [
+      [
+        "Rashtriya Gokul Mission kis ke liye hai?",
+        "Desi gay-bhains ki nasl sudhar aur doodh utpadan badhane ke liye hai."
+      ],
+      [
+        "AI seva kaise milegi?",
+        "Kritrim garbhadhan (AI) seva ki jaankari post me hai."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Rashtriya Gokul Mission for?",
+        "For improving indigenous cow-buffalo breeds and milk production."
+      ],
+      [
+        "How do I get AI service?",
+        "Artificial insemination (AI) service details are in this post."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "national-livestock-mission": {
+    "hi": [
+      [
+        "National Livestock Mission me kis par sahayata milti hai?",
+        "Bakri, bhed, murgi, suar aadi ke breed vikas aur chaara vikas par udyamita sahayata milti hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Aavedan ka sahi tarika kahan samjhein?",
+        "Aavedan ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "National Livestock Mission helps with what?",
+        "Entrepreneurship help for goat, sheep, poultry, pig breed development and fodder development."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "Where is the application method explained?",
+        "The correct application method is in this post."
+      ]
+    ]
+  },
+  "pashu-kisan-credit-card": {
+    "hi": [
+      [
+        "Pashu Kisan Credit Card kis kharch ke liye hai?",
+        "Pashupalan ke roz-marra kharch — chaara, dawa, majdoori — ke liye KCC ke tahat karyasheel poonji karz hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Aavedan ka sahi tarika kahan samjhein?",
+        "Aavedan ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Pashu Kisan Credit Card is for which expenses?",
+        "Working capital loan under KCC for daily livestock expenses — fodder, medicine, labour."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "Where is the application method explained?",
+        "The correct application method is in this post."
+      ]
+    ]
+  },
+  "midh-bagwani-mission": {
+    "hi": [
+      [
+        "MIDH Bagwani Mission me kis par sahayata milti hai?",
+        "Phal bagh, sabzi, phool, masale, polyhouse aur katai-baad suvidhaon par sahayata milti hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Aavedan ka sahi tarika kahan samjhein?",
+        "Aavedan ka sahi tarika post me hai; subsidy ki vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MIDH Bagwani Mission helps with what?",
+        "Fruit orchards, vegetables, flowers, spices, polyhouse and post-harvest facilities."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "Where is the application method explained?",
+        "The correct application method is in this post; confirm current subsidy status from official source."
+      ]
+    ]
+  },
+  "national-bamboo-mission": {
+    "hi": [
+      [
+        "National Bamboo Mission kis ke liye hai?",
+        "Gair-van aur niji zameen par bans ropai, nursery aur prashikshan ke liye sahayata hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata aur dastavej ki jaankari post me hai."
+      ],
+      [
+        "Aavedan ka sahi tarika kahan samjhein?",
+        "Aavedan ka sahi tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is National Bamboo Mission for?",
+        "Help for bamboo plantation on non-forest and private land, nursery and training."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility and document details are in this post."
+      ],
+      [
+        "Where is the application method explained?",
+        "The correct application method is in this post."
+      ]
+    ]
+  },
+  "pm-kisan-drone-subsidy": {
+    "hi": [
+      [
+        "Kisan drone par kitni sahayata mil sakti hai?",
+        "Chhote/seemant, SC/ST, mahila aur poorvottar kisanon ko 50% tak (adhiktam Rs 5 lakh) aur anya kisanon ko 40% tak (adhiktam Rs 4 lakh) sahayata ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Ye kis yojana ke tahat hai?",
+        "SMAM ke tahat drone khareed par sahayata hai."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much help on farmer drone?",
+        "Up to 50% (max Rs 5 lakh) for small/marginal, SC/ST, women and North-East farmers and up to 40% (max Rs 4 lakh) for others, as per this post; confirm current status from official source."
+      ],
+      [
+        "Under which scheme is it?",
+        "Drone purchase help under SMAM."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "namo-drone-didi-yojana": {
+    "hi": [
+      [
+        "Namo Drone Didi Yojana kin ke liye hai?",
+        "Chayanit mahila swayam sahayata samoohon ke liye hai."
+      ],
+      [
+        "Kitni sahayata milti hai?",
+        "Drone package par 80% kendriya sahayata, adhiktam Rs 8 lakh, saath me 15 din ka pilot prashikshan."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Namo Drone Didi Yojana for?",
+        "Selected women self-help groups."
+      ],
+      [
+        "How much help is given?",
+        "80% central help on drone package, maximum Rs 8 lakh, with 15-day pilot training."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "custom-hiring-centre-krishi-yantra": {
+    "hi": [
+      [
+        "Custom Hiring Centre kya hai?",
+        "Krishi yantra kiraye par dene ka kendra hai."
+      ],
+      [
+        "Subsidy kis par milti hai?",
+        "Pariyojna lagat par sahayata ki jaankari post me hai."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is a Custom Hiring Centre?",
+        "A centre for renting out farm machinery."
+      ],
+      [
+        "Subsidy is on what?",
+        "Help on project cost is explained in this post."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "krishi-vigyan-kendra-kvk": {
+    "hi": [
+      [
+        "KVK par kya milta hai?",
+        "Nayi takneek ka pradarshan, kisan prashikshan, beej/paudha jaankari aur vaigyanik salah milti hai."
+      ],
+      [
+        "Salah kin samasyaon par milti hai?",
+        "Fasal-pashu samasya par vaigyanik salah milti hai."
+      ],
+      [
+        "Yogyata aur sampark kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is available at KVK?",
+        "New technology demonstration, farmer training, seed/plant information and scientific advice."
+      ],
+      [
+        "Advice is on which problems?",
+        "Scientific advice on crop-livestock problems."
+      ],
+      [
+        "Where do I check eligibility and contact?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "kisan-call-centre-helpline": {
+    "hi": [
+      [
+        "Kisan Call Centre ka number kya hai?",
+        "Toll-free number 1800-180-1551 hai."
+      ],
+      [
+        "Salah kis bhasha aur samay me milti hai?",
+        "Apni bhasha me subah 6 se raat 10 baje tak, saaton din salah milti hai."
+      ],
+      [
+        "Kis vishay par salah milti hai?",
+        "Fasal, pashu, mausam aur yojana sambandhi salah milti hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is the Kisan Call Centre number?",
+        "Toll-free number 1800-180-1551."
+      ],
+      [
+        "In which language and time is advice given?",
+        "In your language, 6 AM to 10 PM, all seven days."
+      ],
+      [
+        "Advice is on which topics?",
+        "Crop, livestock, weather and scheme related advice."
+      ]
+    ]
+  },
+  "mkisan-portal": {
+    "hi": [
+      [
+        "mKisan Portal par kya milta hai?",
+        "Panjikrit kisanon ko SMS/voice se mausam chetaavni, mandi bhav, fasal salah aur yojana sandesh milte hain."
+      ],
+      [
+        "Sandesh kis hisaab se aate hain?",
+        "Apni bhasha aur jile ke hisaab se aate hain."
+      ],
+      [
+        "Panjikaran ka tarika kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is on mKisan Portal?",
+        "Registered farmers get weather warning, mandi prices, crop advice and scheme messages by SMS/voice."
+      ],
+      [
+        "Messages come by what basis?",
+        "By your language and district."
+      ],
+      [
+        "Where is registration explained?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "kisan-pehchan-patra-farmer-id": {
+    "hi": [
+      [
+        "Farmer ID kya hai?",
+        "Aadhaar aur zameen record se judi ek vishesh kisan pehchan hai."
+      ],
+      [
+        "Isse kya fayda hai?",
+        "Yojanaon me baar-baar kagaz dene ki zaroorat kam hoti hai."
+      ],
+      [
+        "ID kaise banwayein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is Farmer ID?",
+        "A special farmer identity linked with Aadhaar and land records."
+      ],
+      [
+        "What is its benefit?",
+        "Repeated paperwork in schemes reduces."
+      ],
+      [
+        "How do I get the ID made?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "up-ganna-bhugtan-society": {
+    "hi": [
+      [
+        "UP Ganna Bhugtan online kahan dekhein?",
+        "Caneup portal aur e-Ganna app par dekhein."
+      ],
+      [
+        "Online kya-kya dikhta hai?",
+        "Parchi, calendar, taul aur bhugtan ki sthiti ghar baithe dikhti hai."
+      ],
+      [
+        "Yogyata aur tarika kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where do I check UP sugarcane payment online?",
+        "On caneup portal and e-Ganna app."
+      ],
+      [
+        "What is visible online?",
+        "Parchi, calendar, weighing and payment status from home."
+      ],
+      [
+        "Where do I check eligibility and method?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "national-food-security-mission": {
+    "hi": [
+      [
+        "National Food Security Mission kin fasalon ke liye hai?",
+        "Dhan, gehun, dal, mota anaaj aur poshak anaaj ke liye hai."
+      ],
+      [
+        "Kis par sahayata milti hai?",
+        "Beej, cluster pradarshan aur poshak tatva par sahayata milti hai."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "National Food Security Mission is for which crops?",
+        "Paddy, wheat, pulses, coarse cereals and nutri-cereals."
+      ],
+      [
+        "Help is on what?",
+        "Seed, cluster demonstration and nutrients."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "sub-mission-seeds-beej": {
+    "hi": [
+      [
+        "Beej Gram se kya milta hai?",
+        "Pramanit/foundation beej par sahayata milti hai."
+      ],
+      [
+        "Kitni sahayata ki jaankari hai?",
+        "Anaaj par 50% aur dal-tilhan-chaara par 60% tak, seema ke saath; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does Seed Village give?",
+        "Help on certified/foundation seed."
+      ],
+      [
+        "How much help is stated?",
+        "50% on cereals and up to 60% on pulses-oilseeds-fodder, with limits; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and application method are in this post."
+      ]
+    ]
+  },
+  "up-mukhyamantri-samuhik-vivah": {
+    "hi": [
+      [
+        "UP Samuhik Vivah Yojana kin ke liye hai?",
+        "Gareeb parivaar ki beti ke saamuhik vivaah par sarkari sahayata milti hai."
+      ],
+      [
+        "Rakam aur aay seema kahan pakki karein?",
+        "Rakam aur aay seema jile me official portal par confirm karein."
+      ],
+      [
+        "Online aavedan aur yogyata kahan samjhein?",
+        "Online aavedan aur yogyata ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Samuhik Vivah Yojana for?",
+        "Government help for mass marriage of daughters of poor families."
+      ],
+      [
+        "Where do I confirm amount and income limit?",
+        "Confirm amount and income limit on the official portal in the district."
+      ],
+      [
+        "Where do I check online application and eligibility?",
+        "Online application and eligibility details are in this post."
+      ]
+    ]
+  },
+  "up-mukhyamantri-bal-seva-yojana": {
+    "hi": [
+      [
+        "UP Bal Seva Yojana kin bachcho ke liye hai?",
+        "Mata-pita kho chuke bachcho ke liye hai."
+      ],
+      [
+        "Har mahine kitni madad milti hai?",
+        "2,500 rupaye, ya COVID mamle me 4,000 rupaye, aur padhai me sahayata milti hai."
+      ],
+      [
+        "Online aavedan kahan samjhein?",
+        "Online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Bal Seva Yojana for?",
+        "Children who have lost parents."
+      ],
+      [
+        "How much monthly help is given?",
+        "2,500 rupees, or 4,000 rupees in COVID cases, plus study help."
+      ],
+      [
+        "Where is online application explained?",
+        "Online application method is in this post."
+      ]
+    ]
+  },
+  "up-abhyudaya-coaching-yojana": {
+    "hi": [
+      [
+        "UP Abhyudaya Coaching me kin parikshaon ki taiyaari hoti hai?",
+        "UPSC, UPPSC, NEET, JEE aur NDA ki muft coaching milti hai."
+      ],
+      [
+        "Coaching kahan milti hai?",
+        "Online aur jila kendra par milti hai."
+      ],
+      [
+        "Panjikaran kahan hota hai?",
+        "Panjikaran official portal par hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "UP Abhyudaya Coaching prepares for which exams?",
+        "Free coaching for UPSC, UPPSC, NEET, JEE and NDA."
+      ],
+      [
+        "Where is coaching available?",
+        "Online and at district centres."
+      ],
+      [
+        "Where is registration done?",
+        "Registration is on the official portal."
+      ]
+    ]
+  },
+  "up-tablet-smartphone-yojana-sthiti": {
+    "hi": [
+      [
+        "UP Tablet Yojana me ab kya diya ja raha hai?",
+        "Smartphone ki jagah tablet diye ja rahe hain."
+      ],
+      [
+        "Kya chhatra ko online form bharna hota hai?",
+        "Nahi, koi online form nahi bharna hota; college data bhejta hai."
+      ],
+      [
+        "Chhatra kya kare?",
+        "Chhatra sirf DigiShakti par e-KYC aur sthiti dekhta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is now given in UP Tablet Yojana?",
+        "Tablets instead of smartphones."
+      ],
+      [
+        "Does the student fill an online form?",
+        "No online form; the college sends data."
+      ],
+      [
+        "What should the student do?",
+        "Only e-KYC and status check on DigiShakti."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();

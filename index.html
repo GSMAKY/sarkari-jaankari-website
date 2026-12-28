@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="CqydZZVegnAxxCCn1w_IT76lnLmWtZlH9GquDn05oRg">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
 <title>Sarkari Jankari — सरकारी योजना, नौकरी, दस्तावेज़ और लोन जानकारी</title>
 <meta name="description" content="सरकारी योजना, नौकरी भर्ती, आधार, PAN, राशन कार्ड और लोन सावधानी की आसान हिंदी जानकारी, आधिकारिक पोर्टल लिंक के साथ।">
 <meta name="keywords" content="sarkari yojana, sarkari naukri, pm kisan, ayushman card, aadhaar, pan card, ration card, scholarship">
-<meta name="theme-color" content="#073d6b">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#073d6b">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1322">
 <meta name="robots" content="index, follow">
 <meta property="og:locale" content="hi_IN">
 <meta property="og:title" content="Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़">
@@ -32,7 +34,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Sarkari Jankari">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="/styles.css?v=20261227-seo35">
+<link rel="stylesheet" href="/styles.css?v=20261228-seo47">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Sarkari Jankari","description":"Government schemes, jobs, documents and finance information in simple Hindi and English.","url":"https://sarkarijaankari.vercel.app/","inLanguage":["hi","en"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://sarkarijaankari.vercel.app/#/search/{search_term_string}"},"query-input":"required name=search_term_string"},"publisher":{"@id":"https://sarkarijaankari.vercel.app/#org"}},{"@type":"Organization","@id":"https://sarkarijaankari.vercel.app/#org","name":"Sarkari Jankari","url":"https://sarkarijaankari.vercel.app/","logo":"https://sarkarijaankari.vercel.app/logo.svg"}]}
 </script>
@@ -72,6 +74,11 @@
       <a href="/about">हमारे बारे में / About</a> · <a href="/contact">संपर्क / Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/disclaimer">Disclaimer</a> ·
       <button type="button" class="linklike admin-link" id="adminOpen">Admin Login</button>
     </p>
+    <p class="footer-actions">
+      <button type="button" class="footer-action-btn" id="shareSiteBtn">वेबसाइट साझा करें / Share Website</button>
+      <button type="button" class="footer-action-btn" id="installAppBtn" hidden>ऐप इंस्टॉल करें / Install App</button>
+      <span id="shareSiteMsg" role="status" aria-live="polite"></span>
+    </p>
     <p class="copyright">© <span id="year"></span> Sarkari Jankari</p>
   </div>
 </footer>
@@ -105,9 +112,9 @@
   <div class="admin-body" id="adminBody"></div>
 </section>
 
-<script defer src="/config.js?v=20261227-seo35"></script>
-<script defer src="/posts.js?v=20261227-seo35"></script>
+<script defer src="/config.js?v=20261228-seo47"></script>
+<script defer src="/posts.js?v=20261228-seo47"></script>
 <!-- posts2.js + posts3.js (~29 MB) app.js background me lazy load karta hai — pehla page tez khule -->
-<script defer src="/app.js?v=20261227-seo35"></script>
+<script defer src="/app.js?v=20261228-seo47"></script>
 </body>
 </html>

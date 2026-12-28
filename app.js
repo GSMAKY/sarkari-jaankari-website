@@ -473,7 +473,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261227-seo35", "/posts3.js?v=20261227-seo35"];
+  const files = ["/posts2.js?v=20261228-seo47", "/posts3.js?v=20261228-seo47"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -503,7 +503,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261227-seo35";
+  s.src = "/tools.js?v=20261228-seo47";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -2329,3 +2329,64 @@ fetchDbPosts().then(ok => { if (ok) route(); });
 })();
 fetchSiteSettings();
 checkSession().then(() => { if ((location.hash || "").startsWith("#/admin")) renderAdminPage(); });
+
+
+/* Website team 27 Dec 2026: internet band/wapas aane par saaf sandesh.
+   Sirf sandesh hai — koi data nahi bhejta, admin/billing se koi lena-dena nahi. */
+(function netStatusBanner() {
+  const banner = document.createElement("div");
+  banner.id = "netBanner";
+  banner.setAttribute("role", "status");
+  banner.setAttribute("aria-live", "polite");
+  banner.hidden = true;
+  document.body.appendChild(banner);
+  let hideTimer = null;
+  const isHindi = () => (document.documentElement.lang || "hi").startsWith("hi");
+  function show(online) {
+    clearTimeout(hideTimer);
+    banner.classList.toggle("online", online);
+    banner.textContent = online
+      ? (isHindi() ? "इंटरनेट वापस आ गया है।" : "You are back online.")
+      : (isHindi() ? "इंटरनेट बंद है — पहले से खुली जानकारी पढ़ सकते हैं, नई जानकारी के लिए इंटरनेट चाहिए।"
+                   : "You are offline — pages already loaded can be read; new information needs internet.");
+    banner.hidden = false;
+    if (online) hideTimer = setTimeout(() => { banner.hidden = true; }, 4000);
+  }
+  window.addEventListener("offline", () => show(false));
+  window.addEventListener("online", () => show(true));
+  if (navigator.onLine === false) show(false);
+})();
+
+
+/* Website team 28 Dec 2026 (04:07): footer share + PWA install.
+   Share text me saaf hai ki ye jaankari website hai, sarkari portal nahi.
+   Install button sirf tab dikhta hai jab browser khud prompt de. */
+(function shareAndInstall() {
+  const shareBtn = document.getElementById("shareSiteBtn");
+  const installBtn = document.getElementById("installAppBtn");
+  const msg = document.getElementById("shareSiteMsg");
+  if (shareBtn) shareBtn.addEventListener("click", async () => {
+    const url = location.origin + "/";
+    const data = { title: "Sarkari Jankari", text: "सरकारी योजना, नौकरी और दस्तावेज़ की जानकारी आसान भाषा में — यह जानकारी वेबसाइट है, सरकारी पोर्टल नहीं। / Government scheme, job and document information in simple language — an information website, not a government portal.", url };
+    try {
+      if (navigator.share) { await navigator.share(data); return; }
+      await navigator.clipboard.writeText(url);
+      if (msg) msg.textContent = "लिंक कॉपी हो गया। / Link copied.";
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+      if (msg) msg.textContent = url;
+    }
+  });
+  let deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", e => {
+    e.preventDefault(); deferredPrompt = e;
+    if (installBtn) installBtn.hidden = false;
+  });
+  if (installBtn) installBtn.addEventListener("click", async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    try { await deferredPrompt.userChoice; } catch (e) {}
+    deferredPrompt = null; installBtn.hidden = true;
+  });
+  window.addEventListener("appinstalled", () => { if (installBtn) installBtn.hidden = true; });
+})();
