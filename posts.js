@@ -107125,3 +107125,763 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
     p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
 })();
+
+/* SEO-FIX-RUN41 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "up-kushth-pension-yojana": {
+    "hi": [
+      [
+        "UP Kushth Pension kin ko milti hai?",
+        "Un vyaktiyon ko jinhe kushth rog ke karan divyangta hui hai aur parivar ki aay kam hai."
+      ],
+      [
+        "Kitni sahayata ki jaankari hai?",
+        "3,000 rupaye mahina sahayata ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata aur aavedan kahan samjhein?",
+        "Yogyata aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets UP Kushth Pension?",
+        "Persons who have disability due to leprosy and whose family income is low."
+      ],
+      [
+        "How much help is stated?",
+        "3,000 rupees monthly help is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility and application?",
+        "Eligibility and application method are in this post."
+      ]
+    ]
+  },
+  "up-ration-card-patrata-unit-check": {
+    "hi": [
+      [
+        "UP Ration Card Patrata Unit Check se kya pata chalta hai?",
+        "Parivar ka naam patrata suchi me hai ya nahi aur kitni unit par ration milna chahiye, ye pata chalta hai."
+      ],
+      [
+        "Unit jaanna kyun zaroori hai?",
+        "Unit se pata chalta hai ki parivar ko kitne ration ka haq hai."
+      ],
+      [
+        "Naam aur unit dekhne ka tarika kahan hai?",
+        "Naam aur unit dekhne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does UP Ration Card Patrata Unit Check show?",
+        "Whether the family name is in the eligibility list and for how many units ration should be received."
+      ],
+      [
+        "Why is knowing units important?",
+        "Units show how much ration the family is entitled to."
+      ],
+      [
+        "Where is the method to see name and units?",
+        "The method is in this post."
+      ]
+    ]
+  },
+  "up-upsrtc-bus-pass-concession": {
+    "hi": [
+      [
+        "UP UPSRTC Bus Pass Concession kin ko milta hai?",
+        "Kuch vargon ko roadways bus me muft ya riyayati yatra milti hai, jisme divyangjan pramukh hain."
+      ],
+      [
+        "Kya yatra muft hoti hai?",
+        "Kuch vargon ke liye muft aur kuch ke liye riyayati yatra ki jaankari post me hai; vartaman niyam official source se pakke karein."
+      ],
+      [
+        "Pass ke niyam kahan samjhein?",
+        "Divyang muft yatra ke niyam post me hain."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets UP UPSRTC Bus Pass Concession?",
+        "Some categories get free or concessional travel in roadways buses, with divyangjan prominent among them."
+      ],
+      [
+        "Is travel free?",
+        "Free travel for some categories and concessional for others is stated in this post; confirm current rules from official source."
+      ],
+      [
+        "Where are pass rules explained?",
+        "Divyang free travel rules are in this post."
+      ]
+    ]
+  },
+  "up-vahan-e-challan-bhugtan": {
+    "hi": [
+      [
+        "UP Vahan E-Challan online kya kiya ja sakta hai?",
+        "Gaadi par kata challan ghar baithe dekha aur bhara ja sakta hai."
+      ],
+      [
+        "Kya challan dekhne ke liye daftar jana padta hai?",
+        "Nahi, challan online dekha ja sakta hai."
+      ],
+      [
+        "Check aur payment ka tarika kahan hai?",
+        "Online challan check aur payment ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What can be done with UP Vahan E-Challan online?",
+        "A challan issued on a vehicle can be seen and paid from home."
+      ],
+      [
+        "Is an office visit needed to see challan?",
+        "No, challan can be seen online."
+      ],
+      [
+        "Where is check and payment method?",
+        "Online challan check and payment method are in this post."
+      ]
+    ]
+  },
+  "up-nagar-nigam-house-tax-online": {
+    "hi": [
+      [
+        "UP Nagar Nigam House Tax online kahan bhara ja sakta hai?",
+        "e-NagarSewa portal se bhara ja sakta hai."
+      ],
+      [
+        "Online bharne ka fayda kya hai?",
+        "Nagar nigam ya nagar palika ke chakkar kam hote hain."
+      ],
+      [
+        "Bhugtan ka tarika kahan samjhein?",
+        "e-NagarSewa par bhugtan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where can UP Nagar Nigam House Tax be paid online?",
+        "It can be paid from the e-NagarSewa portal."
+      ],
+      [
+        "What is the benefit of paying online?",
+        "Visits to the municipal corporation or council reduce."
+      ],
+      [
+        "Where is payment method explained?",
+        "Payment method on e-NagarSewa is in this post."
+      ]
+    ]
+  },
+  "up-pani-sewer-connection-aavedan": {
+    "hi": [
+      [
+        "UP Pani Sewer Connection kab zaroori hota hai?",
+        "Shahri kshetra me naye ghar ya dukaan ke liye zaroori hota hai."
+      ],
+      [
+        "Ye seva kahan se milti hai?",
+        "Kai nikayon me ye seva online ya jal kal vibhag se milti hai."
+      ],
+      [
+        "Aavedan ka tarika kahan samjhein?",
+        "Nagar seva se connection lene ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is UP Pani Sewer Connection necessary?",
+        "For a new house or shop in urban areas."
+      ],
+      [
+        "Where is this service available?",
+        "In many local bodies it is online or through the water works department."
+      ],
+      [
+        "Where is application explained?",
+        "The method to get connection from nagar seva is in this post."
+      ]
+    ]
+  },
+  "up-bal-shramik-vidya-yojana": {
+    "hi": [
+      [
+        "UP Bal Shramik Vidya Yojana kin ke liye hai?",
+        "Kaam karne wale bachcho ko school se jodne ke liye hai."
+      ],
+      [
+        "Kya madad milti hai?",
+        "Mahina aarthik madad milti hai taaki parivar ki tangi bachche ki padhai na roke."
+      ],
+      [
+        "Rakam aur aavedan kahan samjhein?",
+        "Mahina madad aur aavedan ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Bal Shramik Vidya Yojana for?",
+        "To connect working children with school."
+      ],
+      [
+        "What help is given?",
+        "Monthly financial help so family hardship does not stop the child education."
+      ],
+      [
+        "Where do I check amount and application?",
+        "Monthly help and application details are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "up-atal-awasiya-vidyalaya-admission": {
+    "hi": [
+      [
+        "UP Atal Awasiya Vidyalaya Admission kin bachcho ke liye hai?",
+        "Panjikrit nirman shramikon ke bachcho ke liye hai."
+      ],
+      [
+        "Kis class me admission ki jaankari hai?",
+        "Class 6 aur 9 me admission ki jaankari post me hai."
+      ],
+      [
+        "Kya-kya muft milta hai?",
+        "Rehna, khana aur padhai sarkari vyavastha se hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "UP Atal Awasiya Vidyalaya Admission is for which children?",
+        "Children of registered construction workers."
+      ],
+      [
+        "Admission in which classes is stated?",
+        "Class 6 and 9 admission is stated in this post."
+      ],
+      [
+        "What is given free?",
+        "Stay, food and study through government arrangement."
+      ]
+    ]
+  },
+  "up-iti-admission-scvt": {
+    "hi": [
+      [
+        "UP ITI Admission SCVT se kahan aavedan hota hai?",
+        "Sarkari aur niji ITI me trade course ke liye online aavedan hota hai."
+      ],
+      [
+        "Chayan kaise hota hai?",
+        "Chayan merit se hota hai."
+      ],
+      [
+        "Form bharne ka tarika kahan samjhein?",
+        "Sarkari private ITI form bharne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Where is application through UP ITI Admission SCVT?",
+        "Online application for trade courses in government and private ITIs."
+      ],
+      [
+        "How is selection done?",
+        "Selection is by merit."
+      ],
+      [
+        "Where is form method explained?",
+        "Government private ITI form method is in this post."
+      ]
+    ]
+  },
+  "up-ev-subsidy-two-wheeler": {
+    "hi": [
+      [
+        "UP EV Subsidy Two Wheeler me labh kab milta hai?",
+        "Electric scooter ya bike kharidne ke baad rakam wapas milti hai, showroom par chhoot ke roop me nahi."
+      ],
+      [
+        "Kitne labh ki jaankari hai?",
+        "5,000 rupaye tak labh ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Dava karne ka tarika kahan samjhein?",
+        "Subsidy lene ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is benefit given in UP EV Subsidy Two Wheeler?",
+        "Money is returned after buying an electric scooter or bike, not as a showroom discount."
+      ],
+      [
+        "How much benefit is stated?",
+        "Benefit up to 5,000 rupees is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where is claim method explained?",
+        "Subsidy claim method is in this post."
+      ]
+    ]
+  },
+  "up-divyang-vivah-protsahan": {
+    "hi": [
+      [
+        "UP Divyang Vivah Protsahan kin dampatiyon ko milta hai?",
+        "Un dampatiyon ko jisme pati, patni ya dono divyangjan hain."
+      ],
+      [
+        "Kitne puraskar ki jaankari hai?",
+        "35,000 rupaye tak ek baar puraskar rakam ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Aavedan ka tarika kahan samjhein?",
+        "Aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Which couples get UP Divyang Vivah Protsahan?",
+        "Couples where the husband, wife or both are divyangjan."
+      ],
+      [
+        "How much award is stated?",
+        "One-time award up to 35,000 rupees is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where is application explained?",
+        "Application method is in this post."
+      ]
+    ]
+  },
+  "bihar-student-credit-card": {
+    "hi": [
+      [
+        "Bihar Student Credit Card me kitne loan ki jaankari hai?",
+        "4 lakh rupaye tak bina byaj loan ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Kya loan par byaj lagta hai?",
+        "Bina byaj loan ki jaankari post me hai."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Loan up to how much is stated in Bihar Student Credit Card?",
+        "Interest-free loan up to 4 lakh rupees is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Is interest charged on the loan?",
+        "Interest-free loan is stated in this post."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-post-matric-scholarship": {
+    "hi": [
+      [
+        "Bihar Post Matric Scholarship kis ke liye hai?",
+        "Post matric padhai kar rahe chhatron ke liye scholarship ki jaankari post me hai."
+      ],
+      [
+        "Form aur status kahan samjhein?",
+        "Online form aur status ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan milenge?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; taaza tareekh official portal se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Bihar Post Matric Scholarship for?",
+        "Scholarship information for students in post matric study is in this post."
+      ],
+      [
+        "Where do I check form and status?",
+        "Online form and status details are in this post."
+      ],
+      [
+        "Where are eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm latest dates from official portal."
+      ]
+    ]
+  },
+  "bihar-kanya-utthan-yojana": {
+    "hi": [
+      [
+        "Bihar Kanya Utthan Yojana kis ke liye hai?",
+        "Beti ki padhai par sahayata ke liye hai."
+      ],
+      [
+        "Kitna paisa milta hai, ye kahan samjhein?",
+        "Padhai par milne wali rakam ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan hai?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Bihar Kanya Utthan Yojana for?",
+        "Help for a girl education."
+      ],
+      [
+        "Where do I check how much money is given?",
+        "Amount for education is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where are eligibility, documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-mahila-rojgar-yojana": {
+    "hi": [
+      [
+        "Bihar Mahila Rojgar Yojana me kitni rakam ki jaankari hai?",
+        "10,000 rupaye ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Ye yojana kin ke liye hai?",
+        "Mahilaon ke rojgar ke liye hai."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much amount is stated in Bihar Mahila Rojgar Yojana?",
+        "10,000 rupees is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Who is this scheme for?",
+        "For women employment."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-vridhjan-pension": {
+    "hi": [
+      [
+        "Bihar Vridhjan Pension kin ko milti hai?",
+        "60 saal ke baad ke buzurgon ko milti hai."
+      ],
+      [
+        "Kitni pension ki jaankari hai?",
+        "1,100 rupaye mahina ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets Bihar Vridhjan Pension?",
+        "Elderly after age 60."
+      ],
+      [
+        "How much pension is stated?",
+        "1,100 rupees a month is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-lakshmibai-vidhva-pension": {
+    "hi": [
+      [
+        "Bihar Lakshmibai Vidhva Pension kin ko milti hai?",
+        "Vidhva mahilaon ko milti hai."
+      ],
+      [
+        "Kitni pension ki jaankari hai?",
+        "1,100 rupaye ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets Bihar Lakshmibai Vidhva Pension?",
+        "Widow women."
+      ],
+      [
+        "How much pension is stated?",
+        "1,100 rupees is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-divyang-pension": {
+    "hi": [
+      [
+        "Bihar Divyang Pension kin ko milti hai?",
+        "Divyangjan ko milti hai."
+      ],
+      [
+        "Kitni pension ki jaankari hai?",
+        "1,100 rupaye mahina ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Aavedan ka tarika kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets Bihar Divyang Pension?",
+        "Divyangjan."
+      ],
+      [
+        "How much pension is stated?",
+        "1,100 rupees a month is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where is application explained?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-ration-card": {
+    "hi": [
+      [
+        "Bihar Ration Card se kya-kya kiya ja sakta hai?",
+        "Naya card banwana aur naam jodna, dono ki jaankari post me hai."
+      ],
+      [
+        "Naam jodne ka tarika kahan hai?",
+        "Naam jodne ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What can be done for Bihar Ration Card?",
+        "Making a new card and adding a name, both are explained in this post."
+      ],
+      [
+        "Where is name adding method?",
+        "Name adding method is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-teacher-bharti-bpsc": {
+    "hi": [
+      [
+        "Bihar Teacher Bharti BPSC kis pariksha se hoti hai?",
+        "TRE form ke dwara bharti ki jaankari post me hai."
+      ],
+      [
+        "Yogyata kahan samjhein?",
+        "TRE form aur yogyata ki poori jaankari post me hai; taaza vigyapan official source se pakka karein."
+      ],
+      [
+        "Dastavej aur aavedan kahan hai?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Teacher Bharti BPSC is through which exam?",
+        "Recruitment through TRE form is stated in this post."
+      ],
+      [
+        "Where do I check eligibility?",
+        "TRE form and eligibility details are in this post; confirm latest advertisement from official source."
+      ],
+      [
+        "Where are documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-ssc-inter-level-bharti": {
+    "hi": [
+      [
+        "Bihar SSC Inter Level Bharti kin ke liye hai?",
+        "12th pass ummeedwaron ke liye hai."
+      ],
+      [
+        "Form bharne ka tarika kahan hai?",
+        "12th pass form bharne ka tarika post me hai; taaza vigyapan official source se pakka karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Bihar SSC Inter Level Bharti for?",
+        "12th pass candidates."
+      ],
+      [
+        "Where is form method?",
+        "Form method for 12th pass is in this post; confirm latest advertisement from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-police-daroga-si-bharti": {
+    "hi": [
+      [
+        "Bihar Police Daroga Bharti kis pad ke liye hai?",
+        "SI pad ke liye hai."
+      ],
+      [
+        "Physical ki jaankari kahan hai?",
+        "SI form, yogyata aur physical ki jaankari post me hai; taaza vigyapan official source se pakka karein."
+      ],
+      [
+        "Dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Police Daroga Bharti is for which post?",
+        "SI post."
+      ],
+      [
+        "Where is physical test information?",
+        "SI form, eligibility and physical details are in this post; confirm latest advertisement from official source."
+      ],
+      [
+        "Where do I check documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-ssc-cgl-bharti": {
+    "hi": [
+      [
+        "Bihar SSC CGL Bharti kin ke liye hai?",
+        "Graduate ummeedwaron ke liye hai."
+      ],
+      [
+        "Form bharne ka tarika kahan hai?",
+        "Graduate ke liye form bharne ka tarika post me hai; taaza vigyapan official source se pakka karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Bihar SSC CGL Bharti for?",
+        "Graduate candidates."
+      ],
+      [
+        "Where is form method?",
+        "Form method for graduates is in this post; confirm latest advertisement from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-anganwadi-sevika-bharti": {
+    "hi": [
+      [
+        "Bihar Anganwadi Sevika Bharti kin ke liye hai?",
+        "Mahila ummeedwaron ke liye hai."
+      ],
+      [
+        "Form bharne ka tarika kahan hai?",
+        "Mahila form bharne ka tarika post me hai; taaza vigyapan official source se pakka karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Bihar Anganwadi Sevika Bharti for?",
+        "Women candidates."
+      ],
+      [
+        "Where is form method?",
+        "Form method for women is in this post; confirm latest advertisement from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  },
+  "bihar-kushal-yuva-program": {
+    "hi": [
+      [
+        "Bihar Kushal Yuva Program me kya training milti hai?",
+        "Muft computer aur English training milti hai."
+      ],
+      [
+        "Kya training ki fees hai?",
+        "Training muft ki jaankari post me hai."
+      ],
+      [
+        "Yogyata, dastavej aur aavedan kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What training is given in Bihar Kushal Yuva Program?",
+        "Free computer and English training."
+      ],
+      [
+        "Is there a training fee?",
+        "Free training is stated in this post."
+      ],
+      [
+        "Where do I check eligibility, documents and application?",
+        "Eligibility, documents and online application method are in this post."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
