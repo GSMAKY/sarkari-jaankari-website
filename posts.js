@@ -106365,3 +106365,763 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
     p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
 })();
+
+/* SEO-FIX-RUN40 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "rani-lakshmibai-mahila-samman-kosh": {
+    "hi": [
+      [
+        "Rani Lakshmibai Mahila Samman Kosh kin ke liye hai?",
+        "Jghanya apradh ki peedita mahilaon aur balikaon ke liye hai."
+      ],
+      [
+        "Kitni sahayata mil sakti hai?",
+        "1 se 15 lakh rupaye tak sahayata ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Kis prakar ki madad milti hai?",
+        "Aarthik, chikitsa aur kanooni sahayata milti hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Rani Lakshmibai Mahila Samman Kosh for?",
+        "Women and girls who are victims of heinous crimes."
+      ],
+      [
+        "How much help can be given?",
+        "Help of 1 to 15 lakh rupees is stated in this post; confirm current status from official source."
+      ],
+      [
+        "What kind of help is given?",
+        "Financial, medical and legal help."
+      ]
+    ]
+  },
+  "saksham-anganwadi-poshan-2": {
+    "hi": [
+      [
+        "Saksham Anganwadi Poshan 2.0 kin ke liye hai?",
+        "6 saal se kam bachcho, garbhavati aur dhatri mataon ke liye hai."
+      ],
+      [
+        "Anganwadi se kya milta hai?",
+        "Muft poshan, jaanch aur school-purv shiksha milti hai."
+      ],
+      [
+        "Panjikaran ka tarika kahan samjhein?",
+        "Panjikaran ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is Saksham Anganwadi Poshan 2.0 for?",
+        "Children below 6 years, pregnant and lactating mothers."
+      ],
+      [
+        "What is given at anganwadi?",
+        "Free nutrition, check-up and pre-school education."
+      ],
+      [
+        "Where is registration explained?",
+        "Registration details are in this post."
+      ]
+    ]
+  },
+  "swadhar-greh-mahila": {
+    "hi": [
+      [
+        "Swadhar Greh ab kis naam se chalta hai?",
+        "Ab ye Shakti Sadan ke naam se chalta hai."
+      ],
+      [
+        "Wahan kya milta hai?",
+        "Sankat me padi mahilaon ko muft aashray, khana, ilaaj, salaah aur kanooni madad milti hai."
+      ],
+      [
+        "Madad ka tarika kahan samjhein?",
+        "Madad lene ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Swadhar Greh now runs by which name?",
+        "It now runs as Shakti Sadan."
+      ],
+      [
+        "What is available there?",
+        "Free shelter, food, treatment, counselling and legal help for women in distress."
+      ],
+      [
+        "Where is the method to get help explained?",
+        "The method is in this post."
+      ]
+    ]
+  },
+  "ujjawala-yojana-tasakari-rok": {
+    "hi": [
+      [
+        "Ujjawala Yojana kis ke liye thi?",
+        "Tasakari rokne aur peedit mahilaon-bachcho ke bachaav, aashray aur punarvas ke liye thi."
+      ],
+      [
+        "Ab ye kis roop me chalti hai?",
+        "Ab ye Shakti Sadan ke roop me chalti hai."
+      ],
+      [
+        "Madad kahan milegi, ye kahan samjhein?",
+        "Madad ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Ujjawala Yojana was for what?",
+        "Preventing trafficking and rescue, shelter and rehabilitation of victim women and children."
+      ],
+      [
+        "In what form does it run now?",
+        "It now runs as Shakti Sadan."
+      ],
+      [
+        "Where is help information explained?",
+        "Help details are in this post."
+      ]
+    ]
+  },
+  "kilkari-mobile-seva": {
+    "hi": [
+      [
+        "Kilkari seva me kya milta hai?",
+        "Garbhavati aur ek saal tak ke bachche ki maa ko mobile par har hafte muft audio sandesh milta hai."
+      ],
+      [
+        "Kya iski koi fees hai?",
+        "Sandesh muft milta hai."
+      ],
+      [
+        "Panjikaran kahan hota hai?",
+        "Panjikaran ASHA ya swasthya kendra se hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does Kilkari service give?",
+        "Free weekly audio messages on mobile to pregnant women and mothers of children up to one year."
+      ],
+      [
+        "Is there any fee?",
+        "Messages are free."
+      ],
+      [
+        "Where is registration done?",
+        "Registration is through ASHA or health centre."
+      ]
+    ]
+  },
+  "rashtriya-kishor-swasthya-rksk": {
+    "hi": [
+      [
+        "RKSK kin ke liye hai?",
+        "10 se 19 saal ke ladke-ladkiyon ke liye hai."
+      ],
+      [
+        "Kya-kya seva milti hai?",
+        "Muft salaah, jaanch, iron goli aur kishor maitri clinic seva milti hai."
+      ],
+      [
+        "Kya form ya fees hai?",
+        "Koi form ya fees nahi hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is RKSK for?",
+        "Boys and girls aged 10 to 19 years."
+      ],
+      [
+        "What services are given?",
+        "Free counselling, check-up, iron tablets and adolescent-friendly clinic service."
+      ],
+      [
+        "Is there a form or fee?",
+        "There is no form or fee."
+      ]
+    ]
+  },
+  "mahila-police-volunteer": {
+    "hi": [
+      [
+        "Kya Mahila Police Volunteer yojana ab chalu hai?",
+        "Nahi, ye yojana 1 April 2022 se band kar di gayi hai."
+      ],
+      [
+        "Ab mahila suraksha ke liye kya karein?",
+        "112, 181, one stop centre aur Mission Shakti seva ka upyog karein."
+      ],
+      [
+        "Band sthiti ki jaankari kahan hai?",
+        "Band sthiti aur vikalp post me samjhaye gaye hain."
+      ]
+    ],
+    "en": [
+      [
+        "Is Mahila Police Volunteer scheme still running?",
+        "No, it was closed from 1 April 2022."
+      ],
+      [
+        "What to use now for women safety?",
+        "Use 112, 181, one stop centre and Mission Shakti services."
+      ],
+      [
+        "Where is closure status explained?",
+        "Closure status and alternatives are in this post."
+      ]
+    ]
+  },
+  "nirbhaya-fund-mahila-suraksha": {
+    "hi": [
+      [
+        "Kya Nirbhaya Fund se vyakti ko seedha paisa milta hai?",
+        "Nahi, ye vyakti ko seedha paisa dene wali yojana nahi hai."
+      ],
+      [
+        "Isse kise paisa milta hai?",
+        "One stop centre, mahila helpline aur suraksha pariyojanaon ko paisa milta hai."
+      ],
+      [
+        "Seedhi madad kahan milegi?",
+        "Seedhi madad ke vikalp post me hain."
+      ]
+    ],
+    "en": [
+      [
+        "Does Nirbhaya Fund give money directly to a person?",
+        "No, it is not a scheme giving money directly to a person."
+      ],
+      [
+        "Who gets money from it?",
+        "One stop centres, women helpline and safety projects."
+      ],
+      [
+        "Where is direct help available?",
+        "Direct help options are in this post."
+      ]
+    ]
+  },
+  "up-vriddha-pension-yojana": {
+    "hi": [
+      [
+        "UP Vriddha Pension kin ko milti hai?",
+        "60 saal se zyada umar ke paatra buzurgon ko milti hai."
+      ],
+      [
+        "Kitni pension milti hai?",
+        "1,000 rupaye mahina, timahi 3,000 rupaye DBT se milta hai."
+      ],
+      [
+        "Aavedan kahan hota hai?",
+        "Aavedan SSPY portal par hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets UP Vriddha Pension?",
+        "Eligible elderly above 60 years."
+      ],
+      [
+        "How much pension is given?",
+        "1,000 rupees per month, 3,000 rupees quarterly by DBT."
+      ],
+      [
+        "Where is application done?",
+        "Application is on SSPY portal."
+      ]
+    ]
+  },
+  "up-divyang-pension-yojana": {
+    "hi": [
+      [
+        "UP Divyang Pension kin ko milti hai?",
+        "40 pratishat ya zyada divyangta wale paatra vyakti ko milti hai."
+      ],
+      [
+        "Kitni pension milti hai?",
+        "1,000 rupaye mahina milta hai."
+      ],
+      [
+        "Aavedan kahan hota hai?",
+        "Aavedan SSPY portal par online hota hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who gets UP Divyang Pension?",
+        "Eligible persons with 40 percent or more disability."
+      ],
+      [
+        "How much pension is given?",
+        "1,000 rupees per month."
+      ],
+      [
+        "Where is application done?",
+        "Application is online on SSPY portal."
+      ]
+    ]
+  },
+  "up-kisan-durghatna-bima": {
+    "hi": [
+      [
+        "UP Kisan Durghatna Yojana me kya milta hai?",
+        "Durghatna me mrityu ya sthayi divyangta par kisan parivaar ko 5 lakh rupaye tak sahayata milti hai."
+      ],
+      [
+        "Kya premium dena hota hai?",
+        "Bina premium ke sahayata milti hai."
+      ],
+      [
+        "Aavedan ka tarika kahan samjhein?",
+        "Aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does UP Kisan Durghatna Yojana give?",
+        "Up to 5 lakh rupees help to farmer family on death or permanent disability in accident."
+      ],
+      [
+        "Is premium payable?",
+        "Help is without premium."
+      ],
+      [
+        "Where is application explained?",
+        "Application method is in this post."
+      ]
+    ]
+  },
+  "up-mukhyamantri-awas-yojana-gramin": {
+    "hi": [
+      [
+        "UP Mukhyamantri Awas Yojana Gramin kin ke liye hai?",
+        "Beghar ya kachche ghar me rehne wale grameen parivaron ke liye hai jo PM Awas Gramin suchi se chhoot gaye hain."
+      ],
+      [
+        "Kitni sahayata ki jaankari hai?",
+        "1.20 lakh rupaye ghar sahayata ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata aur aavedan kahan samjhein?",
+        "Yogyata aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Mukhyamantri Awas Yojana Gramin for?",
+        "Rural families homeless or in kutcha houses who were left out of PM Awas Gramin list."
+      ],
+      [
+        "How much help is stated?",
+        "1.20 lakh rupees house help is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility and application?",
+        "Eligibility and application method are in this post."
+      ]
+    ]
+  },
+  "up-shadi-anudan-yojana": {
+    "hi": [
+      [
+        "UP Shadi Anudan Yojana me kitna anudan milta hai?",
+        "Beti ke vivah par 20,000 rupaye anudan ki jaankari post me hai."
+      ],
+      [
+        "Yogyata kise milti hai, ye kahan samjhein?",
+        "Yogyata ki jaankari post me hai."
+      ],
+      [
+        "Online form ka tarika kahan hai?",
+        "Zaroori dastavej aur online form bharne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "How much grant in UP Shadi Anudan Yojana?",
+        "20,000 rupees grant on daughter marriage is stated in this post."
+      ],
+      [
+        "Where is eligibility explained?",
+        "Eligibility details are in this post."
+      ],
+      [
+        "Where is online form method?",
+        "Documents and online form method are in this post."
+      ]
+    ]
+  },
+  "up-berozgari-bhatta-sthiti": {
+    "hi": [
+      [
+        "Kya UP Berozgari Bhatta ke naye form chalu hain?",
+        "Nahi, ye purani yojana vartaman me naye aavedak ke liye chalu nahi hai."
+      ],
+      [
+        "Internet par naye form ke daave sahi hain kya?",
+        "Naye form ke daave ghumte hain, lekin yojana naye aavedak ke liye chalu nahi hai."
+      ],
+      [
+        "Asli vikalp kahan samjhein?",
+        "Asli vikalp post me samjhaye gaye hain."
+      ]
+    ],
+    "en": [
+      [
+        "Are new UP Berozgari Bhatta forms open?",
+        "No, this old scheme is not currently open for new applicants."
+      ],
+      [
+        "Are new-form claims on internet true?",
+        "Claims circulate, but the scheme is not open for new applicants."
+      ],
+      [
+        "Where are real alternatives explained?",
+        "Real alternatives are in this post."
+      ]
+    ]
+  },
+  "up-rozgar-sangam-panjikaran": {
+    "hi": [
+      [
+        "UP Rozgar Sangam Panjikaran kya hai?",
+        "Rajya ke Sewayojan portal par naukri khoj rahe yuvaon ke liye muft panjikaran hai."
+      ],
+      [
+        "Kya panjikaran ki fees hai?",
+        "Panjikaran muft hai."
+      ],
+      [
+        "Panjikaran ka tarika kahan samjhein?",
+        "Panjikaran ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What is UP Rozgar Sangam registration?",
+        "Free registration on state Sewayojan portal for youth searching jobs."
+      ],
+      [
+        "Is there a registration fee?",
+        "Registration is free."
+      ],
+      [
+        "Where is registration explained?",
+        "Registration method is in this post."
+      ]
+    ]
+  },
+  "up-kaushal-vikas-mission-training": {
+    "hi": [
+      [
+        "UP Kaushal Vikas Mission me kya milta hai?",
+        "Rozgar se jude chhote course muft karaye jate hain."
+      ],
+      [
+        "Course ke baad kya milta hai?",
+        "Prashikshan ke baad certificate aur placement me madad milti hai."
+      ],
+      [
+        "Aavedan ka tarika kahan samjhein?",
+        "Aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does UP Kaushal Vikas Mission give?",
+        "Short job-linked courses are run free."
+      ],
+      [
+        "What is given after course?",
+        "Certificate after training and placement help."
+      ],
+      [
+        "Where is application explained?",
+        "Application method is in this post."
+      ]
+    ]
+  },
+  "up-cm-yuva-udyami-loan": {
+    "hi": [
+      [
+        "UP CM YUVA Udyami Loan kin ke liye hai?",
+        "Apna chhota karobar shuru karne wale yuvaon ke liye hai."
+      ],
+      [
+        "Kitne rin tak ki jaankari hai?",
+        "5 lakh rupaye tak bina byaj karobar rin ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Byaj chhoot kaise milti hai?",
+        "Bank rin par byaj me chhoot milti hai, jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP CM YUVA Udyami Loan for?",
+        "Youth starting their small business."
+      ],
+      [
+        "Loan up to how much is stated?",
+        "Up to 5 lakh rupees interest-free business loan is stated in this post; confirm current status from official source."
+      ],
+      [
+        "How is interest relief given?",
+        "Interest relief on bank loan, details in this post."
+      ]
+    ]
+  },
+  "up-odop-margin-money-loan": {
+    "hi": [
+      [
+        "UP ODOP Margin Money Loan kin ke liye hai?",
+        "Un karigaron aur chhote udyamiyon ke liye hai jo apne jile ke pehchan wale utpaad se juda kaam karte hain."
+      ],
+      [
+        "Kitni subsidy ki jaankari hai?",
+        "25% tak subsidy ki jaankari post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata aur aavedan kahan samjhein?",
+        "Yogyata aur aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP ODOP Margin Money Loan for?",
+        "Artisans and small entrepreneurs working on their district identity product."
+      ],
+      [
+        "How much subsidy is stated?",
+        "Up to 25% subsidy is stated in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility and application?",
+        "Eligibility and application method are in this post."
+      ]
+    ]
+  },
+  "up-vishwakarma-shram-samman": {
+    "hi": [
+      [
+        "UP Vishwakarma Shram Samman kin ke liye hai?",
+        "Paramparik karigaron aur hunarmand kaamgaron ke liye hai."
+      ],
+      [
+        "Kya labh milta hai?",
+        "Muft prashikshan aur aadhunik toolkit milta hai."
+      ],
+      [
+        "Aavedan ka tarika kahan samjhein?",
+        "Aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Vishwakarma Shram Samman for?",
+        "Traditional artisans and skilled workers."
+      ],
+      [
+        "What benefit is given?",
+        "Free training and modern toolkit."
+      ],
+      [
+        "Where is application explained?",
+        "Application method is in this post."
+      ]
+    ]
+  },
+  "up-jhatpat-bijli-connection": {
+    "hi": [
+      [
+        "UP Jhatpat Bijli Connection se kya hota hai?",
+        "Ghar ya dukaan ke liye naya bijli connection online manga ja sakta hai."
+      ],
+      [
+        "Kya daftar baar-baar jana padta hai?",
+        "Bina baar-baar daftar gaye online connection manga ja sakta hai."
+      ],
+      [
+        "Online tarika kahan samjhein?",
+        "Online tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does UP Jhatpat Bijli Connection do?",
+        "New electricity connection for home or shop can be applied online."
+      ],
+      [
+        "Are repeated office visits needed?",
+        "Connection can be applied online without repeated office visits."
+      ],
+      [
+        "Where is online method explained?",
+        "Online method is in this post."
+      ]
+    ]
+  },
+  "up-bijli-bill-sudhar-1912": {
+    "hi": [
+      [
+        "Bijli bill sudhar ki zaroorat kab padti hai?",
+        "Jab meter reading, load ya purana bakaya galat jud jaye aur bill achanak bahut badh jaye."
+      ],
+      [
+        "Shikayat ke liye kaun sa number hai?",
+        "1912 par shikayat ki jaankari post me hai."
+      ],
+      [
+        "Shikayat ka tarika kahan samjhein?",
+        "Galat bill ki shikayat ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "When is electricity bill correction needed?",
+        "When meter reading, load or old dues are wrongly added and bill suddenly rises a lot."
+      ],
+      [
+        "Which number for complaint?",
+        "Complaint on 1912 is stated in this post."
+      ],
+      [
+        "Where is complaint method explained?",
+        "Wrong bill complaint method is in this post."
+      ]
+    ]
+  },
+  "up-scholarship-status-check": {
+    "hi": [
+      [
+        "UP Scholarship Status Check se kya pata chalta hai?",
+        "Form school-college se aage badha, jila star par swikrit hua ya bhugtan bank bheja gaya, ye pata chalta hai."
+      ],
+      [
+        "Status kahan dekhein, ye kahan samjhein?",
+        "Status dekhne ka tarika post me hai."
+      ],
+      [
+        "Payment sthiti bhi dikhti hai kya?",
+        "Haan, bhugtan bank bheja gaya ya nahi, ye bhi pata chalta hai."
+      ]
+    ],
+    "en": [
+      [
+        "What does UP Scholarship Status Check show?",
+        "Whether form moved from school-college, approved at district level, or payment sent to bank."
+      ],
+      [
+        "Where is status check explained?",
+        "Status check method is in this post."
+      ],
+      [
+        "Does payment status also show?",
+        "Yes, whether payment was sent to bank also shows."
+      ]
+    ]
+  },
+  "up-dashmottar-scholarship": {
+    "hi": [
+      [
+        "UP Dashmottar Scholarship kin chhatron ke liye hai?",
+        "Class 12 ke baad graduation, post-graduation, diploma ya takneeki course padh rahe chhatron ke liye hai."
+      ],
+      [
+        "Kis me sahayata milti hai?",
+        "Fees sahayata milti hai."
+      ],
+      [
+        "Aavedan ka tarika kahan samjhein?",
+        "Aavedan ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Dashmottar Scholarship for?",
+        "Students studying graduation, post-graduation, diploma or technical course after Class 12."
+      ],
+      [
+        "Help is in what?",
+        "Fee assistance."
+      ],
+      [
+        "Where is application explained?",
+        "Application method is in this post."
+      ]
+    ]
+  },
+  "up-108-102-ambulance-seva": {
+    "hi": [
+      [
+        "108 ambulance kis ke liye hai?",
+        "108 aam aapatkal ke liye hai."
+      ],
+      [
+        "102 ambulance kis ke liye hai?",
+        "102 mukhya roop se garbhavati mahilaon aur shishuon ke liye hai."
+      ],
+      [
+        "Kya seva muft hai?",
+        "Aapat sthiti me muft ambulance uplabdh karayi jati hai."
+      ]
+    ],
+    "en": [
+      [
+        "108 ambulance is for what?",
+        "108 is for general emergency."
+      ],
+      [
+        "102 ambulance is for what?",
+        "102 is mainly for pregnant women and infants."
+      ],
+      [
+        "Is service free?",
+        "Free ambulance is provided in emergency."
+      ]
+    ]
+  },
+  "up-karmchari-cashless-chikitsa": {
+    "hi": [
+      [
+        "UP Karmchari Cashless Chikitsa kin ke liye hai?",
+        "Rajya sarkari karmchariyon, pensionbhogiyon aur unke aashriton ke liye hai."
+      ],
+      [
+        "Kahan ilaaj milta hai?",
+        "Suchibaddh aspatalon me bina nagad bhugtan ilaaj ki suvidha milti hai."
+      ],
+      [
+        "State Health Card ka tarika kahan samjhein?",
+        "State Health Card banane ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Who is UP Karmchari Cashless Chikitsa for?",
+        "State government employees, pensioners and their dependents."
+      ],
+      [
+        "Where is treatment given?",
+        "Cashless treatment in listed hospitals."
+      ],
+      [
+        "Where is State Health Card explained?",
+        "State Health Card method is in this post."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
