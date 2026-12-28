@@ -473,7 +473,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261228-seo50", "/posts3.js?v=20261228-seo50"];
+  const files = ["/posts2.js?v=20261228-seo51", "/posts3.js?v=20261228-seo51"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -503,7 +503,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261228-seo50";
+  s.src = "/tools.js?v=20261228-seo51";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -1201,8 +1201,7 @@ function applyChrome() {
   $("#themeBtn").setAttribute("aria-pressed", darkNow ? "true" : "false");
   $("#themeBtn").setAttribute("aria-label", lang === "hi" ? "Dark mode चालू/बंद करें" : "Toggle dark mode");
   $("#themeBtn").title = $("#themeBtn").getAttribute("aria-label");
-  $("#fontBtn").setAttribute("aria-label", lang === "hi" ? "अक्षर का आकार बदलें" : "Change font size");
-  $("#fontBtn").title = $("#fontBtn").getAttribute("aria-label");
+  updateFontBtn();
   const topBtn = $("#backTop");
   if (topBtn) { topBtn.setAttribute("aria-label", t().backTop); topBtn.title = t().backTop; }
   $("#chatFab").setAttribute("aria-label", t().chatFab);
@@ -1232,11 +1231,43 @@ $("#themeBtn").addEventListener("click", () => {
 if (document.body.classList.contains("dark")) $("#themeBtn").textContent = "☀️";
 
 let fontScale = store.get("fontScale", 1);
+if (!(fontScale >= 0.9 && fontScale <= 1.3)) fontScale = 1;
 const applyFont = () => document.documentElement.style.setProperty("--font-scale", fontScale);
-applyFont();
+function updateFontBtn(announce) {
+  const btn = $("#fontBtn"); if (!btn) return;
+  const pct = Math.round(fontScale * 100);
+  btn.textContent = fontScale >= 1.15 ? "A++" : fontScale > 1 ? "A+" : "A";
+  const label = lang === "hi" ? "अक्षर का आकार बदलें (अभी " + pct + "%)" : "Change font size (now " + pct + "%)";
+  btn.setAttribute("aria-label", label); btn.title = label;
+  if (announce) { const m = $("#fontMsg"); if (m) m.textContent = lang === "hi" ? "अक्षर का आकार " + pct + "%" : "Font size " + pct + "%"; }
+}
+applyFont(); updateFontBtn(false);
 $("#fontBtn").addEventListener("click", () => {
   fontScale = fontScale >= 1.25 ? 0.95 : Math.round((fontScale + 0.1) * 100) / 100;
-  store.set("fontScale", fontScale); applyFont();
+  store.set("fontScale", fontScale); applyFont(); updateFontBtn(true);
+});
+/* Lambhi jaankari padhte samay upar patli progress patti — kitna padha, pata chale.
+   Sirf dikhawa hai (aria-hidden), print me band, scroll passive + rAF. */
+(function readProgressInit() {
+  const bar = $("#readProgressBar"); if (!bar) return;
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const p = max > 400 ? Math.min(1, Math.max(0, (window.scrollY || 0) / max)) : 0;
+    bar.style.transform = "scaleX(" + p + ")";
+  };
+  window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  window.addEventListener("resize", update, { passive: true });
+  update();
+})();
+/* Keyboard: "/" dabane se khoj box par jayein (likhte samay nahi). */
+document.addEventListener("keydown", e => {
+  if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+  const a = document.activeElement;
+  if (a && (/INPUT|TEXTAREA|SELECT/.test(a.tagName) || a.isContentEditable)) return;
+  const inp = $("#heroSearchInput");
+  if (inp) { e.preventDefault(); inp.focus(); inp.scrollIntoView({ block: "center" }); }
 });
 $("#year").textContent = new Date().getFullYear();
 /* Lambi list/post me upar jaane ka button — 600px scroll ke baad dikhta

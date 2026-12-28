@@ -108645,3 +108645,763 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
     p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
 })();
+
+/* SEO-FIX-RUN43 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "mp-kanya-vivah-nikah-yojana": {
+    "hi": [
+      [
+        "MP Kanya Vivah Nikah Yojana kis baare me hai?",
+        "Samuhik vivah sahayata ke aavedan ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Kanya Vivah Nikah Yojana is about what?",
+        "Application for mass marriage assistance is explained in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-deendayal-antyodaya-upchar": {
+    "hi": [
+      [
+        "MP Deendayal Antyodaya Upchar kis baare me hai?",
+        "Sarkari aspatal me muft ilaaj ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Deendayal Antyodaya Upchar is about what?",
+        "Free treatment in government hospital is explained in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-mukhyamantri-awas-mission": {
+    "hi": [
+      [
+        "MP Mukhyamantri Awas Mission kis baare me hai?",
+        "Ghar sahayata ki sthiti jaanne ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Mukhyamantri Awas Mission is about what?",
+        "How to know house assistance status is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-kisan-kalyan-yojana": {
+    "hi": [
+      [
+        "MP Kisan Kalyan Yojana kis baare me hai?",
+        "Kisan ko kist, status aur yogyata ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Kisan Kalyan Yojana is about what?",
+        "Instalment, status and eligibility for farmers are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-bhavantar-bhugtan-yojana": {
+    "hi": [
+      [
+        "MP Bhavantar Bhugtan Yojana kis baare me hai?",
+        "Yojana ki sthiti aur aavedan kab khulta hai, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Bhavantar Bhugtan Yojana is about what?",
+        "Scheme status and when application opens are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-e-krishi-yantra-anudan": {
+    "hi": [
+      [
+        "MP e Krishi Yantra Anudan kis baare me hai?",
+        "Machine subsidy form kaise bharein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP e Krishi Yantra Anudan is about what?",
+        "How to fill machine subsidy form is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mp-samagra-id": {
+    "hi": [
+      [
+        "MP Samagra ID kis baare me hai?",
+        "Parivar ID, eKYC aur sudhar guide post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Sudhar kaise karein?",
+        "Naam ya jaankari sudhar ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "MP Samagra ID is about what?",
+        "Family ID, eKYC and correction guide is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "How do I correct details?",
+        "The method to correct name or details is in this post."
+      ]
+    ]
+  },
+  "mp-ration-card-patrata-parchi": {
+    "hi": [
+      [
+        "MP Ration Card Patrata Parchi kis baare me hai?",
+        "Naam jodna, eKYC aur sudhar ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Naam kaise jodein?",
+        "Parivar me naam jodne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "MP Ration Card Patrata Parchi is about what?",
+        "Name addition, eKYC and correction details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "How do I add a name?",
+        "The method to add a family name is in this post."
+      ]
+    ]
+  },
+  "mp-aay-jaati-niwas-praman-patra": {
+    "hi": [
+      [
+        "MP Aay Jaati Niwas Praman Patra kis baare me hai?",
+        "Online aavedan kaise karein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Kaun-kaun se praman patra bante hain?",
+        "Aay, jaati aur niwas — teeno praman patra ki jaankari post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "MP Income Caste Residence Certificate is about what?",
+        "How to apply online is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Which certificates are made?",
+        "Income, caste and residence — all three are explained in this post."
+      ]
+    ]
+  },
+  "mp-bhu-abhilekh-khasra-khatauni": {
+    "hi": [
+      [
+        "MP Bhu Abhilekh kis baare me hai?",
+        "Khasra khatauni nakal online kaise nikalein, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Nakal kahan se nikalein?",
+        "Online nakal nikaalne ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "MP Bhu Abhilekh is about what?",
+        "How to get khasra khatauni copy online is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I get the copy?",
+        "The method to get the copy online is in this post."
+      ]
+    ]
+  },
+  "mp-udyam-kranti-yojana": {
+    "hi": [
+      [
+        "MP Udyam Kranti Yojana kis baare me hai?",
+        "Karobar loan par byaj sahayata guide post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Udyam Kranti Yojana is about what?",
+        "Interest assistance guide on business loan is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-maa-chiranjeevi-yojana": {
+    "hi": [
+      [
+        "Rajasthan MAA Chiranjeevi Yojana kis baare me hai?",
+        "25 lakh tak muft cashless ilaaj aur Jan Aadhaar health card ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan MAA Chiranjeevi Yojana is about what?",
+        "Free cashless treatment up to 25 lakh and Jan Aadhaar health card details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-rghs-card": {
+    "hi": [
+      [
+        "Rajasthan RGHS Card kis baare me hai?",
+        "Sarkari karmchari aur pensioner ko cashless ilaaj, e-card download aur hospital list ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "E-card kaise download karein?",
+        "E-card download ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan RGHS Card is about what?",
+        "Cashless treatment for government employees and pensioners, e-card download and hospital list are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "How do I download e-card?",
+        "The method to download e-card is in this post."
+      ]
+    ]
+  },
+  "rajasthan-lado-protsahan-yojana": {
+    "hi": [
+      [
+        "Rajasthan Lado Protsahan Yojana kis baare me hai?",
+        "Beti ko 1.5 lakh rupaye 7 kiston me kaise milte hain, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Lado Protsahan Yojana is about what?",
+        "How a girl gets 1.5 lakh rupees in 7 instalments is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-mukhyamantri-kisan-samman-nidhi": {
+    "hi": [
+      [
+        "Rajasthan Kisan Samman Nidhi kis baare me hai?",
+        "PM Kisan ke upar 3000 rupaye extra, status check aur eKYC ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Kisan Samman Nidhi is about what?",
+        "Extra 3000 rupees over PM Kisan, status check and eKYC details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-vridhjan-samman-pension": {
+    "hi": [
+      [
+        "Rajasthan Vridhjan Pension kis baare me hai?",
+        "Budhape me 1350 rupaye mahina pension, RajSSP status aur eMitra aavedan ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Vridhjan Pension is about what?",
+        "1350 rupees monthly pension in old age, RajSSP status and eMitra application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-ekal-nari-samman-pension": {
+    "hi": [
+      [
+        "Rajasthan Ekal Nari Pension kis baare me hai?",
+        "Vidhwa mahila ko mahina pension aur RajSSP aavedan ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Ekal Nari Pension is about what?",
+        "Monthly pension for widowed women and RajSSP application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-vishesh-yogyajan-pension": {
+    "hi": [
+      [
+        "Rajasthan Divyang Pension kis baare me hai?",
+        "Mahina pension, UDID card, RajSSP aavedan aur status ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Divyang Pension is about what?",
+        "Monthly pension, UDID card, RajSSP application and status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-nishulk-bijli-yojana": {
+    "hi": [
+      [
+        "Rajasthan Nishulk Bijli Yojana kis baare me hai?",
+        "100 unit muft bijli aur bill zero kab hota hai, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Nishulk Bijli Yojana is about what?",
+        "100 units free electricity and when bill becomes zero are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-rasoi-gas-subsidy": {
+    "hi": [
+      [
+        "Rajasthan Rasoi Gas Subsidy kis baare me hai?",
+        "450 rupaye me LPG cylinder, Jan Aadhaar seeding aur subsidy DBT status ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Rasoi Gas Subsidy is about what?",
+        "LPG cylinder at 450 rupees, Jan Aadhaar seeding and subsidy DBT status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-jan-aadhaar-card": {
+    "hi": [
+      [
+        "Rajasthan Jan Aadhaar Card kis baare me hai?",
+        "Naya enrolment, naam jodna, e-card download aur status check ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "E-card kaise download karein?",
+        "E-card download ka tarika post me hai."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Jan Aadhaar Card is about what?",
+        "New enrolment, name addition, e-card download and status check are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "How do I download e-card?",
+        "The method to download e-card is in this post."
+      ]
+    ]
+  },
+  "rajasthan-post-matric-scholarship": {
+    "hi": [
+      [
+        "Rajasthan Post Matric Scholarship kis baare me hai?",
+        "SJMS portal par form, yogyata, dastavej aur status ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Status kahan dekhein?",
+        "Status dekhne ka tarika post me hai; taaza tareekh official portal se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Post Matric Scholarship is about what?",
+        "Form on SJMS portal, eligibility, documents and status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I see status?",
+        "The method to see status is in this post; confirm latest dates from official portal."
+      ]
+    ]
+  },
+  "rajasthan-anuprati-coaching-yojana": {
+    "hi": [
+      [
+        "Rajasthan Anuprati Coaching Yojana kis baare me hai?",
+        "Muft coaching aur 40000 rupaye bhatta, NEET JEE RAS taiyari ke form ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Anuprati Coaching Yojana is about what?",
+        "Free coaching and 40000 rupees allowance, form for NEET JEE RAS preparation are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-palanhar-yojana": {
+    "hi": [
+      [
+        "Rajasthan Palanhar Yojana kis baare me hai?",
+        "Anath aur zarooratmand bachche ko 2500 rupaye mahina tak sahayata, navinikaran aur status ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Palanhar Yojana is about what?",
+        "Assistance up to 2500 rupees a month for orphan and needy children, renewal and status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-patwari-bharti": {
+    "hi": [
+      [
+        "Rajasthan Patwari Bharti kis baare me hai?",
+        "RSSB form, yogyata, CET score ka kaam aur chayan prakriya ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Patwari Recruitment is about what?",
+        "RSSB form, eligibility, role of CET score and selection process are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
