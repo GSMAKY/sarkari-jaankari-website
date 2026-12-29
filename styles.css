@@ -1013,3 +1013,19 @@ body.dark .cc-bars{background:rgba(18,32,54,.5)}
 .search-box .search-clear:hover{transform:none; box-shadow:none; color:#14213d; background:#eef2f7}
 .search-box .search-clear[hidden]{display:none}
 @media print{.search-clear{display:none !important}}
+
+/* ---- Website team 29 Dec 2026 (20:07): post vishay suchi (TOC) + FAQ toggle ---- */
+.post-read{font-weight:700}
+.post-toc{background:var(--surface);border:1.5px solid var(--border);border-radius:16px;
+  padding:14px 18px;margin:16px 0 6px;box-shadow:var(--shadow);max-width:880px}
+.post-toc-title{margin:0 0 8px;font-weight:900;color:var(--primary-dark)}
+body.dark .post-toc-title{color:var(--primary)}
+.post-toc ol{margin:0;padding-left:22px;display:grid;gap:4px}
+.post-toc li{line-height:1.5}
+.post-toc li.toc-l3{margin-left:16px;font-size:.95em}
+.post-toc a{font-weight:700;text-decoration:none}
+.post-toc a:hover{text-decoration:underline}
+.post-body h2,.post-body h3{scroll-margin-top:96px}
+.faq-toggle-row{margin:0 0 12px}
+.faq-toggle{min-height:44px;cursor:pointer}
+@media print{.post-toc,.faq-toggle-row{display:none !important}}

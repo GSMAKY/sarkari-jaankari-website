@@ -41,6 +41,8 @@ const I18N = {
     clearSavedConfirm: "सभी सेव की हुई जानकारी हटा दें?",
     savedEmpty: "अभी कुछ सेव नहीं है। किसी जानकारी पर ☆ सेव करें दबाएँ, वह यहाँ दिखेगी।",
     searchAgain: "दूसरा शब्द खोजें", clearSearch: "खोज साफ़ करें",
+    tocTitle: "इस जानकारी में क्या है", minRead: "मिनट में पढ़ें",
+    faqOpenAll: "सभी जवाब खोलें", faqCloseAll: "सभी जवाब बंद करें",
     related: "इसी श्रेणी की और जानकारी",
     notice: "महत्वपूर्ण: यह जानकारी केवल समझाने के लिए है। आवेदन, शुल्क और अंतिम तारीख की पुष्टि हमेशा आधिकारिक वेबसाइट पर करें। किसी को OTP, PIN या बैंक जानकारी न दें।",
     disclaimer: "यह वेबसाइट सरकारी वेबसाइट नहीं है। यहाँ दी गई जानकारी सामान्य मार्गदर्शन के लिए है; हर योजना/भर्ती के नियम बदल सकते हैं, इसलिए आवेदन से पहले आधिकारिक पोर्टल पर ज़रूर जाँचें।",
@@ -110,6 +112,8 @@ const I18N = {
     clearSavedConfirm: "Remove all saved items?",
     savedEmpty: "Nothing saved yet. Tap ☆ Save on any post and it will appear here.",
     searchAgain: "Search another word", clearSearch: "Clear search",
+    tocTitle: "In this guide", minRead: "min read",
+    faqOpenAll: "Open all answers", faqCloseAll: "Close all answers",
     related: "More in this category",
     notice: "Important: This information is for guidance only. Always confirm applications, fees and last dates on the official website. Never share OTP, PIN or bank details with anyone.",
     disclaimer: "This is not a government website. Information here is general guidance; scheme and recruitment rules can change, so always verify on the official portal before applying.",
@@ -286,7 +290,7 @@ function postCard(p) {
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
   return `<article class="post-card" data-cat="${esc(p.category)}">
-    <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
+    <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span><span class="post-read">⏱ ${readMins} ${esc(t().minRead)}</span></div>
     <h3><a href="/post/${esc(p.id)}">${p.is_pinned ? "📌 " : ""}${esc(p.title[lang])}</a></h3>
     <p>${esc(p.excerpt[lang])}</p>
     <div class="card-foot">
@@ -500,7 +504,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261229-seo72", "/posts3.js?v=20261229-seo72"];
+  const files = ["/posts2.js?v=20261229-seo72-team5", "/posts3.js?v=20261229-seo72-team5"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -530,7 +534,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261229-seo72";
+  s.src = "/tools.js?v=20261229-seo72-team5";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -866,13 +870,34 @@ function renderPost(id) {
     .filter(r => r.score > 0).sort((a, b) => b.score - a.score || String(b.x.date).localeCompare(String(a.x.date)))
     .slice(0, 6).map(r => r.x);
   const url = "https://sarkarijaankari.vercel.app/post/" + p.id;
+  /* Website team 29 Dec (20:07): lambe post ke liye vishay suchi (TOC)
+     body ke h2/h3 se apne aap banti hai; 3 se kam heading ho to nahi dikhti.
+     Padhne ka samay shabd gin kar (lagbhag 180 shabd/mint). */
+  const tocItems = [];
+  const bodyWithIds = String(p.body[lang] || "").replace(/<h([23])(\s[^>]*)?>([\s\S]*?)<\/h\1>/gi,
+    (m, lvl, attrs, inner) => {
+      const label = inner.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+      if (!label || tocItems.length >= 14) return m;
+      const id = "sec-" + (tocItems.length + 1);
+      tocItems.push({ id, lvl, label });
+      const cleanAttrs = String(attrs || "").replace(/\sid\s*=\s*("[^"]*"|'[^']*')/i, "");
+      return `<h${lvl}${cleanAttrs} id="${id}">${inner}</h${lvl}>`;
+    });
+  const tocHtml = tocItems.length >= 3
+    ? `<nav class="post-toc" aria-label="${esc(t().tocTitle)}"><p class="post-toc-title">${esc(t().tocTitle)}</p><ol>${
+        tocItems.map(i => `<li class="toc-l${i.lvl}"><a href="#${i.id}">${esc(i.label)}</a></li>`).join("")
+      }</ol></nav>` : "";
+  const readMins = Math.max(1, Math.round(
+    (String(p.excerpt[lang] || "") + " " + String(p.body[lang] || "").replace(/<[^>]+>/g, " "))
+      .split(/\s+/).filter(Boolean).length / 180));
   $("#app").innerHTML = `
     ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: c ? c[lang] : p.category, href: "/category/" + p.category }, { label: p.title[lang] }])}
     <article class="post-page">
       <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
       <h1>${esc(p.title[lang])}</h1>
       <p class="muted">${esc(p.excerpt[lang])}</p>
-      <div class="post-body">${p.body[lang]}</div>
+      ${tocHtml}
+      <div class="post-body">${bodyWithIds}</div>
       ${p.category === "naukri" ? (() => {
         const j = p.jobInfo || {};
         const chk = t().officialCheck;
@@ -916,6 +941,7 @@ function renderPost(id) {
       ${p.meta && p.meta.lastVerified ? `<p class="muted">✔️ ${esc(at("lastVerified"))}: ${esc(fmtDate(p.meta.lastVerified))}</p>` : ""}
       ${(() => { const faq = (p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq)) || [];
         return faq.length ? `<h2 class="section-title">${lang === "hi" ? "अक्सर पूछे जाने वाले सवाल" : "Frequently asked questions"}</h2>
+        ${faq.length >= 2 ? `<p class="faq-toggle-row"><button type="button" class="btn faq-toggle" id="faqToggle" aria-expanded="false">${esc(t().faqOpenAll)}</button></p>` : ""}
         <div class="faq-list">${faq.map(f => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>` : ""; })()}
       <div class="notice">⚠️ ${esc(t().notice)}</div>
       <div class="post-actions">
@@ -930,6 +956,24 @@ function renderPost(id) {
     </article>
     ${related.length ? `<h2 class="section-title">${esc(t().related)}</h2>${grid(related)}` : ""}`;
   bindBookmarks();
+  const faqToggle = $("#faqToggle");
+  if (faqToggle) faqToggle.addEventListener("click", () => {
+    const items = document.querySelectorAll(".faq-item");
+    const open = faqToggle.getAttribute("aria-expanded") !== "true";
+    items.forEach(d => { d.open = open; });
+    faqToggle.setAttribute("aria-expanded", String(open));
+    faqToggle.textContent = open ? t().faqCloseAll : t().faqOpenAll;
+  });
+  /* TOC link: hash router se takraye bina us hisse tak scroll */
+  document.querySelectorAll(".post-toc a").forEach(a => a.addEventListener("click", e => {
+    const target = document.getElementById(a.getAttribute("href").slice(1));
+    if (!target) return;
+    e.preventDefault();
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    target.setAttribute("tabindex", "-1");
+    target.focus({ preventScroll: true });
+  }));
   $("#printBtn").addEventListener("click", () => window.print());
   /* Sunne ka button: browser ki awaaz, koi paid service nahi. Lambi
      jaankari tukdon me boli jaati hai taaki beech me na ruke. */
