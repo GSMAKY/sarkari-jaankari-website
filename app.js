@@ -286,11 +286,17 @@ function bindRecentViewed() {
 }
 
 /* ---------- Rendering ---------- */
+/* Padhne ka samay: shabd gin kar, lagbhag 180 shabd/mint, kam se kam 1. */
+function readMinsOf(post) {
+  return Math.max(1, Math.round(
+    (String(post.excerpt[lang] || "") + " " + String(post.body[lang] || "").replace(/<[^>]+>/g, " "))
+      .split(/\s+/).filter(Boolean).length / 180));
+}
 function postCard(p) {
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
   return `<article class="post-card" data-cat="${esc(p.category)}">
-    <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span><span class="post-read">⏱ ${readMins} ${esc(t().minRead)}</span></div>
+    <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span><span class="post-read">⏱ ${readMinsOf(p)} ${esc(t().minRead)}</span></div>
     <h3><a href="/post/${esc(p.id)}">${p.is_pinned ? "📌 " : ""}${esc(p.title[lang])}</a></h3>
     <p>${esc(p.excerpt[lang])}</p>
     <div class="card-foot">
@@ -504,7 +510,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261229-seo73-team5", "/posts3.js?v=20261229-seo73-team5"];
+  const files = ["/posts2.js?v=20261229-seo73-team6", "/posts3.js?v=20261229-seo73-team6"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -534,7 +540,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261229-seo73-team5";
+  s.src = "/tools.js?v=20261229-seo73-team6";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -887,13 +893,11 @@ function renderPost(id) {
     ? `<nav class="post-toc" aria-label="${esc(t().tocTitle)}"><p class="post-toc-title">${esc(t().tocTitle)}</p><ol>${
         tocItems.map(i => `<li class="toc-l${i.lvl}"><a href="#${i.id}">${esc(i.label)}</a></li>`).join("")
       }</ol></nav>` : "";
-  const readMins = Math.max(1, Math.round(
-    (String(p.excerpt[lang] || "") + " " + String(p.body[lang] || "").replace(/<[^>]+>/g, " "))
-      .split(/\s+/).filter(Boolean).length / 180));
+  const readMins = readMinsOf(p);
   $("#app").innerHTML = `
     ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: c ? c[lang] : p.category, href: "/category/" + p.category }, { label: p.title[lang] }])}
     <article class="post-page">
-      <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span></div>
+      <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span><span class="post-read">⏱ ${readMins} ${esc(t().minRead)}</span></div>
       <h1>${esc(p.title[lang])}</h1>
       <p class="muted">${esc(p.excerpt[lang])}</p>
       ${tocHtml}
