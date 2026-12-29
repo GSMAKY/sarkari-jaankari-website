@@ -512,7 +512,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261229-seo75", "/posts2.js?v=20261229-seo75", "/posts3.js?v=20261229-seo75"];
+  const files = ["/posts1.js?v=20261230-seo76", "/posts2.js?v=20261230-seo76", "/posts3.js?v=20261230-seo76"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -542,7 +542,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261229-seo75";
+  s.src = "/tools.js?v=20261230-seo76";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -874,10 +874,22 @@ function renderPost(id) {
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
   const myTags = new Set((p.tags || []).map(x => String(x).toLowerCase()));
+  /* Run 69: api/render.js jaisa sambandhit kram — shared tag pehle,
+     barabar score par id-hash rotation, aakhiri 2 usi category ke
+     ghumte hue post, taaki har post ko internal link mile. */
+  const hashStr = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
   const related = allPosts().filter(x => x.id !== p.id)
-    .map(x => ({ x, score: (x.category === p.category ? 2 : 0) + (x.tags || []).filter(tg => myTags.has(String(tg).toLowerCase())).length * 3 }))
-    .filter(r => r.score > 0).sort((a, b) => b.score - a.score || String(b.x.date).localeCompare(String(a.x.date)))
-    .slice(0, 6).map(r => r.x);
+    .map(x => ({ x, shared: (x.tags || []).filter(tg => myTags.has(String(tg).toLowerCase())).length }))
+    .filter(r => r.shared > 0)
+    .map(r => ({ x: r.x, score: r.shared * 10 + (r.x.category === p.category ? 2 : 0) + ((r.x.meta && r.x.meta.seo && (r.x.meta.seo.hiFaq || []).length >= 5) ? 1 : 0), h: hashStr(p.id + "|" + r.x.id) }))
+    .sort((a, b) => b.score - a.score || a.h - b.h)
+    .slice(0, 4).map(r => r.x);
+  const relIds = new Set(related.map(x => x.id));
+  const sameCat = allPosts().filter(x => x.id !== p.id && x.category === p.category && !relIds.has(x.id));
+  if (sameCat.length) {
+    const start = hashStr(p.id) % sameCat.length;
+    for (let k = 0; k < sameCat.length && related.length < 6; k++) related.push(sameCat[(start + k) % sameCat.length]);
+  }
   const url = "https://sarkarijaankari.vercel.app/post/" + p.id;
   /* Website team 29 Dec (20:07): lambe post ke liye vishay suchi (TOC)
      body ke h2/h3 se apne aap banti hai; 3 se kam heading ho to nahi dikhti.

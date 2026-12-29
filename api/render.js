@@ -103,27 +103,56 @@ function page(shell, { title, desc, canonical, type, jsonLd, mainHtml }) {
   return html;
 }
 
-// Run 63: gehre (flagship) posts ko internal-link boost — 5 FAQ wale
-// top-100 posts sambandhit list me upar aayein, taaki crawl/link value
-// sabse majboot pages par jaye. Sambandhit link 6 se badhakar 8.
+// Run 69 (30 Dec 2026) internal-linking audit: purana deep-boost (+4)
+// ek shared tag (+3) se bada tha, isliye wahi ~90 gehre post har
+// sambandhit list me aa jate the (ek post 1,146 baar) aur 2,634 post
+// kabhi sambandhit link me aate hi nahi the. Naya kram: shared tag
+// sabse bada sanket, category/deep sirf tie-break, barabar score par
+// post-id hash se rotation; aakhiri 2 jagah usi category ke ghumte
+// hue posts ke liye, taaki har post ko internal link mile.
+// Simulation: bina-link post 2,634 -> 46, adhiktam 1,146 -> 19.
 function isDeep(p) {
   return p.meta && p.meta.seo && (p.meta.seo.hiFaq || []).length >= 5;
 }
+function hashStr(s) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
 function related(post, posts) {
   const tags = new Set(post.tags || []);
-  return posts
+  const scored = posts
     .filter((p) => p.id !== post.id)
     .map((p) => ({
       p,
-      score:
-        (p.tags || []).filter((t) => tags.has(t)).length * 3 +
-        (p.category === post.category ? 1 : 0) +
-        (isDeep(p) ? 4 : 0),
+      shared: (p.tags || []).filter((t) => tags.has(t)).length,
     }))
-    .filter((x) => x.score > 0)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 8)
+    .filter((x) => x.shared > 0)
+    .map((x) => ({
+      p: x.p,
+      score:
+        x.shared * 10 +
+        (x.p.category === post.category ? 2 : 0) +
+        (isDeep(x.p) ? 1 : 0),
+      h: hashStr(post.id + "|" + x.p.id),
+    }))
+    .sort((a, b) => b.score - a.score || a.h - b.h)
+    .slice(0, 6)
     .map((x) => x.p);
+  const chosen = new Set(scored.map((p) => p.id));
+  const sameCat = posts.filter(
+    (p) => p.id !== post.id && p.category === post.category && !chosen.has(p.id)
+  );
+  if (sameCat.length) {
+    const start = hashStr(post.id) % sameCat.length;
+    for (let k = 0; k < sameCat.length && scored.length < 8; k++) {
+      scored.push(sameCat[(start + k) % sameCat.length]);
+    }
+  }
+  return scored;
 }
 
 async function renderPost(slug, host) {
