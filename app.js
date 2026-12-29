@@ -459,6 +459,7 @@ function renderHome(activeCat) {
 }
 
 function renderJobAlert(kind) {
+  ensureExtraPosts();
   const titles = { "last-date": t().lastDateAlert, "form-open": t().formApplying, "upcoming": t().upcomingJobs };
   const posts = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(kind));
   $("#app").innerHTML = `
@@ -475,6 +476,7 @@ function renderJobAlert(kind) {
 }
 
 function renderState(code) {
+  ensureExtraPosts();
   if (code && !STATES.some(st => st[0] === code)) code = null;
   if (!code) {
     $("#app").innerHTML = `
@@ -499,9 +501,9 @@ function renderState(code) {
 }
 
 
-/* posts2.js + posts3.js (~29 MB, 5000 post) pehle render ke baad
-   background me load hote hain, taaki pehla page sirf posts.js se
-   jaldi khul jaaye. Load poora hote hi current page taaza hota hai —
+/* posts1.js + posts2.js + posts3.js (~40 MB, 6686 post) pehle render
+   ke baad background me load hote hain, taaki pehla page sirf
+   posts.js (500 flagship post, SEO Run 68 split) se jaldi khul jaaye. Load poora hote hi current page taaza hota hai —
    lekin admin form/input me likh rahe user ka kaam nahi bigadta aur
    scroll jagah bani rehti hai. Cache version index.html ke ?v= ke
    saath badalna hai. */
@@ -510,7 +512,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261229-seo74-team6", "/posts3.js?v=20261229-seo74-team6"];
+  const files = ["/posts1.js?v=20261229-seo75", "/posts2.js?v=20261229-seo75", "/posts3.js?v=20261229-seo75"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -540,7 +542,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261229-seo74-team6";
+  s.src = "/tools.js?v=20261229-seo75";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -834,6 +836,7 @@ function renderSearch(q) {
 }
 
 function renderSaved() {
+  ensureExtraPosts();
   const posts = allPosts().filter(p => bookmarks().includes(p.id));
   $("#app").innerHTML = `
     <a class="back-link" href="/">${esc(t().back)}</a>
