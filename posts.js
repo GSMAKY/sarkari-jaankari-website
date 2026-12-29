@@ -123085,3 +123085,1093 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
     p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
 })();
+
+/* SEO-FIX-RUN62 (29 Dec 2026): FAQ aakhiri batch — bina-FAQ bachi 36 posts par 3-3 FAQ hi+en, FAQ 7186/7186 poora. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "silk-samagra-2-yojana": {
+    "hi": [
+      [
+        "Silk Samagra-2 kis baare me hai?",
+        "Resham palan me bagaan, keet palan ghar, reelai-bunai tak sahayata milti hai; SC/ST ko kendra hissa zyada hai. Patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Silk Samagra-2 is about what?",
+        "The post covers sericulture support from plantation and rearing house to reeling and weaving, with a higher central share for SC/ST, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "apeda-export-registration-rcmc": {
+    "hi": [
+      [
+        "APEDA Registration RCMC kis baare me hai?",
+        "Krishi/khadya utpad niryat ke liye APEDA RCMC zaroori hai; fees Rs 5,900 aur vaidhata 5 saal hai. Process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "APEDA Registration RCMC is about what?",
+        "The post covers APEDA RCMC required to export agri/food products, fee Rs 5,900 with 5-year validity, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "epcg-scheme-export": {
+    "hi": [
+      [
+        "EPCG Scheme kis baare me hai?",
+        "EPCG me utpadan machine bina customs duty aayat hoti hai, badle me 6 saal me 6 guna niryat dayitva pura karna hota hai. Shartein post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "EPCG Scheme is about what?",
+        "The post covers production machinery imported at zero customs duty under EPCG against an export obligation of 6 times in 6 years, and the conditions."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "rodtep-scheme-export": {
+    "hi": [
+      [
+        "RoDTEP Scheme kis baare me hai?",
+        "Niryat par na lautne wale tax ki bharpai RoDTEP e-scrip se milti hai; vartaman vistar 31 December 2026 tak hai. Process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "RoDTEP Scheme is about what?",
+        "The post covers RoDTEP refunding unrefunded taxes on exports as e-scrip, current extension till 31 December 2026, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-fellowship-sc-students": {
+    "hi": [
+      [
+        "National Fellowship SC kis baare me hai?",
+        "UGC NET-JRF pass SC chhatron ko PhD ke liye har saal 2,000 National Fellowship slot milte hain. Patraata post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National Fellowship for SC is about what?",
+        "The post covers SC students who qualify UGC NET-JRF getting 2,000 National Fellowship slots a year for PhD, and eligibility."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-overseas-scholarship-sc": {
+    "hi": [
+      [
+        "National Overseas Scholarship kis baare me hai?",
+        "SC aadi chhatron ko videsh padhai me tuition, saal ke 15,400 dollar tak maintenance aur hawai kiraya milta hai; kul 125 slot hain. Patraata post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National Overseas Scholarship is about what?",
+        "The post covers SC and other eligible students getting tuition, up to USD 15,400 a year maintenance and air passage for study abroad, 125 slots in all, and eligibility."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "namaste-scheme-safai-karamchari": {
+    "hi": [
+      [
+        "NAMASTE Yojana kis baare me hai?",
+        "Sewer/septic tank safai kamgaar aur kachra beenne walon ko pehchan, PPE, prashikshan, Ayushman beema aur vahan subsidy milti hai. Patraata post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NAMASTE Scheme is about what?",
+        "The post covers sewer/septic tank workers and waste pickers getting ID, PPE, training, Ayushman insurance and vehicle subsidy, and eligibility."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-ajay-yojana": {
+    "hi": [
+      [
+        "PM-AJAY Yojana kis baare me hai?",
+        "PM-AJAY me SC bahul gaon ka vikas, SC chhatra hostel aur jeevika pariyojnaon ko anudan milta hai. Jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM-AJAY Scheme is about what?",
+        "The post covers PM-AJAY funding development of SC-majority villages, hostels for SC students and livelihood projects."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "venture-capital-fund-sc": {
+    "hi": [
+      [
+        "Venture Capital Fund SC kis baare me hai?",
+        "SC swamitva wali company ko Rs 10 lakh se Rs 15 crore tak 4% byaaj par vitt mil sakta hai. Patraata post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Venture Capital Fund for SC is about what?",
+        "The post covers SC-owned companies getting finance from Rs 10 lakh to Rs 15 crore at 4% interest, and eligibility."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "smart-cities-mission-sthiti": {
+    "hi": [
+      [
+        "Smart Cities Mission Sthiti kis baare me hai?",
+        "Smart Cities Mission band ho chuki hai; 100 shehron ke 96% project poore hue, shesh kaam nagar nikay/SPV ke paas hai. Sthiti post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Smart Cities Mission Status is about what?",
+        "The post covers the Smart Cities Mission having closed, 96% of projects in 100 cities complete and remaining work with municipal bodies/SPVs."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-gati-shakti-yojana": {
+    "hi": [
+      [
+        "PM Gati Shakti kis baare me hai?",
+        "PM Gati Shakti nagad yojana nahi hai; ye sadak-rail-bandargah jaisi pariyojnaon ki sanyukt yojna ka GIS platform hai. Jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Gati Shakti is about what?",
+        "The post covers PM Gati Shakti not being a cash scheme but a GIS platform for integrated planning of road, rail and port projects."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-e-drive-yojana": {
+    "hi": [
+      [
+        "PM E-DRIVE Yojana kis baare me hai?",
+        "PM E-DRIVE me registered electric two-wheeler par Rs 2,500 per kWh, adhiktam Rs 5,000 protsahan milta hai. Yojana 31 March 2028 tak badhi hai, lekin fund seemit hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM E-DRIVE Scheme is about what?",
+        "The post covers Rs 2,500 per kWh, up to Rs 5,000, incentive on registered electric two-wheelers under PM E-DRIVE, extended till 31 March 2028 with limited funds."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-ebus-sewa": {
+    "hi": [
+      [
+        "PM-eBus Sewa kis baare me hai?",
+        "PM-eBus Sewa me 3 se 40 lakh aabadi wale shaharon ke liye 10,000 AC electric bus manzoor hui hain. Ye vyaktigat aavedan wali yojana nahi hai; shahar/rajya prastav bhejte hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM-eBus Sewa is about what?",
+        "The post covers 10,000 AC electric buses sanctioned for cities of 3 to 40 lakh population under PM-eBus Sewa; individuals do not apply, cities/states send proposals."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-green-hydrogen-mission": {
+    "hi": [
+      [
+        "National Green Hydrogen Mission kis baare me hai?",
+        "Green Hydrogen Mission ka parivyay Rs 19,744 crore hai aur 2030 tak saalana kam se kam 5 million metric tonne green hydrogen kshamata ka lakshya hai. Ye udyog-kendrit mission hai, nagrik nagad yojana nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National Green Hydrogen Mission is about what?",
+        "The post covers the Rs 19,744 crore Green Hydrogen Mission targeting at least 5 million metric tonnes a year capacity by 2030; it is industry-focused, not a citizen cash scheme."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "digital-agriculture-mission-agristack": {
+    "hi": [
+      [
+        "Farmer ID AgriStack kis baare me hai?",
+        "Digital Agriculture Mission ke tahat rajya Farmer Registry me Aadhaar aur bhumi record se judkar Farmer ID banti hai. October 2026 tak 11 crore Farmer ID ban chuki thi. Process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Farmer ID AgriStack is about what?",
+        "The post covers Farmer ID created in the state Farmer Registry linked with Aadhaar and land records under the Digital Agriculture Mission, 11 crore IDs by October 2026, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-dhan-dhaanya-krishi-yojana": {
+    "hi": [
+      [
+        "PM Dhan-Dhaanya Krishi Yojana kis baare me hai?",
+        "PMDDKY 100 chune hue krishi jilon me 36 maujooda yojanaon ko jodkar chalti hai. Iska alag nagad labh ya alag form nahi hai; labh unhi yojanaon se milta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Dhan-Dhaanya Krishi Yojana is about what?",
+        "The post covers PMDDKY combining 36 existing schemes in 100 selected agricultural districts, with no separate cash benefit or separate form."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mission-aatmanirbharta-pulses-dalhan": {
+    "hi": [
+      [
+        "Dalhan Aatmanirbharta Mission kis baare me hai?",
+        "Rs 11,440 crore ke is mission me panjikrit kisanon se NAFED aur NCCF chaar saal tak arhar, urad aur masoor MSP par kharidenge. 2026-27 MSP: arhar Rs 8,450, urad Rs 8,200, masoor Rs 7,000 prati quintal post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Pulses Self-Reliance Mission is about what?",
+        "The post covers the Rs 11,440 crore mission where NAFED and NCCF buy tur, urad and masoor at MSP from registered farmers for four years; 2026-27 MSP tur Rs 8,450, urad Rs 8,200, masoor Rs 7,000 per quintal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-setu-iti-upgradation": {
+    "hi": [
+      [
+        "PM-SETU ITI Upgradation kis baare me hai?",
+        "PM-SETU me 200 Hub aur 800 Spoke ITI industry se jodkar upgrade honge. October 2026 tak 850 ITI chune ja chuke the. Admission ITI ke aam niyam se hi hoga."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM-SETU ITI Upgradation is about what?",
+        "The post covers 200 Hub and 800 Spoke ITIs upgraded with industry under PM-SETU, 850 ITIs selected by October 2026, and admission by normal ITI rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bharatnet-phase-3": {
+    "hi": [
+      [
+        "BharatNet Phase-3 kis baare me hai?",
+        "Amended BharatNet Programme ka parivyay Rs 1,39,579 crore hai. Lakshya 2.64 lakh gram panchayaton ko tez broadband aur maang par 3.8 lakh anya gaon tak fibre pahunchana hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "BharatNet Phase-3 is about what?",
+        "The post covers the Amended BharatNet Programme of Rs 1,39,579 crore targeting fast broadband to 2.64 lakh gram panchayats and fibre to 3.8 lakh other villages on demand."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-ayush-mission": {
+    "hi": [
+      [
+        "National AYUSH Mission kis baare me hai?",
+        "National AYUSH Mission se Ayushman Arogya Mandir (Ayush), sarkari Ayush aspatal/dispensary aur dawaiyon ko sahayata milti hai. 2026-27 budget me iske liye Rs 1,300 crore rakhe gaye."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National AYUSH Mission is about what?",
+        "The post covers support to Ayushman Arogya Mandir (Ayush), government Ayush hospitals/dispensaries and medicines under the National AYUSH Mission, with Rs 1,300 crore in the 2026-27 budget."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-abhim-health-infrastructure": {
+    "hi": [
+      [
+        "PM-ABHIM kis baare me hai?",
+        "PM Ayushman Bharat Health Infrastructure Mission se block public health unit, jila lab aur critical care block bane hain. November 2026 tak 19,983 buniyadi ikaiyan manzoor ho chuki thi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM-ABHIM is about what?",
+        "The post covers block public health units, district labs and critical care blocks under PM-ABHIM, with 19,983 infrastructure units sanctioned by November 2026."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "jan-shikshan-sansthan": {
+    "hi": [
+      [
+        "Jan Shikshan Sansthan kis baare me hai?",
+        "Jan Shikshan Sansthan (JSS) me silai, beauty care, wiring jaise 83 course hote hain. SC/ST, divyangjan aur BPL ke liye fees muft, anya ke liye adhiktam Rs 100 mahina. Umr 15-45 saal, mahilaon ko prathmikta."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Jan Shikshan Sansthan is about what?",
+        "The post covers 83 courses like stitching, beauty care and wiring at Jan Shikshan Sansthan, free for SC/ST, divyangjan and BPL and up to Rs 100 a month for others, ages 15-45 with priority to women."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "ullas-nav-bharat-saksharta": {
+    "hi": [
+      [
+        "ULLAS Nav Bharat Saksharta kis baare me hai?",
+        "ULLAS karyakram 2022-27 tak 15 saal se upar ke un logon ke liye hai jo school nahi ja paye. Isme padhna-likhna, hisaab, digital aur vittiya saksharta sikhayi jaati hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "ULLAS Nav Bharat Saksharta is about what?",
+        "The post covers ULLAS 2022-27 for people above 15 who could not attend school, teaching reading-writing, numeracy, digital and financial literacy."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "nipun-bharat-mission": {
+    "hi": [
+      [
+        "NIPUN Bharat Mission kis baare me hai?",
+        "NIPUN Bharat mission ka lakshya hai ki 2026-27 tak har baccha kaksha 3 ke ant tak samajh ke saath padhe aur buniyadi ganit seekhe. Kaksha 3 ka lakshya 60 shabd prati minute padhna hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NIPUN Bharat Mission is about what?",
+        "The post covers NIPUN Bharat aiming that by 2026-27 every child reads with understanding and learns basic numeracy by end of Class 3, with a 60 words per minute reading target."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "swayam-plus-courses": {
+    "hi": [
+      [
+        "SWAYAM Plus Courses kis baare me hai?",
+        "SWAYAM Plus par 250 se adhik industry course hain, kuchh muft aur kuchh paid. Keval credit-eligible course ka credit sansthan maan sakta hai; har course par credit pakka nahi hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "SWAYAM Plus Courses is about what?",
+        "The post covers over 250 industry courses on SWAYAM Plus, some free and some paid; only credit-eligible courses may get institutional credit, not every course."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "day-nulm-shahari-ajeevika-sthiti": {
+    "hi": [
+      [
+        "DAY-NULM Sthiti kis baare me hai?",
+        "DAY-NULM 30 September 2024 ko samapt ho gayi, isme naye aavedan nahi hote. Rehdi-patri vikreta PM SVANidhi ka labh le sakte hain; nayi shahari aajeevika yojana ka rashtriya launch abhi pakka nahi hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "DAY-NULM Status is about what?",
+        "The post covers DAY-NULM ending on 30 September 2024 with no new applications; street vendors can use PM SVANidhi, and a new urban livelihood scheme launch is not confirmed."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "rashtriya-gram-swaraj-abhiyan": {
+    "hi": [
+      [
+        "Rashtriya Gram Swaraj Abhiyan kis baare me hai?",
+        "Revamped RGSA 2022-23 se 2025-26 tak Rs 5,911 crore parivyay ke saath chali, jisme panchayat prashikshan, e-governance aur gram panchayat bhawan shaamil the. Aage ki avadhi ki pushti mantralaya se karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Rashtriya Gram Swaraj Abhiyan is about what?",
+        "The post covers revamped RGSA running 2022-23 to 2025-26 with Rs 5,911 crore for panchayat training, e-governance and gram panchayat buildings; confirm any extension with the ministry."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "egramswaraj-portal": {
+    "hi": [
+      [
+        "eGramSwaraj Portal kis baare me hai?",
+        "eGramSwaraj par gram panchayat ki vikas yojana (GPDP), aay-vyay aur bhugtan ki jaankari online milti hai. March 2026 tak 96% se adhik panchayaton ne GPDP upload ki thi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "eGramSwaraj Portal is about what?",
+        "The post covers gram panchayat development plans (GPDP), income-expenditure and payment information online on eGramSwaraj, with over 96% panchayats uploading GPDP by March 2026."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "svamitva-yojana-property-card": {
+    "hi": [
+      [
+        "SVAMITVA Property Card kis baare me hai?",
+        "SVAMITVA me gaon ki aabadi bhoomi ka drone survey karke ghar malikon ko Property Card (UP me Gharauni) milta hai. August 2026 tak 2.72 crore card bante ja chuke the."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "SVAMITVA Property Card is about what?",
+        "The post covers drone survey of village inhabited land giving home owners a Property Card (Gharauni in UP) under SVAMITVA, 2.72 crore cards by August 2026."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "jal-shakti-abhiyan-catch-the-rain": {
+    "hi": [
+      [
+        "Jal Shakti Abhiyan Catch the Rain kis baare me hai?",
+        "Catch the Rain abhiyan me varsha jal sanchayan, bhujal recharge aur talab sudhar par kaam hota hai. 2026 me ye Jal Sanchay Jan Bhagidari ke saath 1 June 2026 se chala."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Jal Shakti Abhiyan Catch the Rain is about what?",
+        "The post covers rainwater harvesting, groundwater recharge and pond improvement under Catch the Rain, run with Jal Sanchay Jan Bhagidari from 1 June 2026."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-clean-air-programme-ncap": {
+    "hi": [
+      [
+        "National Clean Air Programme kis baare me hai?",
+        "NCAP January 2019 se 130 shaharon me PM10 kam karne ke liye chalta hai. December 2026 ki PIB report ke anusaar 108 shaharon me 2017-18 ke mukable PM10 ghata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National Clean Air Programme is about what?",
+        "The post covers NCAP working since January 2019 to reduce PM10 in 130 cities, with PM10 down in 108 cities versus 2017-18 per the December 2026 PIB report."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mission-organic-value-chain-ner": {
+    "hi": [
+      [
+        "MOVCDNER Jaivik Kheti kis baare me hai?",
+        "MOVCDNER keval poorvottar rajyon ke liye hai. 3 saal me Rs 46,500 prati hectare sahayata milti hai, jisme kisan ko jaivik input ke liye Rs 32,500 prati hectare (Rs 15,000 DBT samet) shaamil hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "MOVCDNER Organic Farming is about what?",
+        "The post covers MOVCDNER only for north-eastern states, Rs 46,500 per hectare over 3 years including Rs 32,500 per hectare for organic inputs with Rs 15,000 DBT."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "sub-mission-agricultural-mechanisation-smam": {
+    "hi": [
+      [
+        "SMAM Krishi Yantra Subsidy kis baare me hai?",
+        "SMAM me kisan ko krishi machine par 40-50% sahayata milti hai. Custom Hiring Centre par pariyojna laagat ka 40% (Rs 250 lakh tak ki pariyojna) sahayata post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "SMAM Farm Machinery Subsidy is about what?",
+        "The post covers 40-50% assistance on farm machinery for farmers under SMAM and 40% of project cost for Custom Hiring Centres up to Rs 250 lakh projects."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-mission-edible-oils-oilseeds": {
+    "hi": [
+      [
+        "National Mission on Edible Oils kis baare me hai?",
+        "NMEO-Oilseeds ka parivyay Rs 10,103 crore hai aur 2030-31 tak telhan utpadan 69.7 million tonne karne ka lakshya hai. Sahayata cluster aur rajya karyakram ke madhyam se milti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National Mission on Edible Oils is about what?",
+        "The post covers NMEO-Oilseeds with Rs 10,103 crore targeting 69.7 million tonnes oilseed production by 2030-31, support through clusters and state programmes."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "sugamya-bharat-abhiyan-accessible-india": {
+    "hi": [
+      [
+        "Sugamya Bharat Abhiyan kis baare me hai?",
+        "Sugamya Bharat Abhiyan 3 December 2015 se chala aur 1 April 2024 se SIPDA ke Barrier-Free Environment hisse me sama gaya. Isme vyaktigat nagad labh nahi hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sugamya Bharat Abhiyan is about what?",
+        "The post covers Sugamya Bharat Abhiyan from 3 December 2015 merging into the SIPDA Barrier-Free Environment component from 1 April 2024, with no individual cash benefit."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "fame-india-ev-subsidy-sthiti": {
+    "hi": [
+      [
+        "FAME India Subsidy Sthiti kis baare me hai?",
+        "FAME-II 31 March 2024 ko samapt ho gayi, isliye nayi kharid par FAME subsidy nahi milti. Ab electric two-wheeler aadi par PM E-DRIVE ke niyam lagu hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "FAME India Subsidy Status is about what?",
+        "The post covers FAME-II ending on 31 March 2024 so no FAME subsidy on new purchases; PM E-DRIVE rules now apply to electric two-wheelers and others."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
