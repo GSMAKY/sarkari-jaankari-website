@@ -642,3 +642,12 @@ Search Console: user ko khud setup karna hai — bina uske rank/index ka pakka d
 - Test (local): node --check posts.js/app.js pass, kul 7186/7186 unique id, duplicate seo description 0, sitemap 7199 URL, sample FAME post par 3-3 FAQ hi+en verify, Search Console verification tag aur llms.txt bana raha.
 - Deploy: EK production deploy GitHub upload se (posts.js/index.html/app.js/sitemap.xml/seo-rank-log.md); limit error aaye to retry nahi, pending report.
 - Agla: FAQ batch khatm; ab bulk templated posts merge/noindex plan Search Console impressions dekhkar, internal-linking/speed audit. 31 Dec ke baad PPF/Sukanya/bond dar + NSP/YASASVI band-form; 4 Jan ke baad UP Police SI, 10 Jan ke baad UP Police Constable band-form sthiti.
+- Deploy LIVE (29 Dec ~15:35 IST): EK commit b0ec9a0 (5 files: posts.js/index.html/app.js/sitemap.xml/seo-rank-log.md), koi limit error nahi, retry nahi. Live verify PASS: FAME post par Run 62 FAQ section dikha, /llms.txt 200. FAQ batch poora khatm (7,186/7,186).
+
+## Run 63 — 29 Dec 2026, ~16:07 IST (bulk audit + internal linking)
+- Index check: `site:sarkarijaankari.vercel.app` search me ab bhi 0 result. Search Console verified/sitemap Success 24 Dec, impressions 25 Dec se report hue the; jhootha rank/ads daava nahi.
+- Bulk audit: 7,186 posts, exact duplicate English title 0, har post me official URL+tags; Hindi body median 1,432 akshar, 1,000 se kam 57 patli posts; sabse bade milte-julte samooh 15-21 posts (indian-navy-agniveer, umang-app, pm-surya-ghar, csc, ration-card aadi). Merge/noindex plan: andha-dhundh noindex nahi — Search Console impressions dekhkar samooh-wise merge hoga; plan file goal hidden_files me.
+- Lagu: category prerender me 700-1,400 link ki jagah adhiktam 120 link (gehre flagship pehle, fir naye), page ~53 KB; sambandhit-link 6 se 8 aur flagship (5 FAQ) posts ko boost, taaki crawl/link value top-100 majboot pages par jaye. Naye post nahi jode, top-100 gehre 100/100 live, FAQ 7,186/7,186 live.
+- Test (local): node --check api/render.js pass; render handler category naukri/yojana 200 (138 post-link shell samet, FAQPage+canonical), PM Kisan post 200 FAQPage+sambandhit, privacy 200, galat slug shell 200.
+- Deploy: EK production deploy GitHub upload se (api/render.js + seo-rank-log.md); limit error aaye to retry nahi, pending report.
+- Agla: 57 patli posts ko official data se gehra karna batch me; Search Console impressions par samooh merge list; 31 Dec ke baad PPF/Sukanya/bond dar + NSP/YASASVI band-form; 4 Jan ke baad UP Police SI, 10 Jan ke baad UP Police Constable band-form sthiti.

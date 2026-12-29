@@ -101,6 +101,12 @@ function page(shell, { title, desc, canonical, type, jsonLd, mainHtml }) {
   return html;
 }
 
+// Run 63: gehre (flagship) posts ko internal-link boost — 5 FAQ wale
+// top-100 posts sambandhit list me upar aayein, taaki crawl/link value
+// sabse majboot pages par jaye. Sambandhit link 6 se badhakar 8.
+function isDeep(p) {
+  return p.meta && p.meta.seo && (p.meta.seo.hiFaq || []).length >= 5;
+}
 function related(post, posts) {
   const tags = new Set(post.tags || []);
   return posts
@@ -109,11 +115,12 @@ function related(post, posts) {
       p,
       score:
         (p.tags || []).filter((t) => tags.has(t)).length * 3 +
-        (p.category === post.category ? 1 : 0),
+        (p.category === post.category ? 1 : 0) +
+        (isDeep(p) ? 4 : 0),
     }))
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score)
-    .slice(0, 6)
+    .slice(0, 8)
     .map((x) => x.p);
 }
 
@@ -362,7 +369,18 @@ async function renderCategory(id, host) {
     `<h1>${esc(cat.hi)}</h1>` +
     (seoCat.hiIntro ? `<p>${esc(seoCat.hiIntro)}</p>` : `<p>${esc(desc)}</p>`) +
     `<p>Kul ${list.length} post</p><ul>` +
+    // Run 63: category prerender me pehle gehre flagship, fir naye post —
+    // adhiktam 120 link. Pehle 700-1,400 link ek page par the, jo crawl
+    // value baant-te aur page bhaari karte the. Baaki posts sitemap +
+    // sambandhit-link + site search se milte hain; SPA me poori list same.
     list
+      .slice()
+      .sort(
+        (a, b) =>
+          (isDeep(b) ? 1 : 0) - (isDeep(a) ? 1 : 0) ||
+          String(b.date || "").localeCompare(String(a.date || ""))
+      )
+      .slice(0, 120)
       .map(
         (p) =>
           `<li><a href="/post/${esc(p.id)}">${esc(p.title.hi)}</a> — ${esc(p.excerpt.hi)}</li>`
