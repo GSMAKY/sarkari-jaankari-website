@@ -1003,3 +1003,13 @@ body.dark .cc-bars{background:rgba(18,32,54,.5)}
 #readProgressBar{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#f97316,#0b5fa5,#0a8a5f);transition:transform .12s linear}
 @media (prefers-reduced-motion:reduce){#readProgressBar{transition:none}}
 @media print{#readProgress{display:none!important}}
+
+/* ---- Website team 29 Dec 2026 (12:07): khoj saaf (x) button ---- */
+.search-box .search-clear{
+  background:transparent; color:#5b6b82; box-shadow:none; font-weight:700;
+  padding:8px 10px; font-size:1.25rem; line-height:1; border-radius:999px;
+  min-width:40px; min-height:40px; align-self:center;
+}
+.search-box .search-clear:hover{transform:none; box-shadow:none; color:#14213d; background:#eef2f7}
+.search-box .search-clear[hidden]{display:none}
+@media print{.search-clear{display:none !important}}

@@ -36,10 +36,11 @@ const I18N = {
     showMore: "और जानकारी दिखाएँ", showingOf: "दिख रही हैं", backTop: "ऊपर जाएँ",
     listen: "सुनें", stopListen: "रोकें", listenNote: "आवाज़ आपके फ़ोन/ब्राउज़र से आएगी",
     recentSearches: "हाल की खोज", clearRecent: "साफ़ करें", popularSearches: "लोकप्रिय खोज",
+    recentViewed: "हाल में देखी गई जानकारी", clearViewed: "सूची साफ़ करें",
     savedCount: "सेव की हुई जानकारी", clearSaved: "सभी हटाएँ",
     clearSavedConfirm: "सभी सेव की हुई जानकारी हटा दें?",
     savedEmpty: "अभी कुछ सेव नहीं है। किसी जानकारी पर ☆ सेव करें दबाएँ, वह यहाँ दिखेगी।",
-    searchAgain: "दूसरा शब्द खोजें",
+    searchAgain: "दूसरा शब्द खोजें", clearSearch: "खोज साफ़ करें",
     related: "इसी श्रेणी की और जानकारी",
     notice: "महत्वपूर्ण: यह जानकारी केवल समझाने के लिए है। आवेदन, शुल्क और अंतिम तारीख की पुष्टि हमेशा आधिकारिक वेबसाइट पर करें। किसी को OTP, PIN या बैंक जानकारी न दें।",
     disclaimer: "यह वेबसाइट सरकारी वेबसाइट नहीं है। यहाँ दी गई जानकारी सामान्य मार्गदर्शन के लिए है; हर योजना/भर्ती के नियम बदल सकते हैं, इसलिए आवेदन से पहले आधिकारिक पोर्टल पर ज़रूर जाँचें।",
@@ -104,10 +105,11 @@ const I18N = {
     showMore: "Show more", showingOf: "showing", backTop: "Back to top",
     listen: "Listen", stopListen: "Stop", listenNote: "Voice comes from your phone/browser",
     recentSearches: "Recent searches", clearRecent: "Clear", popularSearches: "Popular searches",
+    recentViewed: "Recently viewed", clearViewed: "Clear list",
     savedCount: "saved items", clearSaved: "Remove all",
     clearSavedConfirm: "Remove all saved items?",
     savedEmpty: "Nothing saved yet. Tap ☆ Save on any post and it will appear here.",
-    searchAgain: "Search another word",
+    searchAgain: "Search another word", clearSearch: "Clear search",
     related: "More in this category",
     notice: "Important: This information is for guidance only. Always confirm applications, fees and last dates on the official website. Never share OTP, PIN or bank details with anyone.",
     disclaimer: "This is not a government website. Information here is general guidance; scheme and recruitment rules can change, so always verify on the official portal before applying.",
@@ -258,6 +260,27 @@ function bindSearchHelp() {
   if (btn) btn.addEventListener("click", () => { store.set("recentSearches", []); route(); });
 }
 
+/* ---------- Haal me dekhi gayi jaankari (sirf is device par, max 8) ---------- */
+const recentViewedIds = () => {
+  const r = store.get("recentViewed", []);
+  return Array.isArray(r) ? r.filter(x => typeof x === "string" && x).slice(0, 8) : [];
+};
+function rememberViewed(id) {
+  if (!id) return;
+  store.set("recentViewed", [id].concat(recentViewedIds().filter(x => x !== id)).slice(0, 8));
+}
+function recentViewedHtml() {
+  const posts = recentViewedIds().map(id => postById(id)).filter(Boolean).slice(0, 4);
+  if (!posts.length) return "";
+  return `<h2 class="section-title">🕘 ${esc(t().recentViewed)}</h2>
+    <p class="saved-bar"><button type="button" class="btn saved-clear" id="clearViewed">${esc(t().clearViewed)}</button></p>
+    ${grid(posts)}`;
+}
+function bindRecentViewed() {
+  const btn = $("#clearViewed");
+  if (btn) btn.addEventListener("click", () => { store.set("recentViewed", []); route(); });
+}
+
 /* ---------- Rendering ---------- */
 function postCard(p) {
   const c = catById(p.category);
@@ -358,7 +381,8 @@ function renderHome(activeCat) {
         </select>
       </label>
       <form class="search-box home-search" id="heroSearch">
-        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="${esc(t().searchBtn)}">
+        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="${esc(t().searchBtn)}" enterkeyhint="search" autocomplete="off">
+        <button type="button" class="search-clear" id="heroSearchClear" aria-label="${esc(t().clearSearch)}" title="${esc(t().clearSearch)}" hidden>×</button>
         <button type="submit">🔍 ${esc(t().searchBtn)}</button>
       </form>
     </div>
@@ -368,6 +392,7 @@ function renderHome(activeCat) {
       ${tickerPosts.concat(tickerPosts).map(p => `<a href="/post/${esc(p.id)}">🔔 ${esc(p.title[lang])}</a>`).join("")}
     </div></div>
 
+    ${recentViewedHtml()}
     <h2 class="band-title">${esc(t().latestArticles)}</h2>
     <div class="article-boxes">
       ${pinnedFirst.slice(0, 8).map((p, i) => `<a href="/post/${esc(p.id)}" style="background:linear-gradient(135deg,${articleColors[i % articleColors.length]},${articleColors[(i + 3) % articleColors.length]})">${esc(p.title[lang])}</a>`).join("")}
@@ -403,7 +428,7 @@ function renderHome(activeCat) {
 
     <h2 class="section-title">${esc(t().officialLinks)}</h2>
     <div class="official-strip">
-      ${OFFICIAL.map(o => `<a href="${esc(o[2])}" target="_blank" rel="noopener">${esc(o[0])}<small>${esc(o[1])} ↗</small></a>`).join("")}
+      ${OFFICIAL.map(o => `<a href="${esc(o[2])}" target="_blank" rel="noopener noreferrer">${esc(o[0])}<small>${esc(o[1])} ↗</small></a>`).join("")}
     </div>`;
   tickLiveClock();
   if (liveClockTimer) clearInterval(liveClockTimer);
@@ -411,6 +436,7 @@ function renderHome(activeCat) {
   $("#homeState").addEventListener("change", e => {
     if (e.target.value) location.hash = "#/state/" + e.target.value;
   });
+  bindSearchClear("#heroSearchInput", "#heroSearchClear");
   $("#heroSearch").addEventListener("submit", e => {
     e.preventDefault();
     const q = $("#heroSearchInput").value.trim();
@@ -419,6 +445,7 @@ function renderHome(activeCat) {
   bindChips();
   bindBookmarks();
   bindSearchHelp();
+  bindRecentViewed();
 }
 
 function renderJobAlert(kind) {
@@ -473,7 +500,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts2.js?v=20261228-seo51", "/posts3.js?v=20261228-seo51"];
+  const files = ["/posts2.js?v=20261229-seo69", "/posts3.js?v=20261229-seo69"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -503,7 +530,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261228-seo51";
+  s.src = "/tools.js?v=20261229-seo69";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -759,6 +786,17 @@ function renderCategory(id) {
   window.scrollTo(0, 0);
 }
 
+/* Website team 29 Dec 2026 (12:07): khoj box saaf (x) button.
+   Sirf tab dikhta hai jab kuch likha ho; dabane par likha saaf, focus wapas box me. */
+function bindSearchClear(inputSel, btnSel) {
+  const inp = $(inputSel), btn = $(btnSel);
+  if (!inp || !btn) return;
+  const sync = () => { btn.hidden = !inp.value; };
+  inp.addEventListener("input", sync);
+  btn.addEventListener("click", () => { inp.value = ""; sync(); inp.focus(); });
+  sync();
+}
+
 function renderSearch(q) {
   ensureExtraPosts();
   rememberSearch(q);
@@ -769,12 +807,14 @@ function renderSearch(q) {
     <form class="search-box search-refine" id="refineSearch" role="search">
       <input id="refineSearchInput" type="search" value="${esc(q)}" placeholder="${esc(t().searchPh)}"
         aria-label="${esc(t().searchAgain)}" enterkeyhint="search" autocomplete="off">
+      <button type="button" class="search-clear" id="refineSearchClear" aria-label="${esc(t().clearSearch)}" title="${esc(t().clearSearch)}" hidden>×</button>
       <button type="submit">🔍 ${esc(t().searchBtn)}</button>
     </form>
     ${searchChipsHtml()}
     ${grid(results)}`;
   bindBookmarks();
   bindSearchHelp();
+  bindSearchClear("#refineSearchInput", "#refineSearchClear");
   $("#refineSearch").addEventListener("submit", e => {
     e.preventDefault();
     const nq = $("#refineSearchInput").value.trim();
@@ -817,6 +857,7 @@ function renderPost(id) {
     }
     history.pushState(null,"","/"); route(); return;
   }
+  rememberViewed(p.id);
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
   const myTags = new Set((p.tags || []).map(x => String(x).toLowerCase()));
@@ -1049,8 +1090,8 @@ const STATIC_PAGES = {
 <p>Website par bhavishya me Google AdSense jaise vigyapan dikhai de sakte hain. Us sthiti me:</p>
 <ul>
 <li>Google sahit teesre-paksh ke vigyapankarta (third-party vendors) cookies ka upyog karke aapki is aur dusri websiteon par ki gayi yatra ke aadhar par vigyapan dikha sakte hain.</li>
-<li>Google ki DART cookie Google ko aapki yatra ke aadhar par vigyapan dikhane me saksham banati hai. Aap <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a> par jaakar personalized vigyapan band kar sakte hain.</li>
-<li>Teesre-paksh ke vigyapankartaon ki cookies ko aap <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a> par jaakar bhi band kar sakte hain.</li>
+<li>Google ki DART cookie Google ko aapki yatra ke aadhar par vigyapan dikhane me saksham banati hai. Aap <a href="https://adssettings.google.com" rel="noopener noreferrer" target="_blank">Google Ads Settings</a> par jaakar personalized vigyapan band kar sakte hain.</li>
+<li>Teesre-paksh ke vigyapankartaon ki cookies ko aap <a href="https://www.aboutads.info/choices/" rel="noopener noreferrer" target="_blank">aboutads.info</a> par jaakar bhi band kar sakte hain.</li>
 <li>Aap apne browser ki setting se cookies band bhi kar sakte hain; isse website ki jaankari padhne me koi rukawat nahi aayegi.</li>
 </ul>
 <h3>Bahari link</h3>
@@ -1075,8 +1116,8 @@ const STATIC_PAGES = {
 <p>This website may show advertising such as Google AdSense in the future. In that case:</p>
 <ul>
 <li>Third-party vendors, including Google, may use cookies to serve ads based on your visits to this and other websites.</li>
-<li>Google's DART cookie enables it to serve ads based on your visits. You can opt out of personalised advertising at <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a>.</li>
-<li>You can also opt out of third-party vendor cookies at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>.</li>
+<li>Google's DART cookie enables it to serve ads based on your visits. You can opt out of personalised advertising at <a href="https://adssettings.google.com" rel="noopener noreferrer" target="_blank">Google Ads Settings</a>.</li>
+<li>You can also opt out of third-party vendor cookies at <a href="https://www.aboutads.info/choices/" rel="noopener noreferrer" target="_blank">aboutads.info</a>.</li>
 <li>You can disable cookies in your browser settings; reading information on this site will still work.</li>
 </ul>
 <h3>External links</h3>
@@ -1183,8 +1224,24 @@ function renderNav(hash) {
     { href: "/tools", label: t().menuTools + " ▾" },
     { href: "#/saved", label: "★ " + t().saved }
   ];
-  $("#topNav").innerHTML = items.map(i =>
-    `<a href="${esc(i.href)}" class="${hash === i.href ? "active" : ""}"${hash === i.href ? ' aria-current="page"' : ""}>${esc(i.label)}</a>`).join("");
+  /* Active nav: home (khaali hash), post page par uski category, state/tools ke andar ke page bhi highlight hon.
+     Exact page par aria-current="page", parent section par aria-current="true". */
+  let activeHref = hash || "/";
+  if (activeHref === "#/" || activeHref === "#") activeHref = "/";
+  let exact = true;
+  const postMatch = activeHref.match(/^\/post\/([^/?#]+)/);
+  if (postMatch) {
+    const post = postById(decodeURIComponent(postMatch[1]));
+    activeHref = post ? "/category/" + post.category : "";
+    exact = false;
+  } else if (activeHref.startsWith("#/state")) { activeHref = "#/state"; exact = hash === "#/state"; }
+  else if (activeHref.startsWith("/tools")) { activeHref = "/tools"; exact = hash === "/tools"; }
+  const nav = $("#topNav");
+  nav.setAttribute("aria-label", lang === "hi" ? "मुख्य मेनू" : "Main menu");
+  nav.innerHTML = items.map(i => {
+    const on = i.href === activeHref;
+    return `<a href="${esc(i.href)}" class="${on ? "active" : ""}"${on ? ` aria-current="${exact ? "page" : "true"}"` : ""}>${esc(i.label)}</a>`;
+  }).join("");
 }
 
 /* ---------- Language / theme / font ---------- */
@@ -1308,7 +1365,7 @@ function addMsg(text, who, links) {
   (links || []).forEach(l => {
     const a = document.createElement("a");
     a.className = "msg-link"; a.href = l.href; a.textContent = l.label;
-    if (l.external) { a.target = "_blank"; a.rel = "noopener"; }
+    if (l.external) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
     if (l.postId) a.addEventListener("click", () => setPanel(chatBox, false));
     div.appendChild(document.createElement("br"));
     div.appendChild(a);
@@ -1362,7 +1419,7 @@ $("#chatFab").addEventListener("click", () => {
   if (open) $("#chatInput").focus();
 });
 $("#chatClose").addEventListener("click", () => { setPanel(chatBox, false); $("#chatFab").setAttribute("aria-expanded", "false"); $("#chatFab").focus(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") { setPanel(chatBox, false); setPanel($("#adminBox"), false); } });
+document.addEventListener("keydown", e => { if (e.key === "Escape") { setPanel(chatBox, false); $("#chatFab").setAttribute("aria-expanded", "false"); setPanel($("#adminBox"), false); } });
 $("#chatForm").addEventListener("submit", e => {
   e.preventDefault();
   const v = $("#chatInput").value;
@@ -2029,8 +2086,8 @@ function renderCcSeo(main, posts) {
   });
   main.innerHTML = `<h2>🔍 ${esc(at("seo"))}</h2>
     <div class="admin-actions">
-      <a class="btn" href="sitemap.xml" target="_blank" rel="noopener">${esc(at("sitemap"))}</a>
-      <a class="btn" href="robots.txt" target="_blank" rel="noopener">${esc(at("robots"))}</a>
+      <a class="btn" href="sitemap.xml" target="_blank" rel="noopener noreferrer">${esc(at("sitemap"))}</a>
+      <a class="btn" href="robots.txt" target="_blank" rel="noopener noreferrer">${esc(at("robots"))}</a>
     </div>
     <h3>${esc(at("seoAudit"))} (${issues.length})</h3>
     ${issues.length ? issues.slice(0, 40).map(({ p, list }) => `<div class="cc-row">

@@ -109405,3 +109405,13683 @@ en:`<p>The Aadhaar PVC card is a durable plastic form of Aadhaar that fits easil
     p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
     p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
 })();
+
+/* SEO-FIX-RUN44 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "rajasthan-cet-pariksha": {
+    "hi": [
+      [
+        "Rajasthan CET Pariksha kis baare me hai?",
+        "Graduate aur senior secondary level ka antar, score ki maanyata aur form ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan CET Exam is about what?",
+        "Difference between graduate and senior secondary levels, score validity and form details are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "rajasthan-reet-teacher-bharti": {
+    "hi": [
+      [
+        "Rajasthan REET Teacher Bharti kis baare me hai?",
+        "Grade 3 shikshak yogyata, Level 1 Level 2 aur BSTC ki bhoomika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan REET Teacher Recruitment is about what?",
+        "Grade 3 teacher eligibility, Level 1 Level 2 and role of BSTC are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "rpsc-ras-bharti-rajasthan": {
+    "hi": [
+      [
+        "RPSC RAS Bharti kis baare me hai?",
+        "Prelims, mains, interview pattern, yogyata aur umar seema post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "RPSC RAS Recruitment is about what?",
+        "Prelims, mains, interview pattern, eligibility and age limit are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "rajasthan-vdo-bharti": {
+    "hi": [
+      [
+        "Rajasthan VDO Bharti kis baare me hai?",
+        "Gram Vikas Adhikari ka RSSB form, computer shart aur chayan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan VDO Recruitment is about what?",
+        "Gram Vikas Adhikari RSSB form, computer requirement and selection are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "rajasthan-ldc-kanishth-lipik-bharti": {
+    "hi": [
+      [
+        "Rajasthan LDC Bharti kis baare me hai?",
+        "Kanishth Lipik form, 12th yogyata, typing test aur chayan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan LDC Recruitment is about what?",
+        "Junior Clerk form, 12th eligibility, typing test and selection are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "rajasthan-ration-card-nfsa": {
+    "hi": [
+      [
+        "Rajasthan Ration Card NFSA kis baare me hai?",
+        "Naya naam jodna, eKYC aur ration list sthiti dekhna post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Ration Card NFSA is about what?",
+        "Adding a name, eKYC and checking ration list status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-praman-patra-emitra": {
+    "hi": [
+      [
+        "Rajasthan Praman Patra kis baare me hai?",
+        "Mool niwas, jaati aur aay praman patra eMitra SSO se banwana post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Certificates is about what?",
+        "Domicile, caste and income certificates via e-Mitra SSO are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-jamabandi-apna-khata": {
+    "hi": [
+      [
+        "Rajasthan Jamabandi Apna Khata kis baare me hai?",
+        "Khasra khatauni online dekhna aur jamabandi nakal post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Jamabandi Apna Khata is about what?",
+        "Viewing khasra khatauni online and jamabandi copy are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-rajkisan-saathi-portal": {
+    "hi": [
+      [
+        "Raj Kisan Saathi Portal kis baare me hai?",
+        "Kisan subsidy aavedan ek jagah aur status jaanna post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Raj Kisan Saathi Portal is about what?",
+        "Farmer subsidy applications in one place and status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-kali-bai-medhavi-scooter": {
+    "hi": [
+      [
+        "Kali Bai Medhavi Scooter Yojana kis baare me hai?",
+        "Medhavi chhatra ko scooter, 12th merit yogyata aur form post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Kali Bai Medhavi Scooter Scheme is about what?",
+        "Scooter for meritorious girls, 12th merit eligibility and form are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "rajasthan-sso-id-emitra-seva": {
+    "hi": [
+      [
+        "Rajasthan SSO ID kis baare me hai?",
+        "Ek login se eMitra seva, form aur status, Jan Aadhaar registration post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan SSO ID is about what?",
+        "One login for e-Mitra services, forms and status, Jan Aadhaar registration are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "ladki-bahin-yojana-maharashtra": {
+    "hi": [
+      [
+        "Ladki Bahin Yojana Maharashtra kis baare me hai?",
+        "Mahina sahayata, yogyata, dastavej aur aavedan post me hai; rakam official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Ladki Bahin Yojana Maharashtra is about what?",
+        "Monthly aid, eligibility, documents and application are in this post; confirm amount from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mpsc-bharti-maharashtra": {
+    "hi": [
+      [
+        "MPSC Bharti Maharashtra kis baare me hai?",
+        "Rajya seva form, yogyata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MPSC Recruitment Maharashtra is about what?",
+        "State services form, eligibility and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "mahadbt-scholarship-maharashtra": {
+    "hi": [
+      [
+        "MahaDBT Scholarship Maharashtra kis baare me hai?",
+        "Online form, yogyata aur dastavej post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "MahaDBT Scholarship Maharashtra is about what?",
+        "Online form, eligibility and documents are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "sat-bara-utara-maharashtra": {
+    "hi": [
+      [
+        "7/12 Utara Maharashtra kis baare me hai?",
+        "Bhulekh nakal online nikalna post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "7/12 Extract Maharashtra is about what?",
+        "Downloading land record copy online is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "lek-ladki-yojana-maharashtra": {
+    "hi": [
+      [
+        "Lek Ladki Yojana Maharashtra kis baare me hai?",
+        "Beti ke naam sahayata, yogyata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Lek Ladki Yojana Maharashtra is about what?",
+        "Benefit for daughters, eligibility and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mahatma-phule-jan-arogya-maharashtra": {
+    "hi": [
+      [
+        "Mahatma Phule Jan Arogya Maharashtra kis baare me hai?",
+        "Muft ilaaj ka labh, yogyata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Mahatma Phule Jan Arogya Maharashtra is about what?",
+        "Free treatment benefit, eligibility and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "sanjay-gandhi-niradhar-maharashtra": {
+    "hi": [
+      [
+        "Sanjay Gandhi Niradhar Yojana kis baare me hai?",
+        "Pension aavedan, yogyata aur dastavej post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Sanjay Gandhi Niradhar Yojana is about what?",
+        "Pension application, eligibility and documents are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "maharashtra-police-bharti": {
+    "hi": [
+      [
+        "Maharashtra Police Bharti kis baare me hai?",
+        "Constable form, yogyata aur physical post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Maharashtra Police Recruitment is about what?",
+        "Constable form, eligibility and physical are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "maharashtra-talathi-bharti": {
+    "hi": [
+      [
+        "Maharashtra Talathi Bharti kis baare me hai?",
+        "Form, yogyata aur chayan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Maharashtra Talathi Recruitment is about what?",
+        "Form, eligibility and selection are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "aaple-sarkar-maharashtra-seva": {
+    "hi": [
+      [
+        "Aaple Sarkar Maharashtra kis baare me hai?",
+        "Aay, jaati, niwas online banwana post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Aaple Sarkar Maharashtra is about what?",
+        "Income, caste and domicile online are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "maharashtra-ration-card-online": {
+    "hi": [
+      [
+        "Maharashtra Ration Card Online kis baare me hai?",
+        "Naya card aur naam jodna post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Maharashtra Ration Card Online is about what?",
+        "New card and name addition are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mukhyamantri-yuva-karya-prashikshan-maharashtra": {
+    "hi": [
+      [
+        "Mukhyamantri Yuva Karya Prashikshan kis baare me hai?",
+        "Stipend, yogyata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "CM Youth Work Training Maharashtra is about what?",
+        "Stipend, eligibility and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "shiv-bhojan-thali-maharashtra": {
+    "hi": [
+      [
+        "Shiv Bhojan Thali Maharashtra kis baare me hai?",
+        "Sasti thali kahan aur kaise milegi, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Shiv Bhojan Thali Maharashtra is about what?",
+        "Where and how to get subsidised meal is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-mahila-samman-yojana-sthiti": {
+    "hi": [
+      [
+        "Delhi Mahila Samman Yojana kis baare me hai?",
+        "Mahina sahayata ki sthiti, yogyata aur aavedan post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi Mahila Samman Yojana is about what?",
+        "Monthly aid status, eligibility and application are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN45 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "delhi-ladli-yojana": {
+    "hi": [
+      [
+        "Delhi Ladli Yojana kis baare me hai?",
+        "Beti ke naam jama paisa kaise milega, labh, yogyata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi Ladli Yojana is about what?",
+        "How money deposited in daughter's name is received, benefit, eligibility and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-vriddha-pension-yojana": {
+    "hi": [
+      [
+        "Delhi Vriddha Pension Yojana kis baare me hai?",
+        "Buzurgon ko mahina pension, yogyata, dastavej aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi Old Age Pension is about what?",
+        "Monthly pension for senior citizens, eligibility, documents and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-edistrict-certificate": {
+    "hi": [
+      [
+        "Delhi eDistrict Certificate kis baare me hai?",
+        "Aay, jaati aur niwas praman patra online banwana post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi eDistrict Certificate is about what?",
+        "Making income, caste and domicile certificates online is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-mahila-free-bus-yatra": {
+    "hi": [
+      [
+        "Delhi Mahila Free Bus Yatra kis baare me hai?",
+        "Pink ticket kaise milega aur yatra ka labh post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi Women Free Bus Travel is about what?",
+        "How to get pink ticket and travel benefit are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-bijli-subsidy": {
+    "hi": [
+      [
+        "Delhi Bijli Subsidy kis baare me hai?",
+        "Muft unit ka labh kaise milega, yogyata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi Electricity Subsidy is about what?",
+        "How to get free-unit benefit, eligibility and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-jal-board-paani-bill": {
+    "hi": [
+      [
+        "Delhi Jal Board Paani Bill kis baare me hai?",
+        "Muft paani labh aur bill ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi Jal Board Water Bill is about what?",
+        "Free water benefit and bill information are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-sarkari-school-admission": {
+    "hi": [
+      [
+        "Delhi Sarkari School Admission kis baare me hai?",
+        "Nursery class form kaise bharein, yogyata aur dastavej post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi Government School Admission is about what?",
+        "How to fill nursery class form, eligibility and documents are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-rte-admission": {
+    "hi": [
+      [
+        "Delhi RTE Admission kis baare me hai?",
+        "Private school muft seat form kaise bharein, yogyata aur dastavej post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi RTE Admission is about what?",
+        "How to fill private school free-seat form, eligibility and documents are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "mohalla-clinic-delhi": {
+    "hi": [
+      [
+        "Mohalla Clinic Delhi kis baare me hai?",
+        "Muft ilaaj, dawai aur jaanch kahan aur kaise milegi, ye post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Mohalla Clinic Delhi is about what?",
+        "Where and how free treatment, medicine and tests are available is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "delhi-iti-admission": {
+    "hi": [
+      [
+        "Delhi ITI Admission kis baare me hai?",
+        "Course, form, yogyata aur fees ki jaankari post me hai; fees official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Delhi ITI Admission is about what?",
+        "Course, form, eligibility and fees are in this post; confirm fees from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "dda-housing-scheme-delhi": {
+    "hi": [
+      [
+        "DDA Housing Scheme Delhi kis baare me hai?",
+        "Flat aavedan aur yogyata ki jaankari post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "DDA Housing Scheme Delhi is about what?",
+        "Flat application and eligibility information are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-parivar-pehchan-patra-ppp": {
+    "hi": [
+      [
+        "Haryana Parivar Pehchan Patra kis baare me hai?",
+        "Family ID online banwana aur sudhaar post me hai; ye pension, ration aur chhatravritti ke liye parivar ki pehchan ka aadhar hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Parivar Pehchan Patra is about what?",
+        "Making Family ID online and correction are in this post; it is family identity basis for pension, ration and scholarship."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-vridha-pension-samman-bhatta": {
+    "hi": [
+      [
+        "Haryana Vridha Pension kis baare me hai?",
+        "Old Age Samman Allowance ka online aavedan, umar aur status post me hai; rakam aur aay seema official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Old Age Pension is about what?",
+        "Old Age Samman Allowance online application, age and status are in this post; confirm amount and income limit from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-vidhwa-pension-online": {
+    "hi": [
+      [
+        "Haryana Vidhwa Pension kis baare me hai?",
+        "Online form, yogyata aur status post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Widow Pension is about what?",
+        "Online form, eligibility and status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-mukhyamantri-vivah-shagun": {
+    "hi": [
+      [
+        "Haryana Vivah Shagun Yojana kis baare me hai?",
+        "Online aavedan aur kise milta hai, ye post me hai; varg aur aay ke hisaab se shartein official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Vivah Shagun Yojana is about what?",
+        "Online application and who gets it are in this post; confirm category and income conditions from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-aapki-beti-hamari-beti": {
+    "hi": [
+      [
+        "Aapki Beti Hamari Beti Haryana kis baare me hai?",
+        "Beti ke janm par sahayata aur bachat, aavedan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Aapki Beti Hamari Beti Haryana is about what?",
+        "Aid and savings on daughter's birth, application method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "hssc-cet-haryana-group-c-d": {
+    "hi": [
+      [
+        "HSSC CET Haryana kis baare me hai?",
+        "Group C aur Group D padon ki bharti ka pehla charan, form, yogyata aur exam post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "HSSC CET Haryana is about what?",
+        "First stage for Group C and Group D recruitment, form, eligibility and exam are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "haryana-police-constable-bharti": {
+    "hi": [
+      [
+        "Haryana Police Constable Bharti kis baare me hai?",
+        "Form, physical aur yogyata post me hai; likhit pariksha ke saath sharirik map aur daud hoti hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Police Constable Recruitment is about what?",
+        "Form, physical and eligibility are in this post; written exam with physical measurement and running is held."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "haryana-scholarship-post-matric": {
+    "hi": [
+      [
+        "Haryana Scholarship kis baare me hai?",
+        "Post-matric chhatravritti online form aur dastavej post me hai; Family ID aur aay praman zaroori hote hain."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Scholarship is about what?",
+        "Post-matric scholarship online form and documents are in this post; Family ID and income certificate are needed."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "meri-fasal-mera-byora-haryana": {
+    "hi": [
+      [
+        "Meri Fasal Mera Byora Haryana kis baare me hai?",
+        "Fasal panjikaran ka tarika post me hai; isi se mandi bikri, MSP aur kisan yojanaon ka laabh judta hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Meri Fasal Mera Byora Haryana is about what?",
+        "Crop registration method is in this post; mandi sale, MSP and farmer scheme benefits are linked to it."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-bhavantar-bharpai-yojana": {
+    "hi": [
+      [
+        "Haryana Bhavantar Bharpai Yojana kis baare me hai?",
+        "Chuni hui bagwani fasalon par bhav antar ki bharpai aur laabh ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Bhavantar Bharpai Yojana is about what?",
+        "Price-difference compensation on selected horticulture crops and benefit method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-chirayu-ayushman-card": {
+    "hi": [
+      [
+        "Haryana Chirayu Ayushman Card kis baare me hai?",
+        "Card banwana aur empanelled aspatalon me cashless ilaaj post me hai; pehle Family ID me naam aur aay jaanch lein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Chirayu Ayushman Card is about what?",
+        "Making card and cashless treatment in empanelled hospitals are in this post; first check name and income in Family ID."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-saksham-yuva-yojana": {
+    "hi": [
+      [
+        "Haryana Saksham Yuva Yojana kis baare me hai?",
+        "Padhe-likhe berojgar yuvaon ko bhatta aur kaam ka anubhav, online aavedan post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Haryana Saksham Yuva Yojana is about what?",
+        "Allowance and work experience for educated unemployed youth, online application are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "haryana-kaushal-rozgar-nigam-hkrn": {
+    "hi": [
+      [
+        "HKRN Haryana kis baare me hai?",
+        "Kaushal Rozgar Nigam panjikaran aur anubandh aadharit manpower bharti prakriya post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "HKRN Haryana is about what?",
+        "Kaushal Rozgar Nigam registration and contract manpower recruitment process are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "uttarakhand-gaura-devi-kanya-dhan": {
+    "hi": [
+      [
+        "Gaura Devi Kanya Dhan Uttarakhand kis baare me hai?",
+        "Garib parivaron ki betiyon ko padhai ke liye aarthik sahayata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Gaura Devi Kanya Dhan Uttarakhand is about what?",
+        "Financial aid for daughters of poor families for studies and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN46 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "uttarakhand-nanda-gaura-yojana": {
+    "hi": [
+      [
+        "Nanda Gaura Yojana Uttarakhand kis baare me hai?",
+        "Beti ke janm aur padhai ke charanon par parivar ko sahayata, aavedan post me hai; janm panjikaran aur anganwadi me naam pehla kadam hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Nanda Gaura Yojana Uttarakhand is about what?",
+        "Aid to family on daughter's birth and study stages, application are in this post; birth registration and anganwadi entry are first step."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "ukpsc-pcs-bharti-uttarakhand": {
+    "hi": [
+      [
+        "UKPSC PCS Bharti Uttarakhand kis baare me hai?",
+        "SDM, DSP jaise padon ki pariksha, Prelims, Mains aur interview charan post me hain."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "UKPSC PCS Uttarakhand is about what?",
+        "Exam for posts like SDM, DSP, Prelims, Mains and interview stages are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "uksssc-group-c-bharti-uttarakhand": {
+    "hi": [
+      [
+        "UKSSSC Group C Bharti Uttarakhand kis baare me hai?",
+        "Clerk, patwari, lekhpal jaise padon ka form aur yogyata post me hai; har bharti ki yogyata alag hoti hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "UKSSSC Group C Uttarakhand is about what?",
+        "Form and eligibility for clerk, patwari, lekhpal posts are in this post; eligibility differs per recruitment."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "uttarakhand-police-constable-bharti": {
+    "hi": [
+      [
+        "Uttarakhand Police Constable Bharti kis baare me hai?",
+        "Likhit pariksha ke saath sharirik map aur daud, form aur yogyata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Uttarakhand Police Constable Recruitment is about what?",
+        "Written exam with physical measurement and running, form and eligibility are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "uttarakhand-scholarship-dashamottar": {
+    "hi": [
+      [
+        "Uttarakhand Scholarship kis baare me hai?",
+        "Class 10 ke baad ki chhatravritti online form aur dastavej post me hai; sansthan satyapan aur Aadhaar-juda bank khata zaroori hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Uttarakhand Scholarship is about what?",
+        "Post-Class 10 scholarship online form and documents are in this post; institute verification and Aadhaar-linked bank account are needed."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "uttarakhand-vridha-vidhwa-pension": {
+    "hi": [
+      [
+        "Uttarakhand Pension kis baare me hai?",
+        "Vridha, vidhwa aur divyangjan ko mahina sahayata, online aavedan aur status post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Uttarakhand Pension is about what?",
+        "Monthly aid for old age, widow and disabled, online application and status are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "atal-ayushman-uttarakhand-card": {
+    "hi": [
+      [
+        "Atal Ayushman Uttarakhand Card kis baare me hai?",
+        "Patra parivaron ko empanelled aspatalon me cashless ilaaj, card banwana post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Atal Ayushman Uttarakhand Card is about what?",
+        "Cashless treatment in empanelled hospitals for eligible families, making card are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "uttarakhand-mukhyamantri-swarozgar-yojana": {
+    "hi": [
+      [
+        "Mukhyamantri Swarozgar Yojana Uttarakhand kis baare me hai?",
+        "Chhota karobar shuru karne ke liye bank loan aur subsidy sahayata post me hai; project report aur bank shartein dhyaan dein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Mukhyamantri Swarozgar Yojana Uttarakhand is about what?",
+        "Bank loan and subsidy aid to start small business are in this post; note project report and bank conditions."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "uttarakhand-sthayi-niwas-praman-patra": {
+    "hi": [
+      [
+        "Uttarakhand Sthayi Niwas Praman Patra kis baare me hai?",
+        "eDistrict portal se online aavedan, sthiti aur praman patra post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Uttarakhand Domicile Certificate is about what?",
+        "Online application on eDistrict portal, status and certificate are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "uttarakhand-ration-card-online": {
+    "hi": [
+      [
+        "Uttarakhand Ration Card kis baare me hai?",
+        "Naya card, naam jodna-ghatana aur eKYC post me hai; samay par eKYC se anaaj band nahi hota."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Uttarakhand Ration Card is about what?",
+        "New card, adding-removing names and eKYC are in this post; timely eKYC avoids grain stoppage."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "uttarakhand-mukhyamantri-vatsalya-yojana": {
+    "hi": [
+      [
+        "Mukhyamantri Vatsalya Yojana Uttarakhand kis baare me hai?",
+        "Mata-pita ya sanrakshak kho chuke bacchon ki padhai aur dekhbhal sahayata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Mukhyamantri Vatsalya Yojana Uttarakhand is about what?",
+        "Aid for studies and care of children who lost parents or guardian is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-ekalyan-scholarship": {
+    "hi": [
+      [
+        "Jharkhand eKalyan Scholarship kis baare me hai?",
+        "SC, ST aur OBC chhatron ke liye pre-matric aur post-matric chhatravritti online form post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Jharkhand eKalyan Scholarship is about what?",
+        "Pre-matric and post-matric scholarship online form for SC, ST and OBC students is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-guruji-student-credit-card": {
+    "hi": [
+      [
+        "Guruji Student Credit Card Jharkhand kis baare me hai?",
+        "Uchch shiksha ke liye saste byaaj par shiksha rin ki suvidha post me hai; byaaj aur shartein official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Guruji Student Credit Card Jharkhand is about what?",
+        "Education loan at low interest for higher studies is in this post; confirm interest and conditions from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-savitribai-phule-kishori-samridhi": {
+    "hi": [
+      [
+        "Savitribai Phule Kishori Samridhi Yojana Jharkhand kis baare me hai?",
+        "Kishoriyon ki padhai jaari rakhne ke liye kaksha anusaar aarthik sahayata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Savitribai Phule Kishori Samridhi Yojana Jharkhand is about what?",
+        "Class-wise financial aid to continue girls' studies is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-jpsc-pcs-bharti": {
+    "hi": [
+      [
+        "JPSC PCS Bharti Jharkhand kis baare me hai?",
+        "Prashasanik aur anya adhikari padon ki sanyukt pariksha, form aur yogyata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "JPSC PCS Jharkhand is about what?",
+        "Combined exam for administrative and other officer posts, form and eligibility are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "jharkhand-jssc-cgl-bharti": {
+    "hi": [
+      [
+        "JSSC CGL Bharti Jharkhand kis baare me hai?",
+        "Sachivalaya sahayak aur anya snatak padon ka form aur pariksha post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "JSSC CGL Jharkhand is about what?",
+        "Form and exam for secretariat assistant and other graduate posts are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "jharkhand-police-constable-bharti": {
+    "hi": [
+      [
+        "Jharkhand Police Constable Bharti kis baare me hai?",
+        "JSSC ke madhyam se likhit pariksha, sharirik maap aur daud post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Jharkhand Police Constable Recruitment is about what?",
+        "Written exam, physical measurement and running through JSSC are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "jharkhand-ration-card": {
+    "hi": [
+      [
+        "Jharkhand Ration Card kis baare me hai?",
+        "Naya card, naam jodna-hatana aur sudhar ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Jharkhand Ration Card is about what?",
+        "New card, adding-removing names and correction method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-jharseva-praman-patra": {
+    "hi": [
+      [
+        "JharSewa Jharkhand kis baare me hai?",
+        "Aay, jaati aur niwas praman patra online aavedan, sthiti aur download post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "JharSewa Jharkhand is about what?",
+        "Income, caste and residence certificate online application, status and download are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-sarvajan-pension-yojana": {
+    "hi": [
+      [
+        "Jharkhand Sarvajan Pension Yojana kis baare me hai?",
+        "Vriddh, vidhva, divyang aur patra vargon ko mahina pension bank khate me, aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Jharkhand Sarvajan Pension Yojana is about what?",
+        "Monthly pension in bank account for old age, widow, disabled and eligible groups, application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-abua-awaas-yojana": {
+    "hi": [
+      [
+        "Abua Awas Yojana Jharkhand kis baare me hai?",
+        "Pakka ghar na rakhne wale parivaron ko surakshit awaas sahayata aur patraata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Abua Awas Yojana Jharkhand is about what?",
+        "Safe housing aid and eligibility for families without pucca house are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-rajya-fasal-rahat-yojana": {
+    "hi": [
+      [
+        "Jharkhand Rajya Fasal Rahat Yojana kis baare me hai?",
+        "Prakritik aapda se fasal nuksan par khet aur fasal vivaran ke aadhar par sahayata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Jharkhand Rajya Fasal Rahat Yojana is about what?",
+        "Aid on crop loss from natural calamity based on farm and crop details is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-mukhyamantri-pashudhan-vikas": {
+    "hi": [
+      [
+        "Jharkhand Pashudhan Vikas Yojana kis baare me hai?",
+        "Gay, bakri, suar aur murgi palan ikaiyon par anudan aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Jharkhand Pashudhan Vikas Yojana is about what?",
+        "Subsidy and application for cow, goat, pig and poultry units are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "jharkhand-200-unit-muft-bijli": {
+    "hi": [
+      [
+        "Jharkhand 200 Unit Muft Bijli Yojana kis baare me hai?",
+        "Gharelu upbhoktaon ko nirdharit unit tak bijli bill chhoot post me hai; vartaman seema official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Jharkhand 200 Unit Free Electricity is about what?",
+        "Electricity bill relief up to fixed units for domestic consumers is in this post; confirm current limit from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-mahtari-vandan-yojana": {
+    "hi": [
+      [
+        "Mahtari Vandan Yojana Chhattisgarh kis baare me hai?",
+        "Vivahit mahilaon ko har mahine aarthik sahayata bank khate me, patraata aur aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Mahtari Vandan Yojana Chhattisgarh is about what?",
+        "Monthly financial aid in bank account for married women, eligibility and application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN47 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "chhattisgarh-cgpsc-pcs-bharti": {
+    "hi": [
+      [
+        "CGPSC PCS Bharti Chhattisgarh kis baare me hai?",
+        "Rajya seva pariksha se prashasanik, police aur anya adhikari padon par bharti, form aur pariksha post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "CGPSC PCS Chhattisgarh is about what?",
+        "Recruitment to administrative, police and other officer posts through state service exam, form and exam are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-cg-vyapam-bharti": {
+    "hi": [
+      [
+        "CG Vyapam Bharti Chhattisgarh kis baare me hai?",
+        "Kai vibhagon ke padon aur pravesh parikshaon ke form aur admit card aadhikarik portal par aate hain, tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "CG Vyapam Chhattisgarh is about what?",
+        "Forms and admit cards for many department posts and entrance exams come on official portal, method is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-police-constable-bharti": {
+    "hi": [
+      [
+        "Chhattisgarh Police Constable Bharti kis baare me hai?",
+        "Aarakshi bharti me likhit pariksha ke saath sharirik maap, daud aur dastavej satyapan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Chhattisgarh Police Constable Recruitment is about what?",
+        "Constable recruitment written exam with physical measurement, running and document verification are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-ration-card": {
+    "hi": [
+      [
+        "Chhattisgarh Ration Card kis baare me hai?",
+        "Naya card, parivar me naam jodna aur sudhar khadya vibhag, nagar palika ya janpad karyalaya se hota hai, tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Chhattisgarh Ration Card is about what?",
+        "New card, adding family names and correction through food department, municipality or janpad office, method is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-edistrict-praman-patra": {
+    "hi": [
+      [
+        "Chhattisgarh e-District Praman Patra kis baare me hai?",
+        "e-District portal se aay, jaati aur niwas praman patra online aavedan, sthiti aur download post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Chhattisgarh e-District Certificate is about what?",
+        "Income, caste and residence certificate online application, status and download on e-District portal are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-krishak-unnati-yojana": {
+    "hi": [
+      [
+        "Krishak Unnati Yojana Chhattisgarh kis baare me hai?",
+        "Dhan aur anya fasal ugane wale kisano ko prati ekad aarthik sahayata post me hai; vartaman dar official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Krishak Unnati Yojana Chhattisgarh is about what?",
+        "Per-acre financial aid for paddy and other crop farmers is in this post; confirm current rate from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-mukhyamantri-suposhan": {
+    "hi": [
+      [
+        "Mukhyamantri Suposhan Yojana Chhattisgarh kis baare me hai?",
+        "Kuposhit bachcho aur mahilaon ko aanganwadi kendron se poshan sahayata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Mukhyamantri Suposhan Yojana Chhattisgarh is about what?",
+        "Nutrition aid through anganwadi centres for malnourished children and women is in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-post-matric-scholarship": {
+    "hi": [
+      [
+        "Chhattisgarh Post Matric Scholarship kis baare me hai?",
+        "SC, ST aur OBC chhatron ka online aavedan aur sansthan-jila satyapan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Chhattisgarh Post Matric Scholarship is about what?",
+        "Online application for SC, ST and OBC students and institute-district verification are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-saraswati-cycle-yojana": {
+    "hi": [
+      [
+        "Saraswati Cycle Yojana Chhattisgarh kis baare me hai?",
+        "Sarkari school ki ladkiyon ko school aane-jaane ke liye muft cycle post me hai; patra kaksha official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Saraswati Cycle Yojana Chhattisgarh is about what?",
+        "Free cycle for government school girls to reach school is in this post; confirm eligible class from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-mukhyamantri-kanya-vivah": {
+    "hi": [
+      [
+        "Mukhyamantri Kanya Vivah Yojana Chhattisgarh kis baare me hai?",
+        "Garib parivaron ki betiyon ke vivah me samuhik vivah aur aarthik madad post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Mukhyamantri Kanya Vivah Yojana Chhattisgarh is about what?",
+        "Mass marriage and financial help for daughters of poor families are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "chhattisgarh-samajik-suraksha-pension": {
+    "hi": [
+      [
+        "Chhattisgarh Samajik Suraksha Pension kis baare me hai?",
+        "Vriddh, vidhva, divyang aur patra vargon ko har mahine sahayata bank khate me, aavedan post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Rakam ki jaankari kahan milegi?",
+        "Rakam aur shartein post me hain; vartaman sthiti official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Chhattisgarh Social Security Pension is about what?",
+        "Monthly aid in bank account for old age, widow, disabled and eligible groups, application are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where is amount information?",
+        "Amount and conditions are in this post; confirm current status from official source."
+      ]
+    ]
+  },
+  "up-sahakari-bank-clerk-bharti": {
+    "hi": [
+      [
+        "UP Sahakari Bank Clerk Bharti kis baare me hai?",
+        "Yogyata, chayan aur form ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "UP Cooperative Bank Clerk Recruitment is about what?",
+        "Eligibility, selection and form information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "ibps-rrb-scale-2-3-officer-bharti": {
+    "hi": [
+      [
+        "IBPS RRB Scale 2-3 Officer Bharti kis baare me hai?",
+        "Yogyata, chayan aur form ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "IBPS RRB Scale 2-3 Officer Recruitment is about what?",
+        "Eligibility, selection and form information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "ongc-graduate-trainee-bharti": {
+    "hi": [
+      [
+        "ONGC Graduate Trainee Bharti kis baare me hai?",
+        "GATE, yogyata aur form ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "ONGC Graduate Trainee Recruitment is about what?",
+        "GATE, eligibility and form information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "ntpc-executive-trainee-bharti": {
+    "hi": [
+      [
+        "NTPC Executive Trainee Bharti kis baare me hai?",
+        "GATE se form, yogyata aur chayan ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "NTPC Executive Trainee Recruitment is about what?",
+        "Form through GATE, eligibility and selection information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "bhel-engineer-trainee-bharti": {
+    "hi": [
+      [
+        "BHEL Engineer Trainee Bharti kis baare me hai?",
+        "Yogyata, form aur chayan ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "BHEL Engineer Trainee Recruitment is about what?",
+        "Eligibility, form and selection information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "iocl-apprentice-bharti": {
+    "hi": [
+      [
+        "IOCL Apprentice Bharti kis baare me hai?",
+        "ITI-Diploma yogyata, form aur stipend ki jaankari post me hai; stipend ki vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "IOCL Apprentice Recruitment is about what?",
+        "ITI-Diploma eligibility, form and stipend information are in this post; confirm current stipend from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "hpcl-graduate-engineer-bharti": {
+    "hi": [
+      [
+        "HPCL Graduate Engineer Bharti kis baare me hai?",
+        "GATE, yogyata aur form ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "HPCL Graduate Engineer Recruitment is about what?",
+        "GATE, eligibility and form information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "bpcl-management-trainee-bharti": {
+    "hi": [
+      [
+        "BPCL Management Trainee Bharti kis baare me hai?",
+        "Yogyata, form aur chayan guide post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "BPCL Management Trainee Recruitment is about what?",
+        "Eligibility, form and selection guide are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "gail-executive-trainee-bharti": {
+    "hi": [
+      [
+        "GAIL Executive Trainee Bharti kis baare me hai?",
+        "GATE, yogyata aur form ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "GAIL Executive Trainee Recruitment is about what?",
+        "GATE, eligibility and form information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "powergrid-executive-trainee-bharti": {
+    "hi": [
+      [
+        "PowerGrid Executive Trainee Bharti kis baare me hai?",
+        "GATE yogyata aur form ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "PowerGrid Executive Trainee Recruitment is about what?",
+        "GATE eligibility and form information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "coal-india-management-trainee-bharti": {
+    "hi": [
+      [
+        "Coal India Management Trainee Bharti kis baare me hai?",
+        "Yogyata aur form ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Coal India Management Trainee Recruitment is about what?",
+        "Eligibility and form information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "allahabad-high-court-aro-bharti": {
+    "hi": [
+      [
+        "Allahabad High Court ARO Bharti kis baare me hai?",
+        "Yogyata, form aur typing guide post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Allahabad High Court ARO Recruitment is about what?",
+        "Eligibility, form and typing guide are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "supreme-court-junior-court-assistant-bharti": {
+    "hi": [
+      [
+        "Supreme Court Junior Court Assistant Bharti kis baare me hai?",
+        "Yogyata aur form guide post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Supreme Court Junior Court Assistant Recruitment is about what?",
+        "Eligibility and form guide are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "up-jila-nyayalaya-peon-bharti": {
+    "hi": [
+      [
+        "UP Jila Nyayalaya Peon Bharti kis baare me hai?",
+        "Yogyata, form aur chayan ki jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "UP District Court Peon Recruitment is about what?",
+        "Eligibility, form and selection information are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN48 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "central-university-non-teaching-bharti": {
+    "hi": [
+      [
+        "Central University Non-Teaching Bharti kis baare me hai?",
+        "Clerk samet non-teaching padon ki yogyata, chayan aur form post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Central University Non-Teaching Recruitment is about what?",
+        "Eligibility, selection and form for clerk and other non-teaching posts are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "bhu-non-teaching-bharti": {
+    "hi": [
+      [
+        "BHU Non-Teaching Bharti kis baare me hai?",
+        "Clerk aur Assistant padon ki yogyata aur form post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "BHU Non-Teaching Recruitment is about what?",
+        "Eligibility and form for clerk and assistant posts are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "esic-udc-stenographer-bharti": {
+    "hi": [
+      [
+        "ESIC UDC Stenographer Bharti kis baare me hai?",
+        "UDC aur Stenographer padon ki yogyata, form aur typing jaankari post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "ESIC UDC Stenographer Recruitment is about what?",
+        "Eligibility, form and typing information for UDC and stenographer posts are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "esic-paramedical-nursing-bharti": {
+    "hi": [
+      [
+        "ESIC Paramedical Nursing Bharti kis baare me hai?",
+        "Paramedical aur nursing padon ki yogyata, form aur chayan post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "ESIC Paramedical Nursing Recruitment is about what?",
+        "Eligibility, form and selection for paramedical and nursing posts are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "epfo-ssa-social-security-assistant-bharti": {
+    "hi": [
+      [
+        "EPFO SSA Bharti kis baare me hai?",
+        "Social Security Assistant pad ki yogyata aur form post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "EPFO SSA Recruitment is about what?",
+        "Eligibility and form for Social Security Assistant post are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "epfo-enforcement-officer-bharti": {
+    "hi": [
+      [
+        "EPFO Enforcement Officer Bharti kis baare me hai?",
+        "EO aur AO padon ki yogyata aur form post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "EPFO Enforcement Officer Recruitment is about what?",
+        "Eligibility and form for EO and AO posts are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "fssai-food-safety-officer-bharti": {
+    "hi": [
+      [
+        "FSSAI Food Safety Officer Bharti kis baare me hai?",
+        "Food Safety Officer pad ki yogyata, form aur chayan post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "FSSAI Food Safety Officer Recruitment is about what?",
+        "Eligibility, form and selection for Food Safety Officer post are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "nhai-deputy-manager-bharti": {
+    "hi": [
+      [
+        "NHAI Deputy Manager Bharti kis baare me hai?",
+        "GATE aadharit yogyata, form aur chayan post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "NHAI Deputy Manager Recruitment is about what?",
+        "GATE-based eligibility, form and selection are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "nhai-site-engineer-contract-bharti": {
+    "hi": [
+      [
+        "NHAI Site Engineer Bharti kis baare me hai?",
+        "Contract pad ki yogyata aur form post me hai; shartein taaza vigyapan se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "NHAI Site Engineer Recruitment is about what?",
+        "Eligibility and form for the contract post are in this post; confirm conditions from the latest advertisement."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "sbi-specialist-cadre-officer-bharti": {
+    "hi": [
+      [
+        "SBI Specialist Cadre Officer Bharti kis baare me hai?",
+        "SCO padon ki yogyata aur form post me hai; notification aane par aadhikarik website se hi aavedan karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "SBI Specialist Cadre Officer Recruitment is about what?",
+        "Eligibility and form for SCO posts are in this post; apply only on official website when notification comes."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "pnb-apprentice-bharti": {
+    "hi": [
+      [
+        "PNB Apprentice Bharti kis baare me hai?",
+        "Graduate yogyata, form aur stipend post me hai; stipend ki vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "PNB Apprentice Recruitment is about what?",
+        "Graduate eligibility, form and stipend are in this post; confirm current stipend from official source."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "rpf-constable-bharti": {
+    "hi": [
+      [
+        "RPF Constable Bharti kis baare me hai?",
+        "Railway Suraksha Bal constable ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "RPF Constable Recruitment is about what?",
+        "Eligibility, selection and official form method for Railway Protection Force constable are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "rpf-sub-inspector-bharti": {
+    "hi": [
+      [
+        "RPF SI Bharti kis baare me hai?",
+        "Sub Inspector pad ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "RPF SI Recruitment is about what?",
+        "Eligibility, selection and official form method for Sub Inspector post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "railway-act-apprentice-bharti": {
+    "hi": [
+      [
+        "Railway Apprentice Bharti kis baare me hai?",
+        "ITI ke baad training paane ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Railway Apprentice Recruitment is about what?",
+        "Eligibility, selection and official form method for training after ITI are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "metro-rail-bharti-dmrc": {
+    "hi": [
+      [
+        "Metro Rail Bharti DMRC kis baare me hai?",
+        "Station Controller samet metro padon ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Metro Rail DMRC Recruitment is about what?",
+        "Eligibility, selection and official form method for Station Controller and other metro posts are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "loco-pilot-taiyaari-guide": {
+    "hi": [
+      [
+        "Loco Pilot Taiyaari kis baare me hai?",
+        "ALP CBT, psycho test aur medical ki taiyaari aur yogyata post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Loco Pilot Preparation is about what?",
+        "ALP CBT, psycho test and medical preparation and eligibility are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "dfccil-bharti-railway": {
+    "hi": [
+      [
+        "DFCCIL Bharti kis baare me hai?",
+        "Dedicated Freight Corridor padon ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "DFCCIL Recruitment is about what?",
+        "Eligibility, selection and official form method for Dedicated Freight Corridor posts are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "konkan-railway-bharti": {
+    "hi": [
+      [
+        "Konkan Railway Bharti kis baare me hai?",
+        "KRCL padon ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Konkan Railway Recruitment is about what?",
+        "Eligibility, selection and official form method for KRCL posts are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "cisf-constable-tradesman-bharti": {
+    "hi": [
+      [
+        "CISF Constable Tradesman Bharti kis baare me hai?",
+        "Tradesman pad ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "CISF Constable Tradesman Recruitment is about what?",
+        "Eligibility, selection and official form method for tradesman post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "bsf-constable-tradesman-bharti": {
+    "hi": [
+      [
+        "BSF Constable Tradesman Bharti kis baare me hai?",
+        "Seema Suraksha Bal tradesman pad ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "BSF Constable Tradesman Recruitment is about what?",
+        "Eligibility, selection and official form method for Border Security Force tradesman post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "crpf-constable-tradesman-bharti": {
+    "hi": [
+      [
+        "CRPF Constable Tradesman Bharti kis baare me hai?",
+        "Tradesman pad ki yogyata, physical aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "CRPF Constable Tradesman Recruitment is about what?",
+        "Eligibility, physical test and official form method for tradesman post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "itbp-constable-tradesman-bharti": {
+    "hi": [
+      [
+        "ITBP Constable Tradesman Bharti kis baare me hai?",
+        "Pahadi seva tradesman pad ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "ITBP Constable Tradesman Recruitment is about what?",
+        "Eligibility, selection and official form method for mountain-service tradesman post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "ssb-constable-tradesman-bharti": {
+    "hi": [
+      [
+        "SSB Constable Tradesman Bharti kis baare me hai?",
+        "Tradesman pad ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "SSB Constable Tradesman Recruitment is about what?",
+        "Eligibility, selection and official form method for tradesman post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "assam-rifles-rally-bharti": {
+    "hi": [
+      [
+        "Assam Rifles Rally Bharti kis baare me hai?",
+        "Technical aur tradesman padon ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Assam Rifles Rally Recruitment is about what?",
+        "Eligibility, selection and official form method for technical and tradesman posts are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "army-agniveer-technical-trade": {
+    "hi": [
+      [
+        "Army Agniveer Technical Bharti kis baare me hai?",
+        "ITI walon ke liye technical trade ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Army Agniveer Technical Recruitment is about what?",
+        "Eligibility, selection and official form method for technical trade for ITI holders are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN49 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "army-agniveer-clerk-storekeeper": {
+    "hi": [
+      [
+        "Army Agniveer Clerk Bharti kis baare me hai?",
+        "Clerk/Store Keeper pad ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Army Agniveer Clerk Recruitment is about what?",
+        "Eligibility, selection and official form method for Clerk/Store Keeper post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "army-agniveer-tradesman-entry": {
+    "hi": [
+      [
+        "Army Agniveer Tradesman Bharti kis baare me hai?",
+        "8vi-10vi pass ke liye tradesman entry ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Army Agniveer Tradesman Recruitment is about what?",
+        "Eligibility, selection and official form method for tradesman entry for 8th-10th pass are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "agniveer-vayu-science-other-science": {
+    "hi": [
+      [
+        "Agniveer Vayu Science Bharti kis baare me hai?",
+        "Science aur Other Than Science stream ka antar, yogyata aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Agniveer Vayu Science Recruitment is about what?",
+        "Difference between Science and Other Than Science streams, eligibility and official form method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "navy-artificer-apprentice-bharti": {
+    "hi": [
+      [
+        "Navy Artificer Apprentice Bharti kis baare me hai?",
+        "AA entry ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Navy Artificer Apprentice Recruitment is about what?",
+        "Eligibility, selection and official form method for AA entry are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "navy-btech-entry-12th": {
+    "hi": [
+      [
+        "Navy BTech Entry Bharti kis baare me hai?",
+        "12vi ke baad officer banne ke BTech entry ki yogyata aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Navy BTech Entry Recruitment is about what?",
+        "Eligibility and official form method for BTech entry to become an officer after 12th are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "drdo-ceptam-technician-bharti": {
+    "hi": [
+      [
+        "DRDO CEPTAM Bharti kis baare me hai?",
+        "STA-B Technician pad ki yogyata aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "DRDO CEPTAM Recruitment is about what?",
+        "Eligibility and official form method for STA-B Technician post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "drdo-scientist-rac-bharti": {
+    "hi": [
+      [
+        "DRDO Scientist Bharti kis baare me hai?",
+        "RAC se Scientist B pad ki yogyata aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "DRDO Scientist Recruitment is about what?",
+        "Eligibility and official form method for Scientist B post through RAC are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "isro-scientist-engineer-bharti": {
+    "hi": [
+      [
+        "ISRO Scientist Bharti kis baare me hai?",
+        "ICRB se Engineer pad ki yogyata aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "ISRO Scientist Recruitment is about what?",
+        "Eligibility and official form method for Engineer post through ICRB are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "isro-technician-assistant-bharti": {
+    "hi": [
+      [
+        "ISRO Technician Bharti kis baare me hai?",
+        "Assistant pad aur ITI yogyata ki jaankari aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "ISRO Technician Recruitment is about what?",
+        "Assistant post and ITI eligibility information and official form method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "hal-technician-apprentice-bharti": {
+    "hi": [
+      [
+        "HAL Technician Apprentice Bharti kis baare me hai?",
+        "ITI yogyata, umar seema, chayan aur official website par apprentice form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "HAL Technician Apprentice Recruitment is about what?",
+        "ITI eligibility, age limit, selection and apprentice form method on official website are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "ordnance-factory-apprentice-bharti": {
+    "hi": [
+      [
+        "Ordnance Factory Apprentice Bharti kis baare me hai?",
+        "ITI training apprentice ki yogyata, chayan aur official form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Ordnance Factory Apprentice Recruitment is about what?",
+        "Eligibility, selection and official form method for ITI training apprentice are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "aiims-nursing-officer-norcet-bharti": {
+    "hi": [
+      [
+        "AIIMS Nursing Officer NORCET Bharti kis baare me hai?",
+        "Yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "AIIMS Nursing Officer NORCET Recruitment is about what?",
+        "Eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "nhm-cho-community-health-officer-bharti": {
+    "hi": [
+      [
+        "NHM CHO Bharti kis baare me hai?",
+        "Community Health Officer ki yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "NHM CHO Recruitment is about what?",
+        "Community Health Officer eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "nhm-anm-bharti-yogyata-guide": {
+    "hi": [
+      [
+        "NHM ANM Bharti kis baare me hai?",
+        "Auxiliary Nurse ki yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "NHM ANM Recruitment is about what?",
+        "Auxiliary Nurse eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "nhm-gnm-staff-nurse-bharti": {
+    "hi": [
+      [
+        "NHM GNM Staff Nurse Bharti kis baare me hai?",
+        "Yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "NHM GNM Staff Nurse Recruitment is about what?",
+        "Eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "pharmacist-sarkari-bharti-yogyata": {
+    "hi": [
+      [
+        "Pharmacist Sarkari Bharti kis baare me hai?",
+        "D.Pharm/B.Pharm yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Pharmacist Government Recruitment is about what?",
+        "D.Pharm/B.Pharm eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "lab-technician-sarkari-bharti-guide": {
+    "hi": [
+      [
+        "Lab Technician Sarkari Bharti kis baare me hai?",
+        "DMLT yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Lab Technician Government Recruitment is about what?",
+        "DMLT eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "radiographer-xray-technician-bharti": {
+    "hi": [
+      [
+        "Radiographer Bharti kis baare me hai?",
+        "X-Ray Technician ki yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Radiographer Recruitment is about what?",
+        "X-Ray Technician eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "anganwadi-supervisor-bharti-yogyata": {
+    "hi": [
+      [
+        "Anganwadi Supervisor Bharti kis baare me hai?",
+        "Mahila Paryavekshak ki yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Anganwadi Supervisor Recruitment is about what?",
+        "Mahila Paryavekshak eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "stet-teacher-eligibility-guide-hindi": {
+    "hi": [
+      [
+        "STET Teacher Eligibility kis baare me hai?",
+        "Rajya patrata pariksha ki yogyata, dastavej aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "STET Teacher Eligibility is about what?",
+        "State eligibility test eligibility, documents and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "uptet-eligibility-primary-junior-guide": {
+    "hi": [
+      [
+        "UPTET Eligibility kis baare me hai?",
+        "Primary aur Junior teacher patrata ki yogyata, dastavej aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "UPTET Eligibility is about what?",
+        "Primary and Junior teacher eligibility, documents and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "assistant-professor-bharti-eligibility-ugc": {
+    "hi": [
+      [
+        "Assistant Professor Bharti Eligibility kis baare me hai?",
+        "NET/PhD niyam, yogyata, dastavej aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Assistant Professor Recruitment Eligibility is about what?",
+        "NET/PhD rules, eligibility, documents and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "librarian-sarkari-bharti-yogyata": {
+    "hi": [
+      [
+        "Librarian Sarkari Bharti kis baare me hai?",
+        "B.Lib/M.Lib yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Librarian Government Recruitment is about what?",
+        "B.Lib/M.Lib eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "court-stenographer-bharti-yogyata": {
+    "hi": [
+      [
+        "Court Stenographer Bharti kis baare me hai?",
+        "Jila nyayalaya stenographer ki yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Court Stenographer Recruitment is about what?",
+        "District court stenographer eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  },
+  "district-court-data-entry-operator-bharti": {
+    "hi": [
+      [
+        "Data Entry Operator Court Bharti kis baare me hai?",
+        "Typing yogyata, dastavej, chayan aur official notification dekhne ka tarika post me hai; band form par aavedan na karein."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein."
+      ]
+    ],
+    "en": [
+      [
+        "Data Entry Operator Court Recruitment is about what?",
+        "Typing eligibility, documents, selection and how to see official notification are in this post; do not apply on a closed form."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN50 (28 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "esic-mts-bharti-yogyata-guide": {
+    "hi": [
+      [
+        "ESIC MTS Bharti kis baare me hai?",
+        "10th pass ke liye kendra naukri ki yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "ESIC MTS Recruitment is about what?",
+        "Eligibility, documents and selection method for this central job for 10th pass are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "icmr-mts-lab-assistant-bharti": {
+    "hi": [
+      [
+        "ICMR MTS Lab Assistant Bharti kis baare me hai?",
+        "Shodh sansthan naukri ki yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "ICMR MTS Lab Assistant Recruitment is about what?",
+        "Eligibility, documents and selection method for this research institute job are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "aiims-group-b-c-cre-bharti-guide": {
+    "hi": [
+      [
+        "AIIMS Group B C CRE Bharti kis baare me hai?",
+        "Clerk aur Technician padon ki yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "AIIMS Group B C CRE Recruitment is about what?",
+        "Eligibility, documents and selection method for Clerk and Technician posts are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "esic-udc-ldc-clerk-bharti-guide": {
+    "hi": [
+      [
+        "ESIC UDC LDC Clerk Bharti kis baare me hai?",
+        "Graduation aur typing yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "ESIC UDC LDC Clerk Recruitment is about what?",
+        "Graduation and typing eligibility, documents and selection method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "physiotherapist-sarkari-bharti-yogyata": {
+    "hi": [
+      [
+        "Physiotherapist Sarkari Bharti kis baare me hai?",
+        "BPT yogyata, dastavej aur form ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "Physiotherapist Government Recruitment is about what?",
+        "BPT eligibility, documents and form method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "optometrist-ophthalmic-assistant-bharti": {
+    "hi": [
+      [
+        "Optometrist Bharti kis baare me hai?",
+        "Aankh jaanch sahayak pad ki yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "Optometrist Recruitment is about what?",
+        "Eligibility, documents and selection method for the eye examination assistant post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "dental-hygienist-mechanic-bharti-guide": {
+    "hi": [
+      [
+        "Dental Hygienist Bharti kis baare me hai?",
+        "Dental Mechanic pad ki yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "Dental Hygienist Recruitment is about what?",
+        "Eligibility, documents and selection method for Dental Mechanic post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "primary-teacher-prt-eligibility-guide": {
+    "hi": [
+      [
+        "Primary Teacher PRT Eligibility kis baare me hai?",
+        "DElEd aur CTET yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "Primary Teacher PRT Eligibility is about what?",
+        "DElEd and CTET eligibility, documents and selection method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "tgt-teacher-eligibility-subject-guide": {
+    "hi": [
+      [
+        "TGT Teacher Eligibility kis baare me hai?",
+        "Vishay graduation aur B.Ed yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "TGT Teacher Eligibility is about what?",
+        "Subject graduation and B.Ed eligibility, documents and selection method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "pgt-teacher-eligibility-postgraduate-guide": {
+    "hi": [
+      [
+        "PGT Teacher Eligibility kis baare me hai?",
+        "Post Graduate aur B.Ed yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "PGT Teacher Eligibility is about what?",
+        "Post Graduate and B.Ed eligibility, documents and selection method are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "special-educator-teacher-bharti-guide": {
+    "hi": [
+      [
+        "Special Educator Teacher Bharti kis baare me hai?",
+        "Divyang bachcho ke shikshak pad ki yogyata, dastavej aur chayan ka tarika post me hai."
+      ],
+      [
+        "Yogyata aur dastavej kahan samjhein?",
+        "Yogyata, dastavej aur online aavedan ka tarika post me hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Taaza vigyapan kahan pakka karein?",
+        "Form bharne se pehle taaza vigyapan aur antim tareekh official source se pakki karein; band form par aavedan na karein."
+      ]
+    ],
+    "en": [
+      [
+        "Special Educator Teacher Recruitment is about what?",
+        "Eligibility, documents and selection method for teacher of children with disabilities post are in this post."
+      ],
+      [
+        "Where do I check eligibility and documents?",
+        "Eligibility, documents and online application method are in this post; confirm current status from official source."
+      ],
+      [
+        "Where do I confirm the latest advertisement?",
+        "Before filling the form, confirm the latest advertisement and last date from official source; do not apply on a closed form."
+      ]
+    ]
+  },
+  "aadhaar-mobile-number-update-kendra": {
+    "hi": [
+      [
+        "Aadhaar Mobile Number Update kis baare me hai?",
+        "Mobile number online nahi badalta; Aadhaar Seva Kendra ya adhikrit enrolment centre par biometric pehchan se hota hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Aadhaar Mobile Number Update is about what?",
+        "Mobile number does not change online; it is done at an Aadhaar Seva Kendra or authorised enrolment centre with biometric identity check."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "aadhaar-email-update-online": {
+    "hi": [
+      [
+        "Aadhaar Email ID Update kis baare me hai?",
+        "Email update myAadhaar se ghar baithe ho sakta hai, taaki seva suchna sahi email par mile."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Aadhaar Email ID Update is about what?",
+        "Email update can be done from home through myAadhaar, so service information reaches the correct email."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "aadhaar-card-kho-jaye-kya-karein": {
+    "hi": [
+      [
+        "Aadhaar Card Kho Jaye To Kya Karein kis baare me hai?",
+        "Aadhaar number sthayi hota hai; eAadhaar dobara download karke wahi maanya prati mil jati hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "What To Do If Aadhaar Card Is Lost is about what?",
+        "The Aadhaar number is permanent; downloading eAadhaar again gives the same valid copy."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "aadhaar-biometric-lock-unlock": {
+    "hi": [
+      [
+        "Aadhaar Biometric Lock Unlock kis baare me hai?",
+        "Biometric lock karne se fingerprint aur iris satyapan ruk jata hai, jisse galat istemal ka khatra kam hota hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Aadhaar Biometric Lock Unlock is about what?",
+        "Locking biometrics stops fingerprint and iris authentication, reducing the risk of misuse."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "baccho-ka-aadhaar-update-5-15-saal": {
+    "hi": [
+      [
+        "Baccho Ka Aadhaar Update kis baare me hai?",
+        "5 saal aur 15 saal ki umar par photo, fingerprint aur iris badalne ke kaaran update zaroori hota hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Children Aadhaar Update is about what?",
+        "Update is needed at age 5 and 15 because photo, fingerprint and iris change."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "pan-card-reprint-duplicate-order": {
+    "hi": [
+      [
+        "PAN Card Reprint Order kis baare me hai?",
+        "PAN number maujood ho lekin card kho gaya, phat gaya ya purana photo wala ho to reprint mangwaya jata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PAN Card Reprint Order is about what?",
+        "Reprint is ordered when the PAN number exists but the card is lost, damaged or has an old photo."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "voter-list-me-naam-khojein-mobile-se": {
+    "hi": [
+      [
+        "Voter List Me Naam Khojein kis baare me hai?",
+        "Card hone par bhi naam suchi me na ho to matdaan nahi ho pata, isliye chunav se pehle naam khojna zaroori hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Search Name In Voter List is about what?",
+        "Even with a card, voting is not possible if the name is not in the list, so checking before election is necessary."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "passport-renewal-reissue-online": {
+    "hi": [
+      [
+        "Passport Renewal Online kis baare me hai?",
+        "Renewal asal me re-issue hota hai — samapti, panne khatm, naam-pata badlav ya card kharab hone par karwaya jata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Passport Renewal Online is about what?",
+        "Renewal is actually re-issue — done on expiry, pages exhausted, name-address change or damaged card."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "passport-tatkal-appointment-process": {
+    "hi": [
+      [
+        "Passport Tatkal Appointment kis baare me hai?",
+        "Tatkal seva me aavedan ko prathmikta milti hai, lekin dastavej aur satyapan ke niyam aam aavedan jaise hi sakht rehte hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Passport Tatkal Appointment is about what?",
+        "Tatkal service gives priority to the application, but document and verification rules remain as strict as a normal application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "passport-police-verification-process": {
+    "hi": [
+      [
+        "Passport Police Verification kis baare me hai?",
+        "Sthaniya police pate, pehchan aur aapraadhik record ki jaanch karke report Passport Karyalaya ko bhejti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Passport Police Verification is about what?",
+        "Local police check address, identity and criminal record and send the report to the Passport Office."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "passport-kho-jaye-duplicate-reissue": {
+    "hi": [
+      [
+        "Passport Kho Jaye To Kya Karein kis baare me hai?",
+        "Pehle police me report, phir Passport Seva par re-issue aavedan; purana passport radd ho jata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "What To Do If Passport Is Lost is about what?",
+        "First report to police, then apply for re-issue on Passport Seva; the old passport is cancelled."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "janm-praman-patra-der-se-panjikaran": {
+    "hi": [
+      [
+        "Janm Praman Patra Der Se Panjikaran kis baare me hai?",
+        "Jinka janm samay par darj nahi hua tha, un bachcho ya vayaskon ke liye late entry ka tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Birth Certificate Late Registration is about what?",
+        "Late entry method for children or adults whose birth was not registered on time is in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "janm-praman-patra-online-download": {
+    "hi": [
+      [
+        "Janm Praman Patra Online Download kis baare me hai?",
+        "CRS portal se download tab hota hai jab janm ka panjikaran digital roop me darj ho chuka ho."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Birth Certificate Online Download is about what?",
+        "Download from CRS portal happens when birth registration is recorded digitally."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "jaati-praman-patra-bihar-online": {
+    "hi": [
+      [
+        "Jaati Praman Patra Bihar Online kis baare me hai?",
+        "Bihar me RTPS portal se online banta hai aur aarakshan, scholarship tatha sarkari naukri me kaam aata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Caste Certificate Bihar Online is about what?",
+        "In Bihar it is made online through RTPS portal and is used for reservation, scholarship and government jobs."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN51 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "aay-praman-patra-madhya-pradesh": {
+    "hi": [
+      [
+        "Aay Praman Patra Madhya Pradesh kis baare me hai?",
+        "Madhya Pradesh me e-District portal se banta hai aur scholarship, ration tatha yojanaon me aay ka praman deta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Income Certificate Madhya Pradesh is about what?",
+        "In Madhya Pradesh it is made through the e-District portal and proves income for scholarship, ration and schemes."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "niwas-praman-patra-bihar-online": {
+    "hi": [
+      [
+        "Niwas Praman Patra Bihar kis baare me hai?",
+        "Ye sabit karta hai ki aavedak Bihar ka sthayi nivasi hai, jo bharti aur admission me maanga jata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Domicile Certificate Bihar is about what?",
+        "It proves the applicant is a permanent resident of Bihar, asked for in recruitment and admission."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "udid-card-ke-fayde-yojana-labh": {
+    "hi": [
+      [
+        "UDID Card Ke Fayde kis baare me hai?",
+        "Fayde sirf pehchan tak seemit nahi hain, isse pension, scholarship, yatra chhoot aur aarakshan jaise labh lene me aasani hoti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Benefits Of UDID Card is about what?",
+        "Benefits are not limited to identity; it helps in getting pension, scholarship, travel concession and reservation."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "senior-citizen-card-kaise-banayein": {
+    "hi": [
+      [
+        "Senior Citizen Card kis baare me hai?",
+        "60 saal se upar ke buzurgon ki pehchan aur rajya sarkar ki suvidhaon ke liye banta hai, prakriya rajya ke anusar alag hoti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Senior Citizen Card is about what?",
+        "It is made for identity and state government facilities for elders above 60 years; process differs by state."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "eshram-card-ke-fayde-bima-labh": {
+    "hi": [
+      [
+        "eShram Card Ke Fayde kis baare me hai?",
+        "Fayde me asangathit mazdooron ka rashtriya database, durghatna bima sambandhi labh aur yojanaon tak pahunch shamil hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Benefits Of eShram Card is about what?",
+        "Benefits include the national database of unorganised workers, accident insurance related benefit and access to schemes."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "ayushman-card-download-pmjay": {
+    "hi": [
+      [
+        "Ayushman Card Download kis baare me hai?",
+        "PMJAY beneficiary portal se hota hai jahan patra parivar apna card dekh aur print kar sakta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Ayushman Card Download is about what?",
+        "It is done from the PMJAY beneficiary portal where an eligible family can view and print its card."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "abha-card-health-record-link-fayde": {
+    "hi": [
+      [
+        "ABHA Card Ke Fayde kis baare me hai?",
+        "Jaanch report, prescription aur ilaaj ka record ek surakshit digital khate se jud sakta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Benefits Of ABHA Card is about what?",
+        "Test reports, prescriptions and treatment records can link to one secure digital account."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "ration-card-transfer-dusre-jile-up": {
+    "hi": [
+      [
+        "Ration Card Transfer UP kis baare me hai?",
+        "Shadi, naukri ya ghar badalne par zaroori hota hai taaki naye pate par ration mil sake."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Ration Card Transfer UP is about what?",
+        "It is needed on marriage, job or house change so ration can be received at the new address."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "bijli-connection-naam-transfer-up": {
+    "hi": [
+      [
+        "Bijli Connection Naam Transfer UP kis baare me hai?",
+        "Ghar kharidne, virasat ya parivar me sampatti badlav ke baad bill sahi naam par karne ke liye hota hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Electricity Connection Name Transfer UP is about what?",
+        "It is for putting the bill in the correct name after house purchase, inheritance or family property change."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "bijli-naya-connection-up-online": {
+    "hi": [
+      [
+        "Bijli Naya Connection UP kis baare me hai?",
+        "UPPCL ki online seva se manga ja sakta hai, jisme load, shreni aur pate ki jaanch hoti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "New Electricity Connection UP is about what?",
+        "It can be requested through UPPCL online service, where load, category and address are checked."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "niwas-praman-patra-madhya-pradesh": {
+    "hi": [
+      [
+        "Niwas Praman Patra Madhya Pradesh kis baare me hai?",
+        "Rajya ka sthayi nivasi hone ka praman hai, jo bharti, admission aur scholarship me maanga jata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Domicile Certificate Madhya Pradesh is about what?",
+        "It is proof of being a permanent resident of the state, asked for in recruitment, admission and scholarship."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "duplicate-driving-licence-online": {
+    "hi": [
+      [
+        "Duplicate Driving Licence kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Duplicate Driving Licence is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "learner-licence-test-online": {
+    "hi": [
+      [
+        "Learner Licence Test kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Learner Licence Test is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "duplicate-rc-vahan-online": {
+    "hi": [
+      [
+        "Duplicate RC kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Duplicate RC is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "hsrp-number-plate-book-online": {
+    "hi": [
+      [
+        "HSRP Number Plate kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "HSRP Number Plate is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "fastag-kyc-update-online": {
+    "hi": [
+      [
+        "FASTag KYC Update kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "FASTag KYC Update is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "fastag-blacklist-hatayein": {
+    "hi": [
+      [
+        "FASTag Blacklist kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "FASTag Blacklist is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "vahan-bima-claim-kaise-karein": {
+    "hi": [
+      [
+        "Vahan Bima Claim kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Vehicle Insurance Claim is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "property-registry-ke-baad-kya-karein": {
+    "hi": [
+      [
+        "Registry Ke Baad Kya Karein kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "What To Do After Registry is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "up-naksha-pass-online": {
+    "hi": [
+      [
+        "Naksha Pass UP kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Building Plan Approval UP is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "completion-certificate-occupancy": {
+    "hi": [
+      [
+        "Completion Certificate kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Completion Certificate is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "dawa-dukaan-drug-licence": {
+    "hi": [
+      [
+        "Drug Licence kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Drug Licence is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "petrol-pump-licence-jaankari": {
+    "hi": [
+      [
+        "Petrol Pump Licence kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Petrol Pump Licence is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "msme-udyam-ke-fayde": {
+    "hi": [
+      [
+        "MSME Udyam Ke Fayde kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Benefits Of MSME Udyam is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "gst-return-gstr3b-kaise-bharein": {
+    "hi": [
+      [
+        "GSTR-3B Return kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "GSTR-3B Return is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN52 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "trademark-registration-kaise-karein": {
+    "hi": [
+      [
+        "Trademark Registration kis baare me hai?",
+        "Brand naam ko surakshit karne ke liye hota hai taaki koi aur usi naam ka istemal na kar sake."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Trademark Registration is about what?",
+        "It protects a brand name so that no one else can use the same name."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "fssai-licence-renewal-online": {
+    "hi": [
+      [
+        "FSSAI Licence Renewal kis baare me hai?",
+        "Khaadya vyavasay ke licence ko samay par renew karne ki online prakriya hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "FSSAI Licence Renewal is about what?",
+        "It is the online process to renew a food business licence on time."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "pradushan-noc-uppcb-consent": {
+    "hi": [
+      [
+        "Pradushan NOC kis baare me hai?",
+        "Yogyata, zaroori dastavej, online aavedan ke kadam aur savdhani ki poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Pollution NOC UPPCB Consent is about what?",
+        "Eligibility, required documents, online application steps and precautions are in this post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "fire-noc-up-kaise-lein": {
+    "hi": [
+      [
+        "Fire NOC UP kis baare me hai?",
+        "Aag suraksha praman patra hai jo bhavan aur vyavasay ke liye UP me liya jata hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Fire NOC UP is about what?",
+        "It is the fire safety certificate taken for buildings and businesses in UP."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "factory-licence-up-kaise-lein": {
+    "hi": [
+      [
+        "Factory Licence UP kis baare me hai?",
+        "Karkhana panjikaran ke liye zaroori licence ki jaankari hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Factory Licence UP is about what?",
+        "It covers the licence required for factory registration."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "driving-licence-address-change": {
+    "hi": [
+      [
+        "DL Address Change kis baare me hai?",
+        "Sarathi portal se driving licence me pata badalne ki prakriya hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "DL Address Change is about what?",
+        "It is the process to change address in a driving licence through the Sarathi portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "rc-hypothecation-removal-loan-khatm": {
+    "hi": [
+      [
+        "Hypothecation Removal kis baare me hai?",
+        "Loan khatm hone ke baad RC se bank ka naam hatane ki prakriya hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Hypothecation Removal is about what?",
+        "It is the process to remove the bank name from RC after the loan ends."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "vahan-noc-dusre-state-transfer": {
+    "hi": [
+      [
+        "Vahan NOC kis baare me hai?",
+        "Dusre state me RC transfer ke liye NOC lene ki jaankari hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Vehicle NOC is about what?",
+        "It covers taking NOC for RC transfer to another state."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "commercial-vehicle-permit-national": {
+    "hi": [
+      [
+        "Commercial Permit kis baare me hai?",
+        "National permit samet commercial vahan permit lene ki jaankari hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Commercial Vehicle Permit is about what?",
+        "It covers taking a commercial vehicle permit including national permit."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "e-challan-check-pay-online": {
+    "hi": [
+      [
+        "E-Challan kis baare me hai?",
+        "Challan check aur pay online karne, aur galat challan par kya karein, ye jaankari hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "E-Challan is about what?",
+        "It covers checking and paying challan online, and what to do on a wrong challan."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "bhumi-upyog-parivartan-143": {
+    "hi": [
+      [
+        "Bhumi Upyog Parivartan kis baare me hai?",
+        "Kheti ki zameen ko aabadi ghoshit karane ki prakriya ki jaankari hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Land Use Conversion is about what?",
+        "It covers declaring agricultural land as abadi."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "clat-pariksha-admission": {
+    "hi": [
+      [
+        "CLAT Pariksha kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "CLAT Exam is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "nift-admission-pariksha": {
+    "hi": [
+      [
+        "NIFT Admission kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NIFT Admission is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "nid-dat-admission": {
+    "hi": [
+      [
+        "NID DAT Admission kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NID DAT Admission is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "uceed-admission-iit": {
+    "hi": [
+      [
+        "UCEED Admission kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UCEED Admission is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "ceed-admission-mdes": {
+    "hi": [
+      [
+        "CEED Admission kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "CEED Admission is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "nata-barch-admission": {
+    "hi": [
+      [
+        "NATA Admission kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NATA Admission is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "ssc-pariksha-pattern-syllabus": {
+    "hi": [
+      [
+        "SSC Pariksha Pattern kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "SSC Exam Pattern is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "up-board-pariksha-form-private": {
+    "hi": [
+      [
+        "UP Board Pariksha Form kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP Board Exam Form is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "board-improvement-pariksha": {
+    "hi": [
+      [
+        "Board Improvement Pariksha kis baare me hai?",
+        "Ank sudharne ke liye improvement form bharne ki jaankari hai; tareekh aur shulk board site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Board Improvement Exam is about what?",
+        "It covers the improvement form to improve marks; confirm dates and fees from the board site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "board-compartment-pariksha": {
+    "hi": [
+      [
+        "Board Compartment Pariksha kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Board Compartment Exam is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "nios-open-school-admission": {
+    "hi": [
+      [
+        "NIOS Open School Admission kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NIOS Open School Admission is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "up-polytechnic-jeecup-admission": {
+    "hi": [
+      [
+        "UP Polytechnic JEECUP kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP Polytechnic JEECUP is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "up-iti-admission-online": {
+    "hi": [
+      [
+        "UP ITI Admission kis baare me hai?",
+        "Trade chayan samet ITI admission form bharne ki jaankari hai; tareekh official site se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP ITI Admission is about what?",
+        "It covers the ITI admission form including trade selection; confirm dates from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "up-bed-jee-admission": {
+    "hi": [
+      [
+        "UP BEd JEE kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP BEd JEE is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN53 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "up-deled-btc-admission": {
+    "hi": [
+      [
+        "UP DElEd BTC Admission kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP DElEd BTC Admission is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "bsc-nursing-admission-up": {
+    "hi": [
+      [
+        "BSc Nursing Admission UP kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "BSc Nursing Admission in UP is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "anm-gnm-nursing-admission-up": {
+    "hi": [
+      [
+        "ANM GNM Nursing Admission UP kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "ANM GNM Nursing Admission in UP is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "paramedical-course-admission-up": {
+    "hi": [
+      [
+        "Paramedical Course Admission UP kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Paramedical Course Admission in UP is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "dpharm-pharmacy-admission-up": {
+    "hi": [
+      [
+        "DPharm Pharmacy Admission UP kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "DPharm Pharmacy Admission in UP is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "nielit-ccc-course": {
+    "hi": [
+      [
+        "NIELIT CCC Course kis baare me hai?",
+        "Sarkari naukri ke liye CCC course form bharne ki guide hai; tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NIELIT CCC Course is about what?",
+        "It is a guide to apply for the CCC course for government jobs; confirm dates and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "nielit-o-level-course": {
+    "hi": [
+      [
+        "NIELIT O Level Course kis baare me hai?",
+        "Yogyata, dastavej, online form aur chayan prakriya ki poori jaankari post me hai; antim tareekh aur shulk official site se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NIELIT O Level Course is about what?",
+        "Eligibility, documents, online form and selection process are in this post; confirm last date and fees from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "sarkari-typing-course-hindi-english": {
+    "hi": [
+      [
+        "Sarkari Typing Course kis baare me hai?",
+        "Hindi aur English typing speed badhane ke course ki guide hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Government Typing Course is about what?",
+        "It is a guide to Hindi and English typing speed course."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "spoken-english-sarkari-course": {
+    "hi": [
+      [
+        "Spoken English Sarkari Course kis baare me hai?",
+        "Muft training samet spoken English sarkari course ki guide hai; vartaman batch official source se pakka karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Spoken English Government Course is about what?",
+        "It covers the spoken English government course including free training; confirm the current batch from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "kv-kendriya-vidyalaya-admission": {
+    "hi": [
+      [
+        "Kendriya Vidyalaya Admission kis baare me hai?",
+        "Class 1 samet KV admission form bharne ki guide hai; tareekh official site se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Kendriya Vidyalaya Admission is about what?",
+        "It is a guide to KV admission form including Class 1; confirm dates from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "sainik-school-aissee-admission": {
+    "hi": [
+      [
+        "Sainik School AISSEE kis baare me hai?",
+        "Class 6 admission ke liye AISSEE form bharne ki jaankari hai; tareekh official site se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sainik School AISSEE is about what?",
+        "It covers the AISSEE form for Class 6 admission; confirm dates from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "bihar-post-matric-scholarship-pms": {
+    "hi": [
+      [
+        "Bihar Post Matric Scholarship kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Post Matric Scholarship is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "mp-medhavi-chhatra-yojana-scholarship": {
+    "hi": [
+      [
+        "MP Medhavi Chhatra Yojana kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Medhavi Chhatra Yojana is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "maharashtra-mahadbt-scholarship": {
+    "hi": [
+      [
+        "Maharashtra MahaDBT Scholarship kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Maharashtra MahaDBT Scholarship is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "karnataka-ssp-scholarship": {
+    "hi": [
+      [
+        "Karnataka SSP Scholarship kis baare me hai?",
+        "Form bharne ke saath status dekhne ki jaankari bhi post me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Karnataka SSP Scholarship is about what?",
+        "The post also covers checking status along with applying; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "rajasthan-mukhyamantri-ucch-shiksha-scholarship": {
+    "hi": [
+      [
+        "Rajasthan Mukhyamantri Ucch Shiksha Scholarship kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Mukhyamantri Higher Education Scholarship is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "nsp-post-matric-st-scholarship": {
+    "hi": [
+      [
+        "NSP Post Matric ST Scholarship kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NSP Post Matric ST Scholarship is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "top-class-education-sc-scholarship": {
+    "hi": [
+      [
+        "Top Class Education SC Scholarship kis baare me hai?",
+        "IIT, IIM jaise sansthanon ke liye SC scholarship form ki guide hai; vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Top Class Education SC Scholarship is about what?",
+        "It is a guide to the SC scholarship form for institutes like IIT and IIM; confirm current rules from the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "divyangjan-post-matric-scholarship": {
+    "hi": [
+      [
+        "Divyangjan Post Matric Scholarship kis baare me hai?",
+        "NSP par form bharne ki guide hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Divyangjan Post Matric Scholarship is about what?",
+        "It is a guide to applying on NSP; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "post-matric-minority-scholarship": {
+    "hi": [
+      [
+        "Post Matric Minority Scholarship kis baare me hai?",
+        "NSP par form bharne ki guide hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Post Matric Minority Scholarship is about what?",
+        "It is a guide to applying on NSP; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "cbse-single-girl-child-scholarship": {
+    "hi": [
+      [
+        "CBSE Single Girl Child Scholarship kis baare me hai?",
+        "Class 10 ke baad scholarship form bharne ki guide hai; tareekh official site se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "CBSE Single Girl Child Scholarship is about what?",
+        "It is a guide to the scholarship form after Class 10; confirm dates from the official site."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "ugc-indira-gandhi-single-girl-child-pg": {
+    "hi": [
+      [
+        "UGC Indira Gandhi Single Girl Child PG Scholarship kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UGC Indira Gandhi Single Girl Child PG Scholarship is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "khelo-india-athlete-scholarship": {
+    "hi": [
+      [
+        "Khelo India Athlete Scholarship kis baare me hai?",
+        "Khiladiyon ko scholarship kaise mile, iski jaankari post me hai; vartaman niyam official source se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Khelo India Athlete Scholarship is about what?",
+        "The post explains how players can get the scholarship; confirm current rules from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-yasasvi-top-class-school-college": {
+    "hi": [
+      [
+        "PM YASASVI Top Class Scholarship kis baare me hai?",
+        "Top class school aur college scholarship kaise mile, iski jaankari post me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM YASASVI Top Class Scholarship is about what?",
+        "The post explains how to get the top class school and college scholarship; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  },
+  "naya-savera-free-coaching-minority": {
+    "hi": [
+      [
+        "Naya Savera Free Coaching kis baare me hai?",
+        "Minority chhatron ke liye free coaching ki guide hai; vartaman sthiti official source se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Naya Savera Free Coaching is about what?",
+        "It is a guide to free coaching for minority students; confirm current status from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN54 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "muft-coaching-sc-obc-samajik-nyay": {
+    "hi": [
+      [
+        "Muft Coaching SC OBC Yojana kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Free Coaching SC OBC Scheme is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "babu-jagjivan-ram-sc-chhatravas": {
+    "hi": [
+      [
+        "Babu Jagjivan Ram SC Chhatravas kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Babu Jagjivan Ram SC Hostel is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "obc-girls-hostel-yojana": {
+    "hi": [
+      [
+        "OBC Girls Hostel Yojana kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "OBC Girls Hostel Scheme is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mp-medhavi-laptop-yojana": {
+    "hi": [
+      [
+        "MP Medhavi Laptop Yojana kis baare me hai?",
+        "Class 12 topper ko laptop kaise mile, iski yogyata aur aavedan post me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Medhavi Laptop Scheme is about what?",
+        "The post explains eligibility and application for the laptop for Class 12 toppers; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "rajasthan-medhavi-tablet-laptop-yojana": {
+    "hi": [
+      [
+        "Rajasthan Medhavi Tablet Laptop Yojana kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Rajasthan Medhavi Tablet Laptop Scheme is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bihar-cycle-yojana-class-9": {
+    "hi": [
+      [
+        "Bihar Cycle Yojana Class 9 kis baare me hai?",
+        "Class 9 chhatron ko cycle ka paisa kaise mile, iski jaankari post me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Cycle Scheme Class 9 is about what?",
+        "The post explains how Class 9 students get cycle money; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "west-bengal-sabooj-sathi-cycle": {
+    "hi": [
+      [
+        "Sabooj Sathi Cycle Yojana West Bengal kis baare me hai?",
+        "Yogyata, dastavej aur aavedan ka tarika post me saral bhasha me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sabooj Sathi Cycle Scheme West Bengal is about what?",
+        "Eligibility, documents and how to apply are explained simply in this post; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "up-poshak-juta-moja-dbt-uniform": {
+    "hi": [
+      [
+        "UP Poshak Juta Moja DBT kis baare me hai?",
+        "Chhatron ko uniform ka paisa DBT se kaise mile, iski jaankari post me hai; khata aur sthiti official source se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP Uniform DBT is about what?",
+        "The post explains how students get uniform money through DBT; confirm account and status from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "education-loan-byaaj-chhoot-csis-ambedkar": {
+    "hi": [
+      [
+        "Education Loan Byaaj Chhoot CSIS kis baare me hai?",
+        "Loan ki shartein, dastavej aur aavedan ka tarika post me hai; byaaj dar aur antim shartein bank se pakki karein, koi guarantee wala daava na maanein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Education Loan Interest Subsidy CSIS is about what?",
+        "Loan terms, documents and how to apply are in this post; confirm interest rate and final terms with the bank, do not believe any guarantee claim."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pmkvy-computer-data-entry-course": {
+    "hi": [
+      [
+        "PMKVY Computer Data Entry Course kis baare me hai?",
+        "Muft training kaise karein, iski guide post me hai; vartaman batch official source se pakka karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PMKVY Computer Data Entry Course is about what?",
+        "It is a guide to free training; confirm the current batch from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pmkvy-tailoring-beauty-course": {
+    "hi": [
+      [
+        "PMKVY Tailoring Beauty Course kis baare me hai?",
+        "Mahilaon ke liye muft training ki guide post me hai; vartaman batch official source se pakka karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PMKVY Tailoring Beauty Course is about what?",
+        "It is a guide to free training for women; confirm the current batch from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "jan-dhan-khata-fayde-rupay-overdraft": {
+    "hi": [
+      [
+        "Jan Dhan Khata Fayde kis baare me hai?",
+        "Zero balance ke alawa RuPay card, durghatna bima aur sharton par overdraft ki jaankari post me hai; shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Jan Dhan Account Benefits is about what?",
+        "Besides zero balance, the post covers RuPay card, accident insurance and conditional overdraft; confirm terms with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "zero-balance-account-bsbd-niyam": {
+    "hi": [
+      [
+        "Zero Balance Account BSBDA Niyam kis baare me hai?",
+        "Minimum balance ka dabav nahi hota, lekin limit aur suvidha ke niyam post me samjhaye gaye hain; bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Zero Balance BSBDA Account Rules is about what?",
+        "There is no minimum balance pressure, but limit and facility rules are explained in the post; confirm with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pmjjby-claim-kaise-karein": {
+    "hi": [
+      [
+        "PMJJBY Claim kis baare me hai?",
+        "Khata-dharak ki mrityu par nominee ke liye claim prakriya post me hai; rashi aur niyam bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PMJJBY Claim is about what?",
+        "The post covers the claim process for the nominee after the account holder's death; confirm amount and rules with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pmsby-claim-kaise-karein": {
+    "hi": [
+      [
+        "PMSBY Claim kis baare me hai?",
+        "Durghatna se mrityu ya sthayi viklangta par claim prakriya post me hai; rashi aur niyam bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PMSBY Claim is about what?",
+        "The post covers the claim process for accidental death or permanent disability; confirm amount and rules with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "atal-pension-chart-kist-hisab": {
+    "hi": [
+      [
+        "Atal Pension Chart kis baare me hai?",
+        "Umar ke hisab se mahina kist aur 60 saal ke baad pension ka hisab post me hai; vartaman niyam bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Atal Pension Chart is about what?",
+        "The post shows monthly instalment by age and pension after 60; confirm current rules with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mudra-loan-shishu-kishore-tarun-prakar": {
+    "hi": [
+      [
+        "Mudra Loan Prakar kis baare me hai?",
+        "Shishu, Kishore aur Tarun shreniyon me kitna loan milega, iski jaankari post me hai; antim shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Mudra Loan Types is about what?",
+        "The post explains how much loan each Shishu, Kishore and Tarun category gives; confirm final terms with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "stand-up-india-apply-kaise-karein": {
+    "hi": [
+      [
+        "Stand-Up India Apply kis baare me hai?",
+        "Mahila aur SC/ST udyamiyon ke pehle karobar ke liye portal se loan tak ke kadam post me hain; shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Stand-Up India Apply is about what?",
+        "The post covers steps from portal to loan for first business of women and SC/ST entrepreneurs; confirm terms with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pmegp-subsidy-hisab-margin-money": {
+    "hi": [
+      [
+        "PMEGP Subsidy Hisab kis baare me hai?",
+        "Project lagat me bank loan, margin money subsidy aur apna hissa kaise banta hai, iska hisab post me hai; niyam official source se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PMEGP Subsidy Calculation is about what?",
+        "The post shows how bank loan, margin money subsidy and own share split in project cost; confirm rules from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-svanidhi-dusra-teesra-loan": {
+    "hi": [
+      [
+        "PM SVANidhi Dusra Teesra Loan kis baare me hai?",
+        "Samay par bhugtan ke baad dusra aur teesra loan ka niyam post me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM SVANidhi Second Third Loan is about what?",
+        "The post explains second and third loan rules after timely repayment; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "kcc-byaaj-chhoot-limit-niyam": {
+    "hi": [
+      [
+        "KCC Byaaj Chhoot Aur Limit kis baare me hai?",
+        "Samay par fasal loan chukane par byaaj chhoot ka labh post me samjhaya gaya hai; dar aur limit bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "KCC Interest Relief and Limit is about what?",
+        "The post explains interest relief on timely crop loan repayment; confirm rate and limit with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "home-loan-subsidy-pmay-sthiti": {
+    "hi": [
+      [
+        "Home Loan Subsidy PMAY Sthiti kis baare me hai?",
+        "Purani CLSS aur PMAY-Urban 2.0 byaaj subsidy ki sthiti alag-alag post me samjhai gayi hai; vartaman niyam official source se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Home Loan Subsidy PMAY Status is about what?",
+        "The post explains old CLSS and PMAY-Urban 2.0 interest subsidy separately; confirm current rules from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "vehicle-loan-byaaj-emi-savdhani": {
+    "hi": [
+      [
+        "Vehicle Loan Byaaj EMI Savdhani kis baare me hai?",
+        "Down payment, byaaj, avadhi aur beema milakar asal lagat ka hisab post me hai; EMI lene se pehle bank se pakka karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Vehicle Loan Interest EMI Caution is about what?",
+        "The post calculates real cost including down payment, interest, tenure and insurance; confirm EMI with the bank before taking it."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "personal-loan-emi-kul-bhugtan-hisab": {
+    "hi": [
+      [
+        "Personal Loan EMI Hisab kis baare me hai?",
+        "Kul bhugtan me mool rakam, poora byaaj aur shulk kaise judta hai, iska hisab post me hai; shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Personal Loan EMI Calculation is about what?",
+        "The post shows how principal, total interest and fees make total repayment; confirm terms with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "credit-score-sudhar-kaise-karein": {
+    "hi": [
+      [
+        "Credit Score Sudhar kis baare me hai?",
+        "Samay par kist, kam credit upyog aur galtiyon ke sudhar se score sudharne ka vyavharik plan post me hai; koi jadui trick nahi hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Credit Score Improvement is about what?",
+        "The post gives a practical plan of timely instalments, low credit use and fixing errors; there is no magic trick."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN55 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "cibil-dispute-kaise-karein": {
+    "hi": [
+      [
+        "CIBIL Dispute kis baare me hai?",
+        "Report me galat loan, band khata chalu ya kisi aur ka record dikhe to dispute ke kadam post me hain; antim sudhaar sambandhit bank/NBFC se hi hota hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "CIBIL Dispute is about what?",
+        "The post covers dispute steps if your report shows a wrong loan, a closed account as open, or someone else's record; final correction comes from the concerned bank/NBFC."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "cheque-bounce-niyam-dhara-138": {
+    "hi": [
+      [
+        "Cheque Bounce Niyam Dhara 138 kis baare me hai?",
+        "Khate me paisa na hone se cheque lautne par notice aur case ki prakriya post me hai; ye aam jaankari hai, apne mamle me vakil se salah lein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Cheque Bounce Section 138 Rules is about what?",
+        "The post covers notice and case process when a cheque returns for insufficient funds; this is general information, take a lawyer's advice for your own case."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "neft-rtgs-imps-limit-samay-antar": {
+    "hi": [
+      [
+        "NEFT RTGS IMPS Antar kis baare me hai?",
+        "Badi rakam ke liye RTGS, turant chhoti-madhyam rakam ke liye IMPS aur aam transfer ke liye NEFT chunne ka antar post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apne bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NEFT RTGS IMPS Difference is about what?",
+        "The post explains choosing RTGS for large amounts, IMPS for instant small-medium amounts and NEFT for regular transfers; The full method is explained simply in this post; confirm current rules, charges and limits with your bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "upi-limit-prati-din-niyam": {
+    "hi": [
+      [
+        "UPI Limit Prati Din kis baare me hai?",
+        "UPI limit sabke liye ek jaisi nahi hoti, bank aur app apni jokhim seema tay karte hain; apni seema bank/app se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Daily UPI Limit Rules is about what?",
+        "UPI limit is not the same for everyone, banks and apps set their own risk limits; confirm your limit with your bank/app."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "atm-card-block-kaise-karein": {
+    "hi": [
+      [
+        "ATM Card Block kis baare me hai?",
+        "Card gum ya chori hote hi pehle kuch minute sabse keemti hote hain, turant block ke kadam post me hain; bank ke official number par hi sampark karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "ATM Card Block is about what?",
+        "The first few minutes after a card is lost or stolen matter most; immediate block steps are in the post. Contact only your bank's official number."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bank-account-band-kaise-karein": {
+    "hi": [
+      [
+        "Bank Account Band Karna kis baare me hai?",
+        "Bina upyog pada khata shulk aur suraksha jokhim badha sakta hai, sahi tareeke se band karne ki prakriya post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apne bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Closing a Bank Account is about what?",
+        "An unused account can add charges and security risk; the post covers the correct closure process. The full method is explained simply in this post; confirm current rules, charges and limits with your bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "savings-account-minimum-balance-charges": {
+    "hi": [
+      [
+        "Savings Account Minimum Balance Charges kis baare me hai?",
+        "Ausat balance tay seema se kam rehne par penalty lagti hai, seema shehar aur khata prakar par nirbhar hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apne bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Savings Account Minimum Balance Charges is about what?",
+        "Penalty applies when average balance stays below the set limit, which depends on city and account type. The full method is explained simply in this post; confirm current rules, charges and limits with your bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "dicgc-bank-jama-bima-5-lakh": {
+    "hi": [
+      [
+        "DICGC Bank Jama Bima kis baare me hai?",
+        "Ek bank me mool aur byaj milakar 5 lakh tak ki suraksha kaise milti hai, ye post me hai; vartaman niyam official source se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "DICGC Deposit Insurance is about what?",
+        "The post explains cover up to 5 lakh including principal and interest in one bank; confirm current rules from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "loan-app-thagi-savdhani-rbi-niyam": {
+    "hi": [
+      [
+        "Loan App Thagi Savdhani kis baare me hai?",
+        "Nakli app pehle shulk, contact-photo ki anumati aur dhamki se paisa vasoolte hain; asli app pehchanne ke RBI niyam post me hain, pehle shulk dene wale app se bachein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Loan App Fraud Caution is about what?",
+        "Fake apps take upfront fees, contact-photo permissions and threaten users; RBI rules to identify genuine apps are in the post. Avoid apps asking fees first."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "gold-loan-niyam-savdhani": {
+    "hi": [
+      [
+        "Gold Loan Niyam kis baare me hai?",
+        "Sone ke mulya ke kitne pratishat tak loan milega, byaj kaise lagega aur na chukane par neelami ka niyam post me hai; shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Gold Loan Rules is about what?",
+        "The post covers how much loan against gold value, how interest applies and auction rules on non-repayment; confirm terms with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bank-khata-mobile-number-badalna": {
+    "hi": [
+      [
+        "Bank Khata Mobile Number Badalna kis baare me hai?",
+        "OTP, len-den suchna aur UPI panjikrit number par aate hain, isliye number badalna suraksha ke liye zaroori hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apne bank se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Changing Bank Account Mobile Number is about what?",
+        "OTP, transaction alerts and UPI come on the registered number, so updating it matters for security. The full method is explained simply in this post; confirm current rules, charges and limits with your bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "itr-refund-status-check-online": {
+    "hi": [
+      [
+        "ITR Refund Status kis baare me hai?",
+        "Refund kab aayega, bank validation kyun atakta hai aur PAN se sthiti kaise dekhein, ye post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam aur antim tareekh official e-filing portal se pakke karein, ye aam jaankari hai, vyaktigat tax salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "ITR Refund Status is about what?",
+        "The post covers when refund arrives, why bank validation gets stuck and how to check status with PAN. The full method is explained simply in this post; confirm current rules and last date on the official e-filing portal. This is general information, not personal tax advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "itr-notice-jawab-kaise-dein": {
+    "hi": [
+      [
+        "ITR Notice Jawab kis baare me hai?",
+        "Notice ka prakar pehchan kar e-proceedings me online jawab dene aur defective return sudharne ka tarika post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam aur antim tareekh official e-filing portal se pakke karein, ye aam jaankari hai, vyaktigat tax salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Replying to ITR Notice is about what?",
+        "The post covers identifying notice type, replying online in e-proceedings and correcting a defective return. The full method is explained simply in this post; confirm current rules and last date on the official e-filing portal. This is general information, not personal tax advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "tds-refund-26as-ais-check": {
+    "hi": [
+      [
+        "TDS Refund kis baare me hai?",
+        "Salary ya bank byaj par kata TDS wapas paane ke liye Form 26AS aur AIS-TIS ka milan aur Form 16 se jaanch post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam aur antim tareekh official e-filing portal se pakke karein, ye aam jaankari hai, vyaktigat tax salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "TDS Refund is about what?",
+        "The post covers matching Form 26AS and AIS-TIS and checking Form 16 to get TDS on salary or bank interest back. The full method is explained simply in this post; confirm current rules and last date on the official e-filing portal. This is general information, not personal tax advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "hra-exemption-claim-niyam": {
+    "hi": [
+      [
+        "HRA Exemption Claim kis baare me hai?",
+        "Kiraya bhatta milta hai to kiraya raseed, makan malik ke PAN aur hisaab se tax chhoot lene ke niyam post me hain; Poora tarika post me saral bhasha me hai; vartaman niyam aur antim tareekh official e-filing portal se pakke karein, ye aam jaankari hai, vyaktigat tax salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "HRA Exemption Claim is about what?",
+        "The post covers rent receipt, landlord PAN and calculation rules for tax exemption when you get house rent allowance. The full method is explained simply in this post; confirm current rules and last date on the official e-filing portal. This is general information, not personal tax advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "section-80c-katauti-kaise-milegi": {
+    "hi": [
+      [
+        "Section 80C Katauti kis baare me hai?",
+        "PPF, EPF, LIC premium aur ELSS jaise nivesh par 1.5 lakh tak katauti ke niyam aur sahi chunav post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam aur antim tareekh official e-filing portal se pakke karein, ye aam jaankari hai, vyaktigat tax salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Section 80C Deduction is about what?",
+        "The post covers deduction up to 1.5 lakh on investments like PPF, EPF, LIC premium and ELSS, and choosing correctly. The full method is explained simply in this post; confirm current rules and last date on the official e-filing portal. This is general information, not personal tax advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "new-vs-old-tax-regime-chunein": {
+    "hi": [
+      [
+        "New Vs Old Tax Regime kis baare me hai?",
+        "Nayi aur purani tax vyavastha ka antar, standard deduction aur katautiyon ka poora hisab lagakar chunav karna post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam aur antim tareekh official e-filing portal se pakke karein, ye aam jaankari hai, vyaktigat tax salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "New Vs Old Tax Regime is about what?",
+        "The post covers the difference between new and old tax systems, standard deduction and calculating deductions to choose. The full method is explained simply in this post; confirm current rules and last date on the official e-filing portal. This is general information, not personal tax advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "nps-withdrawal-exit-niyam": {
+    "hi": [
+      [
+        "NPS Withdrawal Aur Exit kis baare me hai?",
+        "PRAN khate se aanshik nikasi kab ho sakti hai, samay se pehle exit ki shartein aur pension ka hissa post me hai; vartaman niyam official source se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NPS Withdrawal and Exit is about what?",
+        "The post covers when partial withdrawal from PRAN is allowed, premature exit conditions and the pension portion; confirm current rules from the official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "epf-transfer-online-uan-se": {
+    "hi": [
+      [
+        "EPF Transfer Online kis baare me hai?",
+        "Naukri badalne par purana PF naye khate me jodna aur transfer claim ki sthiti dekhna post me hai; vartaman sthiti UAN portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "EPF Transfer Online is about what?",
+        "The post covers joining old PF into the new account on job change and checking transfer claim status; check current status on the UAN portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "epf-kyc-nomination-update": {
+    "hi": [
+      [
+        "EPF KYC Aur Nomination kis baare me hai?",
+        "Aadhaar, PAN, bank vivaran sahi karna aur e-nomination me nominee jodna post me hai; vartaman sthiti UAN portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "EPF KYC and Nomination is about what?",
+        "The post covers correcting Aadhaar, PAN and bank details and adding a nominee through e-nomination; check current status on the UAN portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "eps-higher-pension-vikalp-sthiti": {
+    "hi": [
+      [
+        "EPS Higher Pension Vikalp kis baare me hai?",
+        "Sanyukt vikalp (joint option) aavedan ke baad sthiti kaise jaanchein aur aage ke kadam post me hain; vartaman sthiti EPFO par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "EPS Higher Pension Option is about what?",
+        "The post covers checking status after the joint option application and next steps; check current status with EPFO."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "gratuity-tax-exemption-niyam": {
+    "hi": [
+      [
+        "Gratuity Tax Exemption kis baare me hai?",
+        "Seva nivritti par mili gratuity kitni tax free hoti hai, hisaab kaise lagta hai aur daava kaise karein, ye post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam aur antim tareekh official e-filing portal se pakke karein, ye aam jaankari hai, vyaktigat tax salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Gratuity Tax Exemption is about what?",
+        "The post covers how much gratuity on retirement is tax free, how it is calculated and how to claim. The full method is explained simply in this post; confirm current rules and last date on the official e-filing portal. This is general information, not personal tax advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "jeevan-praman-patra-dlc-pension": {
+    "hi": [
+      [
+        "Jeevan Praman Patra DLC kis baare me hai?",
+        "Face authentication se ghar baithe digital life certificate banane ka tarika post me hai; vartaman sthiti official portal par dekhein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Jeevan Praman Patra DLC is about what?",
+        "The post covers making a digital life certificate from home through face authentication; check current status on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "term-insurance-claim-process": {
+    "hi": [
+      [
+        "Term Insurance Claim kis baare me hai?",
+        "Nominee ke adhikar, zaroori dastavej aur claim reject hone ki aam wajah post me hain; shartein apni policy aur company se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Term Insurance Claim is about what?",
+        "The post covers nominee rights, required documents and common claim rejection reasons; confirm terms from your policy and company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "health-insurance-claim-reject-wajah": {
+    "hi": [
+      [
+        "Health Insurance Claim Reject kis baare me hai?",
+        "Cashless aur reimbursement claim asweekar hone ki wajah, pre-existing bimari ke niyam aur bachav post me hain; shartein apni policy aur company se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya bank se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Health Insurance Claim Rejection is about what?",
+        "The post covers cashless and reimbursement claim rejection reasons, pre-existing disease rules and prevention; confirm terms from your policy and company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or bank."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN56 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "motor-insurance-claim-ncb-niyam": {
+    "hi": [
+      [
+        "Motor Insurance Claim Aur NCB kis baare me hai?",
+        "Gaadi bima claim ka tarika, third party cover ka matlab aur no claim bonus bachane ki savdhani post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apni policy, bank ya company se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Motor Insurance Claim and NCB is about what?",
+        "The post covers vehicle insurance claim method, meaning of third party cover and saving no claim bonus. The full method is explained simply in this post; confirm current rules, charges and limits from your policy, bank or company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pmfby-fasal-bima-claim-process": {
+    "hi": [
+      [
+        "PMFBY Fasal Bima Claim kis baare me hai?",
+        "Fasal kharab ho to nuksan ki suchna samay par kaise dein, jaanch prakriya aur claim atke to kya karein, ye post me hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PMFBY Crop Insurance Claim is about what?",
+        "The post covers giving loss intimation on time when crop is damaged, survey process and what to do if claim is stuck. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "lic-policy-revival-lapsed": {
+    "hi": [
+      [
+        "LIC Policy Revival kis baare me hai?",
+        "Premium chhootne se band hui lapsed policy dobara chalu karne ke niyam, byaj-shulk aur sehat ghoshna ki shartein post me hain; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apni policy, bank ya company se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "LIC Policy Revival is about what?",
+        "The post covers rules, interest-charges and health declaration conditions to restart a lapsed policy. The full method is explained simply in this post; confirm current rules, charges and limits from your policy, bank or company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "lic-policy-surrender-niyam": {
+    "hi": [
+      [
+        "LIC Policy Surrender kis baare me hai?",
+        "Beech me policy band karne par kitni rakam wapas milegi, surrender value ka hisab aur jaldi band karne ka nuksan post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apni policy, bank ya company se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "LIC Policy Surrender is about what?",
+        "The post covers how much is returned on closing midway, surrender value calculation and loss of early closure. The full method is explained simply in this post; confirm current rules, charges and limits from your policy, bank or company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "ppf-extension-15-saal-baad": {
+    "hi": [
+      [
+        "PPF Extension 15 Saal Baad kis baare me hai?",
+        "Paripakvata ke baad khata aage badhane, nikasi aur jama ke niyam aur bina jama wale vikalp ka antar post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apni policy, bank ya company se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PPF Extension After 15 Years is about what?",
+        "The post covers extending account after maturity, withdrawal and deposit rules and the without-deposit option difference. The full method is explained simply in this post; confirm current rules, charges and limits from your policy, bank or company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "sukanya-samriddhi-withdrawal-maturity": {
+    "hi": [
+      [
+        "Sukanya Samriddhi Withdrawal kis baare me hai?",
+        "Beti ke SSY khate se padhai-vivah ke liye nikasi kab ho sakti hai aur paripakvata par paisa kab milega, ye post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apni policy, bank ya company se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sukanya Samriddhi Withdrawal is about what?",
+        "The post covers when withdrawal for daughter's education-marriage is allowed from SSY account and when maturity amount is paid. The full method is explained simply in this post; confirm current rules, charges and limits from your policy, bank or company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "sip-band-pause-karna-niyam": {
+    "hi": [
+      [
+        "SIP Band Ya Pause kis baare me hai?",
+        "Mutual fund SIP rokne ke niyam, paisa nikalne par exit load aur tax ka asar aur dobara shuru karne ka tarika post me hai; ye aam jaankari hai, vyaktigat nivesh salah nahi."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Stopping or Pausing SIP is about what?",
+        "The post covers mutual fund SIP stopping rules, exit load and tax effect on withdrawal and restarting. This is general information, not personal investment advice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "share-market-fraud-savdhani-sebi": {
+    "hi": [
+      [
+        "Share Market Fraud Savdhani kis baare me hai?",
+        "Tip, guaranteed return ka jhansa aur fake trading app se thagi, SEBI ke niyam aur demat khata suraksha post me hai; guaranteed return ka daava karne wale se bachein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Share Market Fraud Caution is about what?",
+        "The post covers fraud through tips, guaranteed return lures and fake trading apps, SEBI rules and demat account safety; avoid anyone claiming guaranteed returns."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "loan-app-fraud-rbi-savdhani": {
+    "hi": [
+      [
+        "Loan App Fraud Savdhani kis baare me hai?",
+        "Fake loan app, zyada byaj aur dhamki-bhari vasuli se bachne ke RBI digital loan niyam post me hain; pehle shulk dene wale app se bachein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Loan App Fraud Caution is about what?",
+        "The post covers RBI digital loan rules to avoid fake loan apps, high interest and threatening recovery; avoid apps asking fees first."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bima-shikayat-irdai-ombudsman": {
+    "hi": [
+      [
+        "Bima Shikayat IRDAI Ombudsman kis baare me hai?",
+        "Claim ya policy ki shikayat ka samadhan na mile to IRDAI aur Ombudsman me online shikayat ka poora rasta post me hai; Poora tarika post me saral bhasha me hai; vartaman niyam, shulk aur seema apni policy, bank ya company se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Insurance Complaint IRDAI Ombudsman is about what?",
+        "The post covers the full route for online complaint to IRDAI and Ombudsman when claim or policy complaint is not resolved. The full method is explained simply in this post; confirm current rules, charges and limits from your policy, bank or company."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bank-fd-dicgc-suraksha-niyam": {
+    "hi": [
+      [
+        "Bank FD DICGC Suraksha kis baare me hai?",
+        "Bank band hone par FD aur bachat par 5 lakh tak bima cover kaise milta hai, jama bima ki seema aur shartein post me hain; vartaman niyam official source se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Bank FD DICGC Protection is about what?",
+        "The post covers insurance cover up to 5 lakh on FD and savings if bank closes, deposit insurance limit and conditions; confirm current rules from official source."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-fasal-bima-claim-kaise-karein": {
+    "hi": [
+      [
+        "PM Fasal Bima Claim kis baare me hai?",
+        "Baarish, ola ya keet se fasal kharab ho to samay par suchna dena sabse zaroori hai, tarika post me hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Crop Insurance Claim is about what?",
+        "The post covers giving timely intimation when rain, hail or pests damage crop. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "kcc-renewal-limit-badhana-kaise-karein": {
+    "hi": [
+      [
+        "KCC Renewal Aur Limit kis baare me hai?",
+        "Kisan Credit Card ki limit aur renewal fasal, bhumi aur bhugtan record par nirbhar karta hai; samay par kagaz dena zaroori hai, tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "KCC Renewal and Limit is about what?",
+        "The post covers Kisan Credit Card limit and renewal depending on crop, land and repayment record; giving papers on time is essential."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "kcc-byaaj-chhoot-samay-par-bhugtan": {
+    "hi": [
+      [
+        "KCC Byaaj Chhoot kis baare me hai?",
+        "KCC par byaaj chhoot ka labh tabhi milta hai jab rin samay par chukaya jaye aur khata niyamit rahe; vartaman shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "KCC Interest Subvention is about what?",
+        "The post covers interest subvention benefit only when loan is repaid on time and account stays regular; confirm current conditions with bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "dairy-loan-bank-project-report-kaise-banayein": {
+    "hi": [
+      [
+        "Dairy Loan Project Report kis baare me hai?",
+        "Dairy loan ke liye doodh aay, chara kharch, pashu keemat aur bikri vyavastha ka saaf project report bank ko bharosa deta hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Dairy Loan Project Report is about what?",
+        "The post covers a clear project report of milk income, fodder cost, animal price and sale arrangement for dairy loan. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "poultry-farm-loan-subsidy-aavedan": {
+    "hi": [
+      [
+        "Poultry Farm Loan Subsidy kis baare me hai?",
+        "Murgi palan me shed, chooza, dana aur bimari suraksha ka kharch bada hota hai, isliye yojana aur bank rin dono ki shartein pehle samjhein; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Poultry Farm Loan Subsidy is about what?",
+        "The post covers shed, chick, feed and disease protection costs in poultry, so understand scheme and bank loan conditions first. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bakri-palan-subsidy-aavedan-kaise-karein": {
+    "hi": [
+      [
+        "Bakri Palan Subsidy UP kis baare me hai?",
+        "Bakri palan chhote kisan aur mahilaon ke liye aay ka sadhan ban sakta hai, lekin subsidy ki shart aur unit size pehle official roop se check karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Goat Rearing Subsidy UP is about what?",
+        "The post covers goat rearing as income source for small farmers and women, but check subsidy conditions and unit size officially first."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "biofloc-machli-palan-subsidy-aavedan": {
+    "hi": [
+      [
+        "Biofloc Machli Palan Subsidy kis baare me hai?",
+        "Biofloc me kam jagah me machli palan hota hai, par bijli, hawa aur paani ki gunvatta par lagatar nazar rakhni padti hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Biofloc Fish Farming Subsidy is about what?",
+        "The post covers fish farming in small space through biofloc, but power, aeration and water quality need constant watch. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "machli-palan-talab-patta-up-aavedan": {
+    "hi": [
+      [
+        "UP Talab Patta Machli Palan kis baare me hai?",
+        "UP me gram sabha talab ka patta machli palan ke liye mil sakta hai; aavedan, chayan aur patta shartein jile ke hisab se hoti hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP Pond Lease Fish Farming is about what?",
+        "The post covers gram sabha pond lease for fish farming in UP; application, selection and lease conditions vary by district."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "beej-subsidy-dbt-up-aavedan": {
+    "hi": [
+      [
+        "Beej Subsidy UP DBT kis baare me hai?",
+        "UP me pramanit beej par DBT anudan ke liye panjikaran, beej kharid raseed aur bank khata sahi hona zaroori hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Seed Subsidy UP DBT is about what?",
+        "The post covers registration, seed purchase receipt and correct bank account for DBT grant on certified seed in UP. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "khad-subsidy-dbt-urea-dap-bhav-jaankari": {
+    "hi": [
+      [
+        "Khad Subsidy DBT kis baare me hai?",
+        "Khad par sarkari anudan aam taur par company/vikreta vyavastha se daam me samaahit hota hai, kisan ko seedha DBT har khad par nahi milta; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Fertiliser Subsidy DBT is about what?",
+        "The post covers government fertiliser grant usually included in price through company/seller system, direct DBT to farmer is not on every fertiliser. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mitti-jaanch-report-kaise-padhein": {
+    "hi": [
+      [
+        "Mitti Jaanch Report kis baare me hai?",
+        "Report me pH, jaivik carbon aur NPK dekhkar khad ki sahi matra tay hoti hai, andaz se khad dalna mehenga padta hai; tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Reading Soil Test Report is about what?",
+        "The post covers deciding correct fertiliser quantity from pH, organic carbon and NPK in report; guessing fertiliser is costly."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "drip-sinchai-rakhrakhav-filter-saaf-karein": {
+    "hi": [
+      [
+        "Drip Sinchai Rakhrakhav kis baare me hai?",
+        "Drip sinchai tabhi paani bachati hai jab filter saaf, dabav sahi aur emitter band na hon; chhoti dekhbhal badi fasal bachati hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Drip Irrigation Maintenance is about what?",
+        "The post covers drip saving water only when filter is clean, pressure correct and emitters not blocked; small care saves big crop."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "sprinkler-sinchai-yojana-aavedan-kaise-karein": {
+    "hi": [
+      [
+        "Sprinkler Sinchai Yojana kis baare me hai?",
+        "Gehun, dalhan, tilhan aur chara fasalon me sprinkler sinchai paani bachati hai; subsidy ki dar rajya aur shreni ke hisab se check karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sprinkler Irrigation Scheme is about what?",
+        "The post covers sprinkler saving water in wheat, pulses, oilseeds and fodder crops; check subsidy rate by state and category."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-kusum-solar-pump-status-shikayat": {
+    "hi": [
+      [
+        "PM KUSUM Solar Pump Status kis baare me hai?",
+        "Aavedan ke baad status, vendor chayan aur sthapna ki jaankari rajya portal se milti hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal, bank ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM KUSUM Solar Pump Status is about what?",
+        "The post covers status, vendor selection and installation information from state portal after application. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal, bank or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN57 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "tractor-subsidy-up-aavedan-dbtt": {
+    "hi": [
+      [
+        "Tractor Subsidy UP kis baare me hai?",
+        "UP me tractor aur krishi yantra par anudan ke liye online booking, token aur nirikshan ki prakriya post me hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Tractor Subsidy UP is about what?",
+        "The post covers online booking, token and inspection process for subsidy on tractor and farm equipment in UP. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "kisan-rail-seva-parcel-booking-kaise-karein": {
+    "hi": [
+      [
+        "Kisan Rail Parcel Booking kis baare me hai?",
+        "Kisan Rail aur railway parcel seva se sabzi, phal aur doodh utpaad dusre bazaar bhejne ka tarika post me hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Kisan Rail Parcel Booking is about what?",
+        "The post covers sending vegetables, fruits and dairy products to other markets through Kisan Rail and railway parcel service. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "enam-mandi-boli-bhugtan-status": {
+    "hi": [
+      [
+        "eNAM Mandi Boli Bhugtan Status kis baare me hai?",
+        "eNAM par boli lagne ke baad taul, gunvatta jaanch aur bhugtan ki sthiti portal par dekhne ka tarika post me hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "eNAM Mandi Bid Payment Status is about what?",
+        "The post covers checking weighment, quality testing and payment status on the portal after bidding on eNAM. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mandi-bhav-aaj-ka-agmarknet-kaise-dekhein": {
+    "hi": [
+      [
+        "Aaj Ka Mandi Bhav Agmarknet kis baare me hai?",
+        "Agmarknet par rajya, jila, mandi aur fasal chunkar taaza mandi bhav dekhne aur bechne se pehle tulna karne ka tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Today's Mandi Price on Agmarknet is about what?",
+        "The post covers checking latest mandi prices on Agmarknet by state, district, mandi and crop, and comparing before selling."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "msp-fasal-bhav-jaankari-kaise-check-karein": {
+    "hi": [
+      [
+        "MSP Fasal Bhav kis baare me hai?",
+        "MSP har fasal par sarkari kharid ki guarantee nahi hai; fasal suchi, kharid kendra aur gunvatta shart samajhne ki jaankari post me hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "MSP Crop Price is about what?",
+        "The post explains MSP is not a government purchase guarantee for every crop; crop list, purchase centre and quality conditions matter. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "fasal-katai-prayog-cce-upaj-kaise-napti": {
+    "hi": [
+      [
+        "Fasal Katai Prayog CCE kis baare me hai?",
+        "Fasal katai prayog me chune hue plot ki upaj napkar kshetra ki ausat upaj tay hoti hai, isiliye kisan ki upasthiti mahatvapurn hai; tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Crop Cutting Experiment CCE is about what?",
+        "The post covers measuring yield of a selected plot in crop cutting experiment to fix area average yield, so farmer presence is important."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pashu-bima-yojana-claim-kaise-karein": {
+    "hi": [
+      [
+        "Pashu Bima Claim kis baare me hai?",
+        "Pashu bima me tag number, photo aur pashu chikitsak praman patra samay par dena claim ke liye sabse zaroori hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Livestock Insurance Claim is about what?",
+        "The post covers tag number, photo and veterinary certificate on time being most important for livestock insurance claim. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pashu-teekakaran-fmd-muft-shivir": {
+    "hi": [
+      [
+        "Pashu Teekakaran FMD Shivir kis baare me hai?",
+        "Khur-munh bimari doodh aur pashu sehat ko bada nuksan karti hai; samay par muft teekakaran aur record rakhne ki jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Livestock Vaccination FMD Camp is about what?",
+        "The post covers foot-and-mouth disease harming milk and animal health; timely free vaccination and keeping records matter."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "hara-chara-beej-subsidy-pashu-aahar": {
+    "hi": [
+      [
+        "Hara Chara Beej Subsidy kis baare me hai?",
+        "Doodh ki lagat kam karne me hara chara sabse bada sahara hai; chara beej par sahayata ki shartein rajya ke hisab se check karne ki jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Green Fodder Seed Subsidy is about what?",
+        "The post covers green fodder reducing milk cost; check fodder seed assistance conditions as per your state."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "e-nwr-godam-rasid-par-loan-kaise-lein": {
+    "hi": [
+      [
+        "e-NWR Godam Rasid Par Loan kis baare me hai?",
+        "Fasal turant saste me bechne ke bajay panjikrit godam me rakhkar e-NWR par bank rin lene se behtar daam ka intezar ho sakta hai; Poora tarika post me saral bhasha me hai; vartaman dar, shartein aur antim tareekh official portal ya jila vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Loan on e-NWR Warehouse Receipt is about what?",
+        "The post covers storing crop in a registered warehouse and taking bank loan on e-NWR instead of selling cheap immediately. The full method is explained simply in this post; confirm current rates, conditions and last date from the official portal or district department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "resham-palan-sericulture-subsidy-aavedan": {
+    "hi": [
+      [
+        "Resham Palan Subsidy kis baare me hai?",
+        "Resham palan me shahtoot bagh, keet palan ghar aur kokoon bikri ki vyavastha hoti hai; sahayata ki shartein rajya resham vibhag se check karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sericulture Subsidy is about what?",
+        "The post covers mulberry garden, silkworm rearing house and cocoon sale arrangement in sericulture; check assistance conditions with state sericulture department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mahila-helpline-181-1091-madad": {
+    "hi": [
+      [
+        "Mahila Helpline 181 aur 1091 kis baare me hai?",
+        "181 mahila helpline aur 1091 mahila police helpline alag-alag sthiti me kaam aati hain; sahi number par call karne se madad jaldi milti hai, jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Women Helpline 181 and 1091 is about what?",
+        "The post covers 181 women helpline and 1091 women police helpline working in different situations; calling the right number brings help faster."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-matru-vandana-payment-status-check": {
+    "hi": [
+      [
+        "PM Matru Vandana Payment Status kis baare me hai?",
+        "Aavedan ke baad kist atki ho to status, bank khata aur dastavej ki sthiti jaanchna sabse pehla kadam hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Matru Vandana Payment Status is about what?",
+        "The post covers checking status, bank account and document position first if instalment is stuck after application. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "janani-suraksha-madhya-pradesh-aavedan": {
+    "hi": [
+      [
+        "Janani Suraksha Yojana MP kis baare me hai?",
+        "Rajya ke niyam ke hisaab se sansthaagat delivery par nakad sahayata aur muft sevaon ka labh milta hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Janani Suraksha Yojana MP is about what?",
+        "The post covers cash assistance and free services on institutional delivery as per state rules. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "janani-suraksha-bihar-delivery-sahayata": {
+    "hi": [
+      [
+        "Janani Suraksha Yojana Bihar kis baare me hai?",
+        "ASHA ke saath samay par aspatal pahunchne aur panjikaran poora hone par sahayata ki prakriya aasan hoti hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Janani Suraksha Yojana Bihar is about what?",
+        "The post covers reaching hospital on time with ASHA and completing registration making assistance process easier. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "poshan-tracker-anganwadi-labh-check": {
+    "hi": [
+      [
+        "Poshan Tracker Anganwadi kis baare me hai?",
+        "Poshan Tracker se labharthi ka panjikaran, wazan-lambai aur take-home ration ka record rakha jata hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Poshan Tracker Anganwadi is about what?",
+        "The post covers beneficiary registration, weight-height and take-home ration record kept through Poshan Tracker. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-poshan-khana-shikayat-school": {
+    "hi": [
+      [
+        "PM POSHAN Khana Shikayat kis baare me hai?",
+        "Mid day meal ki quality, matra ya safai par shikayat school, block aur jila star par ki ja sakti hai; tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM POSHAN Meal Complaint is about what?",
+        "The post covers complaint on mid day meal quality, quantity or cleanliness at school, block and district level."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "sukanya-khata-transfer-band-niyam": {
+    "hi": [
+      [
+        "Sukanya Khata Transfer Aur Band Niyam kis baare me hai?",
+        "Khata dusri shakha ya dakghar me transfer, galti sudhar aur samay se pehle band karne ke niyam alag hain; vartaman niyam bank ya dakghar se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sukanya Account Transfer and Closure Rules is about what?",
+        "The post covers separate rules for account transfer to another branch or post office, correction and premature closure; confirm current rules with bank or post office."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "ling-jaanch-shikayat-pcpndt-beti-bachao": {
+    "hi": [
+      [
+        "Ling Jaanch Shikayat PCPNDT kis baare me hai?",
+        "Avaidh ling jaanch ki shikayat ka tarika post me hai; ultrasound kendra par panjikaran praman patra hona chahiye."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sex Determination Complaint PCPNDT is about what?",
+        "The post covers how to complain against illegal sex determination; ultrasound centre should have registration certificate."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "one-stop-centre-bina-fir-madad": {
+    "hi": [
+      [
+        "One Stop Centre Bina FIR Madad kis baare me hai?",
+        "Sakhi kendra me chikitsa, kanooni salah, manovaigyanik sahayata aur asthayi aashray ek hi jagah milta hai; jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "One Stop Centre Help Without FIR is about what?",
+        "The post covers medical, legal advice, psychological support and temporary shelter at one place in Sakhi centre."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bihar-vidhwa-pension-aavedan": {
+    "hi": [
+      [
+        "Bihar Vidhwa Pension kis baare me hai?",
+        "Rajya ki samajik suraksha pension yojanaon ke tahat aavedan block aur online madhyam se hota hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Bihar Widow Pension is about what?",
+        "The post covers application through block and online medium under state social security pension schemes. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "madhya-pradesh-vidhwa-pension-aavedan": {
+    "hi": [
+      [
+        "MP Vidhwa Pension kis baare me hai?",
+        "Samagra parivar ID se judkar samajik suraksha pension ka aavedan aur satyapan hota hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "MP Widow Pension is about what?",
+        "The post covers social security pension application and verification linked with Samagra family ID. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mahila-samooh-bank-loan-linkage": {
+    "hi": [
+      [
+        "Mahila Samooh Bank Loan kis baare me hai?",
+        "Samooh ki bachat, baithak aur record achha ho to bank cash credit seema aur rin linkage aasan hota hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Women Group Bank Loan is about what?",
+        "The post covers bank cash credit limit and loan linkage becoming easier when group savings, meetings and records are good. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "silai-machine-yojana-fake-form-savdhani": {
+    "hi": [
+      [
+        "Silai Machine Yojana Fake Form Savdhani kis baare me hai?",
+        "Har rajya me ek jaisi kendriya silai machine yojana nahi hai; kai viral form fake hote hain, asli aavedan ki pehchan post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sewing Machine Scheme Fake Form Caution is about what?",
+        "The post covers there being no same central sewing machine scheme in every state; many viral forms are fake, real application identification is in the post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "ayushman-ilaaj-package-list-check": {
+    "hi": [
+      [
+        "Ayushman Ilaaj Package List kis baare me hai?",
+        "Aspatal jaane se pehle package list aur empanelled aspatal jaanchne se ilaaj ke samay pareshaani kam hoti hai; Poora tarika post me saral bhasha me hai; vartaman shartein aur rakam official portal, aanganwadi/ASHA ya sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Ayushman Treatment Package List is about what?",
+        "The post covers checking package list and empanelled hospital before going, reducing trouble at treatment time. The full method is explained simply in this post; confirm current conditions and amount from the official portal, anganwadi/ASHA or concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN58 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "jan-aushadhi-kendra-kholna-aavedan": {
+    "hi": [
+      [
+        "Jan Aushadhi Kendra Kholna kis baare me hai?",
+        "PMBJP ke tahat kendra kholne ke liye aavedan, jagah aur pharmacist se judi shartein poori karni hoti hain; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Opening a Jan Aushadhi Kendra is about what?",
+        "The post covers application, place and pharmacist related conditions for opening a kendra under PMBJP. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "tb-jaanch-nikshay-mitra-madad": {
+    "hi": [
+      [
+        "TB Jaanch Aur Nikshay Mitra kis baare me hai?",
+        "Sarkari kendra par balgam ki aadhunik jaanch muft hoti hai aur Nikshay Mitra poshan sahayata se jud sakte hain; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "TB Test and Nikshay Mitra is about what?",
+        "The post covers free modern sputum test at government centre and Nikshay Mitra joining nutrition support. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bachcha-teekakaran-schedule-uip-chart": {
+    "hi": [
+      [
+        "Bachcha Teekakaran Schedule kis baare me hai?",
+        "Universal Immunisation Programme me janm, 6-10-14 saptah, 9-12 mahine aur aage ki umar par muft teeke lagte hain; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Child Vaccination Schedule is about what?",
+        "The post covers free vaccines at birth, 6-10-14 weeks, 9-12 months and later ages under Universal Immunisation Programme. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "anaemia-mukt-bharat-iron-goli": {
+    "hi": [
+      [
+        "Anaemia Mukt Bharat Iron Goli kis baare me hai?",
+        "Iron-folic acid ki goli umar aur sthiti ke hisaab se school, anganwadi aur swasthya kendra se milti hai; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Anaemia Mukt Bharat Iron Tablet is about what?",
+        "The post covers iron-folic acid tablet from school, anganwadi and health centre as per age and condition. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "jila-mansik-swasthya-karyakram-dmhp": {
+    "hi": [
+      [
+        "Jila Mansik Swasthya Karyakram DMHP kis baare me hai?",
+        "Tele-MANAS par salah ke baad zaroorat ho to jila aspatal ki mansik swasthya team se ilaaj milta hai; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "District Mental Health Programme DMHP is about what?",
+        "The post covers treatment from district hospital mental health team if needed after Tele-MANAS counselling. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "maa-shishu-suraksha-card-mcp-card": {
+    "hi": [
+      [
+        "Maa Shishu Suraksha Card MCP kis baare me hai?",
+        "MCP card me garbh jaanch, wazan, teeke aur bachche ke vikas ka record ek jagah rehta hai; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Mother Child Protection Card MCP is about what?",
+        "The post covers pregnancy checkup, weight, vaccines and child development record at one place in MCP card. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "navjaat-shishu-ghar-bhraman-asha-hbnc": {
+    "hi": [
+      [
+        "Navjaat Shishu Ghar Bhraman HBNC kis baare me hai?",
+        "Delivery ke baad ASHA ghar aakar maa-bachche ki sthiti, stanpaan aur khatre ke lakshan jaanchti hai; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Newborn Home Visit HBNC is about what?",
+        "The post covers ASHA visiting home after delivery to check mother-baby condition, breastfeeding and danger signs. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "kishori-iron-goli-wifs-school": {
+    "hi": [
+      [
+        "Kishori Iron Goli WIFS kis baare me hai?",
+        "Weekly Iron Folic Acid Supplementation se khoon ki kami rokne me madad milti hai; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Adolescent Iron Tablet WIFS is about what?",
+        "The post covers Weekly Iron Folic Acid Supplementation helping prevent anaemia. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "kishori-poshan-yojana-sag-anganwadi": {
+    "hi": [
+      [
+        "Kishori Poshan Yojana SAG kis baare me hai?",
+        "Scheme for Adolescent Girls ke tahat poshan, swasthya jaanch aur jeevan kaushal se judi sevaein milti hain; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Adolescent Girls Scheme SAG is about what?",
+        "The post covers nutrition, health checkup and life skill services under Scheme for Adolescent Girls. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "surakshit-garbhpaat-mtp-adhikar": {
+    "hi": [
+      [
+        "Surakshit Garbhpaat MTP Adhikar kis baare me hai?",
+        "MTP kanoon ke tahat panjikrit swasthya sanstha me prashikshit doctor se surakshit seva milti hai; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Safe Abortion MTP Rights is about what?",
+        "The post covers safe service from trained doctor at registered health facility under MTP law. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mahila-cancer-jaanch-ncd-screening": {
+    "hi": [
+      [
+        "Mahila Cancer Jaanch Screening kis baare me hai?",
+        "Ayushman Arogya Mandir par muh, stan aur garbhashay mukh cancer ke saath BP-sugar ki jaanch hoti hai; Poora tarika post me saral bhasha me hai; vartaman seva aur shartein najdeeki sarkari swasthya kendra ya official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Women Cancer Screening is about what?",
+        "The post covers oral, breast and cervical cancer screening with BP-sugar check at Ayushman Arogya Mandir. The full method is explained simply in this post; confirm current services and conditions from the nearest government health centre or official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "umang-app-sarkari-sevayein": {
+    "hi": [
+      [
+        "UMANG App Sarkari Sevayein kis baare me hai?",
+        "UMANG Bharat sarkar ka ekikrit mobile app hai jisme kendra aur rajya ki hazaaron sevayein ek hi jagah milti hain, jaise PF, PAN aur gas booking."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UMANG App Government Services is about what?",
+        "The post covers UMANG as Government of India unified app with thousands of central and state services like PF, PAN and gas booking at one place."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "mparivahan-app-rc-dl": {
+    "hi": [
+      [
+        "mParivahan App RC DL kis baare me hai?",
+        "mParivahan app se gaadi ki RC aur driving licence ka virtual roop mobile me rakha ja sakta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "mParivahan App RC DL is about what?",
+        "The post covers keeping virtual RC and driving licence in mobile through mParivahan app."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "irctc-ticket-refund-niyam": {
+    "hi": [
+      [
+        "IRCTC Ticket Refund Niyam kis baare me hai?",
+        "Refund is par nirbhar karta hai ki ticket kab cancel kiya, confirm tha ya waiting, aur chart bana tha ya nahi; vartaman niyam IRCTC se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "IRCTC Ticket Refund Rules is about what?",
+        "The post covers refund depending on when ticket was cancelled, confirmed or waiting, and whether chart was prepared; confirm current rules from IRCTC."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "train-pnr-status-check": {
+    "hi": [
+      [
+        "Train PNR Status Check kis baare me hai?",
+        "PNR status se waiting ya RAC ticket confirm hua ya nahi aur seat/coach number pata chalta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Train PNR Status Check is about what?",
+        "The post covers checking whether waiting or RAC ticket is confirmed and seat/coach number from PNR status."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "up-bus-pass-student": {
+    "hi": [
+      [
+        "UP Bus Pass Student kis baare me hai?",
+        "UPSRTC chhatra bus pass ki yogyata, fees, dastavej aur roz ke safar me kiraya bachat ki jaankari post me hai; vartaman fees UPSRTC se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP Student Bus Pass is about what?",
+        "The post covers UPSRTC student bus pass eligibility, fees, documents and daily travel saving; confirm current fees from UPSRTC."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "metro-smart-card-recharge": {
+    "hi": [
+      [
+        "Metro Smart Card Recharge kis baare me hai?",
+        "Metro smart card se token ki line se chutkara milta hai aur kai metro me kiraye par chhoot bhi milti hai; apne shahar ke metro niyam check karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Metro Smart Card Recharge is about what?",
+        "The post covers smart card avoiding token queue and fare discount in many metros; check your city metro rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "fastag-toll-plaza-shikayat": {
+    "hi": [
+      [
+        "FASTag Toll Plaza Shikayat kis baare me hai?",
+        "Galat ya dohari katauti ho to shikayat karke refund manga ja sakta hai; tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "FASTag Toll Plaza Complaint is about what?",
+        "The post covers complaining and seeking refund for wrong or double deduction."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bijli-bill-sudhar-up": {
+    "hi": [
+      [
+        "Bijli Bill Sudhar UP kis baare me hai?",
+        "Galat bill par UPPCL website, app ya najdeeki bijli karyalaya se shikayat ki ja sakti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Electricity Bill Correction UP is about what?",
+        "The post covers complaining through UPPCL website, app or nearest electricity office for wrong bill."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "paani-connection-nagar-nigam-up": {
+    "hi": [
+      [
+        "Paani Connection Nagar Nigam UP kis baare me hai?",
+        "UP ke shahron me naya nal connection ke liye nagar nigam ya jal kal vibhag me aavedan karna hota hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Water Connection Nagar Nigam UP is about what?",
+        "The post covers applying to nagar nigam or jal kal department for new water connection in UP cities."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "nagar-palika-grih-kar-up": {
+    "hi": [
+      [
+        "Nagar Palika Grih Kar UP kis baare me hai?",
+        "Grih kar samay par bharna hota hai, varna byaj aur jurmana jud sakta hai; online check aur bhugtan ka tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Nagar Palika House Tax UP is about what?",
+        "The post covers paying house tax on time else interest and penalty may add; online check and payment method is in the post."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "csc-centre-sevayein": {
+    "hi": [
+      [
+        "CSC Centre Sevayein kis baare me hai?",
+        "CSC yani Jan Seva Kendra gaon-shahar me sarkari aur banking sevayein ek jagah deta hai; shulk ki raseed zaroor lein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "CSC Centre Services is about what?",
+        "The post covers CSC Jan Seva Kendra giving government and banking services at one place; always take fee receipt."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "voter-helpline-1950": {
+    "hi": [
+      [
+        "Voter Helpline 1950 kis baare me hai?",
+        "1950 par call karke matdata suchi me naam, booth jaankari aur card sambandhi samasya ka samadhan paya ja sakta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Voter Helpline 1950 is about what?",
+        "The post covers calling 1950 for name in voter list, booth information and card related problem solution."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "rti-online-aavedan": {
+    "hi": [
+      [
+        "RTI Online Aavedan kis baare me hai?",
+        "Suchna ka adhikar ke tahat kendra sarkar ke vibhagon se jaankari mangne ka tarika, fees aur kadam post me hain; vartaman fees official portal se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "RTI Online Application is about what?",
+        "The post covers seeking information from central government departments under RTI, fees and steps; confirm current fees from official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "cpgrams-shikayat-pg-portal": {
+    "hi": [
+      [
+        "CPGRAMS Shikayat PG Portal kis baare me hai?",
+        "CPGRAMS kendra sarkar ke vibhagon ke khilaf shikayat darj karne ka aadhikarik madhyam hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "CPGRAMS Complaint PG Portal is about what?",
+        "The post covers CPGRAMS as official medium to register complaint against central government departments."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN59 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "upbhokta-helpline-1915": {
+    "hi": [
+      [
+        "Upbhokta Helpline 1915 kis baare me hai?",
+        "1915 par kharab saman, galat bill, online shopping me dhokha ya seva me kami ki shikayat darj ki ja sakti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Consumer Helpline 1915 is about what?",
+        "The post covers complaining on 1915 about faulty goods, wrong bill, online shopping fraud or deficiency in service."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "digilocker-dastavej-verify": {
+    "hi": [
+      [
+        "DigiLocker Dastavej Verify kis baare me hai?",
+        "Upload kiya gaya PDF aur vibhag dwara jaari (issued) dastavej me antar hota hai; asli dastavej pehchanna aur surakshit share karna post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "DigiLocker Document Verify is about what?",
+        "The post covers the difference between an uploaded PDF and a department-issued document, identifying genuine documents and sharing safely."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "aadhaar-virtual-id-vid-kaise-banayein": {
+    "hi": [
+      [
+        "Aadhaar Virtual ID VID kis baare me hai?",
+        "Virtual ID 16 ank ka asthayi number hai jo asal Aadhaar number ki jagah diya ja sakta hai; myAadhaar se muft banta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Aadhaar Virtual ID VID is about what?",
+        "The post covers Virtual ID as a temporary 16-digit number usable instead of the real Aadhaar number, generated free on myAadhaar."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pan-card-reprint-duplicate": {
+    "hi": [
+      [
+        "PAN Card Reprint Duplicate kis baare me hai?",
+        "Card kho gaya ya kharab ho gaya ho to reprint manga sakte hain, lekin PAN number wahi rehta hai; vartaman shulk official portal se pakka karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PAN Card Reprint Duplicate is about what?",
+        "The post covers getting a reprint if the card is lost or damaged while the PAN number stays the same; confirm current fee from the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "janm-mrityu-online-panjikaran-crs": {
+    "hi": [
+      [
+        "Janm Mrityu Online Panjikaran CRS kis baare me hai?",
+        "CRS portal se janm-mrityu panjikaran hota hai aur panjikaran ke baad praman patra download bhi kiya ja sakta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Birth Death Online Registration CRS is about what?",
+        "The post covers birth-death registration through the CRS portal and downloading the certificate after registration."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "irctc-tatkal-ticket-niyam": {
+    "hi": [
+      [
+        "IRCTC Tatkal Ticket Niyam kis baare me hai?",
+        "Tatkal ticket yatra se ek din pehle khulta hai aur seemit seat ke kaaran jaldi bhar jata hai; booking samay aur charges vartaman niyam se IRCTC par pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "IRCTC Tatkal Ticket Rules is about what?",
+        "The post covers Tatkal opening one day before journey and filling fast due to limited seats; confirm booking time and charges from current IRCTC rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "railmadad-railway-shikayat": {
+    "hi": [
+      [
+        "RailMadad Railway Shikayat kis baare me hai?",
+        "RailMadad railway shikayat ka aadhikarik portal hai jahan train me safai, paani, bijli, suraksha ya karmchari vyavhaar ki shikayat turant darj hoti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "RailMadad Railway Complaint is about what?",
+        "The post covers RailMadad as the official portal for complaints about cleanliness, water, electricity, safety or staff behaviour in train."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "upsrtc-bus-ticket-online-booking": {
+    "hi": [
+      [
+        "UPSRTC Bus Ticket Online Booking kis baare me hai?",
+        "Online booking se UP Roadways ki aarakshit sevaon me pehle se seat pakki ki ja sakti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UPSRTC Bus Ticket Online Booking is about what?",
+        "The post covers booking a seat in advance on reserved UP Roadways services through online booking."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bijli-naya-connection-jhatpat-up": {
+    "hi": [
+      [
+        "Bijli Naya Connection Jhatpat UP kis baare me hai?",
+        "UP me Jhatpat portal se online naya bijli connection manga ja sakta hai, jisse karyalaya ke chakkar kam ho jate hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "New Electricity Connection Jhatpat UP is about what?",
+        "The post covers applying online for a new electricity connection in UP through the Jhatpat portal, reducing office visits."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "swachhata-app-kachra-shikayat": {
+    "hi": [
+      [
+        "Swachhata App Kachra Shikayat kis baare me hai?",
+        "App se mohalle me kachra, gandagi, band naali ya sarvajanik shauchalay ki samasya photo ke saath nagar nikay ko bheji ja sakti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Swachhata App Garbage Complaint is about what?",
+        "The post covers sending a photo complaint about garbage, dirt, blocked drain or public toilet in your locality to the municipal body through the app."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "traffic-echallan-online-bharna": {
+    "hi": [
+      [
+        "Traffic e-Challan Online Bharna kis baare me hai?",
+        "Gaadi number se pending challan jaanch kar ghar baithe bhugtan kiya ja sakta hai; bhugtan sirf official portal par karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Traffic e-Challan Online Payment is about what?",
+        "The post covers checking pending challan by vehicle number and paying from home; pay only on the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-awas-gramin-survey-list-check": {
+    "hi": [
+      [
+        "PM Awas Gramin Survey List kis baare me hai?",
+        "Survey list me naam hai ya nahi dekhne ka tarika, patraata aur dastavej post me hain; antim sthiti official suchi se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Awas Gramin Survey List is about what?",
+        "The post covers checking whether your name is in the survey list, eligibility and documents; confirm final status from the official list."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-awas-shahari-subsidy-status": {
+    "hi": [
+      [
+        "PM Awas Shahari Subsidy Status kis baare me hai?",
+        "CLSS aur BLC ke tahat shahari awas subsidy ka labh aur status jaanne ka tarika post me hai; rakam aur shartein vartaman niyam se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Awas Urban Subsidy Status is about what?",
+        "The post covers urban housing subsidy benefit and status under CLSS and BLC; confirm amount and conditions from current rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "ujjwala-refill-subsidy-check": {
+    "hi": [
+      [
+        "Ujjwala Refill Subsidy Check kis baare me hai?",
+        "Cylinder refill par chhoot/subsidy ki sthiti dekhne ka tarika post me hai; vartaman chhoot official jaankari se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Ujjwala Refill Subsidy Check is about what?",
+        "The post covers checking discount/subsidy status on cylinder refill; confirm current discount from official information."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "jal-jeevan-nal-connection-shikayat": {
+    "hi": [
+      [
+        "Jal Jeevan Nal Connection Shikayat kis baare me hai?",
+        "Nal connection na mila ho to shikayat kahan aur kaise karni hai, ye post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Jal Jeevan Tap Connection Complaint is about what?",
+        "The post covers where and how to complain if the tap connection has not been received."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "swachh-bharat-shauchalay-dusri-sahayata": {
+    "hi": [
+      [
+        "Swachh Bharat Shauchalay Sahayata kis baare me hai?",
+        "Chhoote hue parivar ko shauchalay sahayata ka labh kaise mile, patraata aur aavedan post me hain; rakam vartaman niyam se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Swachh Bharat Toilet Assistance is about what?",
+        "The post covers how left-out families can get toilet assistance, eligibility and application; confirm amount from current rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-surya-ghar-subsidy-status-check": {
+    "hi": [
+      [
+        "PM Surya Ghar Subsidy Status kis baare me hai?",
+        "Subsidy status aur paisa khate me aane ki sthiti check karne ka tarika post me hai; samay aur rakam ki pushti official portal se karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Surya Ghar Subsidy Status is about what?",
+        "The post covers checking subsidy status and money reaching the account; confirm timing and amount from the official portal."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-vishwakarma-loan-kist-status": {
+    "hi": [
+      [
+        "PM Vishwakarma Loan Aur Training kis baare me hai?",
+        "Loan aur training ke baad dusri kist kaise milegi, iski jaankari post me hai; shartein vartaman niyam se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Vishwakarma Loan and Training is about what?",
+        "The post covers how to get the second instalment after loan and training; confirm conditions from current rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-janman-yojana-pvtg-parivar": {
+    "hi": [
+      [
+        "PM JANMAN Yojana kis baare me hai?",
+        "PVTG parivaron ko ghar, sadak aur paani kaise milega — labh, patraata aur aavedan ka tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM JANMAN Scheme is about what?",
+        "The post covers how PVTG families get house, road and water, with benefits, eligibility and application method."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-dharti-aaba-janjatiya-gram": {
+    "hi": [
+      [
+        "PM Dharti Aaba Janjatiya Gram Utkarsh kis baare me hai?",
+        "Janjatiya gaon ko kya labh milega, patraata aur aavedan ka tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Dharti Aaba Tribal Village Development is about what?",
+        "The post covers what benefits tribal villages get, eligibility and application method."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "van-dhan-yojana-janjatiya-rozgar": {
+    "hi": [
+      [
+        "Van Dhan Yojana kis baare me hai?",
+        "Mahua-tendu jaisi van upaj ki bikri, Van Dhan kendra aur TRIFED ki bhumika se janjatiya parivar ka rozgaar kaise banta hai, ye post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Van Dhan Scheme is about what?",
+        "The post covers tribal livelihood through sale of forest produce like mahua and tendu, Van Dhan centres and the role of TRIFED."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "eklavya-model-school-admission": {
+    "hi": [
+      [
+        "Eklavya Model School Admission kis baare me hai?",
+        "Janjatiya bachcho ko muft padhai ke liye admission ki patraata, dastavej aur aavedan post me hain; antim tareekh official suchna se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Eklavya Model School Admission is about what?",
+        "The post covers admission eligibility, documents and application for free education for tribal children; confirm last date from official notice."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "adip-divyang-sahayata-upkaran": {
+    "hi": [
+      [
+        "ADIP Yojana Divyang Sahayata kis baare me hai?",
+        "Muft sahayata upkaran ke liye aavedan ka tarika, patraata aur dastavej post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "ADIP Scheme Disability Assistance is about what?",
+        "The post covers how to apply for free assistive aids, eligibility and documents."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "vayoshreshtha-samman-varishth-nagrik": {
+    "hi": [
+      [
+        "Vayoshreshtha Samman kis baare me hai?",
+        "Varishth nagrikon ke liye sarkari sevaon ki jaankari post me hai; vartaman sevaein sambandhit vibhag se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Vayoshreshtha Samman is about what?",
+        "The post covers government services for senior citizens; confirm current services from the concerned department."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "nasha-mukt-bharat-madad-helpline": {
+    "hi": [
+      [
+        "Nasha Mukt Bharat Madad kis baare me hai?",
+        "Nasha chhodne ke liye muft madad kahan milegi, iski jaankari post me hai; gupt roop se madad lene ka tarika bhi diya hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Nasha Mukt Bharat Help is about what?",
+        "The post covers where to get free help to quit addiction, including how to seek help confidentially."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN60 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "khelo-india-yojana-khiladi-labhe": {
+    "hi": [
+      [
+        "Khelo India Yojana kis baare me hai?",
+        "Yuva khiladiyon ko scholarship aur training ka labh, patraata, dastavej aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Khelo India Scheme is about what?",
+        "The post covers scholarship and training benefits for young players, eligibility, documents and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "fit-india-movement-panjikaran": {
+    "hi": [
+      [
+        "Fit India Movement kis baare me hai?",
+        "School aur parivar ke liye fitness certificate, patraata, dastavej aur panjikaran ka tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Fit India Movement is about what?",
+        "The post covers fitness certificate for schools and families, eligibility, documents and registration."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-internship-aavedan-dastavej": {
+    "hi": [
+      [
+        "PM Internship Aavedan Dastavej kis baare me hai?",
+        "Form bharne se pehle kaun se dastavej taiyar rakhein, patraata aur aavedan ka tarika post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Internship Application Documents is about what?",
+        "The post covers documents to keep ready before filling the form, eligibility and application method."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "eshram-shramik-card-ke-fayde": {
+    "hi": [
+      [
+        "e-Shram Shramik Card Ke Fayde kis baare me hai?",
+        "e-Shram se mazdoor ko milne wale labh, patraata, dastavej aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "e-Shram Worker Card Benefits is about what?",
+        "The post covers benefits workers get from e-Shram, eligibility, documents and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "bocw-shramik-yojana-labhe": {
+    "hi": [
+      [
+        "BOCW Shramik Yojana Labh kis baare me hai?",
+        "Beti shaadi, shiksha aur pension madad jaise labh, patraata, dastavej aur aavedan post me hain; labh rajya ke niyam se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "BOCW Worker Scheme Benefits is about what?",
+        "The post covers benefits like daughter marriage, education and pension help, eligibility, documents and application; confirm benefits from state rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "rashtriya-vayoshri-buzurg-upkaran": {
+    "hi": [
+      [
+        "Rashtriya Vayoshri Yojana kis baare me hai?",
+        "Buzurgon ko muft sahayak upkaran kaise mile, patraata, dastavej aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Rashtriya Vayoshri Scheme is about what?",
+        "The post covers how senior citizens get free assistive aids, eligibility, documents and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "atal-vayo-abhyudaya-yojana": {
+    "hi": [
+      [
+        "Atal Vayo Abhyudaya Yojana kis baare me hai?",
+        "Buzurgon ke liye aashray aur sevaayein, patraata, dastavej aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Atal Vayo Abhyudaya Scheme is about what?",
+        "The post covers shelter and services for senior citizens, eligibility, documents and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "samajik-suraksha-pension-nsap": {
+    "hi": [
+      [
+        "Samajik Suraksha Pension NSAP kis baare me hai?",
+        "Vriddha, vidhwa aur divyang pension ki jaankari, patraata, dastavej aur aavedan post me hain; rakam rajya ke niyam se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Social Security Pension NSAP is about what?",
+        "The post covers old-age, widow and disability pension information, eligibility, documents and application; confirm amount from state rules."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-svanidhi-dusra-loan-kist": {
+    "hi": [
+      [
+        "PM SVANidhi Dusra Loan kis baare me hai?",
+        "Pehla loan chukane ke baad agli kist kaise milegi, patraata, dastavej aur aavedan post me hain; loan shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM SVANidhi Second Loan is about what?",
+        "The post covers how to get the next instalment after repaying the first loan, eligibility, documents and application; confirm loan terms with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-mudra-shishu-kishore-tarun": {
+    "hi": [
+      [
+        "PM Mudra Shishu Kishore Tarun kis baare me hai?",
+        "Kaun sa loan aapke kaam ke liye sahi hai, patraata, dastavej aur aavedan post me hain; loan shartein bank se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Mudra Shishu Kishore Tarun is about what?",
+        "The post covers which loan suits your work, eligibility, documents and application; confirm loan terms with the bank."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-vishwakarma-18-vyavasay-list": {
+    "hi": [
+      [
+        "PM Vishwakarma 18 Vyavasay List kis baare me hai?",
+        "Kaun kaun se karigar patra hain, patraata, dastavej aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Vishwakarma 18 Trades List is about what?",
+        "The post covers which artisans are eligible, eligibility, documents and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "subhadra-yojana-odisha": {
+    "hi": [
+      [
+        "Subhadra Yojana Odisha kis baare me hai?",
+        "Odisha ki patra mahilaon ko saal ke Rs 10,000 do kishton me milte hain; yogyata aur aavedan post me hain, vartaman niyam official jaankari se pakke karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Subhadra Scheme Odisha is about what?",
+        "The post covers eligible Odisha women receiving Rs 10,000 a year in two instalments, eligibility and application; confirm current rules from official information."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "annapurna-bhandar-west-bengal": {
+    "hi": [
+      [
+        "Annapurna Bhandar West Bengal kis baare me hai?",
+        "Lakshmir Bhandar ki jagah patra mahilaon ko Rs 3,000 mahina milne ki jaankari post me hai; vartaman sthiti official jaankari se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Annapurna Bhandar West Bengal is about what?",
+        "The post covers eligible women receiving Rs 3,000 a month in place of Lakshmir Bhandar; confirm current status from official information."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "kanyashree-kanyaratna-west-bengal": {
+    "hi": [
+      [
+        "Kanyashree West Bengal kis baare me hai?",
+        "Padhai jaari rakhne wali avivahit ladkiyon ko K1 me saal ke Rs 1,000 aur 18 saal par K2 me Rs 25,000 milte hain; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Kanyashree West Bengal is about what?",
+        "The post covers unmarried girls continuing studies receiving Rs 1,000 a year under K1 and Rs 25,000 at 18 under K2, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "gruha-lakshmi-karnataka": {
+    "hi": [
+      [
+        "Gruha Lakshmi Karnataka kis baare me hai?",
+        "Ration card par parivar mukhiya darj mahila ko Rs 2,000 mahina DBT milta hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Gruha Lakshmi Karnataka is about what?",
+        "The post covers women recorded as family head on the ration card receiving Rs 2,000 a month DBT, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "magalir-urimai-thogai-tamil-nadu": {
+    "hi": [
+      [
+        "Magalir Urimai Thogai Tamil Nadu kis baare me hai?",
+        "Patra parivar ki mahila mukhiya ko Rs 1,000 mahina milta hai, ek ration card par ek mahila; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Magalir Urimai Thogai Tamil Nadu is about what?",
+        "The post covers eligible family women heads receiving Rs 1,000 a month, one woman per ration card, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "orunodoi-assam": {
+    "hi": [
+      [
+        "Orunodoi Assam kis baare me hai?",
+        "NFSA parivar ki ek mahila ko har mahine Rs 1,250 DBT milta hai; Orunodoi 3.0 ki yogyata, dastavej aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Orunodoi Assam is about what?",
+        "The post covers one woman from an NFSA family receiving Rs 1,250 a month DBT, Orunodoi 3.0 eligibility, documents and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "vahli-dikri-gujarat": {
+    "hi": [
+      [
+        "Vahli Dikri Yojana Gujarat kis baare me hai?",
+        "Beti ko kaksha 1 par Rs 4,000, kaksha 9 par Rs 6,000 aur 18 saal par Rs 1,00,000 milte hain; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Vahli Dikri Scheme Gujarat is about what?",
+        "The post covers a girl receiving Rs 4,000 in class 1, Rs 6,000 in class 9 and Rs 1,00,000 at 18, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "lic-bima-sakhi-yojana": {
+    "hi": [
+      [
+        "LIC Bima Sakhi Yojana kis baare me hai?",
+        "10th pass mahila LIC agent bankar pehle saal Rs 7,000, dusre saal Rs 6,000, teesre saal Rs 5,000 mahina stipend pa sakti hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "LIC Bima Sakhi Scheme is about what?",
+        "The post covers 10th-pass women becoming LIC agents with monthly stipend Rs 7,000 first year, Rs 6,000 second year and Rs 5,000 third year, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "palna-anganwadi-creche": {
+    "hi": [
+      [
+        "Palna Yojana kis baare me hai?",
+        "Kaamkaji maaon ke 6 mahine se 6 saal ke bachcho ko Palna creche me din bhar dekhbhal, poshan aur pre-school milta hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Palna Scheme is about what?",
+        "The post covers children aged 6 months to 6 years of working mothers receiving day care, nutrition and pre-school in Palna creches."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-mission-natural-farming": {
+    "hi": [
+      [
+        "Rashtriya Prakritik Kheti Mission kis baare me hai?",
+        "Prakritik kheti apnane wale kisan ko 2 saal tak Rs 4,000 prati acre prati varsh protsahan milta hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National Mission on Natural Farming is about what?",
+        "The post covers farmers adopting natural farming receiving Rs 4,000 per acre per year incentive for 2 years, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "gobardhan-cbg-yojana": {
+    "hi": [
+      [
+        "GOBARdhan Yojana kis baare me hai?",
+        "Gobar aur krishi kachre se compressed biogas plant lagane par punji sahayata, nishchit daam aur kharid ki guarantee ki jaankari post me hai; shartein official jaankari se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "GOBARdhan Scheme is about what?",
+        "The post covers capital assistance, fixed price and purchase guarantee for compressed biogas plants from dung and farm waste; confirm conditions from official information."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-pranam-yojana": {
+    "hi": [
+      [
+        "PM-PRANAM Yojana kis baare me hai?",
+        "Khad upyog kam karne wale rajya ko bachi subsidy ka 50% anudan milta hai, kisan ko seedha paisa nahi; poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM-PRANAM Scheme is about what?",
+        "The post covers states reducing fertiliser use receiving 50% of saved subsidy as grant, with no direct money to farmers."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "nmeo-oil-palm-mission": {
+    "hi": [
+      [
+        "Tel Taad Mission NMEO-OP kis baare me hai?",
+        "Tel taad lagane par paudha samagri aur 4 saal dekhbhal ke liye prati hectare sahayata milti hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Oil Palm Mission NMEO-OP is about what?",
+        "The post covers per-hectare assistance for planting material and 4 years of maintenance for oil palm, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "startup-india-seed-fund-sisfs": {
+    "hi": [
+      [
+        "Startup India Seed Fund SISFS kis baare me hai?",
+        "DPIIT manyata prapt naye startup ko incubator ke dwara grant aur nivesh milta tha, lekin naye aavedan band hain; vartaman sthiti official jaankari se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Startup India Seed Fund SISFS is about what?",
+        "The post covers DPIIT-recognised startups receiving grant and investment through incubators, with new applications closed; confirm current status from official information."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();
+
+/* SEO-FIX-RUN61 (29 Dec 2026): FAQ agla batch — bina-FAQ 25 posts par 3-3 FAQ hi+en. Tathya sirf post ke title/excerpt se. */
+(function () {
+  var F = {
+  "credit-guarantee-startups-cgss": {
+    "hi": [
+      [
+        "Startup Credit Guarantee CGSS kis baare me hai?",
+        "DPIIT manyata prapt startup ke rin par sarkar bank ko Rs 20 crore tak guarantee deti hai, jisse bina girvi rin aasan hota hai; patraata aur process post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Credit Guarantee for Startups CGSS is about what?",
+        "The post covers government guarantee up to Rs 20 crore on loans to DPIIT-recognised startups, making collateral-free borrowing easier, with eligibility and process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "msme-zed-certification": {
+    "hi": [
+      [
+        "MSME ZED Certification kis baare me hai?",
+        "Udyam panjikrit MSME ko quality-environment ZED certificate par micro ko 80%, small ko 60%, medium ko 50% subsidy milti hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "MSME ZED Certification is about what?",
+        "The post covers 80% (micro), 60% (small) and 50% (medium) subsidy on the ZED quality-environment certificate for Udyam-registered MSMEs, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "iec-import-export-code-dgft": {
+    "hi": [
+      [
+        "IEC Code DGFT kis baare me hai?",
+        "Aayat-niryaat ke liye IEC code DGFT portal par ANF-2A form se banta hai, sarkari fees Rs 500 hai; dastavej aur process post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "IEC Code DGFT is about what?",
+        "The post covers the IEC for import-export issued online on the DGFT portal through form ANF-2A for a government fee of Rs 500, documents and process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "company-llp-registration-mca": {
+    "hi": [
+      [
+        "Company Ya LLP Registration MCA kis baare me hai?",
+        "Private limited company SPICe+ form se aur LLP FiLLiP form se MCA portal par online panjikrit hoti hai; dastavej aur shulk post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Company or LLP Registration MCA is about what?",
+        "The post covers a private limited company incorporated through SPICe+ and an LLP through FiLLiP on the MCA portal, documents and fees."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "partnership-firm-registration-up": {
+    "hi": [
+      [
+        "UP Partnership Firm Registration kis baare me hai?",
+        "UP me sajhedari firm ka panjikaran Nivesh Mitra portal se Registrar, Firms Societies and Chits ke paas hota hai, fees Rs 5,000; process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Partnership Firm Registration in UP is about what?",
+        "The post covers partnership firm registration in UP through the Nivesh Mitra portal with the Registrar, Firms Societies and Chits, fee Rs 5,000, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "rent-agreement-registration-up": {
+    "hi": [
+      [
+        "UP Rent Agreement kis baare me hai?",
+        "UP me 12 mahine tak ke rent agreement ka registration vaikalpik hai, lekin stamp duty dena zaroori hai; niyam post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UP Rent Agreement is about what?",
+        "The post covers UP rent agreement rules: registration up to 12 months is optional, but stamp duty must be paid."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "succession-certificate-court": {
+    "hi": [
+      [
+        "Succession Certificate kis baare me hai?",
+        "Nominee na ho to mrityu ke baad bank jama, FD aur share lene ke liye jila adalat se succession certificate lena padta hai; process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Succession Certificate is about what?",
+        "The post covers the succession certificate from the district court needed without a nominee to claim bank deposits, FDs and shares after death, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "upsc-ese-engineering-services-bharti": {
+    "hi": [
+      [
+        "UPSC ESE Bharti kis baare me hai?",
+        "UPSC ESE se Civil, Mechanical, Electrical aur Electronics shakhaon me kendra sarkar ke engineer adhikari bante hain; yogyata aur fees post me hain, vartaman bharti sthiti official jaankari se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "UPSC ESE Recruitment is about what?",
+        "The post covers UPSC ESE recruiting engineering officers in Civil, Mechanical, Electrical and Electronics branches, eligibility and fee; confirm current recruitment status from official information."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "ssc-jht-hindi-translator-bharti": {
+    "hi": [
+      [
+        "SSC JHT Bharti kis baare me hai?",
+        "SSC Combined Hindi Translators pariksha se kendra sarkar me Hindi anuvaadak ke pad (Level 6 vetan) bharte hain; yogyata aur fees post me hain, vartaman bharti sthiti official jaankari se pakki karein."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "SSC JHT Recruitment is about what?",
+        "The post covers the SSC Combined Hindi Translators examination for Hindi translator posts (Level 6 pay) in the central government, eligibility and fee; confirm current status officially."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "nmms-national-means-merit-scholarship": {
+    "hi": [
+      [
+        "NMMS Scholarship kis baare me hai?",
+        "Sarkari school ke pratibhashali garib chhatra ko NMMS me kaksha 9 se 12 tak saal ke Rs 12,000 milte hain; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "NMMS Scholarship is about what?",
+        "The post covers meritorious students from poor families in government schools getting Rs 12,000 a year from Class 9 to 12 under NMMS, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "inspire-manak-award": {
+    "hi": [
+      [
+        "INSPIRE MANAK Award kis baare me hai?",
+        "Kaksha 6-12 ke school chhatra ke maulik vigyan idea chune jaane par model banane ke liye Rs 10,000 DBT milta hai; process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "INSPIRE MANAK Award is about what?",
+        "The post covers selected original science ideas of Class 6-12 school students getting Rs 10,000 by DBT to build a model, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-awas-urban-2": {
+    "hi": [
+      [
+        "PM Awas Yojana Urban 2.0 kis baare me hai?",
+        "Shehar ke patra parivaron ko PMAY-U 2.0 me ghar banane par Rs 2.5 lakh tak aur home loan par byaaj chhoot milti hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Awas Yojana Urban 2.0 is about what?",
+        "The post covers eligible city families getting up to Rs 2.5 lakh to build a house and interest subsidy on home loans under PMAY-U 2.0, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "amrut-2-mission": {
+    "hi": [
+      [
+        "AMRUT 2.0 Mission kis baare me hai?",
+        "AMRUT 2.0 me lagbhag 4,800 kasbon me nal ka paani aur 500 shehron me sewer suvidha ka lakshya hai; poori jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "AMRUT 2.0 Mission is about what?",
+        "The post covers AMRUT 2.0 targeting tap water in about 4,800 towns and sewerage in 500 cities."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "sainik-school-admission-aissee": {
+    "hi": [
+      [
+        "Sainik School Admission AISSEE kis baare me hai?",
+        "Sainik School me kaksha 6 aur 9 ke pravesh ke liye NTA AISSEE pariksha leta hai, ladke-ladkiyan dono patra hain; yogyata aur fees post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Sainik School Admission AISSEE is about what?",
+        "The post covers the NTA AISSEE entrance test for Class 6 and 9 admission to Sainik Schools, boys and girls both eligible, eligibility and fee."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-usha-uchchatar-shiksha": {
+    "hi": [
+      [
+        "PM-USHA Yojana kis baare me hai?",
+        "PM-USHA me rajya ke sarkari vishvavidyalaya/college ko buniyadi suvidha ke liye anudan milta hai, chhatra seedha aavedan nahi karta; jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM-USHA Scheme is about what?",
+        "The post covers PM-USHA grants to government state universities and colleges for infrastructure; students do not apply directly."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-cares-for-children": {
+    "hi": [
+      [
+        "PM CARES for Children kis baare me hai?",
+        "COVID me mata-pita khone wale patra bachche ko 23 saal par Rs 10 lakh, swasthya beema aur chhatravritti milti hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM CARES for Children is about what?",
+        "The post covers eligible children who lost parents to COVID getting Rs 10 lakh at 23, health insurance and scholarship support, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "msme-samadhaan-odr-portal": {
+    "hi": [
+      [
+        "MSME Samadhaan ODR Portal kis baare me hai?",
+        "Sookshm aur laghu udyam ka bhugtan atka ho to MSME ODR portal par online shikayat karke samadhan pa sakte hain; process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "MSME Samadhaan ODR Portal is about what?",
+        "The post covers micro and small enterprises filing online on the MSME ODR portal for delayed payment resolution, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "udyam-assist-platform": {
+    "hi": [
+      [
+        "Udyam Assist Platform kis baare me hai?",
+        "Bina PAN ya GST wale anaupcharik sookshm udyam ko Udyam Assist Certificate milta hai, jo prathmikta kshetra loan me Udyam ke barabar mana jata hai; process post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Udyam Assist Platform is about what?",
+        "The post covers informal micro enterprises without PAN or GST getting an Udyam Assist Certificate, treated at par with Udyam for priority sector lending, and the process."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "animal-husbandry-infrastructure-fund": {
+    "hi": [
+      [
+        "AHIDF Pashupalan Fund kis baare me hai?",
+        "Dairy, pashu aahar aur meat processing pariyojnaon ke term loan par AHIDF me 3% byaaj chhoot aur 8 saal me chukauti milti hai; patraata post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "AHIDF Animal Husbandry Fund is about what?",
+        "The post covers 3% interest subvention on term loans for dairy, animal feed and meat processing projects under AHIDF, repayable in 8 years, and eligibility."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-kisan-sampada-yojana": {
+    "hi": [
+      [
+        "PM Kisan Sampada Yojana kis baare me hai?",
+        "Khadya prasanskaran pariyojnaon par aam taur par 35% aur kathin kshetra/SC-ST/FPO ko 50% tak anudan milta hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM Kisan Sampada Yojana is about what?",
+        "The post covers generally 35% grant for food processing projects, up to 50% in difficult areas and for SC/ST/FPOs, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "pm-mitra-textile-park": {
+    "hi": [
+      [
+        "PM MITRA Textile Park kis baare me hai?",
+        "PM MITRA ke 7 textile park me kapda ikai lagane par protsahan aur hazaron rozgar ka lakshya hai, Lucknow me bhi park hai; jaankari post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "PM MITRA Textile Parks is about what?",
+        "The post covers the 7 PM MITRA textile parks offering incentives for textile units and large employment, one park in Lucknow."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "samarth-textile-training": {
+    "hi": [
+      [
+        "Samarth Yojana kis baare me hai?",
+        "Samarth me kapda kshetra ke kaam ke liye NSQF aadharit muft prashikshan milta hai, March 2027 tak vistarit hai; patraata aur aavedan post me hain."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Samarth Scheme is about what?",
+        "The post covers NSQF-aligned free training for textile sector jobs under Samarth, extended till March 2027, eligibility and application."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "national-handloom-development-programme": {
+    "hi": [
+      [
+        "Rashtriya Hathkargha Vikas Karyakram kis baare me hai?",
+        "Hathkargha bunkaron ko kargha sahayata, 60 saal ke baad Rs 8,000 mahina pension aur bachcho ko chhatravritti tak milti hai; patraata post me hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "National Handloom Development Programme is about what?",
+        "The post covers handloom weavers getting loom assistance, Rs 8,000 a month pension after 60 and scholarships for children, and eligibility."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "khadi-gramodyog-vikas-yojana": {
+    "hi": [
+      [
+        "Khadi Gramodyog Vikas Yojana kis baare me hai?",
+        "Khadi sansthanon ko MMDA subsidy (khadi par 35% tak) aur karigaron ko karyashala sahayata milti hai; gramodyog me prashikshan aur toolkit bhi hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Khadi Gramodyog Vikas Yojana is about what?",
+        "The post covers khadi institutions getting MMDA subsidy (up to 35% on khadi) and artisans workshed help; gramodyog covers training and toolkits."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  },
+  "coir-vikas-yojana": {
+    "hi": [
+      [
+        "Coir Vikas Yojana kis baare me hai?",
+        "Coir Vikas Yojana 2030-31 tak jaari hai; nariyal resha karigaron ko mahila prashikshan, kaushal, bazaar aur buniyadi sahayata milti hai."
+      ],
+      [
+        "Dastavej aur process kahan samjhein?",
+        "Dastavej aur poora process post me hai; shulk, antim tareekh aur vartaman niyam official portal ya sambandhit vibhag se pakke karein."
+      ],
+      [
+        "Galti se kaise bachein?",
+        "Naam, janm tithi aur pata dastavej se milakar bharein, aur kisi anjaan vyakti ko OTP, PIN ya dastavej na dein."
+      ]
+    ],
+    "en": [
+      [
+        "Coir Vikas Yojana is about what?",
+        "The post covers Coir Vikas Yojana continuing till 2030-31 with women's training, skills, marketing and infrastructure support for coir artisans."
+      ],
+      [
+        "Where do I check documents and process?",
+        "Documents and the full process are in this post; confirm fees, last date and current rules from the official portal or concerned department."
+      ],
+      [
+        "How do I avoid mistakes?",
+        "Fill name, date of birth and address exactly as in documents, and never share OTP, PIN or documents with an unknown person."
+      ]
+    ]
+  }
+};
+  window.SITE_POSTS.forEach(function (p) { if (!F[p.id]) return;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.hiFaq = (p.meta.seo.hiFaq || []).concat(F[p.id].hi);
+    p.meta.seo.enFaq = (p.meta.seo.enFaq || []).concat(F[p.id].en); });
+})();

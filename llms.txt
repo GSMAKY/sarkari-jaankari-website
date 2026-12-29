@@ -1,0 +1,32 @@
+# Sarkari Jaankari
+
+> Hindi me sarkari yojana, naukri bharti, dastavej aur loan ki jaankari dene wali website. Har post me aavedan ke steps, dastavej aur aadhikarik website ka link diya jata hai. Ye koi sarkari website nahi hai; aavedan hamesha sambandhit vibhag ki aadhikarik website par hi karein aur taaza jaankari wahi se verify karein.
+
+## Mukhya panne
+
+- [Home](https://sarkarijaankari.vercel.app/): Sabhi posts, khoj aur category
+- [Yojana](https://sarkarijaankari.vercel.app/category/yojana): Sarkari yojanaon ki jaankari
+- [Naukri](https://sarkarijaankari.vercel.app/category/naukri): Bharti aur naukri ki jaankari
+- [Dastavej](https://sarkarijaankari.vercel.app/category/documents): Aadhaar, PAN, ration card jaise dastavej
+- [Finance](https://sarkarijaankari.vercel.app/category/finance): Loan aur bank sambandhit jaankari
+- [Shiksha](https://sarkarijaankari.vercel.app/category/shiksha): Shiksha aur chhatravritti
+- [Mahila](https://sarkarijaankari.vercel.app/category/mahila): Mahilaon ke liye yojanaein
+- [Kisan](https://sarkarijaankari.vercel.app/category/kisan): Kisanon ke liye yojanaein
+- [Muft Tools](https://sarkarijaankari.vercel.app/tools): Roz ke kaam ke muft online tools
+
+## Lokpriya posts
+
+- [PM Kisan Samman Nidhi](https://sarkarijaankari.vercel.app/post/pm-kisan-samman-nidhi)
+- [Ayushman Bharat Card](https://sarkarijaankari.vercel.app/post/ayushman-bharat-card)
+- [Ration Card UP](https://sarkarijaankari.vercel.app/post/ration-card-up)
+- [Aadhaar Update](https://sarkarijaankari.vercel.app/post/aadhaar-update)
+- [PAN Card Banayein](https://sarkarijaankari.vercel.app/post/pan-card-banayein)
+- [UP Police SI Bharti](https://sarkarijaankari.vercel.app/post/up-police-si-bharti)
+
+## Site jaankari
+
+- [About](https://sarkarijaankari.vercel.app/about)
+- [Contact](https://sarkarijaankari.vercel.app/contact): Sampark ke liye
+- [Privacy Policy](https://sarkarijaankari.vercel.app/privacy-policy)
+- [Disclaimer](https://sarkarijaankari.vercel.app/disclaimer)
+- [Sitemap](https://sarkarijaankari.vercel.app/sitemap.xml): Sabhi posts ki poori suchi
