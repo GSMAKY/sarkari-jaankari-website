@@ -94,7 +94,7 @@ function page(shell, { title, desc, canonical, type, jsonLd, mainHtml, robots, a
   );
   html = html.replace(
     /<meta name="robots" content="[^"]*">/,
-    `<meta name="robots" content="${esc(robots || "index, follow")}">`
+    `<meta name="robots" content="${esc(robots || "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1")}">`
   );
   html = html.replace(
     /<link rel="canonical" href="[^"]*">/,

@@ -764,7 +764,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo89", "/posts2.js?v=20261230-seo89", "/posts3.js?v=20261230-seo89"];
+  const files = ["/posts1.js?v=20261230-seo90", "/posts2.js?v=20261230-seo90", "/posts3.js?v=20261230-seo90"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -794,7 +794,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo89";
+  s.src = "/tools.js?v=20261230-seo90";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -1566,7 +1566,7 @@ function route() {
   setMeta0('meta[property="og:url"]', "https://sarkarijaankari.vercel.app/");
   setMeta0('meta[name="twitter:title"]', "Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़");
   setMeta0('meta[name="twitter:description"]', t().heroSub);
-  setRobotsMeta("index, follow");
+  setRobotsMeta("index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1");
   const canon0 = document.querySelector('link[rel="canonical"]');
   if (canon0) canon0.setAttribute("href", "https://sarkarijaankari.vercel.app/");
   const pathParts = location.pathname.replace(/^\//, "").replace(/\/$/, "").split("/").filter(Boolean);
