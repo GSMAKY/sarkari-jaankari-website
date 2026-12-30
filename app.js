@@ -541,7 +541,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo78", "/posts2.js?v=20261230-seo78", "/posts3.js?v=20261230-seo78"];
+  const files = ["/posts1.js?v=20261230-seo79", "/posts2.js?v=20261230-seo79", "/posts3.js?v=20261230-seo79"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -571,7 +571,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo78";
+  s.src = "/tools.js?v=20261230-seo79";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");

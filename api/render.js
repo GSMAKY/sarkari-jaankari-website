@@ -670,6 +670,40 @@ async function renderStaticPage(id, host) {
   return page(shell, { title: pg.hiTitle, desc: pg.hiDesc, canonical, type: "website", jsonLd, mainHtml });
 }
 
+// Run 72 (30 Dec 2026): soft-404 sudhaar. Pehle na-maujood post/category
+// par bhi 200 + homepage canonical + index,follow milta tha — Google ke
+// liye har galat URL homepage ki copy jaisa tha. Ab sahi 404 status,
+// noindex,follow, bina canonical ke madadgaar page milta hai. Shell ke
+// scripts bane rehte hain, isliye browser me app.js chalta rehta hai
+// (Supabase-only admin post user ko dikhti rahegi, crawler ko 404 milega
+// — aisi post sitemap me hoti bhi nahi).
+function notFoundHtml(shell) {
+  let html = shell;
+  html = html.replace(/<title>[\s\S]*?<\/title>/, "<title>Page nahi mila — Sarkari Jankari</title>");
+  html = html.replace(
+    /<meta name="description" content="[^"]*">/,
+    '<meta name="description" content="Ye page nahi mila. Sarkari yojana, naukri, dastavej aur loan jaankari ke liye homepage ya category dekhein.">'
+  );
+  html = html.replace(
+    /<meta name="robots" content="[^"]*">/,
+    '<meta name="robots" content="noindex, follow">'
+  );
+  html = html.replace(/\s*<link rel="canonical" href="[^"]*">/, "");
+  html = html.replace(/\s*<meta property="og:url" content="[^"]*">/, "");
+  html = html.replace(
+    /<main id="app" class="container" tabindex="-1">[\s\S]*?<\/main>/,
+    '<main id="app" class="container" tabindex="-1">' +
+      "<article><h1>Page nahi mila</h1>" +
+      "<p>Aap jis page ko khoj rahe hain woh nahi mila — link purana ya galat ho sakta hai.</p>" +
+      '<p><a href="/">Homepage</a> · <a href="/category/yojana">सरकारी योजना</a> · ' +
+      '<a href="/category/naukri">नौकरी / भर्ती</a> · <a href="/category/documents">दस्तावेज़</a> · ' +
+      '<a href="/category/finance">लोन / वित्त</a> · <a href="/category/shiksha">शिक्षा / छात्रवृत्ति</a> · ' +
+      '<a href="/category/mahila">महिला योजना</a> · <a href="/category/kisan">किसान योजना</a> · ' +
+      '<a href="/tools">मुफ़्त टूल्स</a></p></article></main>'
+  );
+  return html;
+}
+
 module.exports = async (req, res) => {
   const host = req.headers && req.headers.host;
   try {
@@ -680,8 +714,13 @@ module.exports = async (req, res) => {
     else if (type === "category") html = await renderCategory(url.searchParams.get("id") || "", host);
     else if (type === "tools") html = await renderTools(host);
     else if (type === "page") html = await renderStaticPage(url.searchParams.get("id") || "", host);
-    if (!html) html = (await load(host)).shell; // SPA shell — app.js route sambhalega.
     res.setHeader("Content-Type", "text/html; charset=utf-8");
+    if (!html && (type === "post" || type === "category" || type === "page")) {
+      res.setHeader("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
+      res.status(404).send(notFoundHtml((await load(host)).shell));
+      return;
+    }
+    if (!html) html = (await load(host)).shell; // SPA shell — app.js route sambhalega.
     res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
     res.status(200).send(html);
   } catch (e) {
