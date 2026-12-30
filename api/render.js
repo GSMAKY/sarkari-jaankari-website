@@ -205,7 +205,7 @@ async function renderPost(slug, host) {
         description: desc,
         inLanguage: "hi",
         datePublished: post.date,
-        dateModified: (post.meta && post.meta.lastVerified) || post.date,
+        dateModified: [post.date, post.meta && post.meta.lastVerified, seo.verified].filter(Boolean).sort().pop(),
         mainEntityOfPage: canonical,
         author: { "@type": "Organization", name: "Sarkari Jaankari", url: SITE + "/" },
         publisher: { "@id": SITE + "/#org" },
