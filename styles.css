@@ -1029,3 +1029,17 @@ body.dark .post-toc-title{color:var(--primary)}
 .faq-toggle-row{margin:0 0 12px}
 .faq-toggle{min-height:44px;cursor:pointer}
 @media print{.post-toc,.faq-toggle-row{display:none !important}}
+
+/* ---- Website team 30 Dec 2026 (06:07): zyada contrast + Windows high-contrast (Accessibility) ---- */
+@media (prefers-contrast:more){
+  :root{--muted:#33465f;--border:rgba(20,33,61,.55)}
+  body.dark{--muted:#d3e2f2;--border:rgba(190,220,250,.65)}
+  a{text-decoration:underline}
+  .post-toc,.search-box{border-width:2px}
+}
+@media (forced-colors:active){
+  #readProgressBar{background:Highlight}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid Highlight;outline-offset:2px}
+  [aria-current="true"],[aria-current="page"]{outline:2px solid Highlight;outline-offset:2px}
+  .search-box .search-clear{color:ButtonText}
+}

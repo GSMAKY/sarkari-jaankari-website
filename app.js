@@ -420,7 +420,7 @@ function renderHome(activeCat) {
         </select>
       </label>
       <form class="search-box home-search" id="heroSearch">
-        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="${esc(t().searchBtn)}" enterkeyhint="search" autocomplete="off">
+        <input id="heroSearchInput" type="search" placeholder="${esc(t().searchPh)}" aria-label="${esc(t().searchBtn)}" enterkeyhint="search" autocomplete="off" aria-keyshortcuts="/">
         <button type="button" class="search-clear" id="heroSearchClear" aria-label="${esc(t().clearSearch)}" title="${esc(t().clearSearch)}" hidden>×</button>
         <button type="submit">🔍 ${esc(t().searchBtn)}</button>
       </form>
@@ -541,7 +541,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo79", "/posts2.js?v=20261230-seo79", "/posts3.js?v=20261230-seo79"];
+  const files = ["/posts1.js?v=20261230-seo81", "/posts2.js?v=20261230-seo81", "/posts3.js?v=20261230-seo81"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -571,7 +571,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo79";
+  s.src = "/tools.js?v=20261230-seo81";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -834,6 +834,7 @@ function bindSearchClear(inputSel, btnSel) {
   if (!inp || !btn) return;
   const sync = () => { btn.hidden = !inp.value; };
   inp.addEventListener("input", sync);
+  inp.addEventListener("keydown", e => { if (e.key === "Escape" && inp.value) { e.preventDefault(); inp.value = ""; sync(); } });
   btn.addEventListener("click", () => { inp.value = ""; sync(); inp.focus(); });
   sync();
 }
@@ -986,7 +987,7 @@ function renderPost(id) {
         return rows.length ? `<h3 class="table-heading">🏛️ ${esc(at("schemeInfo"))}</h3>
         <table class="info-table"><tbody>${rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table>` : ""; })()}
       ${p.meta && safeUrl(p.meta.image) ? `<p><img src="${esc(safeUrl(p.meta.image))}" alt="${esc(p.title[lang])}" loading="lazy" style="max-width:100%;border-radius:14px"></p>` : ""}
-      ${p.meta && p.meta.lastVerified ? `<p class="muted">✔️ ${esc(at("lastVerified"))}: ${esc(fmtDate(p.meta.lastVerified))}</p>` : ""}
+      ${(() => { const vd = (p.meta && (p.meta.lastVerified || (p.meta.seo && p.meta.seo.verified))) || ""; return vd ? `<p class="muted">✔️ ${esc(at("lastVerified"))}: ${esc(fmtDate(vd))}</p>` : ""; })()}
       ${(() => { const faq = (p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq)) || [];
         return faq.length ? `<h2 class="section-title">${lang === "hi" ? "अक्सर पूछे जाने वाले सवाल" : "Frequently asked questions"}</h2>
         ${faq.length >= 2 ? `<p class="faq-toggle-row"><button type="button" class="btn faq-toggle" id="faqToggle" aria-expanded="false">${esc(t().faqOpenAll)}</button></p>` : ""}
@@ -1081,7 +1082,7 @@ function renderPost(id) {
     "@graph": [
       { "@type": "Article",
         headline: p.title[lang], description: p.excerpt[lang],
-        datePublished: p.date, dateModified: (p.meta && p.meta.lastVerified) || p.date,
+        datePublished: p.date, dateModified: [p.date, p.meta && p.meta.lastVerified, p.meta && p.meta.seo && p.meta.seo.verified].filter(Boolean).sort().pop(),
         inLanguage: lang === "hi" ? "hi" : "en",
         mainEntityOfPage: url, url: url,
         keywords: (p.tags || []).join(", "),
@@ -2173,7 +2174,7 @@ function renderCcSeo(main, posts) {
     if (!p.official || !p.official.url) list.push(at("missingOfficial"));
     if (!p.excerpt.hi || !p.excerpt.en) list.push(at("missingExcerpt"));
     if ((p.title.hi || "").length > 90 || (p.title.en || "").length > 90) list.push(at("longTitle"));
-    if (!(p.meta && p.meta.lastVerified)) list.push(at("noVerified"));
+    if (!(p.meta && (p.meta.lastVerified || (p.meta.seo && p.meta.seo.verified)))) list.push(at("noVerified"));
     if (list.length) issues.push({ p, list });
   });
   main.innerHTML = `<h2>🔍 ${esc(at("seo"))}</h2>
