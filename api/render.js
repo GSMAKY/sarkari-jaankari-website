@@ -85,12 +85,16 @@ function trimTitle(s, max) {
   return (sp > 35 ? cut.slice(0, sp) : cut).replace(/[,;:—-]+$/, "").trim();
 }
 
-function page(shell, { title, desc, canonical, type, jsonLd, mainHtml }) {
+function page(shell, { title, desc, canonical, type, jsonLd, mainHtml, robots }) {
   let html = shell;
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
   html = html.replace(
     /<meta name="description" content="[^"]*">/,
     `<meta name="description" content="${esc(desc)}">`
+  );
+  html = html.replace(
+    /<meta name="robots" content="[^"]*">/,
+    `<meta name="robots" content="${esc(robots || "index, follow")}">`
   );
   html = html.replace(
     /<link rel="canonical" href="[^"]*">/,
@@ -907,6 +911,91 @@ async function renderStaticPage(id, host) {
   return page(shell, { title: pg.hiTitle, desc: pg.hiDesc, canonical, type: "website", jsonLd, mainHtml });
 }
 
+
+// Run 76 (30 Dec 2026): Search + Saved prerender. /search landing
+// indexable hai (lokpriya vishay/category/FAQ ke saath); /search?q=
+// parinaam noindex,follow hai kyunki andar ki khoj ke parinaam
+// index karna duplicate/patle page banata hai. /saved sirf is
+// device ki list hai, isliye noindex aur sitemap me nahi.
+const SEARCH_POPULAR = [
+  ["pm-kisan-samman-nidhi", "PM Kisan Samman Nidhi — status aur eKYC"],
+  ["ayushman-bharat-card", "Ayushman Card — patra kaise check karein"],
+  ["aadhaar-update", "Aadhaar Update — naam, pata, mobile"],
+  ["pan-card-banayein", "PAN Card — Instant e-PAN aur aavedan"],
+  ["ration-card-up", "Ration Card UP — naya card aur naam jodna"],
+  ["up-police-si-bharti", "UP Police SI Bharti — form aur yogyata"],
+  ["up-scholarship", "UP Scholarship — aavedan aur dastavej"],
+  ["pm-awas-yojana", "PM Awas Yojana — ghar banane me madad"],
+];
+const SEARCH_FAQ = [
+  ["Khoj me kya likhein?", "Yojana, bharti ya dastavej ka naam likhein — jaise PM Kisan, Ayushman, Aadhaar update, ration card. Hindi ya English, dono me khoj sakte hain."],
+  ["Khoj me sahi jaankari na mile to kya karein?", "Shabd chhota karke dobara khojein, ya upar category (Yojana, Naukri, Dastavej, Finance, Shiksha, Mahila, Kisan) se apna vishay chunein. Rajyavar jaankari ke liye /state page bhi hai."],
+  ["Kya aavedan is website se hota hai?", "Nahi. Ye website sirf jaankari deti hai. Har post me sambandhit vibhag ke official portal ka link diya hai — aavedan, shulk aur antim tithi ki pushti wahi se karein."],
+];
+function searchLinksHtml() {
+  return "<h2>Lokpriya vishay</h2><ul>" +
+    SEARCH_POPULAR.map((x) => '<li><a href="/post/' + x[0] + '">' + esc(x[1]) + "</a></li>").join("") +
+    "</ul><p>Category se dekhein: " +
+    '<a href="/category/yojana">सरकारी योजना</a> · <a href="/category/naukri">नौकरी / भर्ती</a> · ' +
+    '<a href="/category/documents">दस्तावेज़</a> · <a href="/category/finance">लोन / वित्त</a> · ' +
+    '<a href="/category/shiksha">शिक्षा / छात्रवृत्ति</a> · <a href="/category/mahila">महिला योजना</a> · ' +
+    '<a href="/category/kisan">किसान योजना</a> · <a href="/state">राज्यवार जानकारी</a> · ' +
+    '<a href="/job-alert">नौकरी अलर्ट</a> · <a href="/tools">मुफ़्त टूल्स</a></p>';
+}
+async function renderSearchPage(q, host) {
+  const { shell } = await load(host);
+  const query = String(q || "").trim().slice(0, 80);
+  const canonical = SITE + "/search";
+  if (!query) {
+    const title = "खोजें (Search) — Sarkari Jankari";
+    const desc = "Sarkari yojana, naukri bharti, Aadhaar, PAN, ration card aur scholarship ki jaankari khojein — Hindi ya English me, har post me official portal link ke saath.";
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@graph": [
+        { "@type": "WebPage", name: title, description: desc, url: canonical, inLanguage: ["hi", "en"],
+          isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+        { "@type": "BreadcrumbList", itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+          { "@type": "ListItem", position: 2, name: "खोजें", item: canonical } ] },
+        { "@type": "FAQPage", mainEntity: SEARCH_FAQ.map((f) => ({
+          "@type": "Question", name: f[0],
+          acceptedAnswer: { "@type": "Answer", text: f[1] } })) },
+      ],
+    };
+    const mainHtml =
+      '<nav aria-label="breadcrumb"><p><a href="/">Home</a> › खोजें</p></nav>' +
+      "<article><h1>जानकारी खोजें</h1>" +
+      "<p>Sarkari yojana, naukri bharti, dastavej (Aadhaar, PAN, ration card), scholarship aur loan jaankari — vishay ka naam Hindi ya English me likhkar khojein. Har post me aavedan ke steps, dastavej aur official portal ka link milta hai.</p>" +
+      '<form action="/search" method="get" role="search"><label>खोजें <input type="search" name="q" placeholder="PM Kisan, Aadhaar, नौकरी…"></label> <button type="submit">खोजें</button></form>' +
+      searchLinksHtml() +
+      "<h2>अक्सर पूछे जाने वाले सवाल</h2>" +
+      SEARCH_FAQ.map((f) => "<h3>" + esc(f[0]) + "</h3><p>" + esc(f[1]) + "</p>").join("") +
+      "<hr><h2>Search (English)</h2><p>Search government schemes, job recruitments, documents (Aadhaar, PAN, ration card), scholarships and finance guidance in Hindi or English. Every post links to the official portal — always confirm fees and last dates there.</p></article>";
+    return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
+  }
+  const title = "\"" + query + "\" khoj — Sarkari Jankari";
+  const desc = "Sarkari Jankari par khoj ke parinaam — yojana, naukri, dastavej aur scholarship ki jaankari official portal link ke saath.";
+  const mainHtml =
+    '<nav aria-label="breadcrumb"><p><a href="/">Home</a> › <a href="/search">खोजें</a></p></nav>' +
+    "<article><h1>\"" + esc(query) + "\" — khoj parinaam</h1>" +
+    "<p>Is vishay se judi jaankari neeche dikhegi. Sahi post na mile to shabd chhota karke dobara khojein ya lokpriya vishayon se chunein.</p>" +
+    '<form action="/search" method="get" role="search"><label>खोजें <input type="search" name="q" value="' + esc(query) + '"></label> <button type="submit">खोजें</button></form>' +
+    searchLinksHtml() +
+    "</article>";
+  return page(shell, { title, desc, canonical, type: "website", jsonLd: null, mainHtml, robots: "noindex, follow" });
+}
+async function renderSavedPage(host) {
+  const { shell } = await load(host);
+  const title = "सेव की हुई जानकारी (Saved) — Sarkari Jankari";
+  const desc = "Aapki save ki hui sarkari jaankari — ye list sirf is device ke browser me rehti hai.";
+  const canonical = SITE + "/saved";
+  const mainHtml =
+    '<nav aria-label="breadcrumb"><p><a href="/">Home</a> › सेव की हुई</p></nav>' +
+    "<article><h1>सेव की हुई जानकारी</h1>" +
+    "<p>Kisi post par ☆ सेव करें dabane se woh jaankari yahan dikhti hai. Ye list sirf is device ke browser me save hoti hai — hamare server par nahi jati, aur dusre phone/computer par nahi dikhegi.</p>" +
+    '<p><a href="/search">जानकारी खोजें</a> · <a href="/category/yojana">सरकारी योजना</a> · <a href="/category/naukri">नौकरी / भर्ती</a> · <a href="/category/documents">दस्तावेज़</a> · <a href="/tools">मुफ़्त टूल्स</a></p></article>';
+  return page(shell, { title, desc, canonical, type: "website", jsonLd: null, mainHtml, robots: "noindex, follow" });
+}
 // Run 72 (30 Dec 2026): soft-404 sudhaar. Pehle na-maujood post/category
 // par bhi 200 + homepage canonical + index,follow milta tha — Google ke
 // liye har galat URL homepage ki copy jaisa tha. Ab sahi 404 status,
@@ -955,6 +1044,8 @@ module.exports = async (req, res) => {
     else if (type === "job-alert-index") html = await renderJobAlertIndex(host);
     else if (type === "job-alert") html = await renderJobAlert(url.searchParams.get("id") || "", host);
     else if (type === "page") html = await renderStaticPage(url.searchParams.get("id") || "", host);
+    else if (type === "search") html = await renderSearchPage(url.searchParams.get("q") || "", host);
+    else if (type === "saved") html = await renderSavedPage(host);
     res.setHeader("Content-Type", "text/html; charset=utf-8");
     if (!html && (type === "post" || type === "category" || type === "page" || type === "state" || type === "job-alert")) {
       res.setHeader("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");

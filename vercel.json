@@ -70,6 +70,14 @@
       "destination": "/api/render?type=job-alert&id=:id"
     },
     {
+      "source": "/search",
+      "destination": "/api/render?type=search"
+    },
+    {
+      "source": "/saved",
+      "destination": "/api/render?type=saved"
+    },
+    {
       "source": "/tools",
       "destination": "/api/render?type=tools"
     },

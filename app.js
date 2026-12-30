@@ -286,7 +286,7 @@ function rememberSearch(q) {
 }
 function searchChipsHtml() {
   const recent = recentSearches();
-  const chip = q => `<a class="tag-chip" href="#/search/${encodeURIComponent(q)}">${esc(q)}</a>`;
+  const chip = q => `<a class="tag-chip" href="/search?q=${encodeURIComponent(q)}">${esc(q)}</a>`;
   return `<div class="search-help">
     ${recent.length ? `<p class="search-help-row"><b>${esc(t().recentSearches)}:</b> ${recent.map(chip).join(" ")}
       <button type="button" class="linklike clear-recent" id="clearRecent">${esc(t().clearRecent)}</button></p>` : ""}
@@ -484,7 +484,7 @@ function renderHome(activeCat) {
   $("#heroSearch").addEventListener("submit", e => {
     e.preventDefault();
     const q = $("#heroSearchInput").value.trim();
-    if (q) location.hash = "#/search/" + encodeURIComponent(q);
+    if (q) { history.pushState(null, "", "/search?q=" + encodeURIComponent(q)); route(); }
   });
   bindChips();
   bindBookmarks();
@@ -710,7 +710,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo82", "/posts2.js?v=20261230-seo82", "/posts3.js?v=20261230-seo82"];
+  const files = ["/posts1.js?v=20261230-seo84", "/posts2.js?v=20261230-seo84", "/posts3.js?v=20261230-seo84"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -740,7 +740,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo82";
+  s.src = "/tools.js?v=20261230-seo84";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -829,7 +829,7 @@ function bindBookmarks(root) {
       btn.classList.toggle("saved", saved);
       btn.setAttribute("aria-pressed", saved ? "true" : "false");
       btn.textContent = saved ? "★ " + t().savedBtn : "☆ " + t().save;
-      if (location.hash === "#/saved" && !saved) route();
+      if ((location.pathname === "/saved" || location.hash === "#/saved") && !saved) route();
     });
   });
   document.querySelectorAll("[data-show-more]").forEach(btn => {
@@ -1008,7 +1008,42 @@ function bindSearchClear(inputSel, btnSel) {
   sync();
 }
 
+function setRobotsMeta(val) {
+  const el = document.querySelector('meta[name="robots"]');
+  if (el) el.setAttribute("content", val);
+}
+function renderSearchLanding() {
+  ensureExtraPosts();
+  const popularIds = ["pm-kisan-samman-nidhi", "ayushman-bharat-card", "aadhaar-update", "pan-card-banayein", "ration-card-up", "up-police-si-bharti", "up-scholarship", "pm-awas-yojana"];
+  const popular = popularIds.map(id => postById(id)).filter(Boolean);
+  $("#app").innerHTML = `
+    <a class="back-link" href="/">${esc(t().back)}</a>
+    <h2 class="section-title">🔍 ${lang === "hi" ? "जानकारी खोजें" : "Search information"}</h2>
+    <p class="muted state-sub">${lang === "hi" ? "Yojana, bharti ya dastavej ka naam Hindi ya English me likhkar khojein — har post me official portal ka link milta hai." : "Search schemes, recruitments or documents in Hindi or English — every post links to the official portal."}</p>
+    <form class="search-box search-refine" id="refineSearch" role="search">
+      <input id="refineSearchInput" type="search" placeholder="${esc(t().searchPh)}"
+        aria-label="${esc(t().searchAgain)}" enterkeyhint="search" autocomplete="off">
+      <button type="button" class="search-clear" id="refineSearchClear" aria-label="${esc(t().clearSearch)}" title="${esc(t().clearSearch)}" hidden>×</button>
+      <button type="submit">🔍 ${esc(t().searchBtn)}</button>
+    </form>
+    ${searchChipsHtml()}
+    <h2 class="section-title">${lang === "hi" ? "लोकप्रिय विषय" : "Popular topics"}</h2>
+    ${grid(popular)}
+    <p class="search-help-row">${cats().map(c => `<a class="tag-chip" href="/category/${esc(c.id)}">${esc(c.icon + " " + c[lang])}</a>`).join(" ")}</p>`;
+  bindBookmarks();
+  bindSearchHelp();
+  bindSearchClear("#refineSearchInput", "#refineSearchClear");
+  $("#refineSearch").addEventListener("submit", e => {
+    e.preventDefault();
+    const nq = $("#refineSearchInput").value.trim();
+    if (nq) { history.pushState(null, "", "/search?q=" + encodeURIComponent(nq)); route(); }
+  });
+  document.title = (lang === "hi" ? "खोजें (Search)" : "Search") + " — Sarkari Jankari";
+  const canon = document.querySelector('link[rel="canonical"]');
+  if (canon) canon.setAttribute("href", "https://sarkarijaankari.vercel.app/search");
+}
 function renderSearch(q) {
+  if (!String(q || "").trim()) { renderSearchLanding(); return; }
   ensureExtraPosts();
   rememberSearch(q);
   const results = searchPosts(q);
@@ -1029,9 +1064,12 @@ function renderSearch(q) {
   $("#refineSearch").addEventListener("submit", e => {
     e.preventDefault();
     const nq = $("#refineSearchInput").value.trim();
-    if (nq && nq !== q) location.hash = "#/search/" + encodeURIComponent(nq);
+    if (nq && nq !== q) { history.pushState(null, "", "/search?q=" + encodeURIComponent(nq)); route(); }
   });
   document.title = q + " — Sarkari Jankari";
+  setRobotsMeta("noindex, follow");
+  const canon = document.querySelector('link[rel="canonical"]');
+  if (canon) canon.setAttribute("href", "https://sarkarijaankari.vercel.app/search");
 }
 
 function renderSaved() {
@@ -1050,6 +1088,9 @@ function renderSaved() {
     if (window.confirm(t().clearSavedConfirm)) { store.set("bookmarks", []); route(); }
   });
   document.title = t().saved + " — Sarkari Jankari";
+  setRobotsMeta("noindex, follow");
+  const canon = document.querySelector('link[rel="canonical"]');
+  if (canon) canon.setAttribute("href", "https://sarkarijaankari.vercel.app/saved");
 }
 
 function renderPost(id) {
@@ -1170,7 +1211,7 @@ function renderPost(id) {
         <button type="button" class="btn" id="printBtn">🖨️ ${esc(t().print)}</button>
         <button type="button" class="btn" id="listenBtn" aria-pressed="false" title="${esc(t().listenNote)}">🔊 ${esc(t().listen)}</button>
       </div>
-      ${(p.tags || []).length ? `<p class="tag-row"><b>${lang === "hi" ? "संबंधित खोज" : "Related searches"}:</b> ${(p.tags || []).slice(0, 8).map(tg => `<a class="tag-chip" href="#/search/${encodeURIComponent(tg)}">${esc(tg)}</a>`).join(" ")}</p>` : ""}
+      ${(p.tags || []).length ? `<p class="tag-row"><b>${lang === "hi" ? "संबंधित खोज" : "Related searches"}:</b> ${(p.tags || []).slice(0, 8).map(tg => `<a class="tag-chip" href="/search?q=${encodeURIComponent(tg)}">${esc(tg)}</a>`).join(" ")}</p>` : ""}
     </article>
     ${related.length ? `<h2 class="section-title">${esc(t().related)}</h2>${grid(related)}` : ""}`;
   bindBookmarks();
@@ -1453,17 +1494,18 @@ function route() {
   setMeta0('meta[property="og:url"]', "https://sarkarijaankari.vercel.app/");
   setMeta0('meta[name="twitter:title"]', "Sarkari Jankari — सरकारी योजना, नौकरी और दस्तावेज़");
   setMeta0('meta[name="twitter:description"]', t().heroSub);
+  setRobotsMeta("index, follow");
   const canon0 = document.querySelector('link[rel="canonical"]');
   if (canon0) canon0.setAttribute("href", "https://sarkarijaankari.vercel.app/");
   const pathParts = location.pathname.replace(/^\//, "").replace(/\/$/, "").split("/").filter(Boolean);
-  const cleanRoute = (pathParts[0] === "post" || pathParts[0] === "category" || pathParts[0] === "tools" || pathParts[0] === "state" || pathParts[0] === "job-alert" || STATIC_PAGE_IDS.includes(pathParts[0])) ? pathParts : null;
+  const cleanRoute = (pathParts[0] === "post" || pathParts[0] === "category" || pathParts[0] === "tools" || pathParts[0] === "state" || pathParts[0] === "job-alert" || pathParts[0] === "search" || pathParts[0] === "saved" || STATIC_PAGE_IDS.includes(pathParts[0])) ? pathParts : null;
   const hashParts = hash.replace(/^#\//, "").split("/");
   const parts = (hash.length > 2 ? hashParts : (cleanRoute || hashParts));
   const oldLd = document.getElementById("postLd");
   if (oldLd && parts[0] !== "post" && parts[0] !== "category" && parts[0] !== "state" && parts[0] !== "job-alert") oldLd.remove();
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
-  else if (parts[0] === "search" && parts[1]) renderSearch(decodeURIComponent(parts.slice(1).join("/")));
+  else if (parts[0] === "search") renderSearch(parts[1] ? decodeURIComponent(parts.slice(1).join("/")) : (new URLSearchParams(location.search).get("q") || ""));
   else if (parts[0] === "saved") renderSaved();
   else if (parts[0] === "job-alert") renderJobAlert(parts[1] ? decodeURIComponent(parts[1]) : null);
   else if (parts[0] === "state") renderState(parts[1] ? decodeURIComponent(parts[1]) : null);
@@ -1484,7 +1526,7 @@ function renderNav(hash) {
     { href: "/category/finance", label: t().menuFinance + " ▾" },
     { href: "/state", label: t().menuRajya + " ▾" },
     { href: "/tools", label: t().menuTools + " ▾" },
-    { href: "#/saved", label: "★ " + t().saved }
+    { href: "/saved", label: "★ " + t().saved }
   ];
   /* Active nav: home (khaali hash), post page par uski category, state/tools ke andar ke page bhi highlight hon.
      Exact page par aria-current="page", parent section par aria-current="true". */
@@ -1499,6 +1541,7 @@ function renderNav(hash) {
   } else if (activeHref.startsWith("/state") || activeHref.startsWith("#/state")) { exact = activeHref === "/state" || activeHref === "#/state"; activeHref = "/state"; }
   else if (activeHref.startsWith("/tools")) { activeHref = "/tools"; exact = hash === "/tools"; }
   else if (activeHref.startsWith("/job-alert") || activeHref.startsWith("#/job-alert")) { activeHref = "/category/naukri"; exact = false; }
+  else if (activeHref === "/saved" || activeHref === "#/saved") { activeHref = "/saved"; }
   const nav = $("#topNav");
   nav.setAttribute("aria-label", lang === "hi" ? "मुख्य मेनू" : "Main menu");
   nav.innerHTML = items.map(i => {
@@ -2656,7 +2699,7 @@ function renderEditor(main) {
 }
 
 document.addEventListener("click", e => {
-  const link = e.target.closest && e.target.closest('a[href^="/post/"], a[href^="/category/"], a[href="/tools"], a[href="/about"], a[href="/contact"], a[href="/privacy-policy"], a[href="/disclaimer"], a[href="/"]');
+  const link = e.target.closest && e.target.closest('a[href^="/post/"], a[href^="/category/"], a[href="/tools"], a[href="/about"], a[href="/contact"], a[href="/privacy-policy"], a[href="/disclaimer"], a[href^="/search"], a[href="/saved"], a[href^="/state"], a[href^="/job-alert"], a[href="/"]');
   if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || link.target === "_blank") return;
   e.preventDefault();
   if (location.pathname !== link.getAttribute("href")) history.pushState(null, "", link.getAttribute("href"));
