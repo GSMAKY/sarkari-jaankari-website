@@ -85,7 +85,7 @@ function trimTitle(s, max) {
   return (sp > 35 ? cut.slice(0, sp) : cut).replace(/[,;:—-]+$/, "").trim();
 }
 
-function page(shell, { title, desc, canonical, type, jsonLd, mainHtml, robots }) {
+function page(shell, { title, desc, canonical, type, jsonLd, mainHtml, robots, article }) {
   let html = shell;
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
   html = html.replace(
@@ -124,6 +124,24 @@ function page(shell, { title, desc, canonical, type, jsonLd, mainHtml, robots })
     /<meta name="twitter:description" content="[^"]*">/,
     `<meta name="twitter:description" content="${esc(desc)}">`
   );
+  if (article) {
+    // Run 81: article meta — tareekh/section/tag post ke apne data se.
+    html = html.replace(
+      /<meta property="og:image:alt" content="[^"]*">/,
+      `<meta property="og:image:alt" content="${esc(title)}">`
+    );
+    const tags = (article.tags || []).slice(0, 8)
+      .map((t) => `<meta property="article:tag" content="${esc(t)}">`).join("\n");
+    html = html.replace(
+      "</head>",
+      `<meta property="article:published_time" content="${esc(article.published)}">\n` +
+      `<meta property="article:modified_time" content="${esc(article.modified)}">\n` +
+      `<meta property="article:section" content="${esc(article.section)}">\n` +
+      `<meta property="article:author" content="Sarkari Jaankari">\n` +
+      (tags ? tags + "\n" : "") +
+      "</head>"
+    );
+  }
   if (jsonLd) {
     html = html.replace(
       "</head>",
@@ -190,6 +208,23 @@ function related(post, posts) {
   return scored;
 }
 
+// Run 81: ek hi FAQ sawaal do baar ho to lamba jawab rakho, kram pehla.
+function dedupeFaq(faq) {
+  const out = [];
+  const at = new Map();
+  for (const f of faq || []) {
+    if (!f || !f[0]) continue;
+    if (at.has(f[0])) {
+      const i = at.get(f[0]);
+      if (String(f[1] || "").length > String(out[i][1] || "").length) out[i] = f;
+    } else {
+      at.set(f[0], out.length);
+      out.push(f);
+    }
+  }
+  return out;
+}
+
 async function renderPost(slug, host) {
   const { posts, cats, shell } = await load(host);
   const post = posts.find((p) => p.id === slug);
@@ -200,6 +235,7 @@ async function renderPost(slug, host) {
   const desc = trimDesc(seo.description || post.excerpt.hi);
   const canonical = `${SITE}/post/${post.id}`;
   const rel = related(post, posts);
+  const faq = dedupeFaq(seo.hiFaq);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -225,10 +261,10 @@ async function renderPost(slug, host) {
           { "@type": "ListItem", position: 3, name: post.title.hi, item: canonical },
         ],
       },
-      ...((seo.hiFaq || []).length
+      ...(faq.length
         ? [{
             "@type": "FAQPage",
-            mainEntity: seo.hiFaq.map((f) => ({
+            mainEntity: faq.map((f) => ({
               "@type": "Question",
               name: f[0],
               acceptedAnswer: { "@type": "Answer", text: f[1] },
@@ -243,9 +279,9 @@ async function renderPost(slug, host) {
     `<article><h1>${esc(post.title.hi)}</h1>` +
     `<p>${esc(post.excerpt.hi)}</p>` +
     cleanBody(post.body && post.body.hi) +
-    ((seo.hiFaq || []).length
+    (faq.length
       ? `<section><h2>Aksar poochhe jaane wale sawaal</h2>` +
-        seo.hiFaq
+        faq
           .map((f) => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`)
           .join("") +
         `</section>`
@@ -264,7 +300,15 @@ async function renderPost(slug, host) {
           .join("") +
         `</ul></section>`
       : "");
-  return page(shell, { title, desc, canonical, type: "article", jsonLd, mainHtml });
+  return page(shell, {
+    title, desc, canonical, type: "article", jsonLd, mainHtml,
+    article: {
+      published: post.date,
+      modified: [post.date, post.meta && post.meta.lastVerified, seo.verified].filter(Boolean).sort().pop(),
+      section: cat.hi,
+      tags: post.tags || [],
+    },
+  });
 }
 
 // Category intro + FAQ (Run 20) — app.js CAT_SEO ka Hindi hissa, crawler ke liye.

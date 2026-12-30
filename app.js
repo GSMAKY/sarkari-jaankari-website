@@ -19,6 +19,22 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp
 // Stored content nahi badla; sirf dikhne wali description vaakya/shabd
 // seema par ~158 akshar tak chhoti hoti hai. Trim ke baad bhi duplicate
 // description 0 (sab 7,186 par test).
+// Run 81: ek hi FAQ sawaal do baar ho to lamba jawab rakho, kram pehla.
+function dedupeFaq(faq) {
+  const out = [];
+  const at = new Map();
+  for (const f of faq || []) {
+    if (!f || !f[0]) continue;
+    if (at.has(f[0])) {
+      const i = at.get(f[0]);
+      if (String(f[1] || "").length > String(out[i][1] || "").length) out[i] = f;
+    } else {
+      at.set(f[0], out.length);
+      out.push(f);
+    }
+  }
+  return out;
+}
 function trimDesc(s, max) {
   max = max || 158;
   s = String(s || "").replace(/\s+/g, " ").trim();
@@ -748,7 +764,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo88", "/posts2.js?v=20261230-seo88", "/posts3.js?v=20261230-seo88"];
+  const files = ["/posts1.js?v=20261230-seo89", "/posts2.js?v=20261230-seo89", "/posts3.js?v=20261230-seo89"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -778,7 +794,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo88";
+  s.src = "/tools.js?v=20261230-seo89";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -1236,7 +1252,7 @@ function renderPost(id) {
         <table class="info-table"><tbody>${rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table>` : ""; })()}
       ${p.meta && safeUrl(p.meta.image) ? `<p><img src="${esc(safeUrl(p.meta.image))}" alt="${esc(p.title[lang])}" loading="lazy" style="max-width:100%;border-radius:14px"></p>` : ""}
       ${(() => { const vd = (p.meta && (p.meta.lastVerified || (p.meta.seo && p.meta.seo.verified))) || ""; return vd ? `<p class="muted">✔️ ${esc(at("lastVerified"))}: ${esc(fmtDate(vd))}</p>` : ""; })()}
-      ${(() => { const faq = (p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq)) || [];
+      ${(() => { const faq = dedupeFaq(p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq));
         return faq.length ? `<h2 class="section-title">${lang === "hi" ? "अक्सर पूछे जाने वाले सवाल" : "Frequently asked questions"}</h2>
         ${faq.length >= 2 ? `<p class="faq-toggle-row"><button type="button" class="btn faq-toggle" id="faqToggle" aria-expanded="false">${esc(t().faqOpenAll)}</button></p>` : ""}
         <div class="faq-list">${faq.map(f => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>` : ""; })()}
@@ -1316,6 +1332,24 @@ function renderPost(id) {
   setMeta('meta[name="twitter:title"]', p.title[lang] + " — Sarkari Jankari");
   setMeta('meta[name="twitter:description"]', p.excerpt[lang]);
   setMeta('meta[property="og:type"]', "article");
+  // Run 81: article meta SPA me bhi (prerender jaisa) — tareekh/section/tag.
+  const setArticleMeta = (prop, val) => {
+    let el = document.querySelector('meta[property="' + prop + '"]');
+    if (!el) { el = document.createElement("meta"); el.setAttribute("property", prop); document.head.appendChild(el); }
+    el.setAttribute("content", val);
+  };
+  setArticleMeta("article:published_time", p.date || "");
+  setArticleMeta("article:modified_time", [p.date, p.meta && p.meta.lastVerified, p.meta && p.meta.seo && p.meta.seo.verified].filter(Boolean).sort().pop() || "");
+  setArticleMeta("article:section", c ? c[lang] : p.category);
+  setArticleMeta("article:author", "Sarkari Jaankari");
+  document.querySelectorAll('meta[property="article:tag"]').forEach(el => el.remove());
+  (p.tags || []).slice(0, 8).forEach(tg => {
+    const el = document.createElement("meta");
+    el.setAttribute("property", "article:tag");
+    el.setAttribute("content", tg);
+    document.head.appendChild(el);
+  });
+  setMeta('meta[property="og:image:alt"]', p.title[lang]);
   const canon = document.querySelector('link[rel="canonical"]');
   if (canon) canon.setAttribute("href", url);
   /* Post ka Article schema (ECC seo skill) — Google ko post ki pehchan mile */
@@ -1341,8 +1375,8 @@ function renderPost(id) {
         { "@type": "ListItem", position: 2, name: c ? c[lang] : p.category, item: "https://sarkarijaankari.vercel.app/category/" + p.category },
         { "@type": "ListItem", position: 3, name: p.title[lang], item: url }
       ] },
-      ...(((p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq)) || []).length
-        ? [{ "@type": "FAQPage", mainEntity: (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq).map(f => ({
+      ...(dedupeFaq(p.meta && p.meta.seo && (lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq)).length
+        ? [{ "@type": "FAQPage", mainEntity: dedupeFaq(lang === "hi" ? p.meta.seo.hiFaq : p.meta.seo.enFaq).map(f => ({
             "@type": "Question", name: f[0],
             acceptedAnswer: { "@type": "Answer", text: f[1] } })) }]
         : [])
