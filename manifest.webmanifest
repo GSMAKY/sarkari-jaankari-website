@@ -65,7 +65,7 @@
     {
       "name": "सेव की हुई",
       "short_name": "सेव",
-      "url": "/#/saved",
+      "url": "/saved",
       "icons": [
         {
           "src": "/icon-192.png",
