@@ -1043,3 +1043,11 @@ body.dark .post-toc-title{color:var(--primary)}
   [aria-current="true"],[aria-current="page"]{outline:2px solid Highlight;outline-offset:2px}
   .search-box .search-clear{color:ButtonText}
 }
+
+/* Run 78: antim tareekh nazdeek strip (tiranga theme ke saath) */
+.deadline-strip{margin:18px 0 4px;padding:14px 18px;border-radius:16px;background:var(--surface);border:1.5px solid rgba(249,115,22,.55);box-shadow:var(--shadow);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.deadline-strip h2{margin:0 0 8px;font-size:1.05rem;color:var(--primary-dark)}
+.deadline-strip ul{margin:0;padding-left:20px}
+.deadline-strip li{margin:4px 0}
+.deadline-strip a{font-weight:700;color:var(--text)}
+.deadline-strip a:hover{color:var(--primary)}

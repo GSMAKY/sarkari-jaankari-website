@@ -389,6 +389,43 @@ function columnList(col, posts) {
     `<a class="col-item" href="/post/${esc(p.id)}"><span>${esc(p.title[lang])}</span><small>📅 ${esc(fmtDate(p.date))}</small></a>`).join("")
     : `<div class="col-item muted">${esc(t().noResult)}</div>`;
 }
+
+// Run 78: antim tareekh nazdeek strip — tareekhein top-100 gehre posts
+// (27 Dec 2026 verified) se; beet chuki tareekh apne aap hat jati hai.
+const DEADLINE_STRIP = [
+  {
+    "id": "national-scholarship-portal",
+    "date": "2026-12-31",
+    "hi": "NSP kendriya chhatravritti — aavedan ki antim tareekh 31 December 2026",
+    "en": "NSP central scholarships — last date to apply 31 December 2026"
+  },
+  {
+    "id": "cibil-score-free-check",
+    "date": "2026-12-31",
+    "hi": "2026 ki muft credit report — 31 December 2026 tak le lein",
+    "en": "Free 2026 credit report — claim by 31 December 2026"
+  },
+  {
+    "id": "up-police-si-bharti",
+    "date": "2027-01-04",
+    "hi": "UP Police SI form — antim tareekh 4 January 2027",
+    "en": "UP Police SI form — last date 4 January 2027"
+  },
+  {
+    "id": "up-police-constable-2026",
+    "date": "2027-01-10",
+    "hi": "UP Police Constable form — antim tareekh 10 January 2027",
+    "en": "UP Police Constable form — last date 10 January 2027"
+  }
+];
+function deadlineStripHtml() {
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const live = DEADLINE_STRIP.filter(d => new Date(d.date + "T23:59:59") >= today);
+  if (!live.length) return "";
+  const head = lang === "hi" ? "⏰ Antim tareekh nazdeek — aakhiri din ka intezaar na karein" : "⏰ Closing soon — do not wait for the last day";
+  return `<section class="deadline-strip" aria-label="${esc(head)}"><h2>${esc(head)}</h2><ul>${live.map(d => `<li><a href="/post/${esc(d.id)}">${esc(lang === "hi" ? d.hi : d.en)}</a></li>`).join("")}</ul></section>`;
+}
+
 function renderHome(activeCat) {
   const posts = allPosts();
   const pinnedFirst = posts.slice().sort((a, b) => (b.is_pinned ? 1 : 0) - (a.is_pinned ? 1 : 0));
@@ -436,6 +473,7 @@ function renderHome(activeCat) {
       ${tickerPosts.concat(tickerPosts).map(p => `<a href="/post/${esc(p.id)}">🔔 ${esc(p.title[lang])}</a>`).join("")}
     </div></div>
 
+    ${deadlineStripHtml()}
     ${recentViewedHtml()}
     <h2 class="band-title">${esc(t().latestArticles)}</h2>
     <div class="article-boxes">
@@ -710,7 +748,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo85", "/posts2.js?v=20261230-seo85", "/posts3.js?v=20261230-seo85"];
+  const files = ["/posts1.js?v=20261230-seo86", "/posts2.js?v=20261230-seo86", "/posts3.js?v=20261230-seo86"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -740,7 +778,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo85";
+  s.src = "/tools.js?v=20261230-seo86";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
