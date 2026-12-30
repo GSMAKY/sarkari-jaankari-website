@@ -35,4 +35,4 @@
 - [Contact](https://sarkarijaankari.vercel.app/contact): Sampark ke liye
 - [Privacy Policy](https://sarkarijaankari.vercel.app/privacy-policy)
 - [Disclaimer](https://sarkarijaankari.vercel.app/disclaimer)
-- [Sitemap](https://sarkarijaankari.vercel.app/sitemap.xml): Sabhi posts ki poori suchi
+- [Sitemap](https://sarkarijaankari.vercel.app/sitemap.xml): Sitemap index — category-wise sitemap (sitemap-pages.xml, sitemap-yojana.xml, sitemap-naukri.xml, sitemap-documents.xml, sitemap-finance.xml, sitemap-shiksha.xml, sitemap-mahila.xml, sitemap-kisan.xml) me sabhi posts ki poori suchi
