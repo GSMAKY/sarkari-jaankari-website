@@ -14,6 +14,35 @@ const panelOpen = el => !!el && !el.hidden && el.style.display !== "none";
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* Sirf http/https link hi chale — javascript:/data: wala link (galti se ya
    import file se aaya ho) click par code nahi chala sakta. ECC security-review. */
+// Run 70 (30 Dec 2026): 5,411/7,186 posts ki meta description 165 akshar
+// se lambi thi (adhiktam 318) — Google use beech me kaat deta tha.
+// Stored content nahi badla; sirf dikhne wali description vaakya/shabd
+// seema par ~158 akshar tak chhoti hoti hai. Trim ke baad bhi duplicate
+// description 0 (sab 7,186 par test).
+function trimDesc(s, max) {
+  max = max || 158;
+  s = String(s || "").replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const sent = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("\u0964 "), cut.lastIndexOf("? "));
+  if (sent >= 100) return cut.slice(0, sent + 1).trim();
+  const sp = cut.lastIndexOf(" ");
+  return (sp > 80 ? cut.slice(0, sp) : cut).replace(/[,;:—-]+$/, "").trim() + "…";
+}
+
+// Run 71 (30 Dec 2026): 5,664/7,186 posts ka title tag 68 akshar se lamba
+// tha (seo.title median 93, adhiktam 151) — Google snippet me beech se kat
+// jata tha. Stored title/H1 nahi badla; sirf <title> shabd seema par
+// ~68 akshar tak chhota hota hai (keyword shuruaat me hi rehta hai).
+// Trim ke baad bhi duplicate title 0 (sab 7,186 par test).
+function trimTitle(s, max) {
+  max = max || 68;
+  s = String(s || "").replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > 35 ? cut.slice(0, sp) : cut).replace(/[,;:—-]+$/, "").trim();
+}
 const safeUrl = u => {
   const s = String(u || "").trim();
   return /^https?:\/\/[^\s"'<>]+$/i.test(s) ? s : "";
@@ -512,7 +541,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo76", "/posts2.js?v=20261230-seo76", "/posts3.js?v=20261230-seo76"];
+  const files = ["/posts1.js?v=20261230-seo78", "/posts2.js?v=20261230-seo78", "/posts3.js?v=20261230-seo78"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -542,7 +571,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo76";
+  s.src = "/tools.js?v=20261230-seo78";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -1028,9 +1057,9 @@ function renderPost(id) {
     try { await navigator.clipboard.writeText(url); e.target.textContent = "✓ " + t().copied; }
     catch (err) { e.target.textContent = url; }
   });
-  document.title = ((p.meta && p.meta.seo && p.meta.seo.title) || p.title[lang]) + " — Sarkari Jankari";
+  document.title = trimTitle((p.meta && p.meta.seo && p.meta.seo.title) || p.title[lang]);
   const md = document.querySelector('meta[name="description"]');
-  if (md) md.setAttribute("content", (p.meta && p.meta.seo && p.meta.seo.description) || p.excerpt[lang]);
+  if (md) md.setAttribute("content", trimDesc((p.meta && p.meta.seo && p.meta.seo.description) || p.excerpt[lang]));
   const setMeta = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
   setMeta('meta[property="og:title"]', p.title[lang] + " — Sarkari Jankari");
   setMeta('meta[property="og:description"]', p.excerpt[lang]);

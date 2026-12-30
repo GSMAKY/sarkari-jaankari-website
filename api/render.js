@@ -54,6 +54,37 @@ function cleanBody(html) {
     .replace(/href="javascript:[^"]*"/gi, 'href="#"');
 }
 
+
+// Run 70 (30 Dec 2026): 5,411/7,186 posts ki meta description 165 akshar
+// se lambi thi (adhiktam 318) — Google use beech me kaat deta tha.
+// Stored content nahi badla; sirf dikhne wali description vaakya/shabd
+// seema par ~158 akshar tak chhoti hoti hai. Trim ke baad bhi duplicate
+// description 0 (sab 7,186 par test).
+function trimDesc(s, max) {
+  max = max || 158;
+  s = String(s || "").replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const sent = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("\u0964 "), cut.lastIndexOf("? "));
+  if (sent >= 100) return cut.slice(0, sent + 1).trim();
+  const sp = cut.lastIndexOf(" ");
+  return (sp > 80 ? cut.slice(0, sp) : cut).replace(/[,;:—-]+$/, "").trim() + "…";
+}
+
+// Run 71 (30 Dec 2026): 5,664/7,186 posts ka title tag 68 akshar se lamba
+// tha (seo.title median 93, adhiktam 151) — Google snippet me beech se kat
+// jata tha. Stored title/H1 nahi badla; sirf <title> shabd seema par
+// ~68 akshar tak chhota hota hai (keyword shuruaat me hi rehta hai).
+// Trim ke baad bhi duplicate title 0 (sab 7,186 par test).
+function trimTitle(s, max) {
+  max = max || 68;
+  s = String(s || "").replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > 35 ? cut.slice(0, sp) : cut).replace(/[,;:—-]+$/, "").trim();
+}
+
 function page(shell, { title, desc, canonical, type, jsonLd, mainHtml }) {
   let html = shell;
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
@@ -161,8 +192,8 @@ async function renderPost(slug, host) {
   if (!post) return null; // Supabase-only post ho sakti hai — SPA shell do.
   const cat = cats.find((c) => c.id === post.category) || { id: post.category, hi: post.category };
   const seo = (post.meta && post.meta.seo) || {};
-  const title = seo.title || `${post.title.hi} | Sarkari Jaankari`;
-  const desc = seo.description || post.excerpt.hi;
+  const title = trimTitle(seo.title || post.title.hi);
+  const desc = trimDesc(seo.description || post.excerpt.hi);
   const canonical = `${SITE}/post/${post.id}`;
   const rel = related(post, posts);
   const jsonLd = {
