@@ -54,6 +54,14 @@
       "destination": "/api/render?type=category&id=:id"
     },
     {
+      "source": "/state",
+      "destination": "/api/render?type=state-index"
+    },
+    {
+      "source": "/state/:id",
+      "destination": "/api/render?type=state&id=:id"
+    },
+    {
       "source": "/tools",
       "destination": "/api/render?type=tools"
     },

@@ -234,6 +234,11 @@ const STATES = [
   ["all", "पूरे भारत", "All India"]
 ];
 const stateName = code => { const st = STATES.find(x => x[0] === code); return st ? st[lang === "hi" ? 1 : 2] : code; };
+/* Run 74: kuch post alag state code par hain (uttar-pradesh, BR, RJ...) —
+   normalize karke rajya page par sahi jagah dikhao. */
+const STATE_ALIASES = { "uttar-pradesh": "up", "madhya-pradesh": "mp", "br": "bihar", "rj": "rajasthan", "hr": "haryana", "dl": "delhi", "jh": "jharkhand", "cg": "chhattisgarh", "uk": "uttarakhand" };
+const normState = code => { const c = String(code || "").toLowerCase(); return STATE_ALIASES[c] || c; };
+const postState = p => normState(p && p.state);
 const bookmarks = () => store.get("bookmarks", []);
 function toggleBookmark(id) {
   let b = bookmarks();
@@ -404,7 +409,7 @@ function renderHome(activeCat) {
       <a href="/category/documents">${esc(t().bigKaam)}</a>
       <a href="/category/yojana">${esc(t().bigYojana)}</a>
       <a href="/category/naukri">${esc(t().bigNaukri)}</a>
-      <a href="#/state">${esc(t().bigRajya)}</a>
+      <a href="/state">${esc(t().bigRajya)}</a>
     </nav>
 
     <div class="live-bar">
@@ -473,7 +478,7 @@ function renderHome(activeCat) {
   if (liveClockTimer) clearInterval(liveClockTimer);
   liveClockTimer = setInterval(tickLiveClock, 1000);
   $("#homeState").addEventListener("change", e => {
-    if (e.target.value) location.hash = "#/state/" + e.target.value;
+    if (e.target.value) { history.pushState(null, "", "/state/" + e.target.value); route(); }
   });
   bindSearchClear("#heroSearchInput", "#heroSearchClear");
   $("#heroSearch").addEventListener("submit", e => {
@@ -506,29 +511,84 @@ function renderJobAlert(kind) {
 
 function renderState(code) {
   ensureExtraPosts();
+  if (code) code = normState(code);
   if (code && !STATES.some(st => st[0] === code)) code = null;
+  const setStateMeta = (title, desc, url, ld) => {
+    document.title = title;
+    const md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute("content", desc);
+    const canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.setAttribute("href", url);
+    const setM = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
+    setM('meta[property="og:title"]', title);
+    setM('meta[property="og:description"]', desc);
+    setM('meta[property="og:url"]', url);
+    setM('meta[name="twitter:title"]', title);
+    setM('meta[name="twitter:description"]', desc);
+    if (ld) setPageLd(ld);
+  };
   if (!code) {
+    const counts = {};
+    allPosts().forEach(p => { const c = postState(p); if (c && c !== "all") counts[c] = (counts[c] || 0) + 1; });
     $("#app").innerHTML = `
-      <a class="back-link" href="/">${esc(t().back)}</a>
-      <h2 class="band-title">📍 ${esc(t().stateTitle)}</h2>
+      ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: t().stateTitle }])}
+      <h1 class="band-title">📍 ${esc(t().stateTitle)}</h1>
       <p class="muted state-sub">${esc(t().stateSub)}</p>
       <div class="state-grid">
-        ${STATES.map(st => `<a href="#/state/${esc(st[0])}">📍 ${esc(st[lang === "hi" ? 1 : 2])}</a>`).join("")}
+        ${STATES.filter(st => st[0] !== "all").map(st => `<a href="/state/${esc(st[0])}">📍 ${esc(st[lang === "hi" ? 1 : 2])}${counts[st[0]] ? " (" + counts[st[0]] + ")" : ""}</a>`).join("")}
       </div>`;
-    document.title = t().stateTitle + " — Sarkari Jankari";
+    setStateMeta(
+      (lang === "hi" ? "राज्यवार सरकारी योजना, नौकरी और छात्रवृत्ति" : "State-wise Govt Schemes, Jobs and Scholarships") + " — Sarkari Jankari",
+      lang === "hi" ? "अपने राज्य की सरकारी योजना, नौकरी भर्ती, छात्रवृत्ति और दस्तावेज़ जानकारी एक जगह — हर पोस्ट में आधिकारिक पोर्टल link के साथ।" : "Government schemes, job recruitments, scholarships and document information for your state in one place, with official portal links in every post.",
+      "https://sarkarijaankari.vercel.app/state",
+      { "@context": "https://schema.org", "@graph": [
+        { "@type": "CollectionPage", name: t().stateTitle, url: "https://sarkarijaankari.vercel.app/state", inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+        { "@type": "BreadcrumbList", itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
+          { "@type": "ListItem", position: 2, name: t().stateTitle, item: "https://sarkarijaankari.vercel.app/state" } ] } ] });
     return;
   }
-  const posts = allPosts().filter(p => !p.state || p.state === "all" || p.state === code);
-  const own = allPosts().filter(p => p.state === code);
+  const own = allPosts().filter(p => postState(p) === code);
+  const allIndia = allPosts().filter(p => !p.state || postState(p) === "all");
+  const posts = own.concat(allIndia);
+  const name = stateName(code);
+  const faq = lang === "hi" ? [
+    [name + " ki sarkari yojana aur bharti ki jaankari kahan milegi?", "Is page par " + name + " ki " + own.length + " rajya-vishesh post pehle dikhti hain, uske baad poore Bharat wali jaankari. Har post me aadhikarik (official) portal ka link diya hai — aavedan wahi se karein."],
+    ["Kya har yojana ke liye sab patra hote hain?", "Nahi, har yojana aur bharti ki patrata alag hoti hai — aay, aayu, shiksha jaisi shartein hoti hain. Post me patrata dhyaan se padhein aur official portal par pushti karein."],
+    ["Form ki antim tithi aur shulk kaise pakka karein?", "Antim tithi aur shulk badal sakte hain, isliye form bharne se pehle post me diye official link par taaza jaankari zaroor dekhein."]
+  ] : [
+    ["Where can I find " + name + " government scheme and job information?", "This page first shows " + own.length + " " + name + "-specific posts, followed by all-India information. Every post links to the official portal — apply only from there."],
+    ["Is everyone eligible for every scheme?", "No, eligibility differs for each scheme and recruitment — conditions like income, age and education apply. Read the eligibility in the post and confirm on the official portal."],
+    ["How do I confirm the last date and fee?", "Last dates and fees can change, so always check the latest details on the official link given in the post before applying."]
+  ];
   $("#app").innerHTML = `
-    <a class="back-link" href="#/state">${esc(t().back)}</a>
-    <h2 class="band-title">📍 ${esc(stateName(code))} — ${esc(t().stateTitle)}</h2>
+    ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: t().stateTitle, href: "/state" }, { label: name }])}
+    <h1 class="band-title">📍 ${esc(name)} — ${esc(t().stateTitle)}</h1>
+    <p class="cat-intro">${lang === "hi"
+      ? esc(name) + " ki sarkari yojana, naukri bharti, chhatravritti aur dastavej jaankari — kul " + own.length + " rajya-vishesh post, har post me official portal link ke saath. Uske baad poore Bharat wali jaankari bhi di hai."
+      : esc(name) + " government schemes, job recruitments, scholarships and document information — " + own.length + " state-specific posts, each with the official portal link, followed by all-India information."}</p>
     <p class="muted state-sub">${own.length ? "" : esc(t().allIndia) + " · "}${posts.length} ${esc(t().postsWord)}</p>
-    ${grid(posts)}`;
+    ${grid(posts)}
+    <h2 class="section-title">${lang === "hi" ? "अक्सर पूछे जाने वाले सवाल" : "Frequently asked questions"}</h2>
+    <div class="faq-list">${faq.map(f => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>
+    <h2 class="section-title">${lang === "hi" ? "दूसरे राज्य भी देखें" : "Browse other states"}</h2>
+    <div class="state-grid">${STATES.filter(st => st[0] !== "all" && st[0] !== code).map(st => `<a href="/state/${esc(st[0])}">📍 ${esc(st[lang === "hi" ? 1 : 2])}</a>`).join("")}</div>`;
   bindBookmarks();
-  document.title = stateName(code) + " — Sarkari Jankari";
+  const stateUrl = "https://sarkarijaankari.vercel.app/state/" + code;
+  setStateMeta(
+    name + (lang === "hi" ? " सरकारी योजना, नौकरी, छात्रवृत्ति" : " Govt Schemes, Jobs, Scholarships") + " — Sarkari Jankari",
+    lang === "hi"
+      ? name + " ki sarkari yojana, naukri bharti, chhatravritti aur dastavej jaankari — kul " + own.length + " rajya-vishesh post, har post me official portal link ke saath."
+      : name + " government schemes, job recruitments, scholarships and document information — " + own.length + " state-specific posts, each with the official portal link.",
+    stateUrl,
+    { "@context": "https://schema.org", "@graph": [
+      { "@type": "CollectionPage", name: name + " — " + t().stateTitle, url: stateUrl, inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
+        { "@type": "ListItem", position: 2, name: t().stateTitle, item: "https://sarkarijaankari.vercel.app/state" },
+        { "@type": "ListItem", position: 3, name: name, item: stateUrl } ] },
+      { "@type": "FAQPage", mainEntity: faq.map(f => ({ "@type": "Question", name: f[0], acceptedAnswer: { "@type": "Answer", text: f[1] } })) } ] });
 }
-
 
 /* posts1.js + posts2.js + posts3.js (~40 MB, 6686 post) pehle render
    ke baad background me load hote hain, taaki pehla page sirf
@@ -541,7 +601,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo81", "/posts2.js?v=20261230-seo81", "/posts3.js?v=20261230-seo81"];
+  const files = ["/posts1.js?v=20261230-seo82", "/posts2.js?v=20261230-seo82", "/posts3.js?v=20261230-seo82"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -571,7 +631,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo81";
+  s.src = "/tools.js?v=20261230-seo82";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -1287,11 +1347,11 @@ function route() {
   const canon0 = document.querySelector('link[rel="canonical"]');
   if (canon0) canon0.setAttribute("href", "https://sarkarijaankari.vercel.app/");
   const pathParts = location.pathname.replace(/^\//, "").replace(/\/$/, "").split("/").filter(Boolean);
-  const cleanRoute = (pathParts[0] === "post" || pathParts[0] === "category" || pathParts[0] === "tools" || STATIC_PAGE_IDS.includes(pathParts[0])) ? pathParts : null;
+  const cleanRoute = (pathParts[0] === "post" || pathParts[0] === "category" || pathParts[0] === "tools" || pathParts[0] === "state" || STATIC_PAGE_IDS.includes(pathParts[0])) ? pathParts : null;
   const hashParts = hash.replace(/^#\//, "").split("/");
   const parts = (hash.length > 2 ? hashParts : (cleanRoute || hashParts));
   const oldLd = document.getElementById("postLd");
-  if (oldLd && parts[0] !== "post" && parts[0] !== "category") oldLd.remove();
+  if (oldLd && parts[0] !== "post" && parts[0] !== "category" && parts[0] !== "state") oldLd.remove();
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
   else if (parts[0] === "search" && parts[1]) renderSearch(decodeURIComponent(parts.slice(1).join("/")));
@@ -1313,7 +1373,7 @@ function renderNav(hash) {
     { href: "/category/naukri", label: t().menuNaukri + " ▾" },
     { href: "/category/yojana", label: t().menuYojana + " ▾" },
     { href: "/category/finance", label: t().menuFinance + " ▾" },
-    { href: "#/state", label: t().menuRajya + " ▾" },
+    { href: "/state", label: t().menuRajya + " ▾" },
     { href: "/tools", label: t().menuTools + " ▾" },
     { href: "#/saved", label: "★ " + t().saved }
   ];
@@ -1327,7 +1387,7 @@ function renderNav(hash) {
     const post = postById(decodeURIComponent(postMatch[1]));
     activeHref = post ? "/category/" + post.category : "";
     exact = false;
-  } else if (activeHref.startsWith("#/state")) { activeHref = "#/state"; exact = hash === "#/state"; }
+  } else if (activeHref.startsWith("/state") || activeHref.startsWith("#/state")) { exact = activeHref === "/state" || activeHref === "#/state"; activeHref = "/state"; }
   else if (activeHref.startsWith("/tools")) { activeHref = "/tools"; exact = hash === "/tools"; }
   const nav = $("#topNav");
   nav.setAttribute("aria-label", lang === "hi" ? "मुख्य मेनू" : "Main menu");

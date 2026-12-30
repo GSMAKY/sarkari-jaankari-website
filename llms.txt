@@ -13,6 +13,7 @@
 - [Mahila](https://sarkarijaankari.vercel.app/category/mahila): Mahilaon ke liye yojanaein
 - [Kisan](https://sarkarijaankari.vercel.app/category/kisan): Kisanon ke liye yojanaein
 - [Muft Tools](https://sarkarijaankari.vercel.app/tools): Roz ke kaam ke muft online tools
+- [Rajyavar Jaankari](https://sarkarijaankari.vercel.app/state): Har rajya ki yojana, naukri aur chhatravritti jaankari
 
 ## Lokpriya posts
 

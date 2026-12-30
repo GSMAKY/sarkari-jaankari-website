@@ -499,6 +499,109 @@ async function renderTools(host) {
 }
 
 
+
+// Run 74 (30 Dec 2026): rajya page prerender. Pehle /state sirf hash URL
+// (#/state/up) tha — Google ke liye alag page hi nahi tha. Ab /state aur
+// /state/<code> server se poora HTML dete hain (title/meta/canonical,
+// CollectionPage+Breadcrumb+FAQ schema, rajya ke apne post ke link).
+// State code alias (uttar-pradesh, BR, RJ...) app.js jaise hi normalize.
+const STATES = [
+  ["up", "उत्तर प्रदेश", "Uttar Pradesh"], ["bihar", "बिहार", "Bihar"],
+  ["mp", "मध्य प्रदेश", "Madhya Pradesh"], ["rajasthan", "राजस्थान", "Rajasthan"],
+  ["delhi", "दिल्ली", "Delhi"], ["maharashtra", "महाराष्ट्र", "Maharashtra"],
+  ["jharkhand", "झारखंड", "Jharkhand"], ["haryana", "हरियाणा", "Haryana"],
+  ["uttarakhand", "उत्तराखंड", "Uttarakhand"], ["chhattisgarh", "छत्तीसगढ़", "Chhattisgarh"],
+  ["karnataka", "कर्नाटक", "Karnataka"], ["west-bengal", "पश्चिम बंगाल", "West Bengal"],
+  ["odisha", "ओडिशा", "Odisha"], ["tamil-nadu", "तमिलनाडु", "Tamil Nadu"],
+  ["assam", "असम", "Assam"], ["gujarat", "गुजरात", "Gujarat"],
+];
+const STATE_ALIASES = { "uttar-pradesh": "up", "madhya-pradesh": "mp", "br": "bihar", "rj": "rajasthan", "hr": "haryana", "dl": "delhi", "jh": "jharkhand", "cg": "chhattisgarh", "uk": "uttarakhand" };
+const normState = (code) => { const c = String(code || "").toLowerCase(); return STATE_ALIASES[c] || c; };
+
+function stateFaq(hiName, enName, ownCount) {
+  return [
+    [hiName + " ki sarkari yojana aur bharti ki jaankari kahan milegi?",
+     "Is page par " + hiName + " (" + enName + ") ki " + ownCount + " rajya-vishesh post ke link diye hain. Har post me aadhikarik (official) portal ka link hai — aavedan wahi se karein."],
+    ["Kya har yojana ke liye sab patra hote hain?",
+     "Nahi, har yojana aur bharti ki patrata alag hoti hai — aay, aayu, shiksha jaisi shartein hoti hain. Post me patrata dhyaan se padhein aur official portal par pushti karein."],
+    ["Form ki antim tithi aur shulk kaise pakka karein?",
+     "Antim tithi aur shulk badal sakte hain, isliye form bharne se pehle post me diye official link par taaza jaankari zaroor dekhein."],
+  ];
+}
+
+async function renderStateIndex(host) {
+  const { posts, shell } = await load(host);
+  const counts = {};
+  posts.forEach((p) => { const c = normState(p.state); if (c && c !== "all") counts[c] = (counts[c] || 0) + 1; });
+  const title = "राज्यवार सरकारी योजना, नौकरी और छात्रवृत्ति — Sarkari Jankari";
+  const desc = "Apne rajya ki sarkari yojana, naukri bharti, chhatravritti aur dastavej jaankari ek jagah — har post me official portal link ke saath.";
+  const canonical = SITE + "/state";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: "राज्यवार सरकारी काम", item: canonical } ] },
+      { "@type": "ItemList", itemListElement: STATES.map((st, i) => ({
+        "@type": "ListItem", position: i + 1, name: st[1], url: SITE + "/state/" + st[0] })) },
+    ],
+  };
+  const mainHtml =
+    '<nav aria-label="breadcrumb"><p><a href="/">Home</a> › राज्यवार सरकारी काम</p></nav>' +
+    "<h1>📍 राज्यवार सरकारी काम</h1>" +
+    "<p>Apna rajya chunein — us rajya ki sarkari yojana, naukri bharti, chhatravritti aur dastavej jaankari ke saath poore Bharat wali jaankari bhi milegi. Har post me aadhikarik (official) portal ka link diya hai.</p><ul>" +
+    STATES.map((st) =>
+      '<li><a href="/state/' + esc(st[0]) + '">📍 ' + esc(st[1]) + " (" + esc(st[2]) + ")</a>" +
+      (counts[st[0]] ? " — " + counts[st[0]] + " rajya-vishesh post" : "") + "</li>"
+    ).join("") +
+    '</ul><p><a href="/category/yojana">सरकारी योजना</a> · <a href="/category/naukri">नौकरी / भर्ती</a> · <a href="/category/documents">दस्तावेज़</a> · <a href="/tools">मुफ़्त टूल्स</a></p>';
+  return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
+}
+
+async function renderState(code, host) {
+  const { posts, shell } = await load(host);
+  const st = STATES.find((x) => x[0] === normState(code));
+  if (!st) return null;
+  const own = posts.filter((p) => normState(p.state) === st[0]);
+  const faq = stateFaq(st[1], st[2], own.length);
+  const title = st[1] + " सरकारी योजना, नौकरी, छात्रवृत्ति — Sarkari Jankari";
+  const desc = st[2] + " sarkari yojana, naukri bharti, chhatravritti aur dastavej jaankari — kul " + own.length + " rajya-vishesh post, har post me official portal link ke saath.";
+  const canonical = SITE + "/state/" + st[0];
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: "राज्यवार सरकारी काम", item: SITE + "/state" },
+        { "@type": "ListItem", position: 3, name: st[1], item: canonical } ] },
+      { "@type": "FAQPage", mainEntity: faq.map((f) => ({
+        "@type": "Question", name: f[0],
+        acceptedAnswer: { "@type": "Answer", text: f[1] } })) },
+    ],
+  };
+  const mainHtml =
+    '<nav aria-label="breadcrumb"><p><a href="/">Home</a> › <a href="/state">राज्यवार सरकारी काम</a> › ' + esc(st[1]) + "</p></nav>" +
+    "<h1>📍 " + esc(st[1]) + " (" + esc(st[2]) + ") — सरकारी योजना, नौकरी, छात्रवृत्ति</h1>" +
+    "<p>" + esc(st[1]) + " ki sarkari yojana, naukri bharti, chhatravritti aur dastavej jaankari — kul " + own.length +
+    " rajya-vishesh post, har post me official portal link ke saath. Neeche pehle gehre aur taaza post diye hain; poori list website par khulti hai.</p><ul>" +
+    own.slice()
+      .sort((a, b) => (isDeep(b) ? 1 : 0) - (isDeep(a) ? 1 : 0) || String(b.date || "").localeCompare(String(a.date || "")))
+      .slice(0, 120)
+      .map((p) => '<li><a href="/post/' + esc(p.id) + '">' + esc(p.title.hi) + "</a> — " + esc(p.excerpt.hi) + "</li>")
+      .join("") +
+    "</ul><h2>Dusre rajya</h2><p>" +
+    STATES.filter((x) => x[0] !== st[0]).map((x) => '<a href="/state/' + esc(x[0]) + '">' + esc(x[1]) + "</a>").join(" · ") +
+    "</p>" +
+    "<section><h2>Aksar poochhe jaane wale sawaal</h2>" +
+    faq.map((f) => "<details><summary>" + esc(f[0]) + "</summary><p>" + esc(f[1]) + "</p></details>").join("") +
+    "</section>";
+  return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
+}
+
 // AdSense taiyaari pages (Run 21) — app.js STATIC_PAGES ka prerender roop.
 // Crawler ko Hindi + English dono samagri milti hai, JS par SPA bhasha chunata hai.
 const STATIC_PAGES = {
@@ -713,9 +816,11 @@ module.exports = async (req, res) => {
     if (type === "post") html = await renderPost(url.searchParams.get("slug") || "", host);
     else if (type === "category") html = await renderCategory(url.searchParams.get("id") || "", host);
     else if (type === "tools") html = await renderTools(host);
+    else if (type === "state-index") html = await renderStateIndex(host);
+    else if (type === "state") html = await renderState(url.searchParams.get("id") || "", host);
     else if (type === "page") html = await renderStaticPage(url.searchParams.get("id") || "", host);
     res.setHeader("Content-Type", "text/html; charset=utf-8");
-    if (!html && (type === "post" || type === "category" || type === "page")) {
+    if (!html && (type === "post" || type === "category" || type === "page" || type === "state")) {
       res.setHeader("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
       res.status(404).send(notFoundHtml((await load(host)).shell));
       return;
