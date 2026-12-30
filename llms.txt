@@ -14,6 +14,10 @@
 - [Kisan](https://sarkarijaankari.vercel.app/category/kisan): Kisanon ke liye yojanaein
 - [Muft Tools](https://sarkarijaankari.vercel.app/tools): Roz ke kaam ke muft online tools
 - [Rajyavar Jaankari](https://sarkarijaankari.vercel.app/state): Har rajya ki yojana, naukri aur chhatravritti jaankari
+- [Job Alert](https://sarkarijaankari.vercel.app/job-alert): Antim tithi nazdeek wali bharti, abhi khule form aur aane wali naukri
+- [Last Date Alert](https://sarkarijaankari.vercel.app/job-alert/last-date): Antim tithi nazdeek wali sarkari bharti
+- [Form Bhar Rahe Hain](https://sarkarijaankari.vercel.app/job-alert/form-open): Abhi aavedan khuli sarkari bharti
+- [Aane Wali Naukri](https://sarkarijaankari.vercel.app/job-alert/upcoming): Aagami sarkari bharti jaankari
 
 ## Lokpriya posts
 

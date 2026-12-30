@@ -602,6 +602,140 @@ async function renderState(code, host) {
   return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
 }
 
+
+// Run 75 (30 Dec 2026): Job Alert prerender. Pehle ye page sirf hash
+// URL (#/job-alert/last-date) par the — Google ke liye alag page hi
+// nahi tha. Ab /job-alert aur /job-alert/<kind> server se poora HTML
+// dete hain. Post wahi hain jo SPA tag se dikhata hai; margdarshan
+// aam hai, koi figure/date yahan nahi likha — woh har post me hai
+// aur official notification se pushti karni hai.
+const JOB_ALERTS = {
+  "last-date": {
+    hi: "Last Date Alert — antim tithi nazdeek wali bharti",
+    en: "Last Date Alert",
+    desc: "Jin sarkari bhartiyon ki antim tithi nazdeek hai, unki jaankari ek jagah — yogyata, shulk, dastavej aur official aavedan link har post me.",
+    intro: "Is page par woh bharti posts hain jinki antim tithi (last date) nazdeek batayi gayi hai. Antim din server par bheed hoti hai aur form atak sakta hai, isliye aavedan aakhiri din par na chhodein. Har post me yogyata, shulk, dastavej aur official portal ka link diya hai — form bharne se pehle official notification me antim tithi aur shulk ki pushti zaroor karein, kyunki tithi badal bhi sakti hai.",
+    steps: [
+      "Pehle post me yogyata (shiksha, umar, category) dhyaan se padhein — patra na hon to form na bharein, shulk wapas nahi milta.",
+      "Photo, signature, marksheet aur pehchan patra ki saaf scan copy pehle se taiyaar rakhein; size/format notification ke hisaab se rakhein.",
+      "Aavedan sirf post me diye official portal se karein — kisi dusri website ya vyakti ko OTP, password ya bank jaankari na dein.",
+      "Form submit karke registration number aur print/PDF sambhal kar rakhein; shulk bhugtan ki raseed bhi rakhein.",
+    ],
+    faq: [
+      ["Antim tithi ke baad form bhar sakte hain kya?", "Aam taur par nahi. Kuch bhartiyon me tithi badhai jati hai, lekin ye sirf official notification se hi pata chalta hai. Post me diye official link par taaza sthiti dekhein."],
+      ["Form me galti ho jaye to sudhaar kaise hoga?", "Kai bhartiyon me correction window khulti hai, kuch me nahi. Isliye submit se pehle naam, janm tithi aur category jaanch lein. Sudhaar ki jaankari official portal par hi milegi."],
+      ["Shulk kitna lagega aur kaise bharein?", "Shulk har bharti aur category ke hisaab se alag hota hai. Sahi rakam post aur official notification me dekhein; bhugtan sirf official portal ke bhugtan page se karein."],
+    ],
+  },
+  "form-open": {
+    hi: "Form Bhar Rahe Hain — abhi khuli sarkari bharti",
+    en: "Forms Open",
+    desc: "Abhi aavedan khuli sarkari bhartiyon ki jaankari ek jagah — yogyata, shulk, dastavej, steps aur official aavedan link har post me.",
+    intro: "Is page par woh bharti posts hain jinke form abhi bhare ja rahe hain. Har post me pad, yogyata, umar seema, shulk, dastavej aur aavedan ke steps diye hain, saath me official portal ka link bhi hai. Form bharne se pehle official notification poora padhein — yogyata ya umar ki shart poori na ho to aavedan radd ho sakta hai aur shulk wapas nahi milta.",
+    steps: [
+      "Notification me pad, yogyata, umar seema aur category-wise shulk jaanchein; apni category ka praman patra vaidh hai ya nahi, ye bhi dekhein.",
+      "Photo, signature, marksheet, pehchan patra aur (lage to) jaati/aay praman patra ki scan copy taiyaar rakhein.",
+      "Official portal par panjikaran karke form bharein, preview me sab jaankari jaanchein, fir shulk bhugtan karein.",
+      "Registration number, bhara form ka print/PDF aur bhugtan raseed sambhal kar rakhein — admit card ke samay kaam aayenge.",
+    ],
+    faq: [
+      ["Form kahan se bharein — is website se ya official portal se?", "Aavedan hamesha official portal se hota hai. Ye website sirf jaankari deti hai; har post me official portal ka link diya hai, form wahi se bharein."],
+      ["Ek se zyada pad ke liye aavedan kar sakte hain kya?", "Ye har bharti ke niyam par nirbhar hai — kuch me ek hi form me pad preference milti hai, kuch me alag aavedan hota hai. Notification ke nirdesh padhein."],
+      ["Admit card kab aur kaise milega?", "Admit card aam taur par pariksha se kuch din pehle official portal par registration number aur janm tithi se download hota hai. Tareekh notification/portal par hi ghoshit hoti hai."],
+    ],
+  },
+  "upcoming": {
+    hi: "Aane Wali Naukri — aagami sarkari bharti jaankari",
+    en: "Upcoming Jobs",
+    desc: "Aane wali sarkari bhartiyon ki jaankari ek jagah — yogyata, chayan prakriya aur taiyaari ke liye margdarshan, official link har post me.",
+    intro: "Is page par un bhartiyon ki posts hain jo aam taur par samay-samay par aati hain ya jinka agla charan aane wala hai. Form khulne se pehle yogyata, syllabus aur chayan prakriya samajh lene se taiyaari sahi disha me hoti hai. Dhyaan dein: kisi bharti ki pakki tareekh sirf official notification se hi tay hoti hai — afwaah ya purani tareekh par bharosa na karein, post me diye official link se pushti karein.",
+    steps: [
+      "Post me yogyata aur chayan ke charan (likhit pariksha, sharirik, dastavej jaanch aadi) samjhein aur usi hisaab se taiyaari shuru karein.",
+      "Zaroori dastavej — marksheet, pehchan patra, category praman patra — pehle se sahi aur vaidh rakhein, taaki form khulte hi deri na ho.",
+      "Official portal par samay-samay par notification dekhein; form khulne ki jaankari wahi sabse pehle aati hai.",
+      "Kisi ko naukri dilane ke naam par paise na dein — sarkari bharti me chayan sirf nirdharit prakriya se hota hai.",
+    ],
+    faq: [
+      ["Aane wali bharti ki pakki tareekh kab pata chalegi?", "Pakki tareekh sirf official notification jaari hone par pata chalti hai. Is page ki posts taiyaari ke liye hain; form ki sthiti official link se jaanchein."],
+      ["Taiyaari kab se shuru karni chahiye?", "Yogyata poori hai to form ka intezaar kiye bina syllabus ke hisaab se taiyaari shuru karna behtar hai, kyunki form aur pariksha ke beech samay kam mil sakta hai."],
+      ["Purani bharti ki jaankari nayi bharti me kaam aayegi kya?", "Yogyata aur chayan prakriya aksar milti-julti rehti hai, lekin pad, shulk aur tareekhein har baar badal sakti hain. Naya notification aane par sab kuch dobara jaanchein."],
+    ],
+  },
+};
+function jobAlertPosts(posts, kind) {
+  return posts
+    .filter((p) => p.category === "naukri" && (p.tags || []).includes(kind))
+    .slice()
+    .sort((a, b) => (isDeep(b) ? 1 : 0) - (isDeep(a) ? 1 : 0) || String(b.date || "").localeCompare(String(a.date || "")));
+}
+async function renderJobAlertIndex(host) {
+  const { posts, shell } = await load(host);
+  const title = "नौकरी अलर्ट (Job Alert) — Sarkari Jankari";
+  const desc = "Sarkari bharti alert ek jagah: antim tithi nazdeek wali bharti, abhi khule form aur aane wali naukri — har post me yogyata, shulk, dastavej aur official link.";
+  const canonical = SITE + "/job-alert";
+  const kinds = Object.keys(JOB_ALERTS);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: "नौकरी अलर्ट", item: canonical } ] },
+      { "@type": "ItemList", itemListElement: kinds.map((k, i) => ({
+        "@type": "ListItem", position: i + 1, name: JOB_ALERTS[k].hi, url: SITE + "/job-alert/" + k })) },
+    ],
+  };
+  const mainHtml =
+    '<nav aria-label="breadcrumb"><p><a href="/">Home</a> › नौकरी अलर्ट</p></nav>' +
+    "<h1>🔔 नौकरी अलर्ट (Job Alert)</h1>" +
+    "<p>Sarkari bharti ki jaankari teen hisso me baanti gayi hai, taaki aapko wahi mile jo abhi kaam ka hai. Har post me yogyata, shulk, dastavej, aavedan ke steps aur official portal ka link diya hai. Form hamesha official portal se hi bharein aur antim tithi/shulk ki pushti notification se karein.</p><ul>" +
+    kinds.map((k) =>
+      '<li><a href="/job-alert/' + esc(k) + '">' + esc(JOB_ALERTS[k].hi) + "</a> — " +
+      jobAlertPosts(posts, k).length + " post. " + esc(JOB_ALERTS[k].desc) + "</li>"
+    ).join("") +
+    '</ul><p><a href="/category/naukri">सभी नौकरी / भर्ती पोस्ट</a> · <a href="/state">राज्यवार जानकारी</a> · <a href="/category/yojana">सरकारी योजना</a> · <a href="/tools">मुफ़्त टूल्स</a></p>';
+  return page(shell, { title, desc, canonical, type: "website", jsonLd, mainHtml });
+}
+async function renderJobAlert(kind, host) {
+  const cfg = JOB_ALERTS[kind];
+  if (!cfg) return null;
+  const { posts, shell } = await load(host);
+  const list = jobAlertPosts(posts, kind);
+  const title = cfg.hi + " — Sarkari Jankari";
+  const canonical = SITE + "/job-alert/" + kind;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", name: title, description: cfg.desc, url: canonical, inLanguage: "hi",
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: "नौकरी अलर्ट", item: SITE + "/job-alert" },
+        { "@type": "ListItem", position: 3, name: cfg.hi, item: canonical } ] },
+      { "@type": "FAQPage", mainEntity: cfg.faq.map((f) => ({
+        "@type": "Question", name: f[0],
+        acceptedAnswer: { "@type": "Answer", text: f[1] } })) },
+    ],
+  };
+  const mainHtml =
+    '<nav aria-label="breadcrumb"><p><a href="/">Home</a> › <a href="/job-alert">नौकरी अलर्ट</a> › ' + esc(cfg.hi) + "</p></nav>" +
+    "<h1>🔔 " + esc(cfg.hi) + "</h1>" +
+    "<p>" + esc(cfg.intro) + "</p>" +
+    "<p>Kul " + list.length + " post</p><ul>" +
+    list.map((p) => '<li><a href="/post/' + esc(p.id) + '">' + esc(p.title.hi) + "</a> — " + esc(p.excerpt.hi) + "</li>").join("") +
+    "</ul><h2>Dhyaan dene wali baatein</h2><ol>" +
+    cfg.steps.map((s) => "<li>" + esc(s) + "</li>").join("") +
+    "</ol><h2>Dusre Job Alert</h2><p>" +
+    Object.keys(JOB_ALERTS).filter((k) => k !== kind)
+      .map((k) => '<a href="/job-alert/' + esc(k) + '">' + esc(JOB_ALERTS[k].hi) + "</a>").join(" · ") +
+    ' · <a href="/category/naukri">सभी नौकरी पोस्ट</a></p>' +
+    "<section><h2>Aksar poochhe jaane wale sawaal</h2>" +
+    cfg.faq.map((f) => "<details><summary>" + esc(f[0]) + "</summary><p>" + esc(f[1]) + "</p></details>").join("") +
+    "</section>";
+  return page(shell, { title, desc: cfg.desc, canonical, type: "website", jsonLd, mainHtml });
+}
+
 // AdSense taiyaari pages (Run 21) — app.js STATIC_PAGES ka prerender roop.
 // Crawler ko Hindi + English dono samagri milti hai, JS par SPA bhasha chunata hai.
 const STATIC_PAGES = {
@@ -818,9 +952,11 @@ module.exports = async (req, res) => {
     else if (type === "tools") html = await renderTools(host);
     else if (type === "state-index") html = await renderStateIndex(host);
     else if (type === "state") html = await renderState(url.searchParams.get("id") || "", host);
+    else if (type === "job-alert-index") html = await renderJobAlertIndex(host);
+    else if (type === "job-alert") html = await renderJobAlert(url.searchParams.get("id") || "", host);
     else if (type === "page") html = await renderStaticPage(url.searchParams.get("id") || "", host);
     res.setHeader("Content-Type", "text/html; charset=utf-8");
-    if (!html && (type === "post" || type === "category" || type === "page" || type === "state")) {
+    if (!html && (type === "post" || type === "category" || type === "page" || type === "state" || type === "job-alert")) {
       res.setHeader("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
       res.status(404).send(notFoundHtml((await load(host)).shell));
       return;

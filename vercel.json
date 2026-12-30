@@ -62,6 +62,14 @@
       "destination": "/api/render?type=state&id=:id"
     },
     {
+      "source": "/job-alert",
+      "destination": "/api/render?type=job-alert-index"
+    },
+    {
+      "source": "/job-alert/:id",
+      "destination": "/api/render?type=job-alert&id=:id"
+    },
+    {
       "source": "/tools",
       "destination": "/api/render?type=tools"
     },

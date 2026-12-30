@@ -444,9 +444,9 @@ function renderHome(activeCat) {
 
     <h2 class="band-title">${esc(t().jobAlert)}</h2>
     <div class="job-alert-btns">
-      <a class="ja-red" href="#/job-alert/last-date">${esc(t().lastDateAlert)}</a>
-      <a class="ja-green" href="#/job-alert/form-open">${esc(t().formApplying)}</a>
-      <a class="ja-blue" href="#/job-alert/upcoming">${esc(t().upcomingJobs)}</a>
+      <a class="ja-red" href="/job-alert/last-date">${esc(t().lastDateAlert)}</a>
+      <a class="ja-green" href="/job-alert/form-open">${esc(t().formApplying)}</a>
+      <a class="ja-blue" href="/job-alert/upcoming">${esc(t().upcomingJobs)}</a>
     </div>
 
     <h2 class="band-title">${esc(t().latestJobsSchemes)}</h2>
@@ -492,21 +492,130 @@ function renderHome(activeCat) {
   bindRecentViewed();
 }
 
+// Run 75: Job Alert saaf URL (/job-alert/<kind>) — prerender api/render.js
+// me hai, SPA me wahi meta/schema/FAQ. Purana hash link ab bhi chalta hai.
+const JOB_ALERT_INFO = {
+  "last-date": {
+    hi: "Last Date Alert — antim tithi nazdeek wali bharti", en: "Last Date Alert — closing soon",
+    hiDesc: "Jin sarkari bhartiyon ki antim tithi nazdeek hai, unki jaankari ek jagah — yogyata, shulk, dastavej aur official aavedan link har post me.",
+    enDesc: "Government recruitments whose last date is near, in one place — eligibility, fee, documents and the official application link in every post.",
+    hiIntro: "Is page par woh bharti posts hain jinki antim tithi nazdeek batayi gayi hai. Antim din server par bheed hoti hai, isliye aavedan aakhiri din par na chhodein. Form bharne se pehle official notification me antim tithi aur shulk ki pushti zaroor karein.",
+    enIntro: "This page lists recruitment posts whose last date is near. Servers get crowded on the final day, so do not leave the application for the last day. Always confirm the last date and fee in the official notification before applying.",
+    hiFaq: [
+      ["Antim tithi ke baad form bhar sakte hain kya?", "Aam taur par nahi. Kuch bhartiyon me tithi badhai jati hai, lekin ye sirf official notification se pata chalta hai."],
+      ["Form me galti ho jaye to sudhaar kaise hoga?", "Kai bhartiyon me correction window khulti hai, kuch me nahi. Submit se pehle naam, janm tithi aur category jaanch lein."],
+      ["Shulk kitna lagega?", "Shulk har bharti aur category ke hisaab se alag hota hai. Sahi rakam post aur official notification me dekhein."]
+    ],
+    enFaq: [
+      ["Can I apply after the last date?", "Usually not. Some recruitments extend the date, but that is known only from the official notification."],
+      ["How can I correct a mistake in the form?", "Many recruitments open a correction window, some do not. Check name, date of birth and category before submitting."],
+      ["How much is the fee?", "The fee differs by recruitment and category. See the exact amount in the post and the official notification."]
+    ]
+  },
+  "form-open": {
+    hi: "Form Bhar Rahe Hain — abhi khuli sarkari bharti", en: "Forms Open — ongoing recruitments",
+    hiDesc: "Abhi aavedan khuli sarkari bhartiyon ki jaankari ek jagah — yogyata, shulk, dastavej, steps aur official aavedan link har post me.",
+    enDesc: "Government recruitments open for application right now — eligibility, fee, documents, steps and the official application link in every post.",
+    hiIntro: "Is page par woh bharti posts hain jinke form abhi bhare ja rahe hain. Har post me pad, yogyata, shulk, dastavej aur steps diye hain. Form bharne se pehle official notification poora padhein.",
+    enIntro: "This page lists recruitment posts whose forms are open now. Every post gives posts, eligibility, fee, documents and steps. Read the full official notification before applying.",
+    hiFaq: [
+      ["Form kahan se bharein?", "Aavedan hamesha official portal se hota hai. Har post me official portal ka link diya hai, form wahi se bharein."],
+      ["Ek se zyada pad ke liye aavedan kar sakte hain kya?", "Ye har bharti ke niyam par nirbhar hai. Notification ke nirdesh padhein."],
+      ["Admit card kaise milega?", "Admit card aam taur par pariksha se kuch din pehle official portal se download hota hai."]
+    ],
+    enFaq: [
+      ["Where do I fill the form?", "Applications are always on the official portal. Every post links to it — apply from there."],
+      ["Can I apply for more than one post?", "That depends on each recruitment's rules. Read the notification instructions."],
+      ["How will I get the admit card?", "The admit card is usually downloadable from the official portal a few days before the exam."]
+    ]
+  },
+  "upcoming": {
+    hi: "Aane Wali Naukri — aagami sarkari bharti jaankari", en: "Upcoming Jobs — forthcoming recruitments",
+    hiDesc: "Aane wali sarkari bhartiyon ki jaankari ek jagah — yogyata, chayan prakriya aur taiyaari ke liye margdarshan, official link har post me.",
+    enDesc: "Upcoming government recruitments in one place — eligibility, selection process and preparation guidance, with the official link in every post.",
+    hiIntro: "Is page par un bhartiyon ki posts hain jo samay-samay par aati hain ya jinka agla charan aane wala hai. Pakki tareekh sirf official notification se tay hoti hai — post me diye official link se pushti karein.",
+    enIntro: "This page lists recruitments that come periodically or whose next stage is due. Exact dates are fixed only by the official notification — confirm from the official link in the post.",
+    hiFaq: [
+      ["Pakki tareekh kab pata chalegi?", "Pakki tareekh sirf official notification jaari hone par pata chalti hai."],
+      ["Taiyaari kab se shuru karni chahiye?", "Yogyata poori hai to form ka intezaar kiye bina syllabus ke hisaab se taiyaari shuru karna behtar hai."],
+      ["Purani jaankari nayi bharti me kaam aayegi kya?", "Yogyata aur chayan aksar milte-julte rehte hain, lekin pad, shulk aur tareekhein badal sakti hain."]
+    ],
+    enFaq: [
+      ["When will the exact date be known?", "Only when the official notification is issued."],
+      ["When should I start preparing?", "If you are eligible, start with the syllabus without waiting for the form."],
+      ["Will old information help in the new recruitment?", "Eligibility and selection often stay similar, but posts, fee and dates can change."]
+    ]
+  }
+};
 function renderJobAlert(kind) {
   ensureExtraPosts();
-  const titles = { "last-date": t().lastDateAlert, "form-open": t().formApplying, "upcoming": t().upcomingJobs };
-  const posts = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(kind));
-  $("#app").innerHTML = `
-    <a class="back-link" href="/">${esc(t().back)}</a>
-    <h2 class="band-title">🔔 ${esc(titles[kind] || t().jobAlert)}</h2>
+  const btns = `
     <div class="job-alert-btns">
-      <a class="ja-red" href="#/job-alert/last-date">${esc(t().lastDateAlert)}</a>
-      <a class="ja-green" href="#/job-alert/form-open">${esc(t().formApplying)}</a>
-      <a class="ja-blue" href="#/job-alert/upcoming">${esc(t().upcomingJobs)}</a>
-    </div>
-    ${grid(posts)}`;
+      <a class="ja-red" href="/job-alert/last-date">${esc(t().lastDateAlert)}</a>
+      <a class="ja-green" href="/job-alert/form-open">${esc(t().formApplying)}</a>
+      <a class="ja-blue" href="/job-alert/upcoming">${esc(t().upcomingJobs)}</a>
+    </div>`;
+  const setMeta = (title, desc, url, ld) => {
+    document.title = title;
+    const md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute("content", desc);
+    const canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.setAttribute("href", url);
+    const setM = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute("content", val); };
+    setM('meta[property="og:title"]', title);
+    setM('meta[property="og:description"]', desc);
+    setM('meta[property="og:url"]', url);
+    setM('meta[name="twitter:title"]', title);
+    setM('meta[name="twitter:description"]', desc);
+    if (ld) setPageLd(ld);
+  };
+  const cfg = kind ? JOB_ALERT_INFO[kind] : null;
+  if (!cfg) {
+    const counts = {};
+    Object.keys(JOB_ALERT_INFO).forEach(k => {
+      counts[k] = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(k)).length;
+    });
+    $("#app").innerHTML = `
+      ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: lang === "hi" ? "नौकरी अलर्ट" : "Job Alert" }])}
+      <h1 class="band-title">🔔 ${lang === "hi" ? "नौकरी अलर्ट (Job Alert)" : "Job Alert"}</h1>
+      <p class="cat-intro">${lang === "hi"
+        ? "Sarkari bharti ki jaankari teen hisso me: antim tithi nazdeek wali bharti, abhi khule form aur aane wali naukri. Har post me yogyata, shulk, dastavej aur official portal ka link diya hai."
+        : "Government recruitment information in three parts: closing soon, forms open now, and upcoming jobs. Every post gives eligibility, fee, documents and the official portal link."}</p>
+      ${btns}
+      <div class="state-grid">${Object.keys(JOB_ALERT_INFO).map(k =>
+        `<a href="/job-alert/${esc(k)}">🔔 ${esc(lang === "hi" ? JOB_ALERT_INFO[k].hi : JOB_ALERT_INFO[k].en)} (${counts[k]})</a>`).join("")}</div>`;
+    setMeta(
+      (lang === "hi" ? "नौकरी अलर्ट (Job Alert)" : "Job Alert") + " — Sarkari Jankari",
+      lang === "hi" ? "Sarkari bharti alert ek jagah: antim tithi nazdeek wali bharti, abhi khule form aur aane wali naukri — har post me official link." : "Government job alerts in one place: closing soon, forms open and upcoming jobs — official link in every post.",
+      "https://sarkarijaankari.vercel.app/job-alert",
+      { "@context": "https://schema.org", "@graph": [
+        { "@type": "CollectionPage", name: "Job Alert", url: "https://sarkarijaankari.vercel.app/job-alert", inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+        { "@type": "BreadcrumbList", itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
+          { "@type": "ListItem", position: 2, name: "Job Alert", item: "https://sarkarijaankari.vercel.app/job-alert" } ] } ] });
+    return;
+  }
+  const posts = allPosts().filter(p => p.category === "naukri" && (p.tags || []).includes(kind));
+  const name = lang === "hi" ? cfg.hi : cfg.en;
+  const faq = lang === "hi" ? cfg.hiFaq : cfg.enFaq;
+  $("#app").innerHTML = `
+    ${breadcrumbHtml([{ label: t().home, href: "/" }, { label: lang === "hi" ? "नौकरी अलर्ट" : "Job Alert", href: "/job-alert" }, { label: name }])}
+    <h1 class="band-title">🔔 ${esc(name)}</h1>
+    <p class="cat-intro">${esc(lang === "hi" ? cfg.hiIntro : cfg.enIntro)}</p>
+    ${btns}
+    ${grid(posts)}
+    <h2 class="section-title">${lang === "hi" ? "अक्सर पूछे जाने वाले सवाल" : "Frequently asked questions"}</h2>
+    <div class="faq-list">${faq.map(f => `<details class="faq-item"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>`;
   bindBookmarks();
-  document.title = (titles[kind] || "Job Alert") + " — Sarkari Jankari";
+  const url = "https://sarkarijaankari.vercel.app/job-alert/" + kind;
+  setMeta(name + " — Sarkari Jankari", lang === "hi" ? cfg.hiDesc : cfg.enDesc, url,
+    { "@context": "https://schema.org", "@graph": [
+      { "@type": "CollectionPage", name: name, description: lang === "hi" ? cfg.hiDesc : cfg.enDesc, url: url, inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
+        { "@type": "ListItem", position: 2, name: "Job Alert", item: "https://sarkarijaankari.vercel.app/job-alert" },
+        { "@type": "ListItem", position: 3, name: name, item: url } ] },
+      { "@type": "FAQPage", mainEntity: faq.map(f => ({ "@type": "Question", name: f[0], acceptedAnswer: { "@type": "Answer", text: f[1] } })) } ] });
 }
 
 function renderState(code) {
@@ -1347,16 +1456,16 @@ function route() {
   const canon0 = document.querySelector('link[rel="canonical"]');
   if (canon0) canon0.setAttribute("href", "https://sarkarijaankari.vercel.app/");
   const pathParts = location.pathname.replace(/^\//, "").replace(/\/$/, "").split("/").filter(Boolean);
-  const cleanRoute = (pathParts[0] === "post" || pathParts[0] === "category" || pathParts[0] === "tools" || pathParts[0] === "state" || STATIC_PAGE_IDS.includes(pathParts[0])) ? pathParts : null;
+  const cleanRoute = (pathParts[0] === "post" || pathParts[0] === "category" || pathParts[0] === "tools" || pathParts[0] === "state" || pathParts[0] === "job-alert" || STATIC_PAGE_IDS.includes(pathParts[0])) ? pathParts : null;
   const hashParts = hash.replace(/^#\//, "").split("/");
   const parts = (hash.length > 2 ? hashParts : (cleanRoute || hashParts));
   const oldLd = document.getElementById("postLd");
-  if (oldLd && parts[0] !== "post" && parts[0] !== "category" && parts[0] !== "state") oldLd.remove();
+  if (oldLd && parts[0] !== "post" && parts[0] !== "category" && parts[0] !== "state" && parts[0] !== "job-alert") oldLd.remove();
   if (parts[0] === "post" && parts[1]) renderPost(decodeURIComponent(parts[1]));
   else if (parts[0] === "category" && parts[1]) renderCategory(decodeURIComponent(parts[1]));
   else if (parts[0] === "search" && parts[1]) renderSearch(decodeURIComponent(parts.slice(1).join("/")));
   else if (parts[0] === "saved") renderSaved();
-  else if (parts[0] === "job-alert" && parts[1]) renderJobAlert(decodeURIComponent(parts[1]));
+  else if (parts[0] === "job-alert") renderJobAlert(parts[1] ? decodeURIComponent(parts[1]) : null);
   else if (parts[0] === "state") renderState(parts[1] ? decodeURIComponent(parts[1]) : null);
   else if (parts[0] === "tools") renderTools();
   else if (STATIC_PAGE_IDS.includes(parts[0])) renderStaticPage(parts[0]);
@@ -1389,6 +1498,7 @@ function renderNav(hash) {
     exact = false;
   } else if (activeHref.startsWith("/state") || activeHref.startsWith("#/state")) { exact = activeHref === "/state" || activeHref === "#/state"; activeHref = "/state"; }
   else if (activeHref.startsWith("/tools")) { activeHref = "/tools"; exact = hash === "/tools"; }
+  else if (activeHref.startsWith("/job-alert") || activeHref.startsWith("#/job-alert")) { activeHref = "/category/naukri"; exact = false; }
   const nav = $("#topNav");
   nav.setAttribute("aria-label", lang === "hi" ? "मुख्य मेनू" : "Main menu");
   nav.innerHTML = items.map(i => {
