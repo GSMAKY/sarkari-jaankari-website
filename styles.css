@@ -1051,3 +1051,7 @@ body.dark .post-toc-title{color:var(--primary)}
 .deadline-strip li{margin:4px 0}
 .deadline-strip a{font-weight:700;color:var(--text)}
 .deadline-strip a:hover{color:var(--primary)}
+
+/* ---- Website team 30 Dec 2026 (14:07): anchor heading sticky header ke neeche na chhupe ---- */
+html{scroll-padding-top:96px}
+@media (max-width:640px){html{scroll-padding-top:132px}}
