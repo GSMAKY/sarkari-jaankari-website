@@ -44,14 +44,20 @@ const esc = (s) =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
+// Run 84: body me H2 na ho to H3 ko H2 karo (H1 ke baad star na chhoote).
+function normalizeHeadings(html) {
+  const s = String(html || "");
+  if (/<h2[\s>]/i.test(s) || !/<h3[\s>]/i.test(s)) return s;
+  return s.replace(/<h3(?=[\s>])/gi, "<h2").replace(/<\/h3>/gi, "</h2>");
+}
 // Body apni hi posts.js se hai; phir bhi script/iframe/event-handler hata do.
 function cleanBody(html) {
-  return String(html || "")
+  return normalizeHeadings(String(html || "")
     .replace(/<script[\s\S]*?<\/script>/gi, "")
     .replace(/<iframe[\s\S]*?<\/iframe>/gi, "")
     .replace(/\son\w+="[^"]*"/gi, "")
     .replace(/\son\w+='[^']*'/gi, "")
-    .replace(/href="javascript:[^"]*"/gi, 'href="#"');
+    .replace(/href="javascript:[^"]*"/gi, 'href="#"'));
 }
 
 
@@ -137,7 +143,7 @@ function page(shell, { title, desc, canonical, type, jsonLd, mainHtml, robots, a
       `<meta property="article:published_time" content="${esc(article.published)}">\n` +
       `<meta property="article:modified_time" content="${esc(article.modified)}">\n` +
       `<meta property="article:section" content="${esc(article.section)}">\n` +
-      `<meta property="article:author" content="Sarkari Jaankari">\n` +
+      `<meta property="article:author" content="Sarkari Jankari">\n` +
       (tags ? tags + "\n" : "") +
       "</head>"
     );
@@ -236,6 +242,8 @@ async function renderPost(slug, host) {
   const canonical = `${SITE}/post/${post.id}`;
   const rel = related(post, posts);
   const faq = dedupeFaq(seo.hiFaq);
+  // Run 86: rajya-vishesh post se uske /state page ka internal link.
+  const st = STATES.find((x) => x[0] === normState(post.state));
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -245,9 +253,9 @@ async function renderPost(slug, host) {
         description: desc,
         inLanguage: "hi",
         datePublished: post.date,
-        dateModified: [post.date, post.meta && post.meta.lastVerified, seo.verified].filter(Boolean).sort().pop(),
+        dateModified: [post.date, post.meta && post.meta.lastVerified, post.meta && post.meta.modified, seo.verified].filter(Boolean).sort().pop(),
         mainEntityOfPage: canonical,
-        author: { "@type": "Organization", name: "Sarkari Jaankari", url: SITE + "/" },
+        author: { "@type": "Organization", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" },
         publisher: { "@id": SITE + "/#org" },
         keywords: (post.tags || []).join(", "),
         image: SITE + "/og-image.png",
@@ -289,6 +297,9 @@ async function renderPost(slug, host) {
     (post.official && post.official.url
       ? `<p><b>Official website:</b> <a href="${esc(post.official.url)}" rel="noopener" target="_blank">${esc(post.official.name || post.official.url)}</a></p>`
       : "") +
+    (st
+      ? `<p>📍 <b>${esc(st[1])} (${esc(st[2])})</b> — <a href="/state/${esc(st[0])}">${esc(st[1])} ki saari sarkari yojana, naukri aur chhatravritti jaankari</a></p>`
+      : "") +
     `</article>` +
     (rel.length
       ? `<section><h2>Sambandhit jaankari</h2><ul>` +
@@ -304,7 +315,7 @@ async function renderPost(slug, host) {
     title, desc, canonical, type: "article", jsonLd, mainHtml,
     article: {
       published: post.date,
-      modified: [post.date, post.meta && post.meta.lastVerified, seo.verified].filter(Boolean).sort().pop(),
+      modified: [post.date, post.meta && post.meta.lastVerified, post.meta && post.meta.modified, seo.verified].filter(Boolean).sort().pop(),
       section: cat.hi,
       tags: post.tags || [],
     },
@@ -439,7 +450,7 @@ async function renderCategory(id, host) {
   const cat = cats.find((c) => c.id === id);
   if (!cat) return null;
   const list = posts.filter((p) => p.category === id);
-  const title = `${cat.hi} — Sarkari Jaankari`;
+  const title = `${cat.hi} — Sarkari Jankari`;
   const seoCat = CAT_SEO[id] || {};
   const faq = seoCat.hiFaq || [];
   const desc = `${cat.hiDesc || cat.hi + " ki saral Hindi jaankari"} — kul ${list.length} post, har post me official link ke saath.`;
@@ -453,7 +464,7 @@ async function renderCategory(id, host) {
         description: seoCat.hiIntro || desc,
         url: canonical,
         inLanguage: "hi",
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jaankari", url: SITE + "/" },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" },
       },
       {
         "@type": "BreadcrumbList",
@@ -525,14 +536,14 @@ async function renderTools(host) {
       while ((m = re.exec(code))) { if (!seen.has(m[1])) { seen.add(m[1]); names.push(m[1]); } }
     }
   } catch (_) { /* naam na mile to bhi page bane */ }
-  const title = "फ्री टूल्स — EMI, SIP, GST, PDF, Photo Calculator | Sarkari Jaankari";
+  const title = "फ्री टूल्स — EMI, SIP, GST, PDF, Photo Calculator | Sarkari Jankari";
   const desc = "41 मुफ़्त online tool — EMI, SIP, GST, PDF, photo resize, उम्र और प्रतिशत calculator, बिना किसी शुल्क और बिना signup के।";
   const canonical = SITE + "/tools";
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jaankari", url: SITE + "/" } },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
         { "@type": "ListItem", position: 2, name: "फ्री टूल्स", item: canonical } ] },
@@ -562,6 +573,11 @@ const STATES = [
   ["karnataka", "कर्नाटक", "Karnataka"], ["west-bengal", "पश्चिम बंगाल", "West Bengal"],
   ["odisha", "ओडिशा", "Odisha"], ["tamil-nadu", "तमिलनाडु", "Tamil Nadu"],
   ["assam", "असम", "Assam"], ["gujarat", "गुजरात", "Gujarat"],
+  ["telangana", "तेलंगाना", "Telangana"], ["kerala", "केरल", "Kerala"],
+  ["punjab", "पंजाब", "Punjab"], ["andhra-pradesh", "आंध्र प्रदेश", "Andhra Pradesh"],
+  ["himachal-pradesh", "हिमाचल प्रदेश", "Himachal Pradesh"], ["jammu-kashmir", "जम्मू-कश्मीर", "Jammu and Kashmir"],
+  ["goa", "गोवा", "Goa"], ["arunachal-pradesh", "अरुणाचल प्रदेश", "Arunachal Pradesh"],
+  ["sikkim", "सिक्किम", "Sikkim"],
 ];
 const STATE_ALIASES = { "uttar-pradesh": "up", "madhya-pradesh": "mp", "br": "bihar", "rj": "rajasthan", "hr": "haryana", "dl": "delhi", "jh": "jharkhand", "cg": "chhattisgarh", "uk": "uttarakhand" };
 const normState = (code) => { const c = String(code || "").toLowerCase(); return STATE_ALIASES[c] || c; };
@@ -588,7 +604,7 @@ async function renderStateIndex(host) {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
         { "@type": "ListItem", position: 2, name: "राज्यवार सरकारी काम", item: canonical } ] },
@@ -621,7 +637,7 @@ async function renderState(code, host) {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
         { "@type": "ListItem", position: 2, name: "राज्यवार सरकारी काम", item: SITE + "/state" },
@@ -726,7 +742,7 @@ async function renderJobAlertIndex(host) {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "CollectionPage", name: title, description: desc, url: canonical, inLanguage: "hi",
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
         { "@type": "ListItem", position: 2, name: "नौकरी अलर्ट", item: canonical } ] },
@@ -756,7 +772,7 @@ async function renderJobAlert(kind, host) {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "CollectionPage", name: title, description: cfg.desc, url: canonical, inLanguage: "hi",
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
         { "@type": "ListItem", position: 2, name: "नौकरी अलर्ट", item: SITE + "/job-alert" },
@@ -939,7 +955,7 @@ async function renderStaticPage(id, host) {
     "@graph": [
       { "@type": id === "about" ? "AboutPage" : id === "contact" ? "ContactPage" : "WebPage",
         name: pg.hiTitle, description: pg.hiDesc, url: canonical, inLanguage: ["hi", "en"],
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
         { "@type": "ListItem", position: 2, name: pg.hiTitle.replace(/ — Sarkari Jankari$/, ""), item: canonical } ] },
@@ -948,7 +964,7 @@ async function renderStaticPage(id, host) {
   const mainHtml =
     `<nav aria-label="breadcrumb"><p><a href="/">Home</a> › ${esc(pg.hiTitle.replace(/ — Sarkari Jankari$/, ""))}</p></nav>` +
     `<article><h1>${esc(pg.hiTitle.replace(/ — Sarkari Jankari$/, ""))}</h1>` +
-    pg.hiBody +
+    normalizeHeadings(pg.hiBody) +
     `<hr><h2>${esc(pg.enTitle.replace(/ — Sarkari Jankari$/, ""))} (English)</h2>` +
     pg.enBody +
     `</article><p><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/tools">Free Tools</a></p>`;
@@ -997,7 +1013,7 @@ async function renderSearchPage(q, host) {
       "@context": "https://schema.org",
       "@graph": [
         { "@type": "WebPage", name: title, description: desc, url: canonical, inLanguage: ["hi", "en"],
-          isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: SITE + "/" } },
+          isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: SITE + "/" } },
         { "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
           { "@type": "ListItem", position: 2, name: "खोजें", item: canonical } ] },

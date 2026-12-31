@@ -1,4 +1,4 @@
-# Sarkari Jaankari
+# Sarkari Jankari (Sarkari Jaankari / सरकारी जानकारी)
 
 > Hindi me sarkari yojana, naukri bharti, dastavej aur loan ki jaankari dene wali website. Har post me aavedan ke steps, dastavej aur aadhikarik website ka link diya jata hai. Ye koi sarkari website nahi hai; aavedan hamesha sambandhit vibhag ki aadhikarik website par hi karein aur taaza jaankari wahi se verify karein.
 

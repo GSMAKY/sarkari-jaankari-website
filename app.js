@@ -247,6 +247,11 @@ const STATES = [
   ["karnataka", "कर्नाटक", "Karnataka"], ["west-bengal", "पश्चिम बंगाल", "West Bengal"],
   ["odisha", "ओडिशा", "Odisha"], ["tamil-nadu", "तमिलनाडु", "Tamil Nadu"],
   ["assam", "असम", "Assam"], ["gujarat", "गुजरात", "Gujarat"],
+  ["telangana", "तेलंगाना", "Telangana"], ["kerala", "केरल", "Kerala"],
+  ["punjab", "पंजाब", "Punjab"], ["andhra-pradesh", "आंध्र प्रदेश", "Andhra Pradesh"],
+  ["himachal-pradesh", "हिमाचल प्रदेश", "Himachal Pradesh"], ["jammu-kashmir", "जम्मू-कश्मीर", "Jammu and Kashmir"],
+  ["goa", "गोवा", "Goa"], ["arunachal-pradesh", "अरुणाचल प्रदेश", "Arunachal Pradesh"],
+  ["sikkim", "सिक्किम", "Sikkim"],
   ["all", "पूरे भारत", "All India"]
 ];
 const stateName = code => { const st = STATES.find(x => x[0] === code); return st ? st[lang === "hi" ? 1 : 2] : code; };
@@ -346,7 +351,7 @@ function postCard(p) {
   const c = catById(p.category);
   const saved = bookmarks().includes(p.id);
   return `<article class="post-card" data-cat="${esc(p.category)}">
-    <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span><span class="post-date">📅 ${esc(fmtDate(p.date))}</span><span class="post-read">⏱ ${readMinsOf(p)} ${esc(t().minRead)}</span></div>
+    <div class="post-meta"><span class="badge" data-cat="${esc(p.category)}">${c ? esc(c.icon + " " + c[lang]) : ""}</span>${(() => { const sc = postState(p); return sc && sc !== "all" && STATES.some(x => x[0] === sc) ? `<a class="badge" href="/state/${esc(sc)}">📍 ${esc(stateName(sc))}</a>` : ""; })()}<span class="post-date">📅 ${esc(fmtDate(p.date))}</span><span class="post-read">⏱ ${readMinsOf(p)} ${esc(t().minRead)}</span></div>
     <h3><a href="/post/${esc(p.id)}">${p.is_pinned ? "📌 " : ""}${esc(p.title[lang])}</a></h3>
     <p>${esc(p.excerpt[lang])}</p>
     <div class="card-foot">
@@ -643,7 +648,7 @@ function renderJobAlert(kind) {
       lang === "hi" ? "Sarkari bharti alert ek jagah: antim tithi nazdeek wali bharti, abhi khule form aur aane wali naukri — har post me official link." : "Government job alerts in one place: closing soon, forms open and upcoming jobs — official link in every post.",
       "https://sarkarijaankari.vercel.app/job-alert",
       { "@context": "https://schema.org", "@graph": [
-        { "@type": "CollectionPage", name: "Job Alert", url: "https://sarkarijaankari.vercel.app/job-alert", inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+        { "@type": "CollectionPage", name: "Job Alert", url: "https://sarkarijaankari.vercel.app/job-alert", inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: "https://sarkarijaankari.vercel.app/" } },
         { "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
           { "@type": "ListItem", position: 2, name: "Job Alert", item: "https://sarkarijaankari.vercel.app/job-alert" } ] } ] });
@@ -664,7 +669,7 @@ function renderJobAlert(kind) {
   const url = "https://sarkarijaankari.vercel.app/job-alert/" + kind;
   setMeta(name + " — Sarkari Jankari", lang === "hi" ? cfg.hiDesc : cfg.enDesc, url,
     { "@context": "https://schema.org", "@graph": [
-      { "@type": "CollectionPage", name: name, description: lang === "hi" ? cfg.hiDesc : cfg.enDesc, url: url, inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+      { "@type": "CollectionPage", name: name, description: lang === "hi" ? cfg.hiDesc : cfg.enDesc, url: url, inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: "https://sarkarijaankari.vercel.app/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
         { "@type": "ListItem", position: 2, name: "Job Alert", item: "https://sarkarijaankari.vercel.app/job-alert" },
@@ -705,7 +710,7 @@ function renderState(code) {
       lang === "hi" ? "अपने राज्य की सरकारी योजना, नौकरी भर्ती, छात्रवृत्ति और दस्तावेज़ जानकारी एक जगह — हर पोस्ट में आधिकारिक पोर्टल link के साथ।" : "Government schemes, job recruitments, scholarships and document information for your state in one place, with official portal links in every post.",
       "https://sarkarijaankari.vercel.app/state",
       { "@context": "https://schema.org", "@graph": [
-        { "@type": "CollectionPage", name: t().stateTitle, url: "https://sarkarijaankari.vercel.app/state", inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+        { "@type": "CollectionPage", name: t().stateTitle, url: "https://sarkarijaankari.vercel.app/state", inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: "https://sarkarijaankari.vercel.app/" } },
         { "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
           { "@type": "ListItem", position: 2, name: t().stateTitle, item: "https://sarkarijaankari.vercel.app/state" } ] } ] });
@@ -745,7 +750,7 @@ function renderState(code) {
       : name + " government schemes, job recruitments, scholarships and document information — " + own.length + " state-specific posts, each with the official portal link.",
     stateUrl,
     { "@context": "https://schema.org", "@graph": [
-      { "@type": "CollectionPage", name: name + " — " + t().stateTitle, url: stateUrl, inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+      { "@type": "CollectionPage", name: name + " — " + t().stateTitle, url: stateUrl, inLanguage: lang === "hi" ? "hi" : "en", isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: "https://sarkarijaankari.vercel.app/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
         { "@type": "ListItem", position: 2, name: t().stateTitle, item: "https://sarkarijaankari.vercel.app/state" },
@@ -764,7 +769,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261230-seo90", "/posts2.js?v=20261230-seo90", "/posts3.js?v=20261230-seo90"];
+  const files = ["/posts1.js?v=20261231-seo96", "/posts2.js?v=20261231-seo96", "/posts3.js?v=20261231-seo96"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -794,7 +799,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261230-seo90";
+  s.src = "/tools.js?v=20261231-seo96";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");
@@ -1037,7 +1042,7 @@ function renderCategory(id) {
     "@graph": [
       { "@type": "CollectionPage", name: c[lang], description: intro || c[lang], url: catUrl,
         inLanguage: lang === "hi" ? "hi" : "en",
-        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+        isPartOf: { "@type": "WebSite", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: "https://sarkarijaankari.vercel.app/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
         { "@type": "ListItem", position: 2, name: c[lang], item: catUrl }
@@ -1147,6 +1152,12 @@ function renderSaved() {
   if (canon) canon.setAttribute("href", "https://sarkarijaankari.vercel.app/saved");
 }
 
+// Run 84: body me H2 na ho to H3 ko H2 karo (H1 ke baad star na chhoote).
+function normalizeHeadings(html) {
+  const s = String(html || "");
+  if (/<h2[\s>]/i.test(s) || !/<h3[\s>]/i.test(s)) return s;
+  return s.replace(/<h3(?=[\s>])/gi, "<h2").replace(/<\/h3>/gi, "</h2>");
+}
 function renderPost(id) {
   const p = postById(id);
   if (!p) {
@@ -1189,7 +1200,7 @@ function renderPost(id) {
      body ke h2/h3 se apne aap banti hai; 3 se kam heading ho to nahi dikhti.
      Padhne ka samay shabd gin kar (lagbhag 180 shabd/mint). */
   const tocItems = [];
-  const bodyWithIds = String(p.body[lang] || "").replace(/<h([23])(\s[^>]*)?>([\s\S]*?)<\/h\1>/gi,
+  const bodyWithIds = normalizeHeadings(p.body[lang]).replace(/<h([23])(\s[^>]*)?>([\s\S]*?)<\/h\1>/gi,
     (m, lvl, attrs, inner) => {
       const label = inner.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
       if (!label || tocItems.length >= 14) return m;
@@ -1339,9 +1350,9 @@ function renderPost(id) {
     el.setAttribute("content", val);
   };
   setArticleMeta("article:published_time", p.date || "");
-  setArticleMeta("article:modified_time", [p.date, p.meta && p.meta.lastVerified, p.meta && p.meta.seo && p.meta.seo.verified].filter(Boolean).sort().pop() || "");
+  setArticleMeta("article:modified_time", [p.date, p.meta && p.meta.lastVerified, p.meta && p.meta.modified, p.meta && p.meta.seo && p.meta.seo.verified].filter(Boolean).sort().pop() || "");
   setArticleMeta("article:section", c ? c[lang] : p.category);
-  setArticleMeta("article:author", "Sarkari Jaankari");
+  setArticleMeta("article:author", "Sarkari Jankari");
   document.querySelectorAll('meta[property="article:tag"]').forEach(el => el.remove());
   (p.tags || []).slice(0, 8).forEach(tg => {
     const el = document.createElement("meta");
@@ -1364,12 +1375,12 @@ function renderPost(id) {
     "@graph": [
       { "@type": "Article",
         headline: p.title[lang], description: p.excerpt[lang],
-        datePublished: p.date, dateModified: [p.date, p.meta && p.meta.lastVerified, p.meta && p.meta.seo && p.meta.seo.verified].filter(Boolean).sort().pop(),
+        datePublished: p.date, dateModified: [p.date, p.meta && p.meta.lastVerified, p.meta && p.meta.modified, p.meta && p.meta.seo && p.meta.seo.verified].filter(Boolean).sort().pop(),
         inLanguage: lang === "hi" ? "hi" : "en",
         mainEntityOfPage: url, url: url,
         keywords: (p.tags || []).join(", "),
-        author: { "@type": "Organization", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" },
-        publisher: { "@type": "Organization", name: "Sarkari Jankari", url: "https://sarkarijaankari.vercel.app/" } },
+        author: { "@type": "Organization", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: "https://sarkarijaankari.vercel.app/" },
+        publisher: { "@type": "Organization", name: "Sarkari Jankari", alternateName: ["Sarkari Jaankari", "सरकारी जानकारी"], url: "https://sarkarijaankari.vercel.app/" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://sarkarijaankari.vercel.app/" },
         { "@type": "ListItem", position: 2, name: c ? c[lang] : p.category, item: "https://sarkarijaankari.vercel.app/category/" + p.category },
@@ -1541,7 +1552,7 @@ function renderStaticPage(id) {
     <a class="back-link" href="/">${esc(t().back)}</a>
     <article class="post-detail">
       <h1>${esc(title.replace(/ — Sarkari Jankari$/, ""))}</h1>
-      <div class="post-body">${lang === "hi" ? pg.hiBody : pg.enBody}</div>
+      <div class="post-body">${normalizeHeadings(lang === "hi" ? pg.hiBody : pg.enBody)}</div>
     </article>`;
   document.title = title;
   const md = document.querySelector('meta[name="description"]');
