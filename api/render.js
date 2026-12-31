@@ -19,6 +19,7 @@ async function load(host) {
     try { code += "\n" + fs.readFileSync(path.join(root, "posts1.js"), "utf8"); } catch (_) {}
     try { code += "\n" + fs.readFileSync(path.join(root, "posts2.js"), "utf8"); } catch (_) {}
     try { code += "\n" + fs.readFileSync(path.join(root, "posts3.js"), "utf8"); } catch (_) {}
+    try { code += "\n" + fs.readFileSync(path.join(root, "posts-meta.js"), "utf8"); } catch (_) {}
     shell = fs.readFileSync(path.join(root, "index.html"), "utf8");
   } catch (_) {
     // Bundle me file na aayi ho to apni hi site ke static file se padho —
@@ -28,6 +29,7 @@ async function load(host) {
     try { code += "\n" + (await (await fetch(base + "/posts1.js")).text()); } catch (_) {}
     try { code += "\n" + (await (await fetch(base + "/posts2.js")).text()); } catch (_) {}
     try { code += "\n" + (await (await fetch(base + "/posts3.js")).text()); } catch (_) {}
+    try { code += "\n" + (await (await fetch(base + "/posts-meta.js")).text()); } catch (_) {}
     shell = await (await fetch(base + "/index.html")).text();
   }
   const win = {};

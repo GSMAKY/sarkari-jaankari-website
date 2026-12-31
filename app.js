@@ -769,7 +769,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261231-seo96", "/posts2.js?v=20261231-seo96", "/posts3.js?v=20261231-seo96"];
+  const files = ["/posts1.js?v=20261231-seo96", "/posts2.js?v=20261231-seo96", "/posts3.js?v=20261231-seo96", "/posts-meta.js?v=20261231-seo96"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;

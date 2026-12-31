@@ -41,7 +41,7 @@
           "value": "public, max-age=604800, stale-while-revalidate=86400"
         }
       ],
-      "source": "/(app.js|posts.js|posts1.js|posts2.js|posts3.js|tools.js|styles.css|config.js|logo.svg|manifest.webmanifest|icon-192.png|icon-512.png|apple-touch-icon.png)"
+      "source": "/(app.js|posts.js|posts1.js|posts2.js|posts3.js|posts-meta.js|tools.js|styles.css|config.js|logo.svg|manifest.webmanifest|icon-192.png|icon-512.png|apple-touch-icon.png)"
     },
     {
       "headers": [
@@ -113,7 +113,7 @@
   ],
   "functions": {
     "api/render.js": {
-      "includeFiles": "{posts.js,posts1.js,posts2.js,posts3.js,index.html,tools.js}"
+      "includeFiles": "{posts.js,posts1.js,posts2.js,posts3.js,posts-meta.js,index.html,tools.js}"
     }
   }
 }
