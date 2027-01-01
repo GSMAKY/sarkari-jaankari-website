@@ -447,6 +447,102 @@ function deadlineStripHtml() {
   return `<section class="deadline-strip" aria-label="${esc(head)}"><h2>${esc(head)}</h2><ul>${live.map(d => `<li><a href="/post/${esc(d.id)}">${esc(lang === "hi" ? d.hi : d.en)}</a></li>`).join("")}</ul></section>`;
 }
 
+/* ---- Live strip 1 Jan 2027: mausam + sona-chaandi (free API, bina key) ----
+   Mausam: Open-Meteo (public-apis list me hai, bina API key).
+   Sona-chaandi: Currency-api (public-apis list me hai, bina key, roz ka bhav).
+   Data na mile/purana ho to number nahi, "abhi uplabdh nahi" dikhta hai. */
+function liveStripHtml() {
+  const hi = lang === "hi";
+  const wait = hi ? "जानकारी आ रही है…" : "Loading…";
+  return `<section class="live-strip" aria-label="${hi ? "आज का मौसम और सोना-चाँदी भाव" : "Today's weather and gold-silver rates"}">
+    <h2>${hi ? "🌤️ आज का मौसम • 🪙 सोना-चाँदी भाव" : "🌤️ Today's Weather • 🪙 Gold-Silver Rates"}</h2>
+    <div class="live-strip-grid">
+      <div class="live-card"><small>${hi ? "मौसम — बाराबंकी" : "Weather — Barabanki"}</small><b id="liveWeather">${wait}</b><span id="liveWeatherSub"></span></div>
+      <div class="live-card"><small>${hi ? "सोना (24 कैरेट, प्रति 10 ग्राम)" : "Gold (24K, per 10 gram)"}</small><b id="liveGold">${wait}</b><span id="liveGoldSub"></span></div>
+      <div class="live-card"><small>${hi ? "चाँदी (प्रति किलो)" : "Silver (per kg)"}</small><b id="liveSilver">${wait}</b><span id="liveSilverSub"></span></div>
+    </div>
+    <p class="live-strip-note" id="liveStripNote">${hi ? "स्रोत: मौसम Open-Meteo, भाव Currency-api (रोज़ का अंतरराष्ट्रीय भाव)।" : "Source: weather Open-Meteo, rates Currency-api (daily international rate)."}</p>
+  </section>`;
+}
+function liveFetchJson(url) {
+  const ctrl = ("AbortController" in window) ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), 8000) : null;
+  return fetch(url, ctrl ? { signal: ctrl.signal } : undefined)
+    .then(r => { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .finally(() => { if (timer) clearTimeout(timer); });
+}
+function wmoText(code, hi) {
+  const m = {
+    0: ["साफ़ आसमान", "Clear sky"], 1: ["ज़्यादातर साफ़", "Mainly clear"],
+    2: ["आंशिक बादल", "Partly cloudy"], 3: ["बादल छाए", "Overcast"],
+    45: ["कोहरा", "Fog"], 48: ["कोहरा", "Fog"],
+    51: ["हल्की बूंदाबांदी", "Light drizzle"], 53: ["बूंदाबांदी", "Drizzle"], 55: ["तेज़ बूंदाबांदी", "Heavy drizzle"],
+    61: ["हल्की बारिश", "Light rain"], 63: ["बारिश", "Rain"], 65: ["तेज़ बारिश", "Heavy rain"],
+    80: ["हल्की बौछार", "Light showers"], 81: ["बौछार", "Showers"], 82: ["तेज़ बौछार", "Heavy showers"],
+    95: ["गरज के साथ बारिश", "Thunderstorm"], 96: ["ओलों के साथ गरज", "Thunderstorm with hail"], 99: ["ओलों के साथ गरज", "Thunderstorm with hail"]
+  };
+  const v = m[code];
+  return v ? v[hi ? 0 : 1] : (hi ? "मौसम" : "Weather");
+}
+function loadLiveStrip() {
+  const wEl = $("#liveWeather"); if (!wEl) return;
+  const hi = lang === "hi";
+  const na = hi ? "अभी उपलब्ध नहीं" : "Not available now";
+  const inrFmt = n => "₹" + Math.round(n).toLocaleString("en-IN");
+  // Mausam: Barabanki + Lucknow ek hi call me
+  liveFetchJson("https://api.open-meteo.com/v1/forecast?latitude=26.92,26.85&longitude=81.18,80.91&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=1")
+    .then(data => {
+      const list = Array.isArray(data) ? data : [data];
+      const b = list[0], l = list[1];
+      const temp = b && b.current && b.current.temperature_2m;
+      if (!isFinite(temp) || temp < -15 || temp > 60) throw new Error("bad weather");
+      wEl.textContent = Math.round(temp) + "°C • " + wmoText(b.current.weather_code, hi);
+      const sub = [];
+      if (b.daily && isFinite(b.daily.temperature_2m_max[0]) && isFinite(b.daily.temperature_2m_min[0]))
+        sub.push((hi ? "आज " : "Today ") + Math.round(b.daily.temperature_2m_min[0]) + "°–" + Math.round(b.daily.temperature_2m_max[0]) + "°C");
+      if (isFinite(b.current.relative_humidity_2m)) sub.push((hi ? "नमी " : "Humidity ") + Math.round(b.current.relative_humidity_2m) + "%");
+      if (b.daily && isFinite(b.daily.precipitation_probability_max[0]))
+        sub.push((hi ? "बारिश की संभावना " : "Rain chance ") + Math.round(b.daily.precipitation_probability_max[0]) + "%");
+      if (l && l.current && isFinite(l.current.temperature_2m))
+        sub.push((hi ? "लखनऊ " : "Lucknow ") + Math.round(l.current.temperature_2m) + "°C");
+      const time = (b.current.time || "").slice(11, 16);
+      if (time) sub.push((hi ? "समय " : "At ") + time + " IST");
+      $("#liveWeatherSub").textContent = sub.join(" • ");
+    })
+    .catch(() => { wEl.textContent = na; });
+  // Sona-chaandi: Currency-api roz ka bhav, date jaanch ke saath
+  const metalUrls = [
+    "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/inr.min.json",
+    "https://latest.currency-api.pages.dev/v1/currencies/inr.min.json"
+  ];
+  const tryMetal = i => liveFetchJson(metalUrls[i]).catch(e => {
+    if (i + 1 < metalUrls.length) return tryMetal(i + 1);
+    throw e;
+  });
+  tryMetal(0)
+    .then(data => {
+      const rates = data && data.inr;
+      const date = data && data.date;
+      const ageDays = date ? (Date.now() - new Date(date + "T00:00:00Z").getTime()) / 86400000 : 99;
+      if (!rates || !isFinite(rates.xau) || !isFinite(rates.xag) || rates.xau <= 0 || rates.xag <= 0 || ageDays > 4)
+        throw new Error("bad/stale metal rate");
+      const ozGram = 31.1034768; // 1 troy ounce = 31.1034768 gram
+      const gold10 = (1 / rates.xau) * (10 / ozGram);
+      const silverKg = (1 / rates.xag) * (1000 / ozGram);
+      if (gold10 < 20000 || gold10 > 500000 || silverKg < 10000 || silverKg > 1000000)
+        throw new Error("metal rate out of range");
+      $("#liveGold").textContent = inrFmt(gold10);
+      $("#liveGoldSub").textContent = (hi ? "प्रति ग्राम " : "Per gram ") + inrFmt(gold10 / 10);
+      $("#liveSilver").textContent = inrFmt(silverKg);
+      $("#liveSilverSub").textContent = (hi ? "प्रति 10 ग्राम " : "Per 10 gram ") + inrFmt(silverKg / 100);
+      const d = new Date(date + "T00:00:00Z").toLocaleDateString(hi ? "hi-IN" : "en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      $("#liveStripNote").textContent = hi
+        ? "स्रोत: मौसम Open-Meteo • भाव Currency-api, " + d + " का अंतरराष्ट्रीय भाव। बाज़ार भाव ड्यूटी/GST से अलग हो सकता है — खरीद से पहले दुकान से पुष्टि करें।"
+        : "Source: weather Open-Meteo • rates Currency-api, international rate of " + d + ". Market price may differ due to duty/GST — confirm with the shop before buying.";
+    })
+    .catch(() => { $("#liveGold").textContent = na; $("#liveSilver").textContent = na; });
+}
+
 function renderHome(activeCat) {
   const posts = allPosts();
   const pinnedFirst = posts.slice().sort((a, b) => (b.is_pinned ? 1 : 0) - (a.is_pinned ? 1 : 0));
@@ -495,6 +591,7 @@ function renderHome(activeCat) {
     </div></div>
 
     ${deadlineStripHtml()}
+    ${liveStripHtml()}
     ${recentViewedHtml()}
     <h2 class="band-title">${esc(t().latestArticles)}</h2>
     <div class="article-boxes">
@@ -549,6 +646,7 @@ function renderHome(activeCat) {
   bindBookmarks();
   bindSearchHelp();
   bindRecentViewed();
+  loadLiveStrip();
 }
 
 // Run 75: Job Alert saaf URL (/job-alert/<kind>) — prerender api/render.js
@@ -769,7 +867,7 @@ let extraPostsLoading = false;
 function loadExtraPosts() {
   if (extraPostsLoaded || extraPostsLoading) return;
   extraPostsLoading = true;
-  const files = ["/posts1.js?v=20261231-seo96", "/posts2.js?v=20261231-seo96", "/posts3.js?v=20261231-seo96", "/posts-meta.js?v=20261231-seo96"];
+  const files = ["/posts1.js?v=20270101-seo102", "/posts2.js?v=20270101-seo102", "/posts3.js?v=20270101-seo102", "/posts-meta.js?v=20270101-seo102"];
   const next = i => {
     if (i >= files.length) {
       extraPostsLoading = false;
@@ -799,7 +897,7 @@ function loadToolsJs() {
   if (window.SJTools || toolsLoading) return;
   toolsLoading = true;
   const s = document.createElement("script");
-  s.src = "/tools.js?v=20261231-seo96";
+  s.src = "/tools.js?v=20270101-seo102";
   s.onload = () => {
     toolsLoading = false;
     const onTools = location.pathname.replace(/\/$/, "") === "/tools" || location.hash.startsWith("#/tools");

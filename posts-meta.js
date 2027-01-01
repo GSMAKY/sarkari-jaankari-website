@@ -17,3 +17,210 @@
     });
   });
 })();
+
+/* Run 89 freshness (31 Dec 2026): Jan-Mar 2027 chhoti bachat dar.
+   DEA 31 Dec 2026 aadesh — darein bina badlav. Bond par RBI ghoshna
+   baaki, sirf sutra likha hai. */
+(function () {
+  var NOTE_HI = function (txt) {
+    return "<h3>Taaza sthiti (31 December 2026)</h3><p>" + txt + "</p>";
+  };
+  var NOTE_EN = function (txt) {
+    return "<h3>Latest update (31 December 2026)</h3><p>" + txt + "</p>";
+  };
+  var DEA_HI = "Vitt Mantralaya ke 31 December 2026 ke aadesh se January-March 2027 timahi me chhoti bachat yojanaon ki byaj darein bina badlav rakhi gayi hain. ";
+  var DEA_EN = "By the Finance Ministry order of 31 December 2026, small savings interest rates stay unchanged for January-March 2027. ";
+  var U = {
+    "ppf-khata": {
+      exHi: "Public Provident Fund me saal me \u20B9500 se \u20B91,50,000 tak jama hota hai. January-March 2027 me byaaj dar 7.1% hai aur khata 15 saal me pakta hai, fir 5-5 saal badhaya ja sakta hai.",
+      exEn: "In the Public Provident Fund you deposit \u20B9500 to \u20B91,50,000 a year. The interest rate for January-March 2027 is 7.1% and the account matures in 15 years, extendable in 5-year blocks.",
+      seo: "PPF Khata sarkari bachat yojana hai: saal me 500 se 1,50,000 tak jama, Jan-Mar 2027 byaaj dar 7.1% aur khata 15 saal me pakta hai, fir 5-5 saal badhaya ja sakta hai.",
+      hi: DEA_HI + "PPF dar <b>7.1% saalana</b> bani hui hai.",
+      en: DEA_EN + "The PPF rate stays <b>7.1% a year</b>."
+    },
+    "sukanya-samriddhi": {
+      exHi: "Beti ke naam par saal me \u20B9250 se \u20B91.5 lakh tak jama karein, byaj sarkar tay karti hai (Jan-Mar 2027 me 8.2%).",
+      exEn: "Deposit \u20B9250 to \u20B91.5 lakh a year in your daughter's name; interest is set by the government (8.2% for Jan-Mar 2027).",
+      seo: "Sukanya Samriddhi Yojana beti ke liye bachat khata: saal me 250 se 1.5 lakh tak jama karein, Jan-Mar 2027 byaj dar 8.2%; khata kholne ke niyam jaanein.",
+      hi: DEA_HI + "Sukanya Samriddhi dar <b>8.2% saalana</b> bani hui hai.",
+      en: DEA_EN + "The Sukanya Samriddhi rate stays <b>8.2% a year</b>."
+    },
+    "national-savings-certificate-nsc-2026": {
+      exHi: "NSC post office se milne wala 5 saal ka praman-patra hai, Jan-Mar 2027 me byaj dar 7.7% saalana hai. Byaj har saal judta hai aur maturity par ek saath milta hai.",
+      exEn: "NSC is a 5-year certificate from post offices, at 7.7% a year for Jan-Mar 2027. Interest accrues yearly and is paid at maturity.",
+      seo: "National Savings Certificate NSC post office ki 5 saal ki sarkari bachat yojana hai: Jan-Mar 2027 dar 7.7%, byaj har saal judkar maturity par ek saath milta hai.",
+      hi: DEA_HI + "NSC dar <b>7.7% saalana</b> bani hui hai.",
+      en: DEA_EN + "The NSC rate stays <b>7.7% a year</b>."
+    },
+    "kisan-vikas-patra-kvp-2026": {
+      exHi: "KVP me jama rakam maturity par dugni hoti hai. Jan-Mar 2027 me byaj dar 7.5% saalana hai aur rakam 115 mahine me dugni hoti hai.",
+      exEn: "In KVP the deposit doubles at maturity. For Jan-Mar 2027 the rate is 7.5% a year and the money doubles in 115 months.",
+      seo: "Kisan Vikas Patra KVP me jama rakam maturity par dugni hoti hai: Jan-Mar 2027 dar 7.5% saalana, rakam 115 mahine me dugni, poori jaankari yahan.",
+      hi: DEA_HI + "KVP dar <b>7.5% saalana</b> hai aur rakam <b>115 mahine</b> me dugni hoti hai.",
+      en: DEA_EN + "The KVP rate is <b>7.5% a year</b> and money doubles in <b>115 months</b>."
+    },
+    "senior-citizens-savings-scheme-scss-2026": {
+      exHi: "60 saal ya usse adhik umr ke logon ke liye SCSS me ek-mushth jama par har timahi byaj milta hai. Avadhi 5 saal hai, Jan-Mar 2027 me dar 8.2% saalana hai.",
+      exEn: "For people aged 60 or above, SCSS pays quarterly interest on a lump-sum deposit. The term is 5 years; the Jan-Mar 2027 rate is 8.2% a year.",
+      seo: "Senior Citizens Savings Scheme SCSS 60 saal ya adhik umr walon ke liye hai: ek-mushth jama par har timahi byaj, avadhi 5 saal, Jan-Mar 2027 dar 8.2%.",
+      hi: DEA_HI + "SCSS dar <b>8.2% saalana</b> bani hui hai.",
+      en: DEA_EN + "The SCSS rate stays <b>8.2% a year</b>."
+    },
+    "post-office-recurring-deposit-rd-2026": {
+      exHi: "Post Office RD me har mahine nishchit kist jama karke 5 saal me ek badi rakam jodi ja sakti hai. Jan-Mar 2027 me byaj dar 6.7% saalana hai.",
+      exEn: "With Post Office RD, a fixed monthly instalment builds a lump sum in 5 years. The Jan-Mar 2027 rate is 6.7% a year.",
+      seo: "Post Office Recurring Deposit RD me har mahine nishchit kist jama karke 5 saal me badi rakam jodi ja sakti hai: Jan-Mar 2027 byaj dar 6.7% saalana.",
+      hi: DEA_HI + "Post Office RD dar <b>6.7% saalana</b> bani hui hai.",
+      en: DEA_EN + "The Post Office RD rate stays <b>6.7% a year</b>."
+    },
+    "post-office-monthly-income-scheme": {
+      exHi: "Ek baar jama karke har mahine byaj paane ki sarkari bachat yojana. Jan-Mar 2027 me byaj dar 7.4 percent saalana hai, seema single Rs 9 lakh aur joint Rs 15 lakh.",
+      exEn: "A government savings scheme paying interest every month on a one-time deposit. Rate is 7.4 percent a year in Jan-Mar 2027; limits Rs 9 lakh single, Rs 15 lakh joint.",
+      seo: "Post Office Monthly Income Scheme me ek baar jama karke har mahine byaj milta hai: Jan-Mar 2027 dar 7.4%, seema single 9 lakh, joint 15 lakh.",
+      hi: DEA_HI + "MIS dar <b>7.4% saalana</b> bani hui hai.",
+      en: DEA_EN + "The MIS rate stays <b>7.4% a year</b>."
+    },
+    "post-office-time-deposit": {
+      exHi: "Post office me 1, 2, 3 ya 5 saal ke liye paisa rakhne ki yojana. Jan-Mar 2027 me dar 6.9 percent se 7.5 percent saalana ke beech hai.",
+      exEn: "Keep money at the post office for 1, 2, 3 or 5 years. Rates in Jan-Mar 2027 range from 6.9 percent to 7.5 percent a year.",
+      seo: "Post Office Time Deposit bank FD jaisi bachat hai, 1 se 5 saal ke vikalp ke saath: Jan-Mar 2027 me byaj dar 6.9% se 7.5% saalana ke beech hai, jaanein.",
+      hi: DEA_HI + "Time Deposit darein 1 saal <b>6.9%</b>, 2 saal <b>7.0%</b>, 3 saal <b>7.1%</b> aur 5 saal <b>7.5%</b> saalana bani hui hain.",
+      en: DEA_EN + "Time Deposit rates stay 1 year <b>6.9%</b>, 2 years <b>7.0%</b>, 3 years <b>7.1%</b> and 5 years <b>7.5%</b> a year."
+    },
+    "floating-rate-savings-bond": {
+      exHi: "Bond ki byaj dar NSC dar se 0.35 percent zyada ke sutra se har chhah mahine tay hoti hai. NSC dar Jan-Mar 2027 me 7.7 percent hai; nayi bond dar RBI ghoshna par pakka karein.",
+      exEn: "The bond rate is set every six months at 0.35 percent above the NSC rate. NSC is 7.7 percent for Jan-Mar 2027; confirm the new bond rate from the RBI announcement.",
+      seo: "Floating Rate Savings Bond 7 saal ka sarkari bond hai: dar NSC se 0.35% zyada ke sutra se har 6 mahine tay hoti hai, NSC Jan-Mar 2027 me 7.7%, jaankari yahan.",
+      hi: DEA_HI + "NSC dar <b>7.7% saalana</b> hai. Is bond ki dar NSC se 0.35% zyada ke sutra se 1 January ko dobara tay hoti hai — Jan-Jun 2027 ki pakki dar RBI ki ghoshna se pusht karein.",
+      en: DEA_EN + "The NSC rate is <b>7.7% a year</b>. This bond resets on 1 January at NSC plus 0.35% — confirm the Jan-Jun 2027 rate from the RBI announcement."
+    }
+  };
+  var byId = {};
+  (window.SITE_POSTS || []).forEach(function (p) { byId[p.id] = p; });
+  Object.keys(U).forEach(function (id) {
+    var p = byId[id]; if (!p) return;
+    var u = U[id];
+    p.excerpt = p.excerpt || {}; p.excerpt.hi = u.exHi; p.excerpt.en = u.exEn;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    p.meta.seo.description = u.seo;
+    p.meta.modified = "2026-12-31";
+    p.body = p.body || {};
+    if (p.body.hi && p.body.hi.indexOf("Taaza sthiti (31 December 2026)") === -1)
+      p.body.hi = NOTE_HI(u.hi) + p.body.hi;
+    if (p.body.en && p.body.en.indexOf("Latest update (31 December 2026)") === -1)
+      p.body.en = NOTE_EN(u.en) + p.body.en;
+    ["hiFaq", "enFaq"].forEach(function (k) {
+      (p.meta.seo[k] || []).forEach(function (qa) {
+        if (qa && qa[1]) qa[1] = qa[1]
+          .split("Oct\u2013Dec 2026").join("Jan-Mar 2027")
+          .split("October\u2013December 2026").join("January-March 2027")
+          .split("October-December 2026").join("January-March 2027")
+          .split("Oct-Dec 2026").join("Jan-Mar 2027");
+      });
+    });
+  });
+})();
+
+/* Run 90 freshness (1 Jan 2027): 31 Dec 2026 ke baad ki sthiti.
+   NSP/YASASVI aavedan band, satyaapan charan chalu; RoDTEP adhisoochna
+   31 Dec tak thi, aage ka vistar DGFT par pakka karein; SSC CHSL
+   Tier-I samapt; CIBIL muft report ki 2027 ginati shuru. */
+(function () {
+  var NOTE_HI = function (txt) {
+    return "<h3>Taaza sthiti (1 January 2027)</h3><p>" + txt + "</p>";
+  };
+  var NOTE_EN = function (txt) {
+    return "<h3>Latest update (1 January 2027)</h3><p>" + txt + "</p>";
+  };
+  var U = {
+    "national-scholarship-portal": {
+      exHi: "Adhikansh kendriya chhatravrittiyon ke liye chhatra aavedan 31 December 2026 ko band ho gaya; ab sansthan satyaapan aur defective form sudhaar ka charan hai (adhikansh yojanaon me 15 January 2027 tak). Apni yojana ki tareekh scholarships.gov.in par scheme card me dekhein.",
+      exEn: "Student applications for most central scholarships closed on 31 December 2026; institute verification and defective-form correction are now under way (till 15 January 2027 for most schemes). Check your scheme card on scholarships.gov.in.",
+      hi: "Adhikansh kendriya yojanaon ke liye chhatra aavedan <b>31 December 2026 ko band</b> ho gaya hai. Ab sansthan (school/college) satyaapan aur defective form sudhaar ka charan chal raha hai — adhikansh yojanaon me ye <b>15 January 2027</b> tak hai, uske baad agla satyaapan star hota hai. Har yojana ki tareekh alag ho sakti hai, isliye apni yojana ka card scholarships.gov.in par zaroor dekhein aur apne sansthan se satyaapan pakka karein.",
+      en: "Student applications for most central schemes <b>closed on 31 December 2026</b>. Institute verification and defective-form correction are now under way — till <b>15 January 2027</b> for most schemes, followed by the next verification level. Dates differ by scheme, so check your scheme card on scholarships.gov.in and confirm verification with your institute.",
+      faqHi: [["Adhikansh kendriya yojanaon ke liye 31 December 2026.", "Adhikansh kendriya yojanaon ke liye chhatra aavedan 31 December 2026 ko band ho gaya. Ab sansthan satyaapan 15 January 2027 tak hai; apni yojana ki tareekh scholarships.gov.in par dekhein."]],
+      faqEn: [["31 December 2026 for most central schemes.", "Student applications for most central schemes closed on 31 December 2026. Institute verification runs till 15 January 2027; check your scheme date on scholarships.gov.in."]]
+    },
+    "pm-yasasvi-scholarship": {
+      exHi: "PM YASASVI Top Class School (kaksha 9-12) ke liye chhatra aavedan 31 December 2026 ko band ho gaya; ab school satyaapan ka charan hai (15 January 2027 tak). Top Class College ka form 11 December 2026 ko band ho chuka tha. Ye OBC, EBC aur DNT chhatron ke liye hai, parivar ki aay \u20B92.5 lakh tak.",
+      exEn: "PM YASASVI Top Class School (Classes 9-12) student applications closed on 31 December 2026; school verification is now under way (till 15 January 2027). Top Class College had closed on 11 December 2026. It is for OBC, EBC and DNT students with family income up to \u20B92.5 lakh.",
+      hi: "Top Class School ke liye chhatra aavedan <b>31 December 2026 ko band</b> ho gaya hai. Ab school satyaapan ka charan hai, jo <b>15 January 2027</b> tak hai — apne school se form ka satyaapan pakka karein. Top Class College ka form pehle hi 11 December 2026 ko band ho chuka tha.",
+      en: "Top Class School student applications <b>closed on 31 December 2026</b>. School verification is now under way till <b>15 January 2027</b> — confirm your form's verification with your school. Top Class College had already closed on 11 December 2026.",
+      faqHi: [["Top Class School 2026-27 ke liye chhatra aavedan 31 December 2026 tak hai.", "Top Class School 2026-27 ke liye chhatra aavedan 31 December 2026 ko band ho gaya; ab school satyaapan 15 January 2027 tak hai."]],
+      faqEn: [["Student applications for Top Class School 2026-27 are open till 31 December 2026.", "Student applications for Top Class School 2026-27 closed on 31 December 2026; school verification runs till 15 January 2027."]]
+    },
+    "rodtep-scheme-export": {
+      titleHi: "RoDTEP Scheme: Niryat Par Tax Vapsi e-Scrip aur Vistar Sthiti",
+      titleEn: "RoDTEP Scheme: Tax Refund e-Scrip on Exports and Extension Status",
+      exHi: "Niryat par na lautne wale tax ki bharpai RoDTEP e-scrip se milti hai. Vartaman adhisoochna se yojana 31 December 2026 tak thi; uske baad ke niryat par labh DGFT ki nayi adhisoochna se pakka karke hi jodein.",
+      exEn: "RoDTEP refunds unrefunded taxes on exports as e-scrip. The notified extension ran till 31 December 2026; for later exports, count the benefit only after confirming a fresh DGFT notification.",
+      seo: "RoDTEP Scheme me niryat par na lautne wale tax ki bharpai e-scrip se milti hai: adhisoochna 31 December 2026 tak thi, aage ka vistar DGFT par pakka karein.",
+      hi: "DGFT ki adhisoochna se RoDTEP yojana <b>31 December 2026 tak</b> chali. Uske baad ke niryat ke liye vistar ki nayi adhisoochna DGFT ki official website par pakki kiye bina apni keemat ya laagat me RoDTEP labh na jodein — yojana samay-samay par adhisoochna se badhti rahi hai, isliye taaza sthiti wahi se dekhein.",
+      en: "By DGFT notification, RoDTEP ran <b>till 31 December 2026</b>. For later exports, do not count the RoDTEP benefit in your price or costing until a fresh extension notification is confirmed on the official DGFT website — the scheme has been extended by periodic notifications, so check the latest position there.",
+      faqHi: [["vartaman vistar 31 December 2026 tak hai.", "adhisoochna 31 December 2026 tak thi; aage ka vistar DGFT par pakka karein."]],
+      faqEn: [["the current extension runs till 31 December 2026.", "the notification ran till 31 December 2026; confirm any further extension on DGFT."]]
+    },
+    "ssc-chsl": {
+      exHi: "CHSL 2026: form band, Tier-I pariksha 3-31 December 2026 me samapt, lagbhag 2,536 asthayi pad. Tier-II tareekh abhi ghoshit nahi — ssc.gov.in par dekhein.",
+      exEn: "CHSL 2026: applications closed, Tier-I exam held 3-31 December 2026, about 2,536 tentative vacancies. Tier-II date not yet announced — check ssc.gov.in.",
+      hi: "CHSL 2026 ki Tier-I pariksha <b>3-31 December 2026 me samapt</b> ho gayi hai. Tier-II ki tareekh SSC ne abhi ghoshit nahi ki hai — taaza suchna ke liye ssc.gov.in hi dekhein, kisi afwah wali tareekh par bharosa na karein.",
+      en: "The CHSL 2026 Tier-I exam was <b>held from 3 to 31 December 2026</b>. SSC has not announced the Tier-II date yet — check ssc.gov.in for the official notice and do not rely on rumoured dates.",
+      faqHi: [["Tier-I pariksha chal rahi hai.", "Tier-I pariksha 3-31 December 2026 me samapt ho gayi hai."]],
+      faqEn: [["the Tier-I exam is under way.", "the Tier-I exam was held from 3 to 31 December 2026."]]
+    },
+    "cibil-score-free-check": {
+      exHi: "RBI niyam se har bureau ko calendar saal me ek baar muft poori credit report score sahit deni hoti hai — chaar bureau se saal me chaar muft report. 1 January 2027 se nayi saal ki ginati shuru ho gayi hai, is saal ki muft report le sakte hain.",
+      exEn: "Under RBI rules each bureau must give one free full credit report with score per calendar year — four free reports a year across four bureaus. Counting reset on 1 January 2027, so this year's free reports are available again.",
+      hi: "Calendar saal badalte hi muft credit report ki ginati dobara shuru ho jati hai — <b>1 January 2027 se nayi ginati shuru</b> hai, isliye 2027 ki muft report har bureau se ek baar phir le sakte hain.",
+      en: "The free credit report count resets with the calendar year — <b>counting reset on 1 January 2027</b>, so you can take the 2027 free report once from each bureau again.",
+      faqHi: [["2026 ki report 31 December 2026 tak le lein.", "1 January 2027 se nayi ginati shuru hai, 2027 ki muft report le sakte hain."]],
+      faqEn: [["Take the 2026 report by 31 December 2026.", "Counting reset on 1 January 2027; the 2027 free report is available again."]]
+    }
+  };
+  var byId = {};
+  (window.SITE_POSTS || []).forEach(function (p) { byId[p.id] = p; });
+  Object.keys(U).forEach(function (id) {
+    var p = byId[id]; if (!p) return;
+    var u = U[id];
+    if (u.titleHi) { p.title = p.title || {}; p.title.hi = u.titleHi; p.title.en = u.titleEn; }
+    p.excerpt = p.excerpt || {}; p.excerpt.hi = u.exHi; p.excerpt.en = u.exEn;
+    p.meta = p.meta || {}; p.meta.seo = p.meta.seo || {};
+    if (u.seo) p.meta.seo.description = u.seo;
+    if (u.titleHi) p.meta.seo.title = u.titleHi;
+    p.meta.modified = "2027-01-01";
+    p.body = p.body || {};
+    if (p.body.hi && p.body.hi.indexOf("Taaza sthiti (1 January 2027)") === -1)
+      p.body.hi = NOTE_HI(u.hi) + p.body.hi;
+    if (p.body.en && p.body.en.indexOf("Latest update (1 January 2027)") === -1)
+      p.body.en = NOTE_EN(u.en) + p.body.en;
+    [["hiFaq", u.faqHi], ["enFaq", u.faqEn]].forEach(function (pair) {
+      (p.meta.seo[pair[0]] || []).forEach(function (qa) {
+        if (!qa || !qa[1]) return;
+        (pair[1] || []).forEach(function (rep) {
+          qa[1] = qa[1].split(rep[0]).join(rep[1]);
+        });
+      });
+    });
+  });
+})();
+
+/* Run 91 meta trim (1 Jan 2027): 25 flagship post meta description trim. */
+(function () { var D = {"gobardhan-cbg-yojana":"Gobar aur krishi kachre se compressed biogas (CBG) plant lagane par punji sahayata, nishchit daam aur kharid ki guarantee milti hai. Yogyata, dastavej aur aavedan Hindi me.","startup-india-seed-fund-sisfs":"DPIIT manyata prapt naye startup ko incubator ke dwara Rs 20 lakh grant aur Rs 50 lakh tak nivesh milta tha; naye aavedan band hain. Yogyata, dastavej aur aavedan Hindi me.","credit-guarantee-startups-cgss":"DPIIT manyata prapt startup ke rin par sarkar bank ko Rs 20 crore tak guarantee deti hai, jisse bina girvi rin aasan hota hai. Yogyata, dastavej aur aavedan Hindi me.","lic-bima-sakhi-yojana":"10th pass mahila LIC agent bankar pehle saal Rs 7,000, dusre saal Rs 6,000, teesre saal Rs 5,000 mahina stipend pa sakti hai. Yogyata, dastavej aur aavedan Hindi me.","msme-zed-certification":"Udyam panjikrit MSME ko quality-environment ZED certificate par micro ko 80%, small ko 60%, medium ko 50% subsidy milti hai. Yogyata, dastavej aur aavedan Hindi me.","succession-certificate-court":"Nominee na ho to mrityu ke baad bank jama, FD aur share lene ke liye jila adalat se succession certificate lena padta hai. Yogyata, dastavej aur aavedan Hindi me.","palna-anganwadi-creche":"Kaamkaji maaon ke 6 mahine se 6 saal ke bachcho ko Palna creche me din bhar dekhbhal, poshan aur pre-school milta hai. Yogyata, dastavej aur aavedan Hindi me.","upsc-ese-engineering-services-bharti":"UPSC ESE se Civil, Mechanical, Electrical aur Electronics shakhaon me kendra sarkar ke engineer adhikari bante hain. Yogyata, dastavej aur aavedan Hindi me.","pm-pranam-yojana":"PM-PRANAM me khad upyog kam karne wale rajya ko bachi subsidy ka 50% anudan milta hai, kisan ko seedha paisa nahi. Yogyata, dastavej aur aavedan Hindi me.","kanyashree-kanyaratna-west-bengal":"Padhai jaari rakhne wali avivahit ladkiyon ko K1 me saal ke Rs 1,000 aur 18 saal par K2 me Rs 25,000 milte hain. Yogyata, dastavej aur aavedan Hindi me.","partnership-firm-registration-up":"UP me sajhedari firm ka panjikaran Nivesh Mitra portal se Registrar, Firms Societies and Chits ke paas hota hai. Yogyata, dastavej aur aavedan Hindi me.","annapurna-bhandar-west-bengal":"West Bengal me Lakshmir Bhandar ki jagah Annapurna Bhandar se patra mahilaon ko Rs 3,000 mahina mil raha hai. Yogyata, dastavej aur aavedan Hindi me.","nmeo-oil-palm-mission":"Tel taad (oil palm) lagane par paudha samagri aur 4 saal dekhbhal ke liye prati hectare sahayata milti hai. Yogyata, dastavej aur aavedan Hindi me.","magalir-urimai-thogai-tamil-nadu":"Tamil Nadu me patra parivar ki mahila mukhiya ko Rs 1,000 mahina milta hai, ek ration card par ek mahila. Yogyata, dastavej aur aavedan Hindi me.","nmms-national-means-merit-scholarship":"Sarkari school ke pratibhashali garib chhatra ko NMMS me kaksha 9 se 12 tak saal ke Rs 12,000 milte hain. Yogyata, dastavej aur aavedan Hindi me.","vahli-dikri-gujarat":"Gujarat me beti ko kaksha 1 par Rs 4,000, kaksha 9 par Rs 6,000 aur 18 saal par Rs 1,00,000 milte hain. Yogyata, dastavej aur aavedan Hindi me.","company-llp-registration-mca":"Private limited company SPICe+ form se aur LLP FiLLiP form se MCA portal par online panjikrit hoti hai. Yogyata, dastavej aur aavedan Hindi me.","rent-agreement-registration-up":"UP me 12 mahine tak ke rent agreement ka registration vaikalpik hai, lekin stamp duty dena zaroori hai. Yogyata, dastavej aur aavedan Hindi me.","national-mission-natural-farming":"Prakritik kheti apnane wale kisan ko 2 saal tak Rs 4,000 prati acre prati varsh protsahan milta hai. Yogyata, dastavej aur aavedan Hindi me.","inspire-manak-award":"School chhatra ke maulik vigyan idea chune jaane par model banane ke liye Rs 10,000 DBT milta hai. Yogyata, dastavej aur aavedan Hindi me.","iec-import-export-code-dgft":"Aayat-niryaat ke liye IEC code DGFT portal par ANF-2A form se banta hai, sarkari fees Rs 500 hai. Yogyata, dastavej aur aavedan Hindi me.","ssc-jht-hindi-translator-bharti":"SSC Combined Hindi Translators pariksha se kendra sarkar me Hindi anuvaadak ke pad bharte hain. Yogyata, dastavej aur aavedan Hindi me.","territorial-army-officer-bharti":"Territorial Army Officer Bharti: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par aavedan karein.","uppsc-pcs-bharti":"UPPSC PCS Bharti: yogyata, umar seema, chayan prakriya aur form bharne ka sahi tarika. Official notification padhkar samay par aavedan karein.","eaadhaar-download-online":"eAadhaar download myAadhaar se Aadhaar number aur OTP se karein. PDF password, masked Aadhaar aur bina mobile link ke upaay step by step jaanein."};
+  (window.SITE_POSTS || []).forEach(function (p) {
+    if (D[p.id] && p.meta && p.meta.seo) { p.meta.seo.description = D[p.id]; p.meta.modified = "2027-01-01"; }
+  });
+})();
+
+/* Run 92 short meta fix (1 Jan 2027): 25 short-meta finance post excerpt+description fix. */
+(function () { var D = {"epf-form-19-10c-31-antar":["EPF Form 19 antim nikasi, Form 10C pension dava aur Form 31 advance ke liye hota hai. Galat form se dava radd ho sakta hai, sahi chunav jaanein.","EPF Form 19 is for final withdrawal, Form 10C for pension claims and Form 31 for advance during service. Choose the right form to avoid rejection."],"nps-pran-kho-jaye-kya-karein":["NPS PRAN card kho jaye to khata aur jama rakam surakshit rehti hai. CRA portal ya POP se PRAN number aur duplicate card ki prakriya jaanein.","If your NPS PRAN card is lost, the account and money stay safe. Learn how to find the PRAN and get a duplicate card via CRA or POP."],"joint-bank-account-prakar":["Joint bank account ke prakar aur Either-or-Survivor ka matlab samjhein: kaun len-den kar sakta hai aur ek khatedhar ke baad khata kaise chalta hai.","Understand joint bank account types and Either-or-Survivor: who can transact and how the account continues after one holder."],"nps-auto-choice-active-choice":["NPS Auto Choice aur Active Choice me antar samjhein: paisa kin sampatti vargon me lagta hai aur umar ke saath jokhim kaise badalta hai.","NPS Auto Choice vs Active Choice explained: where the money is invested and how risk changes with age in each option."],"imps-fail-paisa-kata":["IMPS fail ho jaye aur paisa kat jaye to rakam wapas kab aati hai, shikayat kahan karein aur sandarbh number kyun sambhal kar rakhein, jaanein.","IMPS failed but money debited? Learn when the amount returns, where to complain and why the reference number matters."],"itr-form-itr1-itr4-chunav":["ITR-1, ITR-2, ITR-3 aur ITR-4 me antar samjhein: aay ke srot ke hisaab se kaun sa income tax return form chunein, galat form se bachein.","ITR-1, ITR-2, ITR-3 or ITR-4? Understand which income tax return form fits your income sources and avoid a wrong filing."],"ppf-nabalik-khata-niyam":["PPF nabalik khata niyam: mata-pita ya abhibhavak bachche ke naam khata kaise kholein aur kul jama seema me nabalik ki rakam kaise ginni jaati hai.","PPF minor account rules: how a parent or guardian opens it for a child and how the deposit limit counts the minor's amount."],"pmjjby-auto-debit-fail-renewal":["PMJJBY auto-debit fail ho jaye to bima cover ruk sakta hai. Renewal kaise karein, khate me rakam aur sahmati kaise jaanchein, jaanein.","If PMJJBY auto-debit fails, cover can stop. Learn how to renew and check balance and consent in your bank account."],"atal-pension-kist-miss-bounce":["Atal Pension kist miss ya bounce ho jaye to khate par kya asar padta hai aur use chalu kaise rakhein, vilamb shulk samet jaanein.","Missed or bounced Atal Pension instalment? Learn the effect on your account, late charges and how to keep it active."],"epfo-joint-declaration-sudhar":["EPFO Joint Declaration se PF record me naam, janm tithi ya pita ke naam ki galti kaise sudharti hai, taaki dava na atke, prakriya jaanein.","EPFO Joint Declaration: how name, date of birth or father's name errors in PF records are corrected so claims do not get stuck."],"credit-card-grace-period-billing":["Credit card billing cycle aur grace period samjhein: bhugtan ki antim tareekh, byaaj kab lagta hai aur poora bill bharne se bachat kaise hoti hai.","Credit card billing cycle and grace period explained: due date, when interest applies and why paying in full saves money."],"upi-pin-suraksha-galtiyan":["UPI PIN suraksha: paisa paane ke liye PIN kabhi nahi dalna padta. Ye aam galtiyan khata khali kar sakti hain, savdhani jaanein.","UPI PIN safety: you never enter a PIN to receive money. Learn the common mistakes that can empty your bank account."],"bank-fd-samay-se-pahle-todna":["Bank FD samay se pehle todne par penalty aur kam byaaj kaise lagta hai, auto-renewal kya hota hai aur maturity nirdesh kyun zaroori hai.","Breaking a bank FD early: penalty, lower interest, auto-renewal and why maturity instructions matter, explained simply."],"mrityu-baad-bank-khata-dava":["Mrityu ke baad bank khata dava: nominee aur varis ko paisa kaise milta hai, kaun se dastavej lagte hain aur prakriya kahan se shuru karein.","Bank account claim after death: how nominee and heirs receive the money, documents needed and where to start."],"upi-autopay-mandate-band-karna":["UPI autopay mandate band kaise karein: subscription aur bill ke liye apne aap katne wala paisa rokein aur mandate ki sthiti jaanchein.","How to cancel a UPI autopay mandate: stop automatic subscription and bill debits and check mandate status."],"galat-account-paisa-transfer-wapas":["Galat account me paisa transfer ho jaye to wapas kaise milega: turant bank ko batana, shikayat aur sandarbh number ka sahi upyog jaanein.","Money transferred to a wrong account? Learn how to get it back: inform the bank at once and use the reference number."],"sukanya-khata-default-revive":["Sukanya khata default ho jaye to revive kaise karein: nyoonatam jama, jurmana aur khata dobara chalu karne ki prakriya samjhein.","Sukanya account in default? Learn how to revive it: minimum deposit, penalty and the process to restart the account."],"cibil-hard-inquiry-asar":["CIBIL hard inquiry ka asar samjhein: baar-baar loan aavedan se score kyun girta hai aur apni report me inquiry kaise jaanchein.","CIBIL hard inquiry impact: why repeated loan applications lower your score and how to check inquiries in your report."],"savings-account-kholna-prakar":["Savings account kholna: khate ke prakar, zaroori dastavej aur minimum balance ke niyam samjhein, taaki baad me shulk na lage.","Opening a savings account: account types, documents required and minimum balance rules to avoid charges later."],"gst-registration-radd-karna":["GST registration radd karna: vyapar band ho to raddikaran ki prakriya, antim return aur bakaaya ki jaanch kaise karein, jaanein.","Cancelling GST registration when business closes: process, final return and checking dues before applying."],"epfo-passbook-download-check":["EPFO passbook download aur check karein: karmchari aur niyokta ka hissa, byaaj aur kul jama kaise padhein, galti mile to kya karein.","Download and check your EPFO passbook: employee and employer share, interest, total balance and what to do on errors."],"atal-pension-pati-patni-nominee":["Atal Pension me pati-patni aur nominee ke adhikar samjhein: khatedhar ke baad pension kise milti hai aur nominee kaise darj karein.","Atal Pension spouse and nominee rights: who receives pension after the subscriber and how to register a nominee."],"itr-e-verify-kaise-karein":["ITR e-verify kaise karein: return bharne ke baad ka zaroori kadam, bina satyapan return adhoora kyun rehta hai aur tarike jaanein.","How to e-verify your ITR: the essential step after filing, why an unverified return stays incomplete and the options."],"bank-rekyc-samay-par-update":["Bank Re-KYC samay par update karein: dastavej taaza na ho to khata seemit ya band kyun hota hai aur update kahan se karein.","Update bank Re-KYC on time: why outdated documents can restrict or freeze your account and where to update them."],"esic-pehchan-card-ip-number":["ESIC pehchan card aur IP number ilaaj ke samay kaise kaam aata hai: parivar vivaran sahi rakhein aur naukri badalne par number wahi rehta hai.","ESIC Pehchan card and IP number during treatment: keep family details correct; the number stays on job change."]};
+  (window.SITE_POSTS || []).forEach(function (p) {
+    if (D[p.id] && p.meta && p.meta.seo) { p.excerpt.hi = D[p.id][0]; p.excerpt.en = D[p.id][1]; p.meta.seo.description = D[p.id][0]; p.meta.modified = "2027-01-01"; }
+  });
+})();
+
+/* Run 93 short meta fix (1 Jan 2027): 25 short-meta post excerpt+description fix. */
+(function () { var D = {"bank-statement-kaise-nikalein":["Bank statement kaise nikalein: passbook, mobile app aur email se khate ke saare len-den ka vivaran paayein, jo loan, visa aur hisab me kaam aata hai.","How to get a bank statement: download all account transactions via passbook, mobile app or email, useful for loans, visa and accounting."],"gst-gstr1-return-kaise-bharein":["GST GSTR-1 return kaise bharein: bikri ka vivaran sahi bharne ke kadam samjhein, taaki khariddar ko input tax credit samay par mil sake.","How to file GST GSTR-1 return: steps to report sales correctly so buyers can claim input tax credit on time without mismatch."],"upi-id-badalna-bank-link-sudhar":["UPI ID badalna aur bank link sudhar: galat khata jud jaye ya mobile number badal jaye to UPI app me sahi khata kaise jodein, bina paisa atke.","Change UPI ID and fix bank link: if the wrong account is linked or your number changed, link the right account without money getting stuck."],"e-pan-dobara-download-kaise-karein":["e-PAN dobara download kaise karein: Instant e-PAN ki PDF kho gayi ya email delete ho gaya ho to PAN number se phir se PDF nikalein, tarika jaanein.","Download e-PAN again: if the instant e-PAN PDF is lost or the email deleted, get the PDF again using your PAN number. Steps inside."],"form-16-salary-tds-samjhein":["Form 16 samjhein: niyokta se mile is praman patra me saal bhar ka vetan, katauti aur kata gaya TDS kaise padhein, ITR bharne se pehle jaanein.","Understand Form 16: how to read yearly salary, deductions and TDS deducted in the certificate from your employer before filing ITR."],"ifsc-code-bank-branch-kaise-khojein":["IFSC code kaise khojein: galat IFSC se paisa atak sakta hai, isliye cheque, passbook aur bank ki aadhikarik site se shakha ka sahi code jaanchein.","Find the correct IFSC code: a wrong IFSC can hold up money, so verify your branch code from cheque, passbook or the bank's official site."],"rc-me-pata-badalna-vahan-portal":["RC me pata badalna Vahan portal se: ghar badalne par gaadi ki RC me naya address update karne ka tarika, zaroori dastavej aur savdhani jaanein.","Change address in RC via Vahan portal: how to update the new home address on your vehicle RC, documents needed and cautions."],"voter-id-epic-number-bhool-gaye":["Voter ID EPIC number bhool gaye: voter card kho gaya ho to naam aur vivaran se EPIC number kaise khojein aur naya card kaise mangwayein, jaanein.","Forgot your voter ID EPIC number? If the voter card is lost, find the EPIC number by name and details and apply for a new card."],"ais-tis-statement-check-karein":["AIS aur TIS statement check karein: aaykar portal par bank byaaj, vetan aur share len-den ka vivaran ITR se pehle apni aay se milayein.","Check AIS and TIS statements: match bank interest, salary and share transactions on the income tax portal with your income before ITR."],"digital-arrest-fraud-savdhani":["Digital arrest fraud savdhani: police, CBI ya court adhikari bankar video call par dar dikhakar paisa maangne wali thagi pehchanein aur bachein.","Digital arrest fraud warning: recognise scammers posing as police, CBI or court officials on video calls to demand money, and stay safe."],"india-post-payments-bank-account-kholna":["India Post Payments Bank account: dakghar network se khata kholne ki jaankari, khata prakar, dastavej aur aam bachat khate se antar samjhein.","India Post Payments Bank account: how to open an account through the post office network, account types, documents and key differences."],"stand-up-india-greenfield-shart":["Stand-Up India greenfield shart samjhein: loan sirf naye karobar ke liye milta hai, matlab aavedak ka us kshetra me pehla udyam hona chahiye.","Stand-Up India greenfield condition explained: the loan is only for a new enterprise, meaning the applicant's first venture in that sector."],"aadhaar-janm-tithi-sudhaar":["Aadhaar janm tithi sudhaar: Aadhaar me galat date of birth darj ho to use theek karne ka tarika, lage wale dastavej aur zaroori savdhani samjhein.","Aadhaar date of birth correction: how to fix a wrong date of birth in Aadhaar, which documents are accepted and what to be careful about."],"voter-id-ghar-shift-pata-badalna":["Voter ID ghar shift pata badalna: ghar badalne par Form 8 se voter ID ka pata naye ghar, booth ya shahr me transfer karne ka tarika jaanein.","Voter ID address shift: how to transfer your voter ID address to the new home, booth or city through Form 8 after shifting house."],"kela-tissue-culture-paudh-sahayata":["Kela tissue culture paudh sahayata: bimari mukt paudh par milne wali sahayata, patra kisan, aavedan ka tarika, dastavej aur savdhani samjhein.","Banana tissue culture plant assistance: support for disease-free plants, eligible farmers, application process, documents and cautions."],"driving-licence-smart-card-delivery-status":["Driving licence smart card delivery status: test pass ke baad DL chhapkar post hota hai, Sarathi par dispatch sthiti aur tracking kaise dekhein.","Driving licence smart card delivery status: after passing the test the DL is printed and posted; check dispatch and tracking on Sarathi."],"vehicle-insurance-renewal-lapse-kya-karein":["Vehicle insurance renewal lapse: policy khatm hone par bina bima gaadi chalana jokhim hai; lapse ke baad renewal, jaanch aur claim asar samjhein.","Vehicle insurance renewal after lapse: driving uninsured is a legal and financial risk; understand renewal, inspection and claim impact."],"aadhaar-update-history-download":["Aadhaar update history download: Aadhaar me kab naam, pata ya mobile badla gaya, poori history myAadhaar se kaise dekhein aur download karein.","Download Aadhaar update history: see when your Aadhaar name, address or mobile was changed and download the full history from myAadhaar."],"umang-app-se-gas-cylinder-booking":["UMANG app se gas cylinder booking: LPG refill ghar baithe kaise mangwayein, booking ki sthiti kaise dekhein aur kaun si jaankari chahiye hogi.","Gas cylinder booking on UMANG app: how to order an LPG refill from home, check booking status and what information you will need."],"ppf-anshik-nikasi-niyam":["PPF anshik nikasi niyam: PPF lambi avadhi ki bachat hai, lekin niyamon ke tahat kuch saalon ke baad seemit rakam beech me nikali ja sakti hai.","PPF partial withdrawal rules: PPF is long-term savings, but rules allow limited withdrawal after some years. Know when and how much."],"epfo-uan-activate-kaise-karein":["EPFO UAN activate kaise karein: naukri shuru hone par mila UAN activate karne ke baad hi PF passbook, KYC aur online dava ki suvidha milti hai.","How to activate EPFO UAN: only after activating the UAN received on joining a job do PF passbook, KYC and online claim facilities open."],"cci-kapas-kharid-msp-panjikaran":["CCI kapas kharid MSP panjikaran: MSP par kapas bechne ke liye panjikaran ka tarika, patra kisan, zaroori dastavej aur savdhani saral shabdon me.","CCI cotton procurement at MSP registration: how to register to sell cotton at MSP, eligible farmers, documents needed and cautions."],"jan-dhan-rupay-debit-card-delivery-status":["Jan Dhan RuPay card delivery status: khata khulne ke baad card na mile to bank shakha me sthiti jaanch aur naya card mangwane ka tarika jaanein.","Jan Dhan RuPay card delivery: if the card does not arrive after opening the account, check status at the branch and request a new card."],"udyam-registration-update-sudhar":["Udyam registration update aur sudhar: panjikaran ke baad pata, mobile, bank vivaran ya vyavasay gatividhi badalne par portal par update karein.","Udyam registration update and correction: update address, mobile, bank details or business activity on the portal after any change."],"ration-card-mobile-number-update-up":["Ration card mobile number update UP: galat number ho to OTP aur suchna nahi milti; UP me number sudhar ka aavedan, saboot aur prakriya jaanein.","Ration card mobile number update in UP: a wrong number blocks OTP and alerts; learn the correction application, proof and process."]};
+  (window.SITE_POSTS || []).forEach(function (p) {
+    if (D[p.id] && p.meta && p.meta.seo) { p.excerpt.hi = D[p.id][0]; p.excerpt.en = D[p.id][1]; p.meta.seo.description = D[p.id][0]; p.meta.modified = "2027-01-01"; }
+  });
+})();
