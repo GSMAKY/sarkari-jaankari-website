@@ -125,6 +125,10 @@ function page(shell, { title, desc, canonical, type, jsonLd, mainHtml, robots, a
     `<meta property="og:url" content="${esc(canonical)}">`
   );
   html = html.replace(
+    /<meta name="twitter:url" content="[^"]*">/,
+    `<meta name="twitter:url" content="${esc(canonical)}">`
+  );
+  html = html.replace(
     /<meta name="twitter:title" content="[^"]*">/,
     `<meta name="twitter:title" content="${esc(title)}">`
   );

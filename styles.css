@@ -1221,3 +1221,41 @@ video,iframe{height:auto}
   h2,h3{break-after:avoid}
   .card,.post-card,.live-card{break-inside:avoid}
 }
+
+/* Website-team 1 Jan 2027 20:07: data-bachat + form/print polish.
+   Sirf CSS; data/SEO/admin logic achhua. seo103 pending cache ke saath jayega
+   (batch me styles.css shaamil karna zaroori hai). */
+@media (prefers-reduced-data:reduce){
+  .cat-card,.post-card,.post-page,.empty-box,.tool-card,.faq-item,
+  .post-toc,.deadline-strip,.four-cols,.live-bar,.live-strip,
+  .site-header,.hero,.site-footer,.cc-main{
+    backdrop-filter:none;-webkit-backdrop-filter:none;background-image:none;
+  }
+}
+.admin-body textarea,.cc-main textarea,.tool-card textarea{
+  resize:vertical;max-height:320px;
+}
+h1,h2,h3{overflow-wrap:break-word}
+@media print{
+  p,li{orphans:3;widows:3}
+}
+
+/* Website-team 2 Jan 2027 04:07: keyboard, touch and reduced-motion polish.
+   CSS only; data, SEO and admin logic untouched. Ships with the pending
+   seo105 cache in the 19:00 batch (styles.css must be in that batch). */
+/* Ticker: pause for keyboard focus too, not only mouse hover, so a focused
+   link does not slide away while it is being read. */
+.ticker:focus-within .ticker-track{animation-play-state:paused}
+/* Reduced motion stops the ticker animation, which left later links clipped
+   outside the overflow-hidden strip with no way to reach them. Let the strip
+   scroll sideways instead in that mode. */
+@media (prefers-reduced-motion:reduce){
+  .ticker{overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+/* Touch targets: chips and small inline links reach the 44px minimum. */
+.chat-chips button,.tag-chip{min-height:44px;display:inline-flex;align-items:center}
+.breadcrumb a,.deadline-strip a{display:inline-flex;align-items:center;min-height:44px}
+/* Native controls (admin pin checkbox) follow the site primary colour. */
+input[type="checkbox"],input[type="radio"]{accent-color:var(--primary)}
+/* Chat and admin panels: scrolling inside them must not chain to the page. */
+.chat-msgs,.admin-body{overscroll-behavior:contain}
